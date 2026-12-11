@@ -1,0 +1,64 @@
+# REGRAS DE OURO — MAISON de MiMi
+
+**Índice ramificado de todas as regras de ouro. Cada regra tem 1 linha + o ponteiro para a skill que detalha. Leia este arquivo antes de criar qualquer peça — e depois só a skill do ramo que você vai usar.**
+
+- Criada em 05/12/2026, a pedido do Elton (mesmo sistema de ramificação da skill master).
+- Regra de manutenção: regra nova do Elton entra aqui primeiro, com data e fonte; o detalhamento vive na skill apontada.
+- Fonte única das regras 0–12: `mimi-criativos/BRAND-CONTEXT.md` — este master só indexa, não reescreve regra.
+
+## Árvore
+
+### 1 — QC da imagem (valem por cima de tudo)
+
+- **Regra nº 0 (INEGOCIÁVEL)** — nunca gerar imagem aleatória; toda imagem deriva da foto real do produto; sem foto modelo, parar e avisar; nunca escrever texto na imagem gerada; imagem errada, descartar e regenerar só ela. → `qc/SKILL.md`, `mimi-criativos/BRAND-CONTEXT.md` §0.
+- **Regra nº 1** — o padrão J'adore é a referência (Brand Collection No. 007, 25ml, R$70): frasco centralizado na pedra bege, fundo bege claro, pêra e jasmim, serifada, "O cheiro suave que abraça e fica". → `qc/SKILL.md`, `carrossel-perfume-v5/SKILL.md`.
+- **Regra nº 2 (IMUTÁVEL)** — nunca colar a foto num fundo; o perfume tem que estar integrado à cena; colagem reprova mesmo com o frasco intacto. Foto sobre fundo desfocado da própria foto TAMBÉM é colagem ("Regra do ffmpeg"); foto menor sobre bege liso TAMBÉM é colagem, sem exceção. → `qc/SKILL.md`, `mimi-criativos/BRAND-CONTEXT.md`.
+- **Regra nº 3 (INEGOCIÁVEL)** — toda imagem gerada carrega metadados MiMi (Make Xiaomi, Model 2207117BPG, Artist/Copyright/Software Maison de MiMi, ImageDescription com fabiana.eu.org, DateTime, sem GPS); nunca metadados de IA. → `qc/SKILL.md`, `mimi-criativos/BRAND-CONTEXT.md`.
+- **Regra dos metadados** — imagem boa sem metadados NUNCA é descartada: corrige-se o EXIF (`qc_check.py --fix`, sem reencodar) e ela volta para o QC. → `qc/SKILL.md`.
+- **Regra nº 4 — MOVIMENTO EM VÍDEO** — sem balanço e sem tremor; filme DINÂMICO (não estático); velocidade padrão 0.75x. → `stop-motion/SKILL.md`, `reels-transicoes/SKILL.md`.
+- **Regra do Python** — preferir sempre geração com Python (Pillow/ffmpeg) a partir da foto real; IA de imagem só por ordem expressa do Elton para aquele caso. → `qc/SKILL.md`, `prompts-mimi/SKILL.md`.
+- **Toda imagem que o Elton manda é APROVADA** — nunca apagar foto enviada por ele; só imagens geradas podem ser descartadas, por ordem dele. → `qc/SKILL.md`.
+
+### 2 — Não repetir (o banco de não-repetição)
+
+- **Regra anti-repetição (Elton, 05/12/2026 21:39)** — série/formato já postado NÃO é novo: ao reutilizar, alterar textos, ganchos, cores e CTAs. Cada post tem um gancho próprio; são 105 perfumes e NADA pode se repetir (gancho, texto ou CTA já usado não volta). Conferir POSTADOS.json antes de criar. → `mitos-verdades/SKILL.md`, `carrossel-conselhos/SKILL.md`, `postados/SKILL.md`.
+- **Remover o padrão usado (Elton, 05/12/2026 20:56)** — não repetir o visual J'adore nos novos criativos; cada peça nova precisa de padrão visual novo. E viver buscando novas skills de criativos. → `novos-criativos/SKILL.md`, `formatos-pesquisados/SKILL.md`.
+- **Ganchos do momento (Elton, 05/12/2026 20:55)** — o padrão é o da imagem; os ganchos têm que ser diferentes e OS DO MOMENTO (tema atual, estação, data — Natal, verão, fim de ano). Gancho repetido ou genérico reprova. → `novos-criativos/SKILL.md`, `copy-cheiro-que-fica/SKILL.md`.
+- **Várias abordagens, nada óbvio (Elton, 05/12/2026 21:44)** — variar bom dia, boa noite, carrossel, posts, stories, estilos do perfil, stories tweet — com a foto da MiMi e com a foto de cada perfume. → `sistema-cores-60-30-10/SKILL.md`, `skill-master/SKILL.md`.
+- **Peças de propaganda completas** — nunca apresentar/agendar um conjunto parcial sem sinalizar o que falta. → `mimi-criativos/BRAND-CONTEXT.md`.
+
+### 3 — Cores (sistema 60-30-10)
+
+- **Sistema 60-30-10 (Elton, 05/12/2026 21:44)** — modelo da reforma/pintura de casas: 60% dominante, 30% secundária, 10% destaque. → `sistema-cores-60-30-10/SKILL.md`.
+- **Fundo azul forte escuro #1A2E5A (60%)** — base de todos os formatos novos; secundária 30% e destaque dourado #CBAD51 (10%) variam por formato. → `sistema-cores-60-30-10/SKILL.md`.
+- **Bege como base está cancelado** — bege sobrevive só como secundária e no padrão J'adore explícito. Exceção registrada: o azul-marinho #2B2D4A da série 5 mentiras (tom próprio do formato). → `sistema-cores-60-30-10/SKILL.md`, `prompts-mimi/SKILL.md` §3.9.
+- **Estilo 5 mentiras (Elton, 05/12/2026 21:34)** — imagens alternando fundo CLARO (bege) e fundo ESCURO (azul-marinho). → `mitos-verdades/SKILL.md`.
+- **Texto legível** — corpo mínimo 40 px a 720x1280, bold, nunca nu sobre a foto (bloco #FFF3C6, contorno ou faixa); meio do quadro é só do produto; .ass em Poppins Bold 46 px. → `legendas-instagram/SKILL.md`.
+
+### 4 — Copy (o que dizer e o que nunca dizer)
+
+- **Regra 6 — CTA "comenta X que eu te mando" PROIBIDO, sem exceção** — usar salvar, marcar amiga ou WhatsApp. → `mimi-criativos/BRAND-CONTEXT.md`, `mitos-verdades/SKILL.md`.
+- **Regra de marca** — nenhum nome de marca designer em post nenhum; só o nome do perfume (marcas árabes liberadas: Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf). → `mimi-criativos/BRAND-CONTEXT.md`.
+- **Sem estoque = sem preço** — perfume sem estoque vai sem preço em lugar nenhum; CTA "chama no DM ou no WhatsApp (11) 95854-6078". Na Relojoaria: nunca postar esgotado. → `carrossel-sem-estoque/SKILL.md`, `carrossel-relojoaria/SKILL.md`.
+- **Regra 12 — os 4 links, nesta ordem, em TODA postagem** — 1. instagram.com/maison.demimi · 2. fabiana.eu.org · 3. facebook.com/marketplace/profile/100008582951979/ · 4. facebook.com/mimi.mimostore. → `mimi-criativos/BRAND-CONTEXT.md`.
+- **Voz da Fabiana** — dicas, verdades, mentiras e conselhos são falados por ela, em 1ª pessoa, como Moça dos Perfumes. → `mimi-criativos/BRAND-CONTEXT.md`.
+- **Regras de texto (Elton, 05/12/2026)** — 1 ideia por slide; frase principal máx. 8 palavras; preço só no slide do perfume; CTA só no último slide (um só); sem jargão sem explicar em 3 palavras; ler em voz alta — se soa anúncio de shopping, reescreve. → `novos-criativos/SKILL.md`.
+- **Catálogo é a fonte** — nenhuma copy afirma nota, família, preço, ml ou estoque fora do CATALOGO.json; ausente = "não informado". → `catalogo-perfumes/SKILL.md`.
+
+### 5 — Séries (o que é o quê; não fundir)
+
+- **VERDADES, MITOS e MENTIRAS são três séries distintas (Elton, 05/12/2026)** — aparecem separadas no master e no índice; não fundir mitos com verdades nem mentiras com mitos. → `mitos-verdades/SKILL.md`, `curiosidades-perfumes/SKILL.md`.
+- **Carrossel verdade+mentira quinzenal, tipo 42 (Elton, 05/12/2026 21:54)** — semana sim, semana não, UM só carrossel mesclando 3 verdades + 3 mentiras, ganchos mais viralizados, sem repetir o já feito; ao lado das séries separadas, não no lugar delas. → `carrossel-verdade-mentira/SKILL.md`.
+- **5 verdades / 5 mentiras** — séries completas de 5 + capa (+ fechamento nas mentiras); verdades reescritas 05/12 em 3 formatos; mentiras versões `-novo` validadas 05/12. → `mitos-verdades/SKILL.md`.
+- **MITOS (série a criar)** — sem material próprio ainda; candidatos layering (C5.6) e validade (C6.6), aguardam aprovação do Elton; nada inventado. → `mitos-verdades/SKILL.md`, `curiosidades-perfumes/SKILL.md`.
+- **Conselhos tóxicos novos** — bloqueados até o Elton mandar 2 fotos novas da Fabiana (slides 6 e 9 são placeholders). → `carrossel-conselhos/SKILL.md`.
+
+### 6 — Operação (publicar, aprovar, registrar)
+
+- **Trava de aprovação** — cada cron da MiMi só posta se existir o marcador do dia em `~/workspace/qc/aprovacoes/`; sem ele, só prepara rascunho e pede aprovação. A grade é o plano, não a aprovação. → `INDICE-SISTEMA.md` §8.
+- **Anti-duplicata (11:20)** — antes de postar ao vivo, conferir POSTADOS.json: se "postado", não postar; se "agendado" com media_fbid, conferir o feed ao vivo primeiro. → `INDICE-SISTEMA.md` §11.
+- **Limite da API → navegador** — quando der erro de limite (429), refazer pelo navegador (só feed; web não cria story). → `mimi-criativos/BRAND-CONTEXT.md`.
+- **Stories não agendam** — `--publish-at` não funciona para stories ("Meta One Required"); stories vão pelos crons diários com marcador. → `INDICE-SISTEMA.md` §7.
+- **Registrar tudo no POSTADOS.json** — depois de postar/agendar, anotar no JSON (autoritativo) + MD; o que não entra no POSTADOS some do banco de não-repetição. → `postados/SKILL.md`.
+- **Loja fora do ar** — se fabiana.eu.org der 404, o conserto é no hosting do Elton; a Muse não conserta daqui; usar o catálogo da última coleta (08/12/2026 10:13 UTC). → `catalogo-perfumes/SKILL.md`.
+- **Backup no Drive** — toda skill nova e toda alteração em skill/agente/script é espelhada no Drive (pasta "Muse") com `sync_drive.sh`; nunca senhas/tokens no backup. → `INDICE-SISTEMA.md` §12.

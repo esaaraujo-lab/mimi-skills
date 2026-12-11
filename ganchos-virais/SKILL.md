@@ -1,0 +1,129 @@
+---
+name: ganchos-virais
+description: Banco de ganchos virais da MAISON de MiMi — 33 ganchos com prova (G1–G10 na skill carrossel-verdade-mentira + G11–G33 aqui) e a matriz de adaptação de cada gancho aos 9 formatos do roll.
+---
+
+# Ganchos Virais — MAISON de MiMi
+
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Sistema visual e cores: skill `sistema-cores-60-30-10` (fundo azul forte escuro `#1A2E5A`). Fonte dos tópicos educativos: skill `curiosidades-perfumes` (C-codes). Dados dos perfumes: `catalogo-perfumes/CATALOGO.json`.
+
+## 1. O que é
+
+O banco único de ganchos da MiMi. **Um gancho por post, frase principal máx. 8 palavras, 1 ideia por slide** (regras de texto, Elton 05/12/2026). O gancho é a primeira frase que o seguidor lê — ele decide se a pessoa para ou rola. Nenhum gancho se repete: gancho usado não volta em nenhuma série nem formato até o banco esgotar (regra anti-repetição, Elton 05/12/2026).
+
+- **G1–G10** vivem na skill `carrossel-verdade-mentira` (sementes do Elton: "Vou te contar um segredo", "Coisas que ninguém te conta", "Vou trazer um babado" + 7 pesquisados) — aqui só o ponteiro, não a cópia.
+- **G11–G33** são os 23 novos desta skill (ordem do Elton, 05/12/2026 21:57: "expandir os maiores e adaptar em outros formatos").
+- **Total do banco: 33 ganchos** (10 + 23). As 8 variações de reserva segredo/revelação continuam no §4 de `carrossel-verdade-mentira` — não entram aqui para não duplicar.
+
+> **Honestidade sobre os números:** o @maison.demimi tem 133 seguidores e o engajamento próprio é mínimo — o post mais curtido do período (reel 27/11/2026) tem **4 curtidas, 0 comentários**. Os ganchos abaixo são os padrões que estão viralizando fora (com prova e fonte) adaptados à MiMi com tópico de fonte confirmada. Nada aqui é "provado pelos números da MiMi".
+
+## 2. Banco — os 23 ganchos novos (G11–G33)
+
+| # | Gancho (frase principal, ≤ 8 palavras) | Família | Por que viralizou (prova) | Exemplo de uso na MiMi (tópico com fonte) |
+|---|---|---|---|---|
+| G11 | "Pare de esfregar os pulsos" | Erro / aviso | "Pare de [hábito] se você quer [resultado]" — lista submagic, 75 ganchos 2026; "Stop Doing This" — fórmula rafenthic: enquadramento negativo prende mais rápido que o positivo (aversão à perda) | C5.1 — esfregar os pulsos apaga o perfume. Capa de carrossel v5 ou abertura de reel: "Pare de esfregar os pulsos — é isso que apaga o seu perfume." |
+| G12 | "O erro que apaga seu perfume" | Erro / aviso | "Este único erro está lhe custando caro…" — taggbox, 100+ ganchos 2026; família 3 "o erro" (followcap): o medo de estar errando é mais forte que a vontade de acertar | C3.3 — quanto mais passar, mais dura (mito) + C5.8 — nuvem de perfume. Slide de erro: "O erro que apaga seu perfume não é a marca — é a dose." |
+| G13 | "3 erros que você comete ao passar perfume" | Erro / lista | "3 erros que você está cometendo…" — taggbox #41; "O maior erro que eu vejo [público] cometer" — submagic | C5.1 (esfregar) + C5.8 (nuvem) + C3.3 (exagerar). Carrossel 4 slides: capa + 1 erro por slide. |
+| G14 | "Você passa perfume errado há anos" | Erro / aviso | "You've been doing [common activity] wrong this whole time" — getseenclub, 100+ ganchos 2026 | Guia de aplicação (C5.1–C5.8): capa "Você passa perfume errado há anos — e eu te mostro o certo em 3 passos." |
+| G15 | "Te falaram meia verdade sobre perfume" | Desafio | "Tudo o que te falaram sobre [tema] é só meia verdade" — submagic, ganchos polêmicos (discordância é um dos ímãs de atenção mais fortes) | C1.1 — "Perfume caro dura mais" (mito). Duelo árabe × grife: "Tudo que te falaram sobre perfume é meia verdade — e o preço é a primeira." |
+| G16 | "Perfume caro não dura mais. Eu provo." | Desafio / prova | Bold Claim — "afirmação surpreendente, e aqui está a prova" (rafenthic, fórmula 1): desafia a crença e promete evidência, abre um loop que só fecha no fim | C1.1 + C3.1 — a concentração manda na duração, não o preço. Reel 25s: gancho + Royal Blend Nero Extrait (até 12h) como prova. |
+| G17 | "Aposto que você não sabia disso" | Desafio | "Aposto que você não consegue fazer isso…" — taggbox #51 (gancho de desafio/aposta); "Aposto que você não sabia que seu iPhone faz isso" — treinamentosaf, lista de ganchos hack | C4.5 — "Se você não sente mais o seu perfume, ele sumiu" (mito: é fadiga olfativa). "Aposto que você não sabia: o perfume não sumiu — foi o seu nariz que se acostumou." |
+| G18 | "Opinião impopular: forte nem sempre é melhor" | Desafio | "Unpopular opinion: [bold stance]" — getseenclub, ganchos contrarianos: discordância prende porque a pessoa fica para discordar ou concordar | C4.6 — "Perfume forte é sempre melhor" (opinião). Story tweet: "Opinião impopular: forte nem sempre é melhor — o certo depende da ocasião." |
+| G19 | "Por que seu perfume some em 2 horas?" | Pergunta | "Você já se perguntou por quê…?" — taggbox; Question Hook — "Why does [problem] keep happening even when you [action]?" (rafenthic, fórmula 3) | C3.2 — notas de fundo pesadas duram mais que as cítricas (cítrico some em 15–30 min). Capa: "Por que seu perfume some em 2 horas? A resposta está no fundo." |
+| G20 | "Por que o perfume cheira diferente em você?" | Pergunta | "Você já se perguntou por quê…?" — taggbox; gancho de pergunta: a pergunta que o público não consegue deixar sem resposta | C2.1 — o mesmo perfume cheira diferente em cada pessoa. Capa do carrossel Tema 2: "Por que o mesmo perfume cheira diferente em você? O pH responde." |
+| G21 | "Qual perfume combina com o seu dia hoje?" | Pergunta | Gancho de pergunta (followcap, família 7): pergunta direta ao "você" faz a pessoa se ver no post | 1 perfume, 3 ocasiões — Libre Intense (R$75, 25ml, em estoque): trabalho / date / noite. Bom dia: "Qual perfume combina com o seu dia hoje? Eu já escolhi o meu." |
+| G22 | "Meu maior erro com perfume foi…" | História | "Meu maior erro foi…" — taggbox #32; "I made a huge mistake with [topic]" — getseenclub, ganchos de história (conexão instantânea) | Fabiana em 1ª pessoa, C5.1 — "Meu maior erro com perfume foi esfregar os pulsos — e eu fiz isso por anos." Story tweet. |
+| G23 | "Testei por 30 dias. Olha o que aconteceu." | História / prova | "Testei [coisa] por 30 dias. Olha o que aconteceu." — submagic; "I tried this for 30 days. Here's what happened." — subreels, 50 hooks 2026 | Teste real de fixação: Khamrah Dukhan (R$375, 100ml, 10–12h). Reel/carrossel: "Testei por 30 dias. Olha o que aconteceu com o cheiro às 18h." |
+| G24 | "Eu quase desisti até isto acontecer" | História | "Eu quase desisti até que…" — taggbox #39; "Eu quase desisti de [coisa] até isto acontecer" — submagic, ganchos de história | Fabiana em 1ª pessoa: "Eu quase desisti de perfume árabe até sentir o Khamrah." Boa noite / story tweet. |
+| G25 | "Meu perfume agora dura o dia todo" | Prova | "Foi exatamente assim que eu consegui [resultado específico]." — submagic, ganchos de resultado e prova; família 9 "prova" (followcap) | C3.1 + C3.2 — concentração + fundo pesado. Royal Blend Nero Extrait (até 12h): "Meu perfume agora dura o dia todo — e o segredo é a concentração." |
+| G26 | "Antes e depois: 1 borrifada no lugar certo" | Prova | "Antes e depois de [tempo] de [hábito]" — submagic; família 6 "antes e depois" (followcap): promessa de transformação visível | C5.2 — pontos de pulsação. Invictus Victory (BC 116, R$70, 25ml): "Antes e depois: 1 borrifada no lugar certo — pescoço, não pulso." |
+| G27 | "Isso mudou tudo para mim" | Prova | "Isso mudou tudo para mim…" — taggbox #14 (problema-solução) | C5.3 — perfume dura mais na roupa. "Isso mudou tudo para mim: 1 spray na roupa antes de sair." |
+| G28 | "5 coisas que você deveria saber sobre perfume" | Lista | "As 5 [coisas] que todo mundo deveria saber." — submagic, ganchos de resultado e prova; listas geram previsibilidade e retenção (treinamentosaf) | 5 verdades (C-codes): carrossel 6 slides, 1 coisa por slide. Não confundir com a reserva "5 coisas que ninguém te conta" (outra frase, outro banco). |
+| G29 | "3 sinais: o perfume não é para você" | Lista | "3 sinais de que o seu [coisa] precisa de [ajuste]." — submagic, ganchos de erro e alerta | C2.1 + C2.4 — não combina com sua pele/pH. "3 sinais de que o perfume não é para você — e o nº 2 quase ninguém percebe." |
+| G30 | "7 jeitos de fazer o cheiro durar mais" | Lista | "7 maneiras de [alcançar]…" — taggbox #43; "3 ferramentas que vão salvar sua vida" — padrão de lista (treinamentosaf) | Guia de aplicação: 7 dicas dos C-codes (pontos, roupa, hidratar, não esfregar, dose, fundo pesado, guardar longe do calor). |
+| G31 | "POV: todo mundo pergunta que perfume é esse" | Identidade / POV | "POV: você acabou de [situação comum]." — submagic, ganchos de identificação e POV; identity hooks fazem a pessoa se sentir vista (subreels) | Khamrah Dukhan, projeção marcante (C4.4): "POV: todo mundo pergunta que perfume é esse — e são só 2 sprays." |
+| G32 | "Ama cheiro doce? Esse é para você" | Identidade | "Se você [hábito], este é para você." — submagic; "If you're a [specific type of person], stop scrolling" — subreels (identity + curiosity, o gancho duplo de maior retenção) | Quatro Baunilhudos (Khamrah, 027, La Nuit, Classique): "Se você ama cheiro doce, esse é para você — 4 baunilhudos, 1 é a sua cara." |
+| G33 | "Diz que ama baunilha sem me dizer" | Identidade | "Me diga que você é [tipo de pessoa] sem me dizer." — submagic, ganchos de identificação e POV | Quatro Baunilhudos: "Me diz que você ama baunilha sem me dizer — eu começo: Khamrah no pulso às 8h." |
+
+## 3. Famílias (resumo — para escolher rápido)
+
+| Família | Ganchos | Mecanismo (por que prende) | Melhor formato |
+|---|---|---|---|
+| Erro / aviso | G11, G12, G13, G14 | Medo de estar errando > vontade de acertar (followcap); negativo prende mais rápido (rafenthic) | Reels, carrossel v5, stories |
+| Desafio | G15, G16, G17, G18 | Discordância é ímã de atenção; aposta cria urgência | Duelo, stories tweet, reels |
+| Pergunta | G19, G20, G21 | Pergunta sem resposta visível abre um loop que só fecha no fim | Bom dia, carrossel v5, duelo |
+| História | G22, G23, G24 | Conexão instantânea — "aconteceu comigo" | Boa noite, stories tweet, reels |
+| Prova | G25, G26, G27 | Promessa de resultado específico + evidência | Reels, guia de presente, carrossel v5 |
+| Lista | G28, G29, G30 | Previsibilidade + valor rápido (sei quantos itens vêm) | Carrossel de prompts, guia de presente, carrossel v5 |
+| Identidade / POV | G31, G32, G33 | A pessoa se vê no post ("é para mim") | Stories, duelo, bom dia |
+| Segredo / revelação | G1–G8 (ver `carrossel-verdade-mentira`) | Lacuna de curiosidade — o tipo mais comum em reels virais de perfume, 21% dos 600+ (Aubrium, out/2026) | Carrossel verdade+mentira, capa de qualquer carrossel |
+
+## 4. Matriz de adaptação — o mesmo gancho em 9 formatos
+
+Regra geral: o gancho não muda de ideia ao trocar de formato — muda **onde ele senta e quantas palavras carrega**. Capa de carrossel = frase completa (≤ 8 palavras). Story/reel = a mesma frase falada ou escrita no 1º quadro (≤ 3 segundos). Tweet = a frase vira o texto inteiro do card. Bom dia/boa noite = a frase vira a abertura ou o fecho, com a foto da MiMi ou do perfume.
+
+### 4.1 Bom dia (story 720x1280, 07:20, foto da MiMi ou do perfume)
+- Onde senta: 1ª linha, sobre a foto, antes do "Bom dia."
+- Famílias que funcionam: pergunta, identidade, história.
+- Exemplo: G21 — "Qual perfume combina com o seu dia hoje?" + foto do Libre Intense + "Bom dia." + CTA WhatsApp. Não usar erro/desafio de manhã (tom pesado quebra o ritual).
+
+### 4.2 Boa noite (story 720x1280, 22:00, foto da MiMi ou do perfume)
+- Onde senta: fecho do ritual (último card) ou abertura suave.
+- Famílias que funcionam: história, prova, segredo.
+- Exemplo: G24 — "Eu quase desisti até isto acontecer" + cena noturna + "Boa noite." + "Amanhã eu te conto o resto." (gancho que atravessa a noite).
+
+### 4.3 Carrossel v5 (feed 1080x1350, 4 slides: capa/notas/detalhe/causa)
+- Onde senta: título da capa; o perfume é a resposta do gancho.
+- Famílias que funcionam: erro, pergunta, lista, prova.
+- Exemplo: G13 — capa "3 erros que você comete ao passar perfume" + slides 2–4 com o Libre Intense (R$75) mostrando o certo: pontos, roupa, dose. Preço só no slide do perfume, CTA só no último.
+
+### 4.4 Stories (720x1280, sequência de cards)
+- Onde senta: 1º card, texto grande; os demais cards provam o gancho.
+- Famílias que funcionam: pergunta, desafio, identidade/POV.
+- Exemplo: G31 — 1º card "POV: todo mundo pergunta que perfume é esse" + foto do Khamrah + 2º card com a resposta (2 sprays, projeção C4.4).
+
+### 4.5 Stories tweet (720x1280, cards de texto)
+- Onde senta: o gancho **é** o texto do card (voz da Fabiana, 1ª pessoa).
+- Famílias que funcionam: história, prova, pergunta.
+- Exemplo: G22 — card "Meu maior erro com perfume foi…" + card 2 com a resposta (C5.1, esfregar os pulsos). Série Tipo 2: 5 cards, 1 gancho por card no máximo.
+
+### 4.6 Reels (9:16, narrado, 20–30s)
+- Onde senta: falado + escrito na tela nos 3 primeiros segundos; o resto do roteiro cumpre a promessa.
+- Famílias que funcionam: erro, desafio, prova, história.
+- Exemplo: G11 — 0–3s "Pare de esfregar os pulsos" (tela + narração) · 3–15s C5.1 · 15–25s o certo (pontos + roupa) · 25–30s CTA WhatsApp. Primeiro frame: foto real do produto ancorado.
+
+### 4.7 Carrossel de prompts (tipo 41, feed 1080x1350, 7 slides)
+- Onde senta: promessa da capa ("5 prompts para…"); cada prompt é a resposta de um gancho de lista/pergunta.
+- Famílias que funcionam: lista, pergunta, segredo.
+- Exemplo: G28 — capa "5 coisas que você deveria saber sobre perfume" + 5 prompts prontos para colar na IA (1 por slide) + fechamento salvar/marcar amiga/WhatsApp. CTA "comenta X" PROIBIDO — os prompts vão dentro do carrossel.
+
+### 4.8 Duelo (tipo 37, "Escolha um lado", feed 1080x1350)
+- Onde senta: a pergunta que divide os dois lados (capa); cada lado responde com um perfume.
+- Famílias que funcionam: pergunta, desafio, identidade.
+- Exemplo: G15 — capa "Te falaram meia verdade sobre perfume" + lado árabe (Khamrah) × lado grife-inspirado + "o que cada lado causa" + CTA "Salva e marca uma amiga".
+
+### 4.9 Guia de presente (tipo 22, ex.: Guia de Natal, feed 1080x1350)
+- Onde senta: promessa da capa ("o presente que sempre acerta"); cada perfil é a resposta.
+- Famílias que funcionam: lista, prova, identidade.
+- Exemplo: G32 — capa "Ama cheiro doce? Esse é para você" + mãe/amiga/namorada/ele com 1 perfume cada (só em estoque, preço no slide do perfume, CTA só no último).
+
+## 5. Rotação e controle (não repetir)
+
+1. **1 gancho por post, 1 ideia por slide, frase principal máx. 8 palavras.** Dois ganchos num post brigam entre si e o post perde os dois (followcap).
+2. **Gancho usado não volta** — nem no mesmo formato, nem em outro: antes de montar, conferir `~/workspace/qc/POSTADOS.md` / `.json` e `~/workspace/posts-mimi-30-captions.txt`. O gancho, o título, a explicação e o CTA não podem repetir nada do já postado (regra anti-repetição, Elton 05/12/2026).
+3. **Ordem de uso:** G1–G10 pertencem ao carrossel verdade+mentira (não puxar de lá para outros formatos sem a ordem do Elton — as sementes G1–G3 são dele). G11–G33 rodam livres nos 9 formatos, 1 por post, até esgotar; quando esgotar, pedir banco novo ao Elton (não inventar variação na hora).
+4. **Registrar o gancho usado** no POSTADOS junto com a peça (campo gancho), para o controle das próximas edições.
+5. **Gancho e post precisam combinar:** o gancho promete erro, o post mostra o erro; promete segredo, revela o segredo. Gancho que não se cumpre queima a confiança do próximo post.
+
+## 6. O que NÃO fazer
+
+- Gancho com mais de 8 palavras na frase principal.
+- Dois ganchos num post só.
+- Gancho repetido do já postado (ver §5.2) — inclui trocar só 1 palavra do gancho antigo e achar que é novo.
+- Gancho de erro/desafio no bom dia (tom pesado de manhã) ou gancho de venda no fechamento educativo.
+- Gancho que promete o que o post não entrega.
+- CTA "comenta X que eu te mando" — **PROIBIDO pela regra 6, sem exceção**. CTA é salvar / marcar uma amiga / WhatsApp.
+- Afirmação sem fonte: todo exemplo da tabela tem C-code ou dado do catálogo — sem ele, o gancho não entra no post.
+- Nome de marca designer no gancho ou no post (só o nome do perfume; marcas árabes liberadas: Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf).
+
+Ver também: `carrossel-verdade-mentira` (G1–G10 + reservas), `curiosidades-perfumes` (fonte dos C-codes), `mitos-verdades` (séries 5+5), `carrossel-conselhos` (conselhos), `sistema-cores-60-30-10` (paleta), `viral-mundial` (regras virais), `prompts-mimi` (prompts de geração).

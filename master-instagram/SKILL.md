@@ -1,0 +1,78 @@
+# SUB-MASTER — Instagram — MAISON de MiMi
+
+**Mapa ramificado do ramo Instagram. Leia este arquivo primeiro quando for trabalhar no @maison.demimi; depois, só a sub-skill do que vai fazer. Ninguém lê o arquivo inteiro.**
+
+- Criado em 05/12/2026, a pedido do Elton (ramificação do master).
+- Regra de manutenção: quando uma sub-skill nova nascer ou um tipo novo entrar no roll, acrescente 1 linha aqui.
+- Fonte única das regras: `mimi-criativos/BRAND-CONTEXT.md` + `qc` — este sub-master só aponta.
+
+## Como usar
+
+1. **O que vou fazer?** Ache o ramo abaixo (operar → escrever → tipo → medir).
+2. **Leia a skill do ramo** — só ela. Se ela apontar para outra, siga o ponteiro.
+3. **Antes de criar qualquer peça:** `catalogo-perfumes` (dados reais) + `postados` (não repetir) + `regras-de-ouro`.
+
+## Árvore
+
+### 0 — Operação (publicar, agendar, limites)
+
+- **instagram-claude** — `custom-skills/instagram-claude/SKILL.md` — **hub do pacote do Claude adaptado**: operação via API oficial (`instagram-cli`), com as 13 sub-skills abaixo. Usar: para qualquer trabalho no Instagram.
+- **Conector Instagram** — `/opt/hatch/connectors/instagram/CONNECTOR.md` — `instagram-cli`: post-feed, post-story, post-reel, `--publish-at` (só feed; stories dão 400 "Meta One Required"). Conta @maison.demimi, account_id 17841443026980435.
+- **postar_story.py / agendar_feed.py** — `~/workspace/tools/instagram-oficial/` — story (plano por padrão, `--publicar` publica) e agendamento de feed.
+- **Limites:** ~100 posts API/24h; 429 = esperar ou ir pelo navegador (ordem do Elton, 02/12). `post-feed` usa `--file` repetido por slide; vídeos precisam de `--cover`; **nunca `--retries`**.
+- **Trava:** marcador de aprovação em `~/workspace/qc/aprovacoes/`; sem ele, o cron só prepara rascunho.
+
+### 1 — Escrever (o método do Claude, adaptado)
+
+- **instagram-claude/legenda** — `instagram-claude/legenda/SKILL.md` — legenda que sobrevive ao corte de 125 caracteres + lint (`caption.py`). Usar: escrever legenda.
+- **instagram-claude/carrossel** — `instagram-claude/carrossel/SKILL.md` — carrossel 6–10 slides, 1 ideia por slide, capa que ganha o deslize. Usar: montar carrossel.
+- **instagram-claude/stories** — `instagram-claude/stories/SKILL.md` — stories 3–7 frames, pedido no frame 4. Usar: planejar stories.
+- **instagram-claude/reels** — `instagram-claude/reels/SKILL.md` — reel 15–45 s, gancho em 2 s, beat sheet (`hookscore.py`, `beats.py`, 26 fórmulas em `hooks.json`). Usar: roteiro de reel.
+- **instagram-claude/viral** — `instagram-claude/viral/SKILL.md` — pesquisa mensal por múltiplo de outlier + swipe file (`swipe.py`). Usar: 1x/mês.
+- **instagram-claude/pesquisa-reels-virais** — `instagram-claude/pesquisa-reels-virais/SKILL.md` — pesquisa de reels virais, regra 5X (700 mil views + 5x seguidores), assistir frame a frame, transcrever áudio, escrever a versão MiMi (método Ava Yuergens, de `w-avw/instagram-viral-reels-research-claude-skill`). Usar: buscar moldes de reel que já funcionaram.
+- **instagram-claude/pesquisa-outliers** — `instagram-claude/pesquisa-outliers/SKILL.md` — método em 3 frentes: outliers da conta (baseline por mediana), mineração de comentários, descoberta de tendências — com `instagram-cli` + `browser.search` (de `ScrapeCreators/social-media-research-skills`, sem a API paga). Usar: pesquisa do nicho + briefing semanal de tendências.
+- **instagram-claude/plano** — `instagram-claude/plano/SKILL.md` — plano da semana (tipo, ângulo, formato, gancho). Usar: planejar a semana.
+- **instagram-claude/perfil** — `instagram-claude/perfil/SKILL.md` — auditoria do perfil (9 partes) + leitura de audiência. Usar: revisar o perfil.
+- **instagram-claude/hashtags** — `instagram-claude/hashtags/SKILL.md` — 3–5 hashtags por post (nicho/média/ampla), girando por tema. Usar: fechar a legenda.
+- **instagram-claude/extrator-ganchos** — `instagram-claude/extrator-ganchos/SKILL.md` — engenharia reversa do gancho de um post viral (10 fórmulas IG1–IG10) + modelo em branco. Usar: estudar um post que funcionou.
+- **instagram-claude/audiencia** — `instagram-claude/audiencia/SKILL.md` — pulso do nicho, leitura de perfil e benchmark via `instagram-cli` + busca na web (nunca token pago). Usar: ler o nicho com dados reais.
+- **instagram-claude/reaproveitamento** — `instagram-claude/reaproveitamento/SKILL.md` — 1 peça vira semana de reels/carrosséis, novo gancho por formato. Usar: reaproveitar conteúdo próprio.
+- **instagram-marketing-perfumes** — `custom-skills/instagram-marketing-perfumes/SKILL.md` — equipe de marketing da MiMi (estrategista, copywriter, diretor de criação, conversão). Usar: roteiros, legendas, stories de venda.
+- **copywriting** — `custom-skills/copywriting/SKILL.md` — copy de vendas na voz da Fabiana. Usar: escrever qualquer copy de venda.
+- **copy-anuncios** — `custom-skills/copy-anuncios/SKILL.md` — copy de anúncio Meta/Instagram + compliance. Usar: criar anúncio pago.
+
+### 2 — Tipos (o roll; o formato concreto de cada post)
+
+- **carrossel-perfume-v5** (1) · **carrossel-sem-estoque** (8) · **carrossel-longo-10-slides** (39) · **carrossel-5-formatos** (19) · **carrossel-edits-tecnicas** (15) · **carrossel-fura-bolha** (14) — carrosséis por perfume.
+- **mitos-verdades** (2) · **carrossel-verdade-mentira** (42) · **carrossel-conselhos** (3) · **curiosidades-perfumes** (10) — séries da Moça dos Perfumes.
+- **series-tematicas** (36–38) · **novos-criativos** (20–27) · **formatos-pesquisados** (28–35) · **carrossel-prompts-ia** (41) — séries temáticas e novos formatos.
+- **tweet** (9) · **tweet-emocional** (4) · **stories-tweet** (5) · **boa-noite-ritual** (40) · **carrossel-bom-dia** (43) · **boa-noite** (44) — tweet, stories, bom dia e boa noite.
+- **reels-narrados** (6) · **reels-transicoes** (17) · **stop-motion** (18) · **gta-cinematico** (7) — vídeo e reels.
+- **carrossel-relojoaria** (16) — outro canal (Facebook Relojoaria).
+
+### 3 — Apoio (o que dizer e como medir)
+
+- **ganchos-virais** — banco de 33 ganchos com prova + matriz aos 9 formatos. Usar: escolher o gancho (1 por post).
+- **stories-validados** — catálogo das 66 stories já validadas, prontas em 720x1280 (`qc/stories/validados/`). Usar: antes de montar ou reutilizar qualquer story.
+- **legendas-instagram** — sistema de texto legível (tamanhos mínimos, fontes, contraste, posição). Usar: qualquer texto sobre quadro/vídeo.
+- **copy-cheiro-que-fica** — fórmula de legenda validada ("some vs fica").
+- **viral-mundial** — 10 regras virais + 3 roteiros prontos.
+- **vendas-alto-valor** — psicologia de venda (Cialdini, SPIN, Bónus Social).
+- **ofertas-promocoes** — desenho de oferta, cupons, bundles, urgência (Bónus Social). Usar: criar oferta, cupom ou promoção.
+- **lancamento** — lançamento de perfume/produto novo em 5 fases. Usar: lançar produto novo.
+- **vendas-whatsapp** — venda por WhatsApp/DM na voz da Fabiana. Usar: vender no WhatsApp (11) 95854-6078.
+- **crescimento-instagram** — diagnóstico de crescimento, SEO/MATCH, hashtags, engenharia reversa de viral. Usar: crescer o @maison.demimi.
+- **comunidade-retencao** — rotina de engajamento, comunidade no feed, respostas na voz da Fabiana. Usar: reter e engajar a audiência.
+- **funil-comentario-dm** — funil palavra-chave→DM, fechamento na DM, sorteio, collab (automação Fliqr não instalada). Usar: converter comentário em venda.
+- **analytics-perfil** — framework METER, corte de vanity metrics, relatório com 3 recomendações. Usar: medir o perfil e decidir o próximo passo.
+- **plano-postagem** — horários por tipo/dia + grade semanal modelo.
+- **mcps-instagram** — `custom-skills/mcps-instagram/SKILL.md` — mapa dos 4 MCPs de Instagram mais avaliados (jindratilk keyless, mcpware, joinhackyard, adelaidasofia): o que cada um faz, o que exige, comando de instalação. **Nenhum instalado** — a MiMi publica pelo `instagram-cli`; o keyless é o único candidato a uso futuro, sem credencial. Usar: antes de avaliar ou propor qualquer MCP.
+- **postados** — ponteiro para `POSTADOS.json` (não repetir; registrar depois de postar).
+- **catalogo-perfumes** — dados reais dos 105 perfumes.
+
+### 4 — Crons (quando cada coisa acontece)
+
+- 8 diários MiMi (bom dia 07:20, stories 09:20/11:20/13:20/15:20/17:20/19:20, boa noite 22:00) + resumo-manhã + semana-mimi (domingos) + plano-mensal + reposição.
+- Grades: `~/workspace/goals/postagens-di-rias-mimi-bom-dia-stories-e-boa-noite/files/PLANO-MENSAL-DEZEMBRO-2026.md` + `PLANO-MENSAL-JANEIRO-2027.md`.
+
+Ver também: `skill-master/SKILL.md` (master geral), `master-criacao-imagem/SKILL.md` (sub-master de criação de imagem), `regras-de-ouro/SKILL.md` (índice de regras).

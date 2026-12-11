@@ -1,0 +1,24 @@
+# Formatos Pesquisados — MAISON de MiMi
+
+**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+cada post tem gancho próprio; são 105 perfumes e nada se repete;
+conferir POSTADOS.json antes de criar.
+
+
+Índice dos 8 formatos novos pesquisados em 05/12/2026 (posts de 01–05/12/2026 + New Engen, TIME Marketing, Chatfuel, SocialPilot, Volume). Detalhe completo: `~/workspace/qc/gerados/novos-criativos/pesquisa-formatos-2026-12-05.md` (fonte canônica — esta skill é o índice).
+
+Regra do Elton (05/12/2026): **remover o padrão usado** — nenhum formato novo repete o visual J'adore; cada peça nova precisa de padrão visual próprio. Regras MiMi valem para todos: foto real (Regra nº 0), nunca colar (Regra nº 2), metadados MiMi (Regra nº 3), sem marca designer, sem preço em sem-estoque, CTA "comenta X" proibido, texto curto (1 ideia por slide, frase máx. 8 palavras).
+
+| # | Formato | Tipo | Estrutura | Exemplo |
+|---|---|---|---|---|
+| 1 | "Quero cheirar como..." (persona) | Carrossel 1080x1350, 5–7 slides | Gancho + 1 persona por slide, 1 perfume cada | tryvolume.app/working/beauty/i-want-to-smell-like-persona-slides (81x views) |
+| 2 | Top 10 em cortes de 1,5s | Reel 9:16, 15–25s | 10+ frascos em cortes rápidos, fecha com a lista | tryvolume.app/working/beauty/ten-cheap-bottles-in-1-5-second-cuts (11x) |
+| 3 | My Kind of Christmas Tree | Carrossel/imagem 1080x1350 | Árvore de Natal com frascos no lugar das bolas | https://www.instagram.com/p/Dgah5mFCEpX/ |
+| 4 | 2026 Wrapped da loja | Carrossel 1080x1350, 5–6 slides | Retrospectiva estilo Spotify Wrapped, só números reais | https://www.instagram.com/p/DgaIzoHoLmT/ |
+| 5 | Dear Santa, I'm a size... | Reel 9:16, 10–15s | Carta ao Papai Noel, desejo final é um perfume | https://www.instagram.com/p/DgdPcL4n3Qu/ |
+| 6 | Swipe to Defrost | Carrossel 1080x1350, 2–4 slides | Geada que derrete ao deslizar e revela o produto | https://www.instagram.com/p/Dgc1JDsEanB/ |
+| 7 | All I Want for Christmas is *pop* | Reel 9:16, 10–20s | Tampas estourando no ritmo da música | https://www.instagram.com/p/Dgc1JDsEanB/ |
+| 8 | 5 estágios de... | Reel 9:16, 15–25s | 5 clipes do confiante ao caos escolhendo o perfume | chatfuel.com/blog/instagram-reels-trends |
+
+## Regra de entrada
+Nenhum formato vira peça sem a escolha do Elton. Quando ele escolher, a peça-piloto é montada com padrão visual próprio e entra em `novos-criativos` (tipos 28–35). Formato 4 (Wrapped) precisa dos números reais da loja — pedir ao Elton, nunca inventar.

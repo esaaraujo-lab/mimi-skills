@@ -1,0 +1,31 @@
+# Carrossel Longo Narrativo — 10 slides — MAISON de MiMi
+
+**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+cada post tem gancho próprio; são 105 perfumes e nada se repete;
+conferir POSTADOS.json antes de criar.
+
+
+Carrossel 1080x1350, 10 slides, que alterna foto do produto e card de texto numa narrativa — não é o v5 (4 slides). Extraído do perfil @maison.demimi, posts de 30/11 e 03/12/2026. Segue as Regras 0–4 do QC (ver `qc/SKILL.md` e `mimi-criativos/BRAND-CONTEXT.md` — não repetidas aqui), dados (preço, ml, notas, estoque) SEMPRE do `catalogo-perfumes/CATALOGO.json`, checar `POSTADOS.md` antes de criar. Sem nome de marca designer (só o nome do perfume), sem preço em perfume sem estoque, CTA "comenta X" PROIBIDO (usar salvar / marcar uma amiga / WhatsApp (11) 95854-6078).
+
+## Estrutura (10 slides, foto ↔ texto)
+
+- **Slide 0 (capa):** foto do frasco + tema em 1 frase + tagline. Ex.: "5 FASES DE UMA SEGUNDA — Há manhãs que pedem L'Eau d'Issey" (verde + bege); "Tem cheiro que chega antes de você" (Nero, preto + dourado).
+- **Slides 1–7 (meio):** narrativa em fases OU pirâmide olfativa, 1 ideia por slide, alternando foto (close do frasco, tampa, rótulo) e card de texto na cor do tema. Ex. fases: "Fase 1 — o alarme toca e você já está atrasada" → "Fase 3 — você borrifa e o dia muda de dono". Ex. pirâmide (Nero): topo (noz-moscada, maçã, bergamota, tâmara) → coração (canela, madeira seca, açafrão) → fundo (baunilha, fava tonka, benjoim, almíscar).
+- **Slide 8 (comercial):** preço + ml + fixação + estoque ("última unidade" quando for o caso) + ocasiões de uso. Ex.: Nero R$380 · 100ml Extrait de Parfum · fixação até 12h · em estoque · "Noites frias, encontros, eventos e festas".
+- **Slide 9 (fechamento):** nome do perfume + tagline de novo + CTA único (WhatsApp/DM ou "Comece assim. Continue assim.").
+
+## Tom e legenda
+
+- Tom: poético e aspiracional, 1ª pessoa da Fabiana quando for rotina ("o dia fica mais seu"), narrador quando for lançamento. Frase curta por slide (máx. 8 palavras na frase principal — ver regras de texto em `novos-criativos/SKILL.md`).
+- Legenda: gancho (1ª linha) + narrativa curta + preço/estoque + 4 links da loja no fim + hashtags do perfume. Pergunta de engajamento no fim quando for rotina ("Em que fase da sua segunda você está?").
+- Cores: 1 cor de tema por carrossel (verde+bege, vinho+bege, preto+dourado) — fundo dos cards de texto na cor do tema, texto em contraste.
+
+## Exemplos no perfil (não inventar outros)
+
+- L'Eau d'Issey (bc-176), 30/11/2026: "5 FASES DE UMA SEGUNDA", 25ml R$75, última unidade — https://www.instagram.com/p/DgYOo1dDNIP/
+- Burberry Her (bc-246), 30/11/2026: "Fresco de dia ou quente de noite?", 25ml R$75, última unidade — https://www.instagram.com/p/DgWLqYSjlIR/
+- Royal Blend Nero, 03/12/2026: lançamento, R$380 · 100ml Extrait, fixação até 12h — https://www.instagram.com/p/DgfBWOUjCZf/
+
+## Quando usar
+
+Lançamento de perfume novo, perfume com história para contar (rotina do dia, fases), ou perfume de ticket alto (Nero R$380). Não usar para o giro diário — o v5 (4 slides) continua sendo o padrão do dia a dia.

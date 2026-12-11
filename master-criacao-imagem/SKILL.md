@@ -1,0 +1,63 @@
+# SUB-MASTER — Criação de Imagem — MAISON de MiMi
+
+**Mapa ramificado do ramo de criação de imagem. Leia este arquivo primeiro quando for criar qualquer imagem; depois, só a sub-skill do que vai fazer. Ninguém lê o arquivo inteiro.**
+
+- Criado em 05/12/2026, a pedido do Elton (ramificação do master).
+- Regra de manutenção: quando uma técnica/rota nova nascer, acrescente 1 linha aqui.
+- Fonte única das regras: `mimi-criativos/BRAND-CONTEXT.md` + `qc` — este sub-master só aponta.
+
+## Como usar
+
+1. **Qual é a foto-modelo?** Sem foto real aprovada no QC, parar e avisar (Regra nº 0).
+2. **Qual é a rota?** Python primeiro (`imagem-python`); IA só por pedido do Elton (`imagem-ia`).
+3. **Qual é a peça?** Achar o tipo abaixo e ler só a skill dele.
+4. **Antes de entregar:** `qc` (0 falhas) + `postados` (não repetir) + `sistema-cores-60-30-10` (paleta).
+
+## Árvore
+
+### 0 — Fundação do ramo
+
+- **qc** — `custom-skills/qc/SKILL.md` — Regras 0–4, `qc_check.py`, metadados MiMi. Usar: antes de entregar qualquer peça.
+- **legendas-instagram** — `custom-skills/legendas-instagram/SKILL.md` — texto legível (tamanhos mínimos, fontes, contraste, posição). Usar: qualquer texto sobre quadro/vídeo.
+- **sistema-cores-60-30-10** — `custom-skills/sistema-cores-60-30-10/SKILL.md` — fundo azul #1A2E5A + banco de 12 paletas. Usar: para pintar qualquer peça.
+- **prompts-mimi** — `custom-skills/prompts-mimi/SKILL.md` — escrever/revisar prompts (imagem e vídeo). Usar: antes de qualquer geração por IA. Só escreve prompts — não gera nada.
+- **marca-mimi** — `custom-skills/marca-mimi/SKILL.md` — logo oficial e regras de uso. Usar: quando a peça leva o logo.
+- **ganchos-virais** — `custom-skills/ganchos-virais/SKILL.md` — banco de 33 ganchos com prova (1 por peça, sem repetir). Usar: escolher o gancho da capa/quadro.
+
+### 1 — Rotas de geração (como a imagem nasce)
+
+- **imagem-python** — `custom-skills/imagem-python/SKILL.md` — **rota padrão**: Python/Pillow a partir da foto real (montagem, fundo estendido, texto composto, recorte de camadas). Usar: para montar qualquer peça.
+- **foto-produto** — `custom-skills/foto-produto/SKILL.md` — fotos de produto a partir da foto real: lista de tomadas por slot, curadoria de referências, checagem de fidelidade, veredito manter/talvez/rejeitar; sem GooseWorks/Fal. Usar: foto de produto nova sem ensaio.
+- **imagem-ia** — `custom-skills/imagem-ia/SKILL.md` — rotas de IA (MegaGen, Qwen/SiliconFlow, Z.ai, Horde) com o status real de cada chave. Usar: só por pedido do Elton; travada sem chave (ver a tabela de status).
+- **imagem-flux** — `custom-skills/imagem-flux/SKILL.md` — API BFL FLUX (FLUX.2 pro/max/klein, Kontext) a partir da foto real; chave só via env/cofre. Usar: só por pedido do Elton, com chave válida.
+- **ferramentas-ia** — `custom-skills/ferramentas-ia/SKILL.md` — mapa das ferramentas de IA gratuitas com status real. Usar: antes de escolher ferramenta.
+- **restyle-3d-cg** — `custom-skills/restyle-3d-cg/SKILL.md` — foto de pessoa reestilizada como animação 3D CG infantil. Usar: só quando o Elton mandar foto + prompt.
+
+### 2 — Tipos de peça (o que a imagem vira)
+
+- **carrossel-perfume-v5** — carrossel 1080x1350, 4 slides, padrão J'adore.
+- **carrossel-sem-estoque** — carrossel de perfume sem estoque, sem preço em lugar nenhum.
+- **carrossel-5-formatos** — 5 formatos de retenção de deslize, um por carrossel.
+- **carrossel-edits-tecnicas** — 4 técnicas do tutorial Edits (Poppins, bloco amarelo #FFF3C6, estrelas).
+- **carrossel-fura-bolha** — 7 passos para furar a bolha (gancho, recaptura, CTA).
+- **carrossel-longo-10-slides** — narrativo, 10 slides, foto ↔ texto.
+- **carrossel-prompts-ia** — 7 slides com 5 prompts prontos para a seguidora colar na IA.
+- **series-tematicas** — séries por nota/família/duelo/um perfume só.
+- **novos-criativos** — 8 formatos de diversificação (duelo, 1 perfume 3 ocasiões, guia de Natal, adivinha, guia de aplicação, bastidores, depoimento, enquete).
+- **boa-noite-ritual** — carrossel 7 slides, ritual noturno com horários.
+- **tweet** — Tipo 1 stories 720x1280 + Tipo 2 carrossel 1080x1350.
+- **stories-validados** — reutilizar uma das 66 stories já validadas (`qc/stories/validados/`), sem repetir.
+- **mitos-verdades / carrossel-conselhos / carrossel-verdade-mentira** — séries da Moça dos Perfumes.
+- **cartao-pix** — cartão Pix impresso (QR original, 2 por A4).
+- **carrossel-relojoaria** — peças da Relojoaria (Facebook).
+
+### 3 — Vídeo a partir da imagem
+
+- **reels-narrados** — reels 9:16 narrados, da foto real.
+- **reels-transicoes** — reels cinematográficos (ffmpeg, xfade, GLSL).
+- **reels-cortes-legendas** — cortes verticais a partir de vídeo longo (transcrição local faster-whisper, reframe 9:16, legendas padrão MiMi).
+- **edicao-video** — montagem multi-clipes → reel e montagem de produto com espinha de vendas (gancho → dor → demo → prova → CTA); só o método do OpenChatCut, app não instalado.
+- **stop-motion** — filme/animação a partir de UMA foto base.
+- **gta-cinematico** — universo GTA "The Luxury Experience".
+
+Ver também: `skill-master/SKILL.md` (master geral), `master-instagram/SKILL.md` (sub-master do ramo Instagram), `regras-de-ouro/SKILL.md` (índice de regras).

@@ -1,0 +1,148 @@
+---
+name: carrossel-5-formatos
+description: Carrossel 5 Formatos da MAISON de MiMi — 5 formatos que fazem a pessoa deslizar até o final (o que caminha, o ícone que se mexe, o envelope, o zoom, do borrado ao nítido), adaptados às regras do QC, 1080x1350, a partir da foto real do produto.
+---
+
+# Carrossel 5 Formatos — MAISON de MiMi
+
+**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+cada post tem gancho próprio; são 105 perfumes e nada se repete;
+conferir POSTADOS.json antes de criar.
+
+
+Adaptação do carrossel de Pedro Augusto (@gut1n, verificado), 28/11/2026, "5 formatos que fazem a pessoa deslizar até o final", https://www.instagram.com/p/DgS8WoIoSDC/ — 7 slides (capa de introdução, os 5 formatos, encerramento com CTA). O post dele é a referência da mecânica; o texto aqui é reescrito com as palavras da MiMi. Objetivo dele: segurar o deslize até o último slide. Objetivo aqui: o mesmo, sem quebrar nenhuma regra da MiMi.
+
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+
+## 1. O que é
+
+Cinco formatos de carrossel de feed 1080x1350 (4:5) em que alguma coisa muda de um slide para o outro e só se resolve no final — é a mudança que faz a pessoa continuar deslizando. Cada formato é uma técnica para UM carrossel inteiro: um carrossel usa UM formato, nunca os cinco juntos (um post = uma ideia só, ver `carrossel-fura-bolha` Passo 4).
+
+Os 5 formatos:
+
+1. **O que caminha** — um elemento contínuo atravessa de um slide para o outro; o olho segue para ver onde termina.
+2. **O ícone que se mexe** — um ícone se desloca por uma trajetória tracejada que atravessa os cartões.
+3. **O envelope** — envelopes que abrem um pouco mais a cada slide, revelando um segredo aos poucos.
+4. **O zoom** — cada slide chega um pouco mais perto do mesmo assunto.
+5. **Do borrado ao nítido** — a imagem fica mais nítida a cada slide.
+
+## 2. Quando usar
+
+Quando um carrossel novo precisa segurar o deslize até o final (lançamento, perfume sem estoque que precisa de atenção, curiosidade sobre notas). Escolher UM formato por carrossel, antes do storyboard. Não usar quando não houver foto real do produto — sem foto modelo, parar e avisar (Regra nº 0).
+
+## 3. Como usar
+
+### Formato base (vale para os 5)
+
+- **Carrossel feed 1080x1350 (4:5), JPEG.** É o formato de todos os carrosséis aprovados da MiMi.
+- **Slide 1 — Capa:** capa no padrão v5 (nome em serifada grande no topo, frasco no padrão J'adore, frase em itálico embaixo, "MAISON de MiMi" no rodapé) + uma linha que promete o final, sem entregar: "Desliza até o final — tem um segredo no último slide."
+- **Último slide — Fechamento:** a resolução do formato + CTA permitido (ver "Legenda e fechamento" abaixo). O último slide tem que parecer do mesmo carrossel (mesma paleta, mesma tipografia).
+- **Sistema visual:** fundo azul forte escuro #1A2E5A (base 60-30-10 — ver `sistema-cores-60-30-10/SKILL.md`; bege só como secundária ou no padrão J'adore explícito), luz suave, frasco integrado à cena (Regra nº 2), tipografia serifada MiMi, "MAISON de MiMi" sempre no rodapé.
+- **Construção:** tudo com Pillow a partir da foto real do produto (foto do site em `~/workspace/qc/fotos-site/` ou foto aprovada do QC). Nunca escrever texto na imagem gerada — o texto é composto depois, no builder. Metadados da MiMi (Regra nº 3) em todos os slides. Conferir com `qc_check.py` antes de enviar ao Elton.
+- **Dados:** só os do catálogo (`CATALOGO.json`: 105 produtos, 44 em estoque, 61 esgotados, coleta 08/12/2026 10:13 UTC). Sem estoque = sem preço em lugar nenhum. Nunca inventar nota, família, preço, ml ou estoque.
+
+### Formato 1 — O que caminha
+
+**Mecânica:** um elemento contínuo atravessa de um slide para o outro. No exemplo dele, uma paisagem panorâmica contínua dividida em mini-slides; o olho segue para ver onde a paisagem termina.
+
+**Adaptação MiMi:** o elemento contínuo é o CENÁRIO da foto do produto, nunca o frasco cortado. Pega a foto real em formato largo (frasco + caixa + pedra bege + elementos das notas) e divide em janelas 1080x1350 que deslizam sobre ela, com sobreposição entre as janelas para o olho acompanhar a continuidade. O frasco aparece inteiro na janela onde ele está — janelas cortadas de forma que o frasco nunca fique partido ao meio na borda (frasco cortado reprova no QC, Regra nº 1).
+
+**Nº de slides:** 3–4 janelas + capa + fechamento.
+
+**Como construir (Pillow):** foto base larga; `crop` de janelas 1080x1350 com passo fixo (ex.: deslocamento de 1/3 da largura por slide); a última janela enquadra o frasco inteiro + título e frase.
+
+**Exemplo trabalhado — Chance bc-031:** panorama da foto do site (`fotos-site/bc-031.jpg`): pedra bege, caixa rosa No. 031 e frasco. Janela 1: pedra + caixa; janela 2: caixa + início do frasco; janela 3: frasco inteiro + "Chance" + "O cheiro da sorte que acompanha você". Fechamento: "Salva para lembrar" + WhatsApp (sem estoque, sem preço).
+
+### Formato 2 — O ícone que se mexe
+
+**Mecânica:** um ícone se desloca por uma trajetória tracejada que atravessa os cartões. No exemplo dele, 3 cartões com um avião/seta andando pela linha.
+
+**Adaptação MiMi:** o ícone é um elemento pequeno DESENHADO com Pillow (gota, estrela dourada ou coração — nada de emoji colado por cima da foto) que anda por uma linha tracejada (desenhada em segmentos) sobre a mesma foto do produto. São 3 slides com a mesma base; só a posição do ícone muda — como um flipbook. A linha tracejada passa pela área de fundo, nunca por cima do rótulo, do número da Brand Collection ou do frasco. Na MiMi, as 3 paradas do ícone são as 3 camadas de notas: TOPO → CORAÇÃO → FUNDO.
+
+**Nº de slides:** 3 cartões + capa + fechamento.
+
+**Como construir (Pillow):** mesma foto base nos 3 slides; linha tracejada desenhada em segmentos com `ImageDraw` (o Pillow não tem linha tracejada nativa); ícone (elipse/estrela) desenhado em 3 posições pré-calculadas ao longo da linha; texto da parada em cada slide (a nota daquela camada).
+
+**Exemplo trabalhado — Chance bc-031:** gota dourada andando pela linha tracejada. Parada 1: "TOPO · Marmelo e Toranja". Parada 2: "CORAÇÃO · Jacinto e Jasmim". Parada 3: "FUNDO · Almíscar, Íris, Cedro da Virgínia e Âmbar". Fechamento: "Unissex · EDP 25ml · Fixação de até 8h" + "Chama no DM ou no WhatsApp (11) 95854-6078" (sem preço — sem estoque).
+
+### Formato 3 — O envelope
+
+**Mecânica:** envelopes que abrem um pouco mais a cada slide, revelando um segredo aos poucos. No exemplo dele, 4 envelopes azuis em abertura progressiva.
+
+**Adaptação MiMi:** o envelope é DESENHADO com Pillow (retângulo + aba triangular, nas cores da MiMi — azul forte escuro #1A2E5A com selo dourado (60-30-10; o azul é o da MiMi, não o do post original)) sobre a foto real do produto, que é a base full-bleed de todos os slides. A aba recua um pouco a cada slide e a foto vai sendo revelada por baixo — é uma máscara que abre, não uma foto colada sobre fundo (Regra nº 2). O segredo revelado aos poucos é uma informação real do perfume, um pedaço por slide.
+
+**Nº de slides:** 4 (fechado → um pouco aberto → mais aberto → aberto) + capa + fechamento. O slide 4 é a foto totalmente revelada, sem envelope.
+
+**Como construir (Pillow):** foto base full-bleed 1080x1350; envelope desenhado por cima com `ImageDraw` (retângulo + aba); a cada slide a aba recua (polígono menor) e o texto do segredo aparece na abertura; no último slide, sem envelope.
+
+**Exemplo trabalhado — Chance bc-031:** slide 1: envelope fechado + "Tem um segredo aqui dentro". Slide 2: abre um pouco → "Marmelo e Toranja". Slide 3: abre mais → "Jacinto e Jasmim". Slide 4: aberto, foto revelada + "Chance" + "O cheiro da sorte que acompanha você". Fechamento: "Salva para lembrar" + WhatsApp.
+
+### Formato 4 — O zoom
+
+**Mecânica:** cada slide chega um pouco mais perto do mesmo assunto. No exemplo dele, 3 cartões rosa com zoom progressivo numa mão segurando um cartão.
+
+**Adaptação MiMi:** 3 slides, cada um um crop estático da MESMA foto real, cada vez mais perto do frasco: cena inteira → frasco + caixa → close do frasco (o slide de detalhe do v5). O zoom é ENTRE slides estáticos de carrossel — não é movimento de vídeo. Atenção à Regra nº 4: zoom em vídeo é proibido ("a imagem fica se movimentando... esses efeitos não são aceito"); aqui não há vídeo, são 3 imagens paradas. O zoom nunca corta o frasco nem o rótulo: em todos os slides o frasco está inteiro e o número legível. Usar a foto original em alta resolução para o close não pixelar.
+
+**Nº de slides:** 3 + capa + fechamento.
+
+**Como construir (Pillow):** foto base em alta resolução; 3 crops centrados no frasco com escala crescente (ex.: 100% → 130% → 170% do enquadramento do frasco), redimensionados para 1080x1350; conferir que o rótulo "BRAND COLLECTION No. 031" continua legível no close.
+
+**Exemplo trabalhado — Chance bc-031:** slide 1: cena inteira (caixa + frasco + pedra) + "Chance". Slide 2: frasco + caixa mais perto + "AS NOTAS" (topo/coração/fundo). Slide 3: close do frasco + "25ml · Até 8h". Fechamento: "Chama no DM ou no WhatsApp (11) 95854-6078" (sem preço — sem estoque).
+
+### Formato 5 — Do borrado ao nítido
+
+**Mecânica:** a imagem fica mais nítida a cada slide. No exemplo dele, 4 painéis do muito borrado ao nítido.
+
+**Adaptação MiMi:** o borrado é SÓ o desfoque progressivo da MESMA foto revelando ela mesma — nunca foto colada sobre fundo desfocado. Atenção à Regra nº 2 e à "Regra do ffmpeg": foto colada sobre um fundo desfocado da própria foto É colagem e reprova no QC. Aqui não há colagem: é a foto base inteira, com `GaussianBlur` de raio decrescente (ex.: 24 → 12 → 5 → 0), até o último slide nítido. O texto fica nítido desde o slide 1, por cima — o que emerge é a foto, não o texto.
+
+**Nº de slides:** 4 + capa + fechamento.
+
+**Como construir (Pillow):** foto base 1080x1350; `ImageFilter.GaussianBlur` com raios 24, 12, 5 e 0; mesmo título e frase em todos os slides; último slide nítido com rodapé "MAISON de MiMi".
+
+**Exemplo trabalhado — Chance bc-031:** slides 1–3: foto borrada em 24/12/5 + "Chance" + "O cheiro da sorte que acompanha você". Slide 4: foto nítida + mesmos textos + "Unissex · EDP 25ml · Fixação de até 8h". Fechamento: "Salva para lembrar" + WhatsApp (sem preço — sem estoque).
+
+### Legenda e fechamento
+
+- **Legenda:** voz da Moça dos Perfumes em primeira pessoa quando o tema é dica/verdade/conselho; nos carrosséis de perfume, a frase de causa + notas + dados do rodapé. Termina sempre com o bloco dos 4 links (regra 12 do BRAND-CONTEXT), nesta ordem:
+  1. https://www.instagram.com/maison.demimi
+  2. https://fabiana.eu.org
+  3. https://www.facebook.com/marketplace/profile/100008582951979/
+  4. https://www.facebook.com/mimi.mimostore
+- **CTA permitido:** salvar ("Salva para lembrar na hora de escolher"), marcar amiga ("Marca aquela amiga que ama perfume doce"), compartilhar ("Manda para aquela amiga que precisa ler isso"), WhatsApp ("Chama no DM ou no WhatsApp (11) 95854-6078" — CTA de venda/aviso para sem estoque).
+- **Exemplo de legenda — Chance bc-031 (sem estoque, sem preço):**
+
+> O cheiro da sorte que acompanha você.
+>
+> Marmelo e toranja no topo, jacinto e jasmim no coração, almíscar, íris, cedro da Virgínia e âmbar no fundo. Unissex · EDP 25ml · Fixação de até 8h.
+>
+> Chama no DM ou no WhatsApp (11) 95854-6078
+>
+> https://www.instagram.com/maison.demimi
+> https://fabiana.eu.org
+> https://www.facebook.com/marketplace/profile/100008582951979/
+> https://www.facebook.com/mimi.mimostore
+
+## 4. Regras do QC que se aplicam
+
+- **Regra nº 0 — Imagem Modelo:** toda imagem deriva da foto real do produto. Nunca inventar frasco, rótulo, cor ou formato. Nunca escrever texto na imagem gerada. Sem foto modelo, parar e avisar.
+- **Regra nº 1 — padrão J'adore:** frasco centralizado, fundo bege claro, tipografia serifada, frasco inteiro e legível, número da Brand Collection certo.
+- **Regra nº 2 — nunca colagem:** o perfume tem que estar integrado ao fundo, não colado nele. Foto sobre fundo desfocado É colagem e reprova (Regra do ffmpeg) — no formato 5, o borrado é só a mesma foto revelando a si mesma.
+- **Regra nº 3 — metadados MiMi:** ver `mimi-criativos/BRAND-CONTEXT.md` (§7/§10) e a skill `qc` — nunca metadados de IA.
+- **Regra nº 4 — movimento em vídeo:** o zoom do formato 4 e o desfoque do formato 5 são técnicas de slides ESTÁTICOS de carrossel. Nada disso vira movimento em vídeo — zoom, pan e tremor em vídeo são proibidos.
+- Outras regras que este método toca: nunca nome de grife designer em post (só o nome do perfume — "Chance", nunca "Chanel Chance"; marcas, só as árabes); nunca inventar nota/família/preço/ml/estoque — tudo do `catalogo-perfumes` (`CATALOGO.json`); sem estoque = sem preço, CTA "chama no DM ou no WhatsApp (11) 95854-6078"; **regra 6: nunca pedir "comenta X que eu te mando o link"**.
+
+## 5. O que NÃO fazer
+
+- **Os 5 formatos num carrossel só** — um post = uma ideia só; escolher UM formato por carrossel.
+- **CTA "comenta X que eu te mando"** — proibido pela regra 6. O CTA final do post original é exatamente esse formato — não copiar, mesmo que funcione para ele.
+- **Frasco cortado ao meio na borda da janela** (formato 1) — o elemento contínuo é o cenário, nunca o frasco partido.
+- **Foto colada sobre fundo desfocado** (formato 5) — é colagem e reprova; o borrado é só a mesma foto revelando a si mesma.
+- **Zoom em vídeo** (formato 4) — o zoom aqui é entre slides estáticos; em vídeo, qualquer zoom é proibido pela Regra nº 4.
+- **Ícone por cima do rótulo ou do número** (formato 2) — a trajetória passa pelo fundo, nunca cobre a informação do produto.
+- **Envelope azul do exemplo dele** — as cores são as da MiMi (azul forte escuro #1A2E5A, selo dourado — 60-30-10), não as do post original.
+- **Números do post original** — o post dele não traz números de alcance para citar; nada de prometer resultado ("vai segurar X%") sem dado verificado da MiMi.
+
+## Fonte
+
+- Pedro Augusto (@gut1n, verificado), "5 formatos que fazem a pessoa deslizar até o final", carrossel de 7 slides, 28/11/2026, https://www.instagram.com/p/DgS8WoIoSDC/ — slides lidos no navegador em 03/12/2026 (as imagens do CDN expiraram e não baixaram; a descrição acima é fiel ao que foi visto).
+- Adaptação criada em 03/12/2026 por ordem do Elton ("Adicionar a skill de carrossel").

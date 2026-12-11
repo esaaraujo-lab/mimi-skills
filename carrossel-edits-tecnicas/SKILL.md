@@ -1,0 +1,74 @@
+# Carrossel Edits — Técnicas do Tutorial Olga Lehner — MAISON de MiMi
+
+**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+cada post tem gancho próprio; são 105 perfumes e nada se repete;
+conferir POSTADOS.json antes de criar.
+
+
+Fonte: tutorial de @olga_lehnerg, 19/11/2026, https://www.instagram.com/p/Df7hdeNkZdd/
+("ESSE CARROSSEL ESTÁ VIRALIZANDO!" — como fazer carrossel viral no app Edits).
+Aprovado pelo Elton em 02/12/2026 ("Aprovo a técnica") — vira REGRA para os
+carrosséis da MiMi, adaptada abaixo. Teste de referência (J'adore, 4 slides,
+1080x1350, EXIF MiMi): `~/workspace/qc/gerados/edits-tecnicas-jadore/`.
+
+## 1. O que é
+
+
+
+## 2. Quando usar
+
+Quando um carrossel v5 (ou variação) precisa dos recursos do tutorial Olga Lehner: fontes, bloco amarelo de destaque e estrelas. As técnicas são reproduzidas em Python/Pillow — o app Edits não é usado.
+
+## 3. Como usar
+
+### As 4 técnicas (adaptadas à MiMi)
+
+
+### 1. Foto da galeria
+No Edits: (+) → Carrossel → escolher a foto da galeria.
+Na MiMi: a foto é SEMPRE a foto real do produto (QC Regra nº 0 — nunca gerar
+imagem aleatória, nunca alterar frasco, rótulo, cor ou formato). Os 4 slides
+derivam da foto real; o texto é desenhado por cima em Python/Pillow, nunca
+na imagem gerada.
+
+### 2. Texto com fontes em alta
+No tutorial: fontes Classic, Strong e Poppins, com ajuste de altura de linha.
+Na MiMi:
+- **Poppins Bold** nos ganchos, no preço e no CTA.
+- **Poppins Regular** nos detalhes (notas, ml, fixação).
+- **Serif** (DejaVu Serif itálico) na frase de marca — ex.: "O cheiro suave
+  que abraça e fica" (padrão J'adore, Regra nº 1).
+- Altura de linha 1,35×.
+- Fontes Poppins salvas em `~/workspace/qc/gerados/edits-tecnicas-jadore/fonts/`
+  (Poppins-Bold.ttf, Poppins-Regular.ttf, baixadas do Google Fonts).
+
+### 3. Amarelo #FFF3C6 como destaque
+No tutorial: digitar o hex #FFF3C6 no seletor de cor e aplicar ao texto.
+Na MiMi: o amarelo vira **bloco de destaque arredondado ATRÁS do texto**
+(gancho, preço, telefone) — nunca a cor do texto, que fica ilegível sobre o azul forte escuro #1A2E5A da MiMi (base 60-30-10). O amarelo pálido #FFF3C6 como bloco de destaque precisa ser revalidado sobre o azul escuro.
+
+### 4. Estrelas ao redor do texto
+No tutorial: emojidb.org → buscar "Star" → copiar → colar no Edits ao redor
+do texto.
+Na MiMi: estrelas ⭐ e ✨ ao redor dos ganchos, do preço e do CTA,
+renderizadas com a fonte Noto Color Emoji (já instalada no sandbox) — os
+mesmos glifos do emojidb.org, sem precisar do site.
+
+## 4. Regras do QC que se aplicam
+
+- QC Regra nº 0: foto real do produto, nunca texto na imagem gerada.
+- QC Regra nº 1: padrão J'adore (frasco centralizado, pedra bege, fundo bege claro — bege só aqui, no padrão J'adore; a base das peças novas é o azul #1A2E5A, 60-30-10).
+- QC Regra nº 2: perfume integrado ao fundo, nunca colagem.
+- QC Regra nº 3: metadados da MiMi em todos os slides (ver `mimi-criativos/BRAND-CONTEXT.md`, §7/§10, e a skill `qc`).
+- Sem nome de grife designer (só o nome do perfume; marcas árabes liberadas).
+- Sem CTA "comenta X que eu te mando" (regra 6). CTA final: WhatsApp
+  (11) 95854-6078 ou "Chama no DM".
+- Sem preço em perfume sem estoque (CTA "te aviso quando voltar").
+- Formato: carrossel 1080x1350, 4 slides (capa / notas / detalhe / causa).
+
+## 5. O que NÃO fazer
+
+- O app Edits em si: é aplicativo de celular, não instala no sandbox — as
+  técnicas são reproduzidas em Python/Pillow sobre as fotos reais.
+- O CTA final do tutorial ("salva e segue"): na MiMi vira WhatsApp/DM.
+- A cor amarela como cor de texto (ilegível sobre o azul forte escuro #1A2E5A; revalidar o bloco #FFF3C6 sobre o azul).

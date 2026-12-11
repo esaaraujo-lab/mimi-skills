@@ -1,0 +1,83 @@
+---
+name: reels-narrados
+description: Reels narrados da MAISON de MiMi — vídeos verticais 9:16 com narração, rotina e história do perfume, a partir da foto real do produto.
+---
+
+# Reels Narrados — MAISON de MiMi
+
+**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+cada post tem gancho próprio; são 105 perfumes e nada se repete;
+conferir POSTADOS.json antes de criar.
+
+
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens/vídeos enviados pelo Elton para `~/workspace/qc/` são APROVADOS e são o padrão de referência.
+
+## 1. O que é
+
+Reels verticais 9:16 com narração em português (voz da Fabiana), rotina e história do perfume, sempre a partir da foto real do produto. Dois formatos: **hero animada** (7,6–10,8 s, 1 cena + 2 falas) e **Morning Routine / beats** (24,3–30,9 s, 6–7 cards com progressão em %). Os moldes de reutilização estão em `~/workspace/custom-skills/prompts-mimi/ANALISE-VIDEOS.md` (Moldes 1, 2 e 4).
+
+## 2. Quando usar
+
+- Criar um Reel narrado novo (hero animada ou Morning Routine) para um perfume do catálogo.
+- Reutilizar um Reel já aprovado do QC como referência de formato, narração ou estrutura.
+- Criar legenda para um vídeo da loja (ex.: vídeo do corredor).
+
+## 3. Como usar (passos, comandos, caminhos)
+
+### 3.1 Formato
+
+- **Vídeo vertical 9:16, MP4 (H.264 + AAC), 720x1280** — exceto o vídeo do corredor da loja, que é 480x864 (ver abaixo).
+- Durações verificadas no disco: de 7,6s a 30,9s (ver tabela). Não há um padrão único de duração: cada Reel tem a duração da sua narração/rotina.
+
+### 3.2 Referências em ~/workspace/qc/reels/ — 9 vídeos
+
+| Reel | Pasta | Duração | Dados verificados |
+|---|---|---|---|
+| Euphoria (18/11, narrado) | `reels/euphoria/` | 7,6s | Metadados do arquivo: criado 17/11 23:08 UTC, título "MAISON de MiMi", artista Maison de MiMi, © Maison de MiMi |
+| Morning Routine J'adore (teste) | `reels/morning-routine-jadore/` | 30,5s | + 3 slides de progresso em `carrossel/morning-routine-jadore/` (0% / 20% / 40%) |
+| Morning Routine Qaed (19/11) — **VERSÃO CORRIGIDA, usar esta** | `reels/morning-routine-qaed-corrigida/` | 30,9s | + slides 3 e 7 refeitos em `carrossel/morning-routine-qaed-corrigida/`: slide 3 "40% — O frasco aberto. O poder já está com você."; slide 7 "100%. O último spray. O dia é seu.", Qaed Al Fursan R$260, 90ml. Esta versão substitui qualquer versão anterior do Morning Routine Qaed. |
+| Flower by Kenzo | `reels/flower/` | 10,8s | Rosa, violeta e baunilha, 25ml, R$75 |
+| Coco — Virada de Natal | `reels/virada-natal-coco/` | 24,3s | Laranja, jasmim e baunilha, 25ml, sem estoque — sem preço (o vídeo não mostra preço). **Variante "Virada" do Morning Routine** (ver §3.3): os % marcam a transformação do cenário, não a rotina — 0% "Um dia comum. Nada de especial." (cena neutra, flores soltas) → 60% "É hora de virar." (árvore de Natal e neve entram) → 100% "Pronta para a festa." (cena de Natal completa). Legenda queimada embaixo (Poppins Bold, contorno preto — ver `legendas-instagram`). |
+| Bareeq Al Dahab | `reels/bareeq-al-dahab/` | 24,8s | Laranja/bergamota/oud, 100ml, R$257. Carrossel com só 3 slides em `carrossel/bareeq-al-dahab/` (capa, notas, detalhe) |
+| 212 VIP Rosé | `reels/212-vip-rose/` | 10,2s | 25ml, R$75, em estoque |
+| Good Girl | `reels/good-girl/` | 10,0s | Reel legendado. Preço/ml não informados nos encaminhamentos — **lacuna** |
+| Vídeo do corredor da loja | `reels/video-legenda-pedido/` | 17,8s, 480x864 | Mulher caminhando por corredor de perfumaria com prateleiras cheias. **Nenhum perfume específico nem preço aparece no vídeo** — não inventar produto nem preço. Legenda criada em `reels/video-legenda-pedido/legenda.txt` |
+
+### 3.3 Sistema visual e de narração
+
+- Abertura com a imagem hero (foto real do produto, padrão J'adore — bege só no padrão J'adore; peças novas abrem na base azul #1A2E5A, 60-30-10) como primeiro frame.
+- Narração em português, vendendo o que o perfume CAUSA, não o frasco (Regra do BRAND-CONTEXT).
+- Narração com a voz clonada da Fabiana (MiniMax, conta pessoal — autorizado por ela em 02/12/2026): o áudio é fundido com o vídeo narrador e o vídeo final leva os metadados da MiMi (título/artista/copyright "Maison de MiMi").
+- Morning Routine: progressão em % ao longo do vídeo (0% → 100%), com os slides de progresso como apoio visual.
+- **Variante "Virada" (sazonal) do Morning Routine** — os % marcam a transformação do cenário, não a rotina: 0% cena neutra ("Um dia comum. Nada de especial.") → ~60% a virada ("É hora de virar." — o cenário sazonal entra: árvore de Natal, neve) → 100% cena transformada ("Pronta para a festa."). O frasco fica fixo no mesmo lugar o vídeo todo; só o cenário muda. Referência: Coco — Virada de Natal (`reels/virada-natal-coco/`, 24,3s, sem estoque, sem preço). Para uma virada nova: outro perfume + outra data/estação (nunca repetir Coco/Natal — conferir POSTADOS), 3 beats com as mesmas marcas de %.
+- Legenda padrão criada para o vídeo do corredor (arquivo `reels/video-legenda-pedido/legenda.txt`): "Tem lugar que a gente entra e já sabe: aqui tem um cheiro que é a sua cara. ✨ / Na MAISON de MiMi, cada prateleira é uma história — Brand Collection 25ml e os perfumes árabes mais marcantes, do doce ao intenso, do dia a dia à festa. / Vem encontrar o seu: fabiana.eu.org — link na bio. / #maisondemimi #perfumesarabes #brandcollection #perfumeimportado" + os 4 links da regra 12 no fim. **Atenção: a legenda original criada trazia a frase "Comenta PERFUME que eu te mando o link por DM" — essa frase foi REMOVIDA aqui porque a regra 6 do BRAND-CONTEXT proíbe pedir "comenta X que eu te mando o link". Não reutilizar a versão original. PENDENTE (fora desta skill): o arquivo `legenda.txt` no QC ainda contém a frase original e precisa da mesma correção.**
+
+### 3.4 Como criar um novo Reel narrado
+
+1. Pedir ao Elton: foto real do produto, roteiro/narração (ou o tema), notas, ml, preço e a duração pretendida. Sem a foto modelo, parar e avisar.
+2. Storyboard em 5 beats antes de gerar qualquer imagem (BRAND-CONTEXT, regra 3).
+3. Gerar a hero e as variações a partir da foto modelo, sem texto na imagem; o vídeo usa a hero como primeiro frame.
+4. Narrar em português (voz clonada da Fabiana via MiniMax, conta pessoal), vender a causa/sensação, conferir preço/ml/notas; fundir o áudio com o vídeo narrador.
+5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
+
+## 4. Regras do QC que se aplicam
+
+- **Regras nº 0–4 do QC** — ver o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` (`~/workspace/qc/REGRAS.md`): nº 0 imagem modelo (todo Reel deriva da foto real; sem foto modelo, parar e avisar; nunca escrever texto na imagem gerada); nº 1 padrão J'adore (bege só no padrão J'adore — a base das peças novas é o azul #1A2E5A, 60-30-10); nº 2 nunca colagem; nº 3 metadados da MiMi (para vídeo, título/artista/copyright "Maison de MiMi" — nunca marca de gerador de IA); nº 4 movimento em vídeo (a imagem não se movimenta — nada de zoom, pan, slide-in, rotação, jitter, passo marcado ou balanço; **exceção: o Ken Burns com easing — zoom suave + deriva — aprovado pelo Elton em 03/12/2026 no reel v2, ver skill `reels-transicoes`**; o proibido é o pan lateral, o vai-e-vem e o tremor).
+- **Regra 6 do BRAND-CONTEXT:** nunca pedir "comenta X que eu te mando o link" — CTAs permitidos: salvar, marcar uma amiga, chamar no DM ou no WhatsApp (11) 95854-6078, ver no site fabiana.eu.org.
+- **Regra 11:** perfume sem estoque vai sem preço em lugar nenhum; CTA "chama no DM ou no WhatsApp (11) 95854-6078".
+- **Regra 12:** toda postagem termina com os 4 links (Instagram, loja, Marketplace, Facebook), nesta ordem.
+- Nunca inventar frasco, notas, ml ou preço. Nunca publicar sem aprovação do Elton.
+
+## 5. O que NÃO fazer
+
+- Vídeo que não começa com a hero do produto real; frasco inventado, distorcido ou colado (Regras nº 0 e 2).
+- Narração com preço, ml ou notas inventados; promessa de fixação absoluta.
+- Versão errada do Morning Routine Qaed (a anterior à corrigida).
+- Metadado/marca de gerador de IA no vídeo, ou metadados da MiMi ausentes nas imagens de apoio (Regra nº 3).
+- Duração ou formato fora do 9:16 sem motivo aprovado.
+- Movimento proibido pela Regra nº 4: pan lateral, vai-e-vem, tremor, passo marcado, slide-in, zoom (salvo o Ken Burns com easing aprovado no reel v2).
+- CTA "comenta X que eu te mando o link" (regra 6) — ver a legenda do corredor corrigida na §3.3.
+
+## O que viralizou esta semana (24–30/11/2026)
+
+Ver a nota única datada em `~/workspace/custom-skills/viral-mundial/SKILL.md` — seção "Nota — O que viralizou esta semana (24–30/11/2026)" (fonte única; esta seção foi centralizada lá em 02/12/2026, P10 — incluindo o conflito "comenta PERFUME × regra 6" — RESOLVIDO: PROIBIDO (regra 6, sem exceção, Elton 03/12/2026)).
