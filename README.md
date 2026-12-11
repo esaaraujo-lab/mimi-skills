@@ -6,7 +6,7 @@ Instagram, copy, vídeo e operação de uma perfumaria. Cada pasta é uma skill
 
 Não entram aqui: catálogo de produtos, cartão Pix e contexto interno da marca.
 
-## Skills (82)
+## Skills (83)
 
 - **[adaptacoes-externas](adaptacoes-externas/)** — Mapa de adaptação das skills externas do GitHub/Claude para as regras da MAISON de MiMi — o que manter, o que trocar e o que ignorar em cada pacote, sempre com o BRAND-CONTEXT por cima.
 - **[analise-videos](analise-videos/)** — Análise dos 21 vídeos do QC da MAISON de MiMi (reels narrados e GTA) — descrição visual, narração transcrita e prompt provável de geração de cada um.
@@ -18,6 +18,7 @@ Não entram aqui: catálogo de produtos, cartão Pix e contexto interno da marca
 - **[blender-mockup-perfume](blender-mockup-perfume/)** — Sub-skill do blender-3d — mockup 3D do perfume da MAISON de MiMi no padrão J'adore (pedra bege, fundo bege claro, luz suave da manhã, elementos das notas) para estudo de cena e renders de apoio a reels. O mockup 3D é cenário/apoio e NUNCA substitui a foto real do produto (Regra 0): o frasco da peça final é sempre a foto real, e toda peça passa pelo QC. Use quando o Elton pedir um mockup 3D de um perfume ou um cenário J'adore em Blender.
 - **[boa-noite-ritual](boa-noite-ritual/)**
 - **[boa-noite](boa-noite/)** — Boa noite diária da MAISON de MiMi — slot 22:00, story/feed a partir da foto real do ensaio da Fabiana (foto full-bleed, header tweet ou paleta 60-30-10 amostrada da foto); o carrossel La Nuit está cancelado e o ritual de 7 slides é outra skill.
+- **[busca-imagens-banco](busca-imagens-banco/)** — Busca de imagens em bancos de imagens por semelhança e por marca/perfume para a MAISON de MiMi — referência visual, fundos, props, texturas, cenas e ingredientes das notas, além das fotos do site da loja. Fontes gratuitas com licença clara primeiro (Openverse e Wikimedia sem chave; Pexels, Pixabay e Unsplash com chave própria gratuita; busca web de semelhança pela skill de sistema image-search). Use quando a peça precisa de fundo/cena/prop novo, quando falta referência de como fotografar/montar um perfume, ou para achar foto de estudo de uma marca/perfume. Foto de banco NUNCA substitui o frasco — o frasco é sempre a foto real (Regra nº 0).
 - **[carrossel-5-formatos](carrossel-5-formatos/)** — Carrossel 5 Formatos da MAISON de MiMi — 5 formatos que fazem a pessoa deslizar até o final (o que caminha, o ícone que se mexe, o envelope, o zoom, do borrado ao nítido), adaptados às regras do QC, 1080x1350, a partir da foto real do produto.
 - **[carrossel-bom-dia](carrossel-bom-dia/)** — Carrossel de bom dia da MAISON de MiMi — feed 1080x1350, 3 slides (capa/notas/fechamento), slot diário 07:30, a partir da foto real do produto.
 - **[carrossel-conselhos](carrossel-conselhos/)** — Carrosséis de conselhos da "moça do perfume" da MAISON de MiMi — Conselhos Tóxicos e Her (Bruna), com ensaio-fotos como base.

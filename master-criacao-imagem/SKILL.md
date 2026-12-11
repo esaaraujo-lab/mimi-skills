@@ -28,6 +28,7 @@
 
 - **imagem-python** — `custom-skills/imagem-python/SKILL.md` — **rota padrão**: Python/Pillow a partir da foto real (montagem, fundo estendido, texto composto, recorte de camadas). Usar: para montar qualquer peça.
 - **foto-produto** — `custom-skills/foto-produto/SKILL.md` — fotos de produto a partir da foto real: lista de tomadas por slot, curadoria de referências, checagem de fidelidade, veredito manter/talvez/rejeitar; sem GooseWorks/Fal. Usar: foto de produto nova sem ensaio.
+- **busca-imagens-banco** — `custom-skills/busca-imagens-banco/SKILL.md` — busca em bancos de imagens por semelhança e por marca/perfume (Openverse/Wikimedia sem chave, Pexels/Pixabay/Unsplash com chave própria, image-search p/ referência): fundo, prop, textura, ingrediente da nota, foto de estudo. Usar: cena/fundo novo além das fotos do site; foto de banco nunca substitui o frasco (Regra nº 0).
 - **imagem-ia** — `custom-skills/imagem-ia/SKILL.md` — rotas de IA (MegaGen, Qwen/SiliconFlow, Z.ai, Horde) com o status real de cada chave. Usar: só por pedido do Elton; travada sem chave (ver a tabela de status).
 - **imagem-flux** — `custom-skills/imagem-flux/SKILL.md` — API BFL FLUX (FLUX.2 pro/max/klein, Kontext) a partir da foto real; chave só via env/cofre. Usar: só por pedido do Elton, com chave válida.
 - **ferramentas-ia** — `custom-skills/ferramentas-ia/SKILL.md` — mapa das ferramentas de IA gratuitas com status real. Usar: antes de escolher ferramenta.
