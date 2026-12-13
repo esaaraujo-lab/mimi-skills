@@ -94,4 +94,4 @@ Não entram aqui: catálogo de produtos, cartão Pix e contexto interno da marca
 - **[video-remotion](video-remotion/)** — Vídeo programático com Remotion para reels da MAISON de MiMi — criar e renderizar reels 9:16 a partir da foto real do produto e dos dados do catálogo, com legendas animadas, templates por perfume e movimento dentro da Regra 4 (sem balanço/tremor). Use quando o Elton pedir um reel gerado por código, um template de reel reutilizável por perfume, legendas animadas ou renderização programática de vídeo. Não gera foto de perfume (Python-first continua valendo para imagem) e não substitui as rotas ffmpeg/stop-motion já existentes — complementa-as.
 - **[viral-mundial](viral-mundial/)** — Os maiores virais do mundo (perfume e qualquer nicho) transformados em REGRAS reutilizáveis, adaptadas a cada formato da MAISON de MiMi, com perfumes reais do catálogo.
 
-Atualizado em 12/12/2026.
+Atualizado em 13/12/2026.

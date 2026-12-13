@@ -41,3 +41,26 @@ description: Rotas de IA para gerar/editar imagens da MAISON de MiMi — MegaGen
 Para os frames do filme Chance, o Elton ordenou IAs frame a frame (03/12/2026). Na prática: a IA gera os keyframes (capa/notas/detalhe/causa) e o Python/ffmpeg monta — gerar 565 frames literalmente é inviável. Sem chave, a rota fica travada (ver §1) e o filme segue na versão Python v4 (`teste-chance-animacao-v4-python.mp4`, aguardando veredito do Elton). Ver `stop-motion`.
 
 Ver também: `imagem-python` (rota padrão), `prompts-mimi`, `ferramentas-ia` (mapa de ferramentas), `master-criacao-imagem` (sub-master do ramo).
+
+## 5. Gerador grátis — script próprio (13/12/2026, ordem do Elton)
+
+`~/workspace/tools/gerador-gratis/gerar.py` (+ README com limites) — CLI
+`imagem`/`video` com fallback entre rotas, sem chave embutida
+(`POLLINATIONS_API_KEY`/`HF_TOKEN`/`HORDE_API_KEY` por ambiente/cofre).
+Testado com chamada real em 13/12/2026:
+
+- **Imagem ✅ sem chave:** Pollinations legado (`image.pollinations.ai`, sana)
+  funcionou repetido anônimo (~2s). Teste: `tools/gerador-gratis/testes/teste-imagem.jpg`.
+- **Pollinations novo** (`gen.pollinations.ai`): modelos free (z-image-turbo,
+  kontext p/ edição com foto), mas anônimo tem cota mínima (1 imagem + 1 vídeo
+  4s 720p gerados, depois 401). **Chave gratuita** em
+  enter.pollinations.ai/keys destrava edição e vídeo (créditos pollen).
+- **Horde anônimo:** fila impraticável (pos. 868→374 em 11 min); só com chave
+  grátis. img2img com foto local; distorce rótulo.
+- **Vídeo HF Spaces** (SANA-Video 2.0, LTX distilled): anônimo estourou cota
+  ZeroGPU do IP / Space saturado; **token HF gratuito** dá cota própria.
+- **Arena.ai via requests: NÃO.** 403 Cloudflare + arenas de imagem/vídeo
+  exigem login; pontes exigem conta + automação anti-captcha — não contornar.
+  Arena só pelo navegador logado (batalha cega, 2 vídeos/dia).
+- Script salva imagem sem EXIF de IA; metadados MiMi via `qc_check.py --fix`.
+  Regra nº 0 continua: produto só a partir da foto real (`--foto`).
