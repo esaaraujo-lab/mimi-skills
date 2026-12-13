@@ -1,3 +1,8 @@
+---
+name: formatos-pesquisados
+description: Índice dos 8 formatos pesquisados em 05/12/2026 para a MAISON de MiMi — nenhum vira peça sem escolha do Elton; detalhe na pesquisa canônica.
+---
+
 # Formatos Pesquisados — MAISON de MiMi
 
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
@@ -22,3 +27,15 @@ Regra do Elton (05/12/2026): **remover o padrão usado** — nenhum formato novo
 
 ## Regra de entrada
 Nenhum formato vira peça sem a escolha do Elton. Quando ele escolher, a peça-piloto é montada com padrão visual próprio e entra em `novos-criativos` (tipos 28–35). Formato 4 (Wrapped) precisa dos números reais da loja — pedir ao Elton, nunca inventar.
+
+## Procedimento de uso deste índice
+
+1. Apresentar o formato ao Elton a partir da tabela (estrutura + exemplo) — nenhum vira peça sem a escolha dele.
+2. Escolhido o formato, ler o detalhe na pesquisa canônica citada acima antes de montar a peça-piloto.
+3. Montar a piloto com padrão visual próprio (nunca repetir o visual J'adore), foto real, metadados MiMi e conferência em `postados`.
+4. Formato 4 (Wrapped): só com números reais da loja pedidos ao Elton — sem número, não montar.
+5. Piloto aprovada entra no roll em `novos-criativos` (tipos 28–35) e este índice passa a apontar para lá.
+
+## Relacionadas
+
+`novos-criativos` (tipos 28–35 quando aprovados) · `viral-mundial` (pesquisa de viral) · `adaptacoes-externas` (adaptar formato de fora)

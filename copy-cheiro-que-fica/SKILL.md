@@ -1,3 +1,8 @@
+---
+name: copy-cheiro-que-fica
+description: Copy 'Cheiro que fica' da MAISON de MiMi — fórmula validada de legenda de produto (gancho de contraste, notas, ocasião, CTA por estoque).
+---
+
 # Copy "Cheiro que fica" — MAISON de MiMi
 
 Fórmula de legenda de produto validada pelo Elton (3 textos enviados por ele em `~/workspace/user/files/upload*.txt`). Legenda de feed/post, não de carrossel v5 — o carrossel leva a estrutura dele; esta legenda acompanha.
@@ -20,3 +25,15 @@ Fórmula de legenda de produto validada pelo Elton (3 textos enviados por ele em
 - Notas, preço, ml e estoque SEMPRE do `catalogo-perfumes/CATALOGO.json` — os txts são de 30/11/2026 e o estoque muda.
 - Nunca nome de marca designer, só o nome do perfume (Regra nº 6).
 - A fórmula é da legenda; não copiar o texto de um perfume para outro — só a estrutura.
+
+## Procedimento
+
+1. Conferir no `catalogo-perfumes/CATALOGO.json`: notas (saída/coração/fundo), família, preço, ml e estoque atuais — nunca dos txts de exemplo.
+2. Conferir em `postados` se a mesma abertura/fecho já saiu para outro perfume; trocar a redação mantendo só a estrutura.
+3. Escrever na ordem da fórmula: gancho de contraste → passeio pelas notas → ocasião → fecho com a família → CTA conforme o estoque → pergunta final (quando couber) → rodapé com hashtags da família.
+4. Revisar: sem nome de marca designer, sem preço se sem estoque, CTA de WhatsApp quando esgotado.
+5. A legenda acompanha a peça (feed/carrossel); a estrutura interna do carrossel continua sendo a da skill do formato.
+
+## Relacionadas
+
+`catalogo-perfumes` (notas/preço/estoque) · `copywriting` (escrita geral) · `legendas-instagram` (legenda) · `postados` (anti-repetição)

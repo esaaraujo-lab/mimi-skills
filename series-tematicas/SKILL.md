@@ -1,3 +1,8 @@
+---
+name: series-tematicas
+description: Séries temáticas da MAISON de MiMi — carrosséis em série validados (baunilhudos, escolha um lado, gossip man) e o fechamento das 5 Mentiras.
+---
+
 # Séries Temáticas — MAISON de MiMi
 
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
@@ -144,3 +149,7 @@ série — **vale a versão nova completa** para postar. Ver
 texto "Bom dia. Sexta-feira. O café fez um som estranho hoje de manhã — e o
 cheiro de baunilha no pulso já deixou a manhã sua." (sexta · 08:00). Padrão
 de bom dia narrado em 1ª pessoa, cena cotidiana + perfume.
+
+## Relacionadas
+
+`mitos-verdades` (5 Mentiras/verdades) · `novos-criativos` · `carrossel-bom-dia` (referência de bom dia) · `postados`

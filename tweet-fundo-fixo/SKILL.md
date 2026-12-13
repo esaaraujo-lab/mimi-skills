@@ -161,3 +161,28 @@ Medidas tiradas dos cards aprovados (ver `tweet/SKILL.md`, Tipo 1):
 - **Tipo 1:** foto de perfume fora do padrão J'adore, frasco distorcido/cortado, colagem (Regras nº 1 e 2); bolinha sem borda dourada ou com foto inventada; frase com erro de ortografia; preço ou ml diferente do verificado; metadado de IA ou metadados da MiMi ausentes (Regra nº 3).
 - **Tipo 2:** fundo fora da rotação do §2 ou igual ao do Tweet anterior; mesma técnica do Tweet anterior; texto sem contraste com o fundo (ex.: azul-marinho sobre azul-marinho, cinza claro sobre branco); cabeçalho tweet ausente ou errado; texto centralizado (tem que ser à esquerda); frase com erro de ortografia ou fora da serifada; frase inventada ou trocada de dia; slide 5 "emprestado" de outro dia sem confirmação; preço, produto ou venda direta dentro da arte — esta série não vende no slide; tríade (§3.7); metadado de IA ou metadados da MiMi ausentes (Regra nº 3).
 - **Nos dois tipos:** texto escrito dentro da imagem gerada (Regra nº 0 — o texto é composto depois, no builder); foto de perfume no fundo (o fundo é cor sólida fixa); textura ou gradiente no fundo.
+
+## Relacionadas
+
+`tweet` (Tipos 1 e 2) · `sistema-cores-60-30-10` (paletas P01/P04) · `postados` (registro do fundo)
+
+## Enriquecimento operacional (13/12/2026)
+
+### Escolher fundo e técnica sem furar a rotação
+1. Ler o log §2 E o POSTADOS: Tipo 1 e Tipo 2 contam na mesma sequência branco→preto→azul-marinho→vermelho-sangue; próximo é o seguinte ao último postado (rascunho não conta como postado — conferir o que foi ao ar). Nunca repetir cor em Tweets consecutivos.
+2. Técnica também alterna: nunca repetir a combinação cor+técnica do anterior; escolher pela situação (§3: padrão 60-30-10, calmo 70-20-10, impacto 50-30-20, premium monocromático, série análogo; tríade proibida em texto).
+3. Contraste manda: branco→texto #102030; escuros→branco + cinza claro #C9CDD3; dourado #CBAD51 só em bolinha/traço/divisor, nunca bloco de texto.
+4. Montar nas medidas §4.2/§5 (avatar 165px, coluna 960px, fontes 96/70px; Tipo 1 bolinha ~298px), fundo sólido sem textura/gradiente/foto desfocada.
+5. Registrar fundo+técnica no POSTADOS e no log §2 ao postar/agendar — log desatualizado já gerou cópia errada em outra skill (revisão 13/12); esta é a casa única do registro.
+
+### Conteúdo por tipo
+- Tipo 1 vende: frase voz Fabiana + notas reais + preço/ml só em estoque (esgotado sem preço, CTA DM/WhatsApp); foto real na bolinha, frasco reconhecível e rótulo legível no essencial.
+- Tipo 2 acolhe: 5 slides, 1 frase emocional por slide, fechamento "Manda para aquela amiga que precisa ler isso hoje.", nenhum preço/produto na arte; frases inéditas conferidas no POSTADOS (comando 32).
+- Texto repetido mata o formato (diagnóstico 101: mesmo Tweet 9x em 7 dias) — frase nova ou não posta.
+
+### Erros a evitar
+- Fundo fora da rotação ou igual ao anterior; texto centralizado no Tipo 2 (é à esquerda); cabeçalho errado; slide 5 emprestado de outro dia sem confirmação.
+- Foto de perfume no fundo, gradiente/textura, texto dentro de imagem gerada, metadado de IA.
+
+### Aceite
+Cor+técnica inéditas na sequência, medidas conferidas em 1 slide antes do lote, QC/metadados, registro no log e POSTADOS.

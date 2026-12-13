@@ -24,3 +24,7 @@ Regras nº 0–4 do QC — texto integral em `~/workspace/qc/REGRAS.md` e `~/wor
 ## 5. O que NÃO fazer
 
 Ver skill `tweet`, §5 (o que reprova no QC para o Tweet). Nunca inventar card, preço ou ml; nunca CTA "comenta X que eu te mando" (regra 6, proibido).
+
+## Relacionadas
+
+`tweet` (Tipo 1, dono do conteúdo) · `tweet-fundo-fixo` (medidas/fundo) · `qc`

@@ -1,3 +1,8 @@
+---
+name: carrossel-edits-tecnicas
+description: Técnicas do tutorial Edits (Olga Lehner) adaptadas aos carrosséis da MAISON de MiMi — regra aprovada pelo Elton em 02/12/2026.
+---
+
 # Carrossel Edits — Técnicas do Tutorial Olga Lehner — MAISON de MiMi
 
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
@@ -72,3 +77,7 @@ mesmos glifos do emojidb.org, sem precisar do site.
   técnicas são reproduzidas em Python/Pillow sobre as fotos reais.
 - O CTA final do tutorial ("salva e segue"): na MiMi vira WhatsApp/DM.
 - A cor amarela como cor de texto (ilegível sobre o azul forte escuro #1A2E5A; revalidar o bloco #FFF3C6 sobre o azul).
+
+## Relacionadas
+
+`carrossel-perfume-v5` · `carrossel-5-formatos` · `novos-criativos` (regras de texto) · `adaptacoes-externas` (origem do tutorial)

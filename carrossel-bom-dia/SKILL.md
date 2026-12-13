@@ -69,3 +69,19 @@ Voz da Fabiana, 1ª pessoa, curta: saudação de bom dia + o que o perfume causa
 - Postar ou agendar sem o marcador de aprovação do dia.
 
 Ver também: `tweet` (story de bom dia 07:20, Tipo 1), `carrossel-perfume-v5` (estrutura capa/notas), `sistema-cores-60-30-10` (azul #1A2E5A vs. azul-marinho #102030 — o fechamento do bom dia usa o #102030 do modelo, não o #1A2E5A).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Montar o bom dia do dia
+1. Perfume da grade + catálogo (notas/ml/preço/estoque) + POSTADOS (já teve bom dia? frase já usada? cor de fechamento anterior?). Gancho pergunta/identidade/história (`ganchos-virais` §4.1); erro/desafio de manhã, não.
+2. Slide 1 capa: foto real integrada, "Bom dia!" + nome + frase-canônica DELE (sem frase própria, criar nova voz Fabiana e registrar; a do J'adore não migra). Slide 2 notas: 3 blocos saída/coração/fundo só do catálogo, rodapé nome·ml·preço só em estoque (esgotado: só nome·ml, CTA DM/WhatsApp). Slide 3 fechamento #102030: frase nova + subfrase + CTA WhatsApp + fabiana.eu.org.
+3. Story companheiro 07:20 Tweet Tipo 1 sai na mesma execução, marcadores próprios por peça; um caminho por slot (agendado OU marcador, nunca os dois).
+4. Builder Python da foto real, texto fora da geração e nunca sobre o frasco, metadados MiMi, `qc_check.py --tipo carrossel` 0 falhas, olhar no celular, aprovação/semana aprovada, POSTADOS com frase e paleta.
+
+### Erros a evitar
+- Slide de detalhe/causa (isso é v5), preço no slide 1/3 ou em esgotado, repetir perfume/frase/cor do dia anterior.
+- Foto gerada sem modelo, colagem/blur, metadado de IA, CTA "comenta X", legenda sem os 4 links.
+- Confundir azul de fechamento #102030 (modelo bom dia) com base #1A2E5A do 60-30-10 sem registrar a escolha.
+
+### Aceite
+3 slides completos, dados do catálogo, frase inédita registrada, QC 0 falhas.

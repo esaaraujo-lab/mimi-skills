@@ -103,3 +103,23 @@ Dados vigentes: `CATALOGO.json` — 105 produtos (44 em estoque, 61 esgotados), 
 
 Ver também: nota única do viral da semana em `~/workspace/custom-skills/viral-mundial/SKILL.md` (seção "Nota — O que viralizou esta semana (24–30/11/2026)").
 Ver também: `video-remotion` (a espinha v5 — capa → notas → causa → CTA — em reel programático) e `motion-design` (o movimento da peça, antes de executar).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Montar um v5 novo sem perguntar o óbvio
+1. Ficha pelo slug no catálogo: notas topo/coração/fundo, gênero, ml, fixação, preço e estoque. Sem notas no catálogo (7 produtos): slide 2 não inventa nota — sensação/ocasião ou perguntar ao Elton. Esgotado: nenhum preço em slide, legenda ou narração; CTA DM/WhatsApp.
+2. POSTADOS: perfume já teve v5? Gancho/frase/cor já usados? Reusar formato exige gancho, textos, cores e CTA novos; visual J'adore é régua, não molde — padrão visual novo por peça, gancho do momento.
+3. Storyboard 4 beats: capa (nome serifada, frasco inteiro integrado, frase-causa dele ≤8 palavras), notas (3 blocos do catálogo, rodapé gênero/ml/fixação), detalhe (close sem texto, rótulo legível), causa ("O QUE ELA CAUSA" + sensação, CTA único aqui). Preço só no slide do perfume, em estoque.
+4. Rota Python da foto real (`imagem-python`); cena nova por IA só com ordem do Elton, hero conferida antes do lote (`foto-produto`). Elementos de nota sutis e só os das notas reais dele (J'adore: pêra e jasmim; outro perfume, os dele).
+5. Builder reproduzível, texto composto fora da geração, metadados MiMi, `qc_check.py --tipo carrossel` 0 falhas, olhar os 4 slides no celular, aprovação/semana aprovada, POSTADOS com gancho e paleta.
+
+### Lacunas nomeadas, nunca preenchidas
+Bareeq tem 3 slides no QC (falta causa): entregar 3 sinalizando ou produzir a causa da foto real com aprovação — não inventar slide 5–7 nem vídeo que não chegou. 9PM v5 recusado pelo Elton: não agendar nem usar de referência.
+
+### Erros a evitar
+- Frasco cortado/distorcido, número Brand Collection errado, elemento de nota errado, ortografia/preço/ml divergentes do catálogo.
+- Colagem, texto na imagem gerada, metadado de IA, frase de outro perfume (a do J'adore é dele).
+- Comando 30 monta o roteiro; esta skill é o critério de aceite.
+
+### Aceite
+4 slides completos ou lacuna declarada, dados do catálogo, QC 0 falhas, legenda voz Fabiana + 4 links.

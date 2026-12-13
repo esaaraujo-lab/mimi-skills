@@ -110,3 +110,7 @@ Regra de ouro se um dia ligar: **começar pelo somente-leitura** (nelsonrogers).
 - `crescimento-instagram` — o diagnóstico do estágio travado e a auditoria de crescimento (offline); `instagram-claude/perfil` — a auditoria do perfil (o `ig-audit` original vive lá); `instagram-claude/viral` — swipe file filtrado pelo que funciona nesta conta.
 - `funil-comentario-dm` — conferir disparos contra comentários uma semana depois do funil; `comunidade-retencao` — se a rotina de respostas está aparecendo nos números; `plano-postagem` — onde as 3 recomendações viram grade.
 - `testes-ab-criativos` — quando o diagnóstico aponta duas versões possíveis, o teste decide com dados.
+
+## Relacionadas
+
+`crescimento-instagram` (auditoria e ações) · `instagram-claude` · `plano-postagem`

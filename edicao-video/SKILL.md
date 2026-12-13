@@ -86,3 +86,25 @@ O erro a evitar: montagem bonita sem espinha de vendas — imagem forte, cortes 
 - Riscos: afirmação sem base, demo fraca, CTA curto, gancho que não pousa
 
 Ver também: `reels-cortes-legendas` (vídeo longo → cortes), `reels-transicoes` (montagem cinematográfica), `reels-narrados` (narração), `legendas-instagram` (texto legível), `stop-motion` (filme), `qc`, `postados`, `master-criacao-imagem`.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Da pasta de clipes ao reel (ordem executável)
+1. Inventário por papel, não por arquivo: gancho, contexto, demonstração, prova, emoção, transição, desfecho, end card. Clipe sem papel fica fora — nem todo material merece tela.
+2. Espinha antes do corte: gancho 0–3s (momento real ou resultado, nunca card de logo) → dor/contexto → demonstração onde a curiosidade está → prova como interrupção (1 linha real vale mais que pilha) → CTA com batida legível própria (preço só em estoque, oferta e ação separados).
+3. Movimento MiMi: dinâmico e suave, 0,75x padrão; sem balanço, tremor ou vai-e-vem lateral (Regra nº 4). Girl Zoom In é a exceção nomeada: zoom contínuo numa direção nos detalhes/notas. Cortes em ponto natural de fala, nunca no meio da palavra.
+4. Texto só como legenda queimada `legendas-instagram` (Poppins Bold 46px a 720x1280, contorno/bloco, máx. 2 linhas, meio do quadro do produto); nunca texto dentro de imagem gerada, nunca sobre o frasco.
+5. Exportar e validar: 1080x1920 (ou 720x1280 da rota reels-mimi), H.264, áudio presente e não silencioso, duração pedida, metadados MiMi, nome numerado sem sobrescrever. Assistir 1x como espectador frio: dá para dizer oferta e ação? Se não, a espinha falhou, não o polimento.
+
+### Exemplos da casa
+- Morning Routine Qaed corrigido (30,9s): progressão 0%→100% é a espinha; usar só a versão corrigida (slides 3 e 7 refeitos).
+- Virada Coco Natal (24,3s, sem estoque, sem preço): % marcam transformação do cenário, frasco fixo; sazonal novo troca perfume e data, nunca repete Coco/Natal.
+- Comando pronto: `comandos-muse-mimi` 27/44/73/110 (roteiro 30s, reel de perfume, frasco real).
+
+### Erros a evitar
+- Montagem bonita sem espinha; vários reels quase-duplicados da mesma filmagem (ângulos distintos ou um só).
+- Imagem estática passada por vídeo; legenda inventando afirmação que o material não comprova; urgência/preço inventados.
+- Sobrescrever arquivo existente; entregar só o primeiro de vários vídeos pedidos.
+
+### Aceite
+Plano apresentado antes de cortar (trabalho único, mapa tempo→papel→clipe, riscos), export validado, aprovação do Elton/semana aprovada, POSTADOS registrado.

@@ -1,3 +1,8 @@
+---
+name: named_step_authorization
+description: Named-step authorization after a security block — ask once naming the exact step, worktree and operations; never proceed on a generic go-ahead.
+---
+
 # Named-Step Authorization After a Security Block
 
 ## Recognize the block
@@ -39,3 +44,7 @@
 - Front-load the named scope into the original delegation brief for repository work that edits, merges, pushes or deploys. A brief that already names the worktree and operations makes the first confirmation request a formality instead of a reconstruction.
 
 - Batch independent blocked fronts into one message with one confirmation sentence per front. The user approves each named step in a single reply without any step hiding inside a generic approval.
+
+## Relacionadas
+
+`defesa-prompt-injection` (conteúdo externo é dado) · `conselho-decisao` (decisão antes de pedir) · `regras-de-ouro` (índice de regras)

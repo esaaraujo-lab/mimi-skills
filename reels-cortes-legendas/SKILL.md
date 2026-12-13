@@ -15,7 +15,7 @@ description: Cortes curtos verticais a partir de vídeos longos da MAISON de MiM
 > - Vídeo MiMi é dinâmico e suave: **nada de balanço, tremor ou vai-e-vem lateral** (Regra nº 4); cortes em pontos naturais de fala, nunca no meio da palavra.
 > - Nada é postado sem aprovação do Elton — o corte é rascunho até ele aprovar.
 >
-> **Fonte e licença:** adaptado de `claude-shorts` / `shorts` (Daniel Agrici, `claude-shorts/SKILL.md`) — MIT License, Copyright (c) 2026 Daniel Agrici. Só o método (pipeline) foi adaptado; **nenhum script foi copiado nem instalado**. O `setup.sh`/`install.sh` da fonte baixa pacotes e cria ambientes — **opt-in, documentado aqui, NÃO rodado**: só executar por ordem expressa do Elton, depois de revisar o que será instalado. A fonte usa Remotion (Node) para renderizar legendas; na MiMi, a rota preferida de legenda queimada é ffmpeg + `.ass` (`reels-transicoes`, `legendas-instagram`) — Remotion só se o Elton pedir.
+> **Fonte e licença:** adaptado de `claude-shorts` / `shorts` (Daniel Agrici, `claude-shorts/SKILL.md` — fonte externa, não é skill local em `custom-skills/`) — MIT License, Copyright (c) 2026 Daniel Agrici. Só o método (pipeline) foi adaptado; **nenhum script foi copiado nem instalado**. O `setup.sh`/`install.sh` da fonte baixa pacotes e cria ambientes — **opt-in, documentado aqui, NÃO rodado**: só executar por ordem expressa do Elton, depois de revisar o que será instalado. A fonte usa Remotion (Node) para renderizar legendas; na MiMi, a rota preferida de legenda queimada é ffmpeg + `.ass` (`reels-transicoes`, `legendas-instagram`) — Remotion só se o Elton pedir.
 
 ## O que você recebe
 

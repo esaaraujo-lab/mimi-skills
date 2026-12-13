@@ -76,15 +76,7 @@ Quando o Elton mandar um post viral (dele ou de outro perfil) para aprender com 
 
 Pedir ao Elton, por post (últimos 15–30): views, alcance, saves, envios, comentários, seguidores ganhos. Prints valem — transcrever para tabela antes.
 
-**Calcular (não olhar views brutas):**
-
-| Métrica | Como | O que diz |
-|---|---|---|
-| **Múltiplo de outlier** | views / mediana de views da conta | se foi um acerto real ou um dia normal |
-| **Alcance de não-seguidores** | % do alcance de quem não segue | se viajou ou só alcançou quem já segue |
-| **Retenção aos 3 s** | quem ficou aos 3 s / quem começou (100% − taxa de pulo) | a nota real do gancho |
-| **Envios por alcance** | envios / alcance | o sinal único mais forte — um envio é alguém assinando |
-| **Seguidores por alcance** | seguidores / alcance | se o perfil converteu a atenção |
+**Calcular (não olhar views brutas):** as métricas e fórmulas (múltiplo de outlier, alcance de não-seguidores, retenção aos 3 s, envios e seguidores por alcance) vivem em `analytics-perfil/SKILL.md` — calcular por lá, sem recopiar a tabela aqui (duplicação resolvida na revisão de 13/12/2026).
 
 **Comparar os 5 melhores com os 5 piores** em: retenção aos 3 s, fórmula do gancho, formato, duração, tema/pilar, dia e hora. **Dia e hora por último** — quase nunca é a causa.
 
@@ -107,3 +99,27 @@ Pedir ao Elton, por post (últimos 15–30): views, alcance, saves, envios, come
 - `funil-comentario-dm` — quando os comentários pedem a entrega; `comunidade-retencao` — a rotina que segura quem chegou.
 - `catalogo-perfumes`, `postados`, `ganchos-virais`, `plano-postagem` — os dados reais antes de qualquer recomendação.
 - `testes-ab-criativos` — o diagnóstico aponta o que testar; o teste valida o conserto.
+
+## Relacionadas
+
+`analytics-perfil` (dona das métricas) · `plano-postagem` (semana nasce da evidência) · `instagram-claude`
+
+## Enriquecimento operacional (13/12/2026)
+
+### Rotina semanal de crescimento (segunda 09:00, nov #17)
+1. Coletar números reais (Insights/conector ou colados pelo Elton): por post dos últimos 15–30, views, alcance, saves, envios, comentários, seguidores ganhos. Sem número, sem diagnóstico — nunca inventar métrica.
+2. Calcular em `analytics-perfil` (outlier, não-seguidores, retenção 3s, envios/seguidores por alcance); comparar 5 melhores × 5 piores em gancho, formato, duração, tema, dia/hora (hora por último).
+3. Diagnosticar UM estágio travado (alcance→seguidores→retenção/envios→sustentabilidade) e sair com no máximo 3 ações FAZER MAIS/PARAR/TESTAR com evidência e tamanho da amostra (<10 posts = pouco; 30+ = padrão).
+4. Técnica nova (pioneiro, nov #16: viral lá fora ainda não aplicado no Brasil) entra como teste medido: registrar técnica, 1ª aplicação, post e métricas no log (`tecnicas-teste-alcance.md`); o que funciona fica e se repete com gancho novo, o que não funciona sai. Replicar técnica, nunca copiar foto/vídeo/texto.
+5. Levar as 3 ações para `plano-postagem`: próxima semana nasce da evidência, cada slot com sinal declarado (comandos 101/103/119/120).
+
+### Sinais e SEO na prática
+Envios e tempo assistido mandam; curtida é vaidade. Palavra-chave na 1ª frase da legenda (~125 caracteres), texto na tela e palavra falada nos 3 primeiros segundos batendo com a legenda; máx. 5 hashtags de nicho rotacionadas por pilar, nunca bloco igual nem #fyp/#viral. QMN (comando 101): desconhecida entende em segundos ou o post não distribui.
+
+### Erros registrados
+- Tweet texto repetido 9x em 7 dias e 0 saves/comentários em 30 dias (diagnóstico 101): repetição mata sinal — POSTADOS antes de recomendar.
+- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue.
+- Engenharia reversa copiando superfície: extrair mecanismo (gancho + gatilho de envio), rodar contrafactual e replicabilidade; se é contexto/sorte, dizer que não replica.
+
+### Aceite
+Diagnóstico com estágio nomeado, 3 ações com evidência, teste registrado no log. Comandos 51–75 (alcance), 101–107 (recomendação), 108–114 (atalhos).

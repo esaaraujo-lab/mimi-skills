@@ -82,3 +82,24 @@ O repertório viral vivo está na skill `viral-mundial` (não nesta skill). O CT
 - Nunca usar nome de grife designer em post de Brand Collection; nunca pedir "comenta X que eu te mando o link" (regra 6).
 - Nunca mostrar preço de perfume sem estoque em lugar nenhum (regra 11); nunca publicar sem aprovação do Elton.
 - Nunca usar como referência as imagens geradas de Invictus em `~/workspace/qc/gerados/invictus-victory-116/` — nenhuma passou no QC.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Fluxo de criação de qualquer peça (executar nesta ordem)
+1. **Brief de 5 linhas:** slot/formato, perfume (slug), foto-modelo (caminho), gancho do momento, ação única (salvar / marcar amiga / WhatsApp). Sem foto-modelo: parar e avisar (Regra nº 0) — não "resolver" gerando frasco.
+2. **Conferências antes de desenhar:** `catalogo-perfumes/CATALOGO.json` (notas, ml, preço, estoque — esgotado = sem preço em lugar nenhum), POSTADOS (perfume/formato/gancho/cor já usados), paleta anterior do formato (`sistema-cores-60-30-10`; Tweet: `tweet-fundo-fixo` §2).
+3. **Storyboard antes da imagem:** beats do formato (v5: capa→notas→detalhe→causa; reel: gancho 0–3s→prova→causa→CTA; carrossel longo: 1 ideia/slide). Frase principal ≤8 palavras; preço só no slide do perfume; CTA só no último slide.
+4. **Rota:** Python/Pillow da foto real primeiro (`imagem-python`); IA só por ordem do Elton para aquele caso (`imagem-ia`/`prompts-mimi`, bloco fixo + negativo). Texto nunca dentro da geração — composto no builder (`legendas-instagram`).
+5. **QC e entrega:** `qc_check.py` 0 falhas, metadados MiMi (imagem boa sem metadado se corrige, não se descarta), peça completa (nunca conjunto parcial sem sinalizar o que falta), aprovação do Elton ou semana aprovada; registrar no POSTADOS após postar/agendar.
+
+### Exemplo da casa (não copiar o visual)
+J'adore (Brand Collection No. 007, 25ml, R$70 — conferir catálogo antes de reusar preço): frasco na pedra bege, pêra e jasmim, "O cheiro suave que abraça e fica" é a régua de qualidade. Para outro perfume, manter o nível (frasco inteiro e legível, cena integrada, luz suave) e trocar padrão visual, gancho, cores e CTA — repetir a cena do J'adore reprova por anti-repetição.
+
+### Erros a evitar (registrados)
+- Colagem: foto colada em fundo, sobre blur dela mesma ou menor sobre bege liso (Regra nº 2).
+- Movimento: balanço, tremor, vai-e-vem lateral (Regra nº 4; 0,75x). Exceção nomeada: Girl Zoom In — zoom suave e contínuo nos detalhes/notas, só nesse formato (`regras-de-ouro` §7); não estender a outros vídeos por analogia.
+- Nome de marca designer, CTA "comenta X", preço de esgotado, nota inventada (7 produtos do catálogo não têm notas — copy deles é sensação/ocasião, ver `catalogo-perfumes`).
+- Reaproveitar série/formato postado como "novo" sem trocar textos, ganchos, cores e CTAs.
+
+### Aceite
+Storyboard aprovado no papel, foto-modelo real, dados do catálogo, POSTADOS limpo para aquele gancho, QC 0 falhas, legenda voz Fabiana 1ª pessoa + 4 links. Comando pronto para pedir a peça: `comandos-muse-mimi` Bloco 2 (26–50), ex. 30 (v5), 31/32 (Tweet), 44 (reel de perfume).

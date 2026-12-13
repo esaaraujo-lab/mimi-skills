@@ -83,3 +83,31 @@ Você colocaria as fotos aprovadas na página da loja hoje, sem editar — e nen
 
 Ver também: `imagem-python` (rota padrão), `imagem-ia`, `imagem-flux`, `qc`, `catalogo-perfumes`, `postados`, `master-criacao-imagem`.
 Ver também: `blender-mockup-perfume` (mockup 3D no padrão J'adore como estudo de cena antes do ensaio) e `blender-3d` (cenário 3D de apoio).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Slots MiMi por superfície (propor só os que a foto real sustenta)
+| Superfície | Slots | Proporção |
+|---|---|---|
+| Página da loja | hero, ângulo, detalhe (rótulo/tampa/borrifador), escala | a da página; frasco inteiro |
+| Feed v5/bom dia | capa, notas (texto no builder), detalhe, causa | 1080x1350 |
+| Story/Tweet Tipo 1 | bolinha do frasco + frase/notas/preço | 720x1280 |
+| Reel/capa | hero 9:16 nativa, detalhe p/ Girl Zoom In | 1080x1920 |
+| Anúncio | hero + detalhe (texto fora da foto) | formato do anúncio (`copy-anuncios`) |
+
+### Procedimento enxuto
+1. Curar referências: só foto real deste produto/tamanho/cor; gráfico com texto, outra variante, duplicata e gerada anterior fora. Procedência duvidosa → perguntar ao Elton.
+2. Lista de tomadas com cena/luz/espaço de respiro e o que NÃO aparece (mão/pessoa só com aval; texto/logo/marca d'água nunca). Custo item a item, "sim" do Elton antes de gerar; hero primeiro.
+3. Conferir cada saída contra o produto: rótulo lê exatamente igual (OCR é pista, olho decide), silhueta, cor, escala, física, fundo integrado sem colagem. Veredito manter/talvez/rejeitar com motivo nomeado; "não conferido a olho" declarado quando for o caso.
+4. Aprovadas entram no kit QC com metadados MiMi; publicadas registram no POSTADOS. Rejeitada não vira regra sem o Elton dizer nas palavras dele.
+
+### Exemplo
+Qaed Al Fursan (R$260, 90ml — conferir catálogo): hero da foto real sustenta reel Morning Routine corrigido e v5; detalhe do rótulo sustenta zoom. Bareeq Al Dahab (R$257, 100ml, laranja/bergamota/oud): carrossel tem só 3 slides no QC (falta a causa) — slot faltante se nomeia e se pede foto/beat, não se inventa slide.
+
+### Erros a evitar
+- Perfume irmão/outra cor como referência (vazamento de cor); hero gerada aprovada como referência de imagem (só âncora de estilo em palavras).
+- Prometer característica que o catálogo não confirma (fixação, nota, resultado) na cena ou na copy.
+- Enviar à loja/postar sem escolha do Elton; apagar foto enviada por ele.
+
+### Aceite
+Conjunto apresentável como a página que preenche, nenhum "manter" falhando fidelidade, custo e desbloqueios nomeados.

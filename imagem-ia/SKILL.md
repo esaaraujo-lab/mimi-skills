@@ -92,3 +92,24 @@ Testado com chamada real em 13/12/2026:
 ## Beleza recuperada de novembro/2026 (Elton, 13/12)
 
 Prompt de geração parte da sensação que o perfume causa (frasco = prova, não argumento) e pode gerar a foto atmosférica dos ingredientes/notas a partir da foto real do produto (photo dump, nov #11) — nunca o frasco inventado (Regra nº 0), metadados MiMi sempre (Regra nº 3). Índice em `regras-de-ouro/SKILL.md` §7.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Antes de gerar: 3 travas
+1. **Ordem do Elton para IA neste caso** (Python é o padrão) + foto-modelo real anexada. Sem foto: parar (Regra nº 0). Foto de pessoa nunca em rota que distorce (Horde vetado para Fabiana).
+2. **Rota viva conferida hoje:** tabela §1 + gerador grátis §5 — chave/saldo/cota são fatos com data; prometer geração com rota travada (Z.ai saldo, SiliconFlow sem chave) é erro de planejamento, não azar. Chave só pela entrada segura, nunca no chat/arquivo.
+3. **Prompt pronto antes de gastar geração:** `prompts-mimi` — bloco fixo MiMi + negativo + dados do catálogo; em edição por referência, descrever só o que muda (não re-descrever frasco/rótulo travados na foto); prosa coerente, luz explícita, cada palavra carregando peso.
+
+### Geração e conferência
+1. Hero primeiro, sozinha. Conferir a olho contra a foto real: rótulo lê igual, tampa/forma/cor intactas, frasco inteiro sem corte, cena integrada (luz/sombra coerentes, sem cara de colagem). Distorceu → descartar só ela, corrigir 1 variável do prompt (luz, composição ou beat) e regenerar só ela.
+2. Só depois do hero aprovado gerar detalhe/causa/variações, mesmo vocabulário de cena para o frasco não mudar de descrição entre peças (keyframes N+1 em vídeo longo: `prompts-mimi` §3.4).
+3. Texto nunca na geração: composto depois no builder (`imagem-python`). Metadados MiMi via `qc_check.py --fix`; metadado de IA reprova, imagem boa sem metadado se corrige.
+4. Photo dump atmosférico (nov #11): IA pode gerar a atmosférica do ingrediente a partir da foto do produto; frasco continua sendo a foto real.
+
+### Erros registrados
+- Horde distorce rótulo (Invictus BC 116, 3 reprovações; boa noite, 3 reprovações com fundo que não virou noite) — último recurso, só produto, QC de rótulo rigoroso.
+- Modelo 3D "parecido" não é a foto real (J'adore rejeitado 4x): semelhança não passa; ou é o frasco da foto, ou reprova.
+- Marca d'água sem cortar (Dreamina), pagar API sem ordem, reenviar geração enfileirada (paga de novo).
+
+### Aceite
+Hero aprovada a olho + QC 0 falhas + rota/custo declarados antes. Sem rota viva, entregar a versão Python e dizer a trava nomeada (qual chave/saldo falta) em vez de prometer.

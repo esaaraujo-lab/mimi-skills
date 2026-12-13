@@ -78,3 +78,20 @@ Voz da Fabiana, 1ª pessoa, curta: boa noite + o que o perfume causa à noite + 
 - Usar foto de ensaio de perfume cancelado (La Nuit) para outro perfume; postar ou agendar sem o marcador de aprovação do dia (`APROVADO-AAAA-MM-DD-2200-boa-noite.txt`).
 
 Ver também: `boa-noite-ritual` (carrossel 7 slides, formato ocasional), `tweet` (fallback Tipo 1), `stories-validados` (stories de boa noite já prontas), `carrossel-conselhos` (fotos do ensaio: inventário do que já foi postado e do que nunca foi).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Escolher formato e frase da noite
+1. Perfume da noite da grade (noturno: oriental/gourmand/oud/âmbar quando couber) + catálogo e POSTADOS: frase, formato e foto da noite anterior não voltam; alternar A/B/C, nunca o mesmo em duas noites seguidas.
+2. Tem foto de ensaio nova da Fabiana com esse perfume? Formato A (full-bleed+frase), B (header tweet) ou C (60-30-10 com paleta amostrada DA foto dele — bordô #682E28 é do La Nuit, nunca copiar para outro). Sem foto nova: fallback Tweet Tipo 1 na rotação de fundos (`tweet-fundo-fixo` §2), preço/ml só em estoque.
+3. Frase nova voz Fabiana, gancho história/prova/segredo (`ganchos-virais` §4.2), texto sem cobrir rosto nem rótulo, gradiente só no rodapé. Sem preço na arte da foto: boa noite acolhe, não vende.
+4. Recompor story 1080x1920 com crop de cobertura full-bleed (sem colagem/blur), metadados MiMi, `qc_check.py --tipo story`, marcador `APROVADO-AAAA-MM-DD-2200-boa-noite.txt` ou semana aprovada — um caminho só, nunca agendar E deixar marcador (duplicado).
+5. Legenda curta 1ª pessoa + CTA WhatsApp/"salva para a noite" + 4 links; registrar frase/formato/foto no POSTADOS.
+
+### Erros registrados
+- Gerar cena noturna por IA: 3 reprovações (rótulo garbled, fundo não virou noite) — foto real do ensaio ou fallback Tweet.
+- Carrossel La Nuit cancelado (01/12): nunca postar; ritual 7 slides é `boa-noite-ritual`, formato ocasional, não o slot diário.
+- Faixa escura cortando a foto no meio; repetir "o abraço dura 2 segundos" como frase de toda noite.
+
+### Aceite
+Formato/frase/foto inéditos na sequência, QC 0 falhas, aprovação registrada, POSTADOS atualizado.

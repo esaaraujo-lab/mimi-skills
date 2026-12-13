@@ -50,3 +50,24 @@ Intermediários de render vão para o disco ao lado da saída — **nunca em /tm
 - **Uma variável por vez** ao corrigir: se a peça sair errada, descartar só ela e corrigir só o que errou.
 
 Ver também: `imagem-ia` (rotas de IA, quando o Python não basta), `prompts-mimi` (escrever o prompt, quando houver geração por IA), `qc`, `legendas-instagram`, `master-criacao-imagem` (sub-master do ramo).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Receita de builder (1 script reproduzível por peça)
+1. Entradas nomeadas no topo do script: foto-modelo, slug do catálogo, textos já conferidos (notas/preço/ml do JSON, não digitados de memória), paleta 60-30-10, formato de saída (1080x1350 feed, 720x1280 ou 1080x1920 story/reel).
+2. Compor sem colar: foto full-bleed com crop de cobertura ou fundo estendido da própria cena integrada; nunca foto menor sobre fundo liso nem sobre blur dela mesma (Regra nº 2). Bolinha/recorte circular só onde o formato manda (Tweet Tipo 1, slide de notas do bom dia) com borda dourada.
+3. Texto por último, no builder: Serifada Bold corpo, Poppins Bold gancho/preço/CTA; corpo ≥40px a 720x1280 (escalar ×1,5 a 1080x1920); linha longa quebra, fonte não encolhe; contraste por bloco #FFF3C6, contorno 3–4px ou faixa opaca (`legendas-instagram`); meio do quadro livre para o produto; preço só no slide do perfume e só em estoque; CTA só no último slide.
+4. Exportar JPEG no tamanho do formato, aplicar metadados MiMi sem reencodar (`qc_check.py --fix`), rodar `qc_check.py` até 0 falhas e olhar cada slide no tamanho do celular antes de declarar pronto — frame check não substitui o olho do Elton.
+5. Intermediários ao lado da saída no disco, nunca em /tmp (tmpfs 512MB já estourou render). Script fica junto da peça para refazer 1 slide sem remontar o lote.
+
+### Exemplo
+Bom dia J'adore (`qc/gerados/bom-dia-01-12-jadore/`): capa foto real + "Bom dia!", notas em 3 blocos (saída/coração/fundo só do catálogo), fechamento azul-marinho #102030 com CTA WhatsApp. Reusar a estrutura, nunca a frase ("O cheiro suave que abraça e fica" é do J'adore) nem a paleta sem conferir a anterior.
+
+### Erros a evitar
+- Encolher fonte para caber nota longa (defeito v6 Chance, ~28px ilegível) — quebrar linha ou encurtar frase sem cortar dado do catálogo.
+- Texto sobre frasco/rosto, faixa escura cortando a foto no meio (gradiente com y0 errado, já corrigido em `gerar-variantes.py` da boa noite), CTA cobrindo a 2ª linha da frase (posição do CTA é dinâmica, teste v7).
+- rembg em full-res (estoura memória): inferência na foto reduzida a 1024px.
+- Corrigir 3 coisas de uma vez: uma variável por vez, descartar só a peça errada.
+
+### Aceite
+Script reproduz a peça do zero, QC 0 falhas, texto legível no celular, metadados MiMi, registro no POSTADOS após postar. IA só quando Python não basta e o Elton pede (`imagem-ia`).

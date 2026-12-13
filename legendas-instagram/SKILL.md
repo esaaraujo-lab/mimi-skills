@@ -138,3 +138,26 @@ Style: MiMi,Poppins Bold,46,&H00FFFFFF,&H00FFD700,&H00000000,&H00000000,-1,0,0,0
 
 **Teste v7 — texto legível (03/12/2026, pedido do Elton: "a legenda ficou muito pequena e difícil de ler"):** regenerado com o sistema da skill nova `legendas-instagram` — notas em Serifada Bold 46–48 px (FUNDO quebrado em 2 linhas, sem encolher), frase da capa e CTA com bloco amarelo #FFF3C6, detalhe em Bold 84 px com bloco, causa em Bold Italic (quebra em 2 linhas, CTA abaixo do fim real da frase). No caminho, dois defeitos achados e corrigidos: a frase da capa não cabia em 1 linha nem no mínimo de 48 px (agora quebra em 2 linhas dentro de UM bloco) e o CTA cobria a 2ª linha da frase da causa (agora a posição do CTA é dinâmica). Arquivos em `~/workspace/tools/stop-motion/teste-chance-v7.*` (+ `teste-chance-v7-frames/`). Frames conferidos visualmente (1 por cena): texto legível no tamanho do celular, nada cortado, nada sobre o frasco, foto idêntica em todas as cenas (região da foto maxdiff 5/255, só ruído do encoder). O v6 fica preservado em `teste-chance.*` para comparar.
 Ver também: `video-remotion` (legendas animadas palavra por palavra no reel, mesmo padrão de legibilidade).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Dois trabalhos diferentes, não misturar
+- **Texto na tela/queimada** (esta skill): legibilidade — tamanho, fonte, contraste, zona segura.
+- **Legenda do post** (caption): gancho na 1ª linha (≤8 palavras, palavra-chave de busca nos ~125 caracteres), corpo voz Fabiana, preço/ml só em estoque, CTA permitido único, até 5 hashtags de nicho rotacionadas, 4 links na ordem. Critério em `copywriting`; comando 28/111 gera versões.
+
+### Procedimento de texto na tela
+1. Escrever curto antes de desenhar: máx. 2 linhas queimada / 3 bloco (notas 4), ~30 caracteres/linha overlay; cena de 2s comporta ~40 caracteres lidos (~21/s).
+2. Aplicar pisos: corpo ≥40px a 720x1280 (×1,5 a 1080x1920), bold, um dispositivo de contraste (bloco #FFF3C6, contorno 3–4px, faixa opaca), zonas y 0–280 e 930–1160, meio do produto, direita livre para botões.
+3. Não coube: quebrar linha; ainda não coube: encurtar frase sem cortar dado do catálogo (notas quebram em 2 linhas, não somem). Nunca encolher fonte, nunca texto nu sobre foto, nunca blur atrás (colagem).
+4. Conferir no tamanho do celular, frame por cena: nada cortado, nada sobre frasco/rosto, CTA sem cobrir a linha anterior (posição dinâmica), .ass com PlayRes certo e MarginV=160.
+
+### Exemplos
+- Defeito que criou a skill: notas do Chance a ~28px fino sobre foto (v6) → v7 Serifada Bold 46–48px, FUNDO em 2 linhas, bloco amarelo no gancho/CTA.
+- Reel narrado v2: legenda creme sem caixa preta, produto inteiro sem corte (`reels-narrados`); karaoke palavra por palavra só com timestamps reais (Whisper), 1–3 palavras por vez.
+
+### Erros a evitar
+- Amarelo/dourado como cor de texto sobre bege; >2 famílias por peça; texto deslizando/perseguindo a tela; legenda fina de 26px do .ass antigo.
+- Caption com CTA proibido, marca designer, preço de esgotado ou bloco de 30 hashtags.
+
+### Aceite
+Texto lido no celular sem zoom, zonas respeitadas, caption com gancho+CTA+4 links conferidos.

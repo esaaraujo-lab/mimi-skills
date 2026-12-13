@@ -1,3 +1,8 @@
+---
+name: novos-criativos
+description: Novos criativos da MAISON de MiMi — 8 formatos para diversificar feed e stories e as regras de texto que valem para todos os formatos.
+---
+
 # Novos Criativos — MAISON de MiMi
 
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
@@ -47,3 +52,7 @@ Story 720x1280 com enquete nativa. Dois perfumes, a audiência vota; o vencedor 
 Cada formato novo entra na grade mensal como tipo 20–27 (ver `TIPOS-POSTAGEM.md`). Peça-piloto de cada formato passa pelo QC antes de entrar na grade. Não repetir perfume no mesmo dia nem o mesmo formato 2 dias seguidos.
 
 **Peças-piloto v2 NÃO aprovadas (Elton, 05/12/2026):** as 6 peças-piloto reescritas (v2) não foram aprovadas — ficam guardadas em `~/workspace/qc/gerados/novos-criativos/`, sem entrar na grade e sem postar. Ordem do Elton (05/12/2026 20:56): remover o padrão usado — cada peça nova precisa de padrão visual novo, não repetir o J'adore.
+
+## Relacionadas
+
+`formatos-pesquisados` (formatos aguardando escolha) · `series-tematicas` · `legendas-instagram` (texto sobre foto) · `postados`

@@ -1,3 +1,8 @@
+---
+name: master-criacao-imagem
+description: Sub-master do ramo criação de imagem da MAISON de MiMi — mapa ramificado de rotas, tipos de peça e vídeo; ler primeiro ao criar qualquer imagem.
+---
+
 # SUB-MASTER — Criação de Imagem — MAISON de MiMi
 
 **Mapa ramificado do ramo de criação de imagem. Leia este arquivo primeiro quando for criar qualquer imagem; depois, só a sub-skill do que vai fazer. Ninguém lê o arquivo inteiro.**
@@ -66,3 +71,27 @@ Ver também: `skill-master/SKILL.md` (master geral), `master-instagram/SKILL.md`
 ## Beleza recuperada de novembro/2026 (Elton, 13/12)
 
 Das regras de ouro de novembro (pasta Muse.ai, acervo em `qc/arquivo-novembro-2026/`): vender a sensação, não o frasco; photo dump atmosférico (ingredientes/notas de banco gratuito + foto real, pouco texto, 4:5); Aesthetic Carousel (sequência visual intencional, paleta/luz conversando entre slides, nada supereditado). Índice em `regras-de-ouro/SKILL.md` §7. Regras 0–4 seguem por cima.
+
+## Relacionadas
+
+`imagem-python` · `imagem-ia` · `imagem-flux` · `foto-produto` · `qc` — este sub-master só mapeia o ramo
+
+## Enriquecimento operacional (13/12/2026)
+
+### Decisão de rota em 4 perguntas (antes de abrir qualquer sub-skill)
+1. **Tem foto real aprovada?** Não → parar e avisar (Regra nº 0). Foto de banco (`busca-imagens-banco`) serve para fundo/prop/ingrediente atmosférico, nunca substitui o frasco.
+2. **A cena existe na foto ou precisa nascer?** Existe/compor texto/fundo estendido/recorte → `imagem-python` (padrão). Precisa de cena nova integrada → IA só com ordem do Elton (`imagem-ia` status de chave primeiro; prompt em `prompts-mimi` com bloco fixo + negativo; hero primeiro, conferir rótulo antes do resto — `foto-produto` passos 6–7).
+3. **É foto de produto para loja/anúncio ou peça de feed?** Loja/anúncio → `foto-produto` (slots hero/ângulo/escala/detalhe/lifestyle, veredito manter/talvez/rejeitar). Feed/story → skill do tipo (§2 da árvore).
+4. **Vai virar vídeo?** Nascer já 9:16 nativo quando possível — crop de cobertura de slide 4:5 corta pontas de frase (limitação registrada em `reels-transicoes`); fundo desfocado da própria foto é colagem e reprova.
+
+### Sequência mínima de qualquer imagem
+Foto-modelo → catálogo + POSTADOS + paleta → storyboard/beat → gerar/montar (1 variável por vez ao corrigir; peça errada descarta só ela) → texto composto no builder (`legendas-instagram`: corpo ≥40px a 720x1280, nunca nu sobre a foto, meio do quadro é do produto) → metadados MiMi → `qc_check.py` 0 falhas → aprovação/semana aprovada → POSTADOS.
+
+### Erros a evitar
+- Prometer IA sem chave/saldo (conferir tabela de `imagem-ia` §1/§5 antes de prometer prazo).
+- Gerar lote inteiro antes de validar a hero: rótulo distorcido em lote = lote perdido (Horde distorce rótulo — Invictus BC 116 reprovado 3x; boa noite por IA reprovada 3x, ver `boa-noite`).
+- Photo dump/Aesthetic Carousel (§7 novembro) virando slides aleatórios: paleta e luz conversam entre slides; atmosférica só de banco gratuito ou gerada da foto do produto, com metadados MiMi.
+- Texto na imagem gerada; metadado de IA; apagar foto enviada pelo Elton (aprovada sempre).
+
+### Aceite
+Rota declarada, foto-modelo nomeada, hero conferida a olho (rótulo legível, frasco inteiro), QC 0 falhas. Este sub-master só mapeia: detalhe mora na sub-skill dona.

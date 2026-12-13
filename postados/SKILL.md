@@ -37,3 +37,7 @@ Regras nº 0–4 (imagem modelo, padrão J'adore, nunca colagem, metadados da Mi
 - Não criar post sem consultar o banco; não repetir perfume/tema sem checar.
 - Não registrar post novo só de cabeça — o banco só vale se for atualizado no dia do post.
 - `testes-ab-criativos` — conferir o banco antes de testar variantes (nada de gancho, capa ou CTA já usados).
+
+## Relacionadas
+
+`plano-postagem` (grade) · `testes-ab-criativos` · `catalogo-perfumes` — consultar antes de qualquer criação

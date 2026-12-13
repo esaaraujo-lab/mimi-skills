@@ -127,3 +127,25 @@ Regra geral: o gancho não muda de ideia ao trocar de formato — muda **onde el
 - Nome de marca designer no gancho ou no post (só o nome do perfume; marcas árabes liberadas: Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf).
 
 Ver também: `carrossel-verdade-mentira` (G1–G10 + reservas), `curiosidades-perfumes` (fonte dos C-codes), `mitos-verdades` (séries 5+5), `carrossel-conselhos` (conselhos), `sistema-cores-60-30-10` (paleta), `viral-mundial` (regras virais), `prompts-mimi` (prompts de geração).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Escolher o gancho do slot (procedimento)
+1. Slot e sinal primeiro: bom dia pede pergunta/identidade/história (erro/desafio de manhã quebra o ritual); boa noite história/prova/segredo; v5 erro/pergunta/lista/prova; reel erro/desafio/prova/história nos 3 primeiros segundos; duelo pergunta/desafio/identidade; guia lista/prova/identidade (§4).
+2. Conferir POSTADOS: gancho usado não volta em nenhum formato, nem trocando 1 palavra. G1–G10 são do verdade+mentira; G11–G33 rodam 1 por post até esgotar — esgotou, pedir banco novo ao Elton em vez de inventar variação na hora.
+3. Amarrar ao dado: gancho só entra se catálogo/C-code sustentar (G16 prova com concentração real; G23 teste real de fixação; preço/nota do exemplo reconferidos no JSON antes de reusar). Gancho do momento: data/estação/tema atual por cima da família escolhida.
+4. Cumprir a promessa no corpo: promete erro, mostra o erro e o certo; promete segredo, revela; loop aberto fecha no fim. Frase principal ≤8 palavras, 1 gancho por post, CTA permitido no fechamento.
+5. Registrar gancho usado no POSTADOS junto da peça (campo gancho) — sem registro, a rotação fura.
+
+### Exemplos prontos por slot
+- Reel: G11 "Pare de esfregar os pulsos" 0–3s tela+voz → C5.1 → certo (pontos+roupa) → WhatsApp.
+- Bom dia: G21 "Qual perfume combina com o seu dia hoje?" + foto real + CTA.
+- Duelo: G15 "Te falaram meia verdade sobre perfume" + árabe × Brand Collection, só notas do catálogo.
+- Comando 29 gera 10 candidatos ≤8 palavras excluindo os usados; comando 108 liga gancho a perfume em estoque e sinal.
+
+### Erros a evitar
+- Dois ganchos brigando no mesmo post; gancho de venda em fechamento educativo; afirmação sem fonte; marca designer no gancho; "comenta X" como fechamento.
+- Tratar gancho viral de fora como provado na MiMi: banco é padrão externo adaptado, prova local vem do teste medido (`crescimento-instagram`).
+
+### Aceite
+Gancho único, ≤8 palavras, inédito no POSTADOS, sustentado por dado, cumprido no corpo e registrado.

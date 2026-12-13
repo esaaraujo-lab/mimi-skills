@@ -56,27 +56,7 @@ Valores medidos nas imagens aprovadas — usar estes, não valores de memória:
 
 ### 3.1 Fundos fortes em rotação (Elton, 08/12/2026)
 
-> "Quero que os posts estilo Tweet sejam coloridos com fundo forte, branco preto azul marinho, vermelho sangue para não ficar um feedback tudo igual."
-
-- **Rotação fixa, nesta ordem: branco → preto → azul-marinho → vermelho-sangue → branco…** Tons exatos:
-  - **Branco: #FFFFFF** (o fundo antigo, medido).
-  - **Preto: #000000** (preto puro).
-  - **Azul-marinho: #1A2E5A** (o azul forte MiMi, mesmo da P01 do 60-30-10).
-  - **Vermelho-sangue: #7A0E0E** (vermelho escuro; mesmo tom do P04 vermelho sangue do 60-30-10).
-- **Nunca repetir a mesma cor em dois posts Tweet consecutivos** — Tipo 1 e Tipo 2 contam na MESMA sequência (o que o feed vê é "post Tweet", não o subtipo). Ao criar um post novo, conferir o fundo do último Tweet postado em POSTADOS.json/.md e pegar o próximo da rotação.
-- **Contraste legível sempre:**
-  - Fundo branco → texto azul-marinho bem escuro (#102030, medido), como era.
-  - Fundos escuros (preto, azul-marinho, vermelho-sangue) → texto principal **branco #FFFFFF**; "MAISON de MiMi" em branco; "@maison.demimi" em cinza claro (#C9CDD3); linha de preço (Tipo 1) e rodapé em cinza claro (#C9CDD3); linha horizontal do cabeçalho (Tipo 2) em cinza claro (#C9CDD3).
-  - **Dourado #CBAD51** (bolinha, traço, acentos) permanece igual em todos os fundos.
-- **Registrar o fundo usado junto com a peça em POSTADOS.json/.md** (mesmo padrão do registro de paleta do 60-30-10) e no log abaixo.
-- **Vale para os próximos posts Tweet a partir de 08/12/2026. Os Tweet Tipo 2 já agendados desta semana (09–13/12) NÃO são reconstruídos — seguem no fundo branco antigo, salvo ordem do Elton.**
-
-#### Registro de fundos usados (atualizar a cada post novo)
-
-| Data | Post | Fundo |
-|---|---|---|
-| 08/12/2026 17:20 | Tweet Tipo 2 (memória/cheiro) | Branco #FFFFFF (último do fundo antigo) |
-| — | *próximo Tweet novo* | **Preto #000000** (próximo da rotação) |
+A rotação de fundos (branco → preto → azul-marinho → vermelho-sangue), os tons exatos, o contraste por fundo e o **registro de fundos usados** vivem numa fonte só: `tweet-fundo-fixo/SKILL.md` §2 — ler lá antes de criar um Tweet novo e registrar o fundo lá e em POSTADOS. (Cópia removida na revisão de 13/12/2026: o registro duplicado aqui estava desatualizado em relação ao log completo de `tweet-fundo-fixo`.)
 
 ### TIPO 1 — Stories Tweet com bolinha
 
@@ -277,3 +257,7 @@ Registradas na verificação visual de 2026-11-30, ao consolidar esta skill:
 CTA "comenta X que eu te mando" é PROIBIDO pela regra 6 (BRAND-CONTEXT §6). Não usar "comenta PERFUME para DM" nem nenhuma variação. A nota central em `viral-mundial/SKILL.md` registra o histórico; a decisão é esta: proibido.
 
 Ver também: nota única do viral da semana em `~/workspace/custom-skills/viral-mundial/SKILL.md` (seção "Nota — O que viralizou esta semana (24–30/11/2026)").
+
+## Relacionadas
+
+`tweet-fundo-fixo` (dono da rotação de fundos e do registro) · `stories-tweet`/`tweet-emocional` (ponteiros) · `sistema-cores-60-30-10`

@@ -209,3 +209,23 @@ Anotar no `~/workspace/qc/POSTADOS.md`: data, horário, perfume (slug do catálo
 4. Depois de 2 semanas nesta grade, conferir **Insights → Horários mais ativos** e ajustar os horários-âncora para o pico real dos seguidores da @maison.demimi (§1.6).
 5. Re-coletar o catálogo antes de qualquer leva que dependa de preço/estoque (`coletar_catalogo.py`) — os dados de 03/12/2026 envelhecem rápido.
 Ver também: `testes-ab-criativos` — variantes em dias/horários equivalentes, seguindo a grade.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Grade vigente × grade modelo (não confundir)
+A grade modelo das §§1–2 é pesquisa/sugestão de horários. A operação diária vigente é a dos crons: bom dia 07:20, stories/slots 09:20–19:20 a cada 2h alternando Tweet Tipo 1/2 e carrossel v5, boa noite 22:00 (America/Sao_Paulo), Relojoaria pausada até ordem do Elton. Planejar semana nova é preencher ESSA grade; mudar horário de cron é decisão do Elton, não do plano. Comando 103/109/119 de `comandos-muse-mimi` já nasce na grade real.
+
+### Montar a semana (procedimento)
+1. Puxar POSTADOS inteiro: perfume, formato, gancho, cor/fundo e frase usados não voltam; série/formato repetido exige textos, ganchos, cores e CTAs novos.
+2. Escolher perfumes do catálogo conferindo estoque na coleta vigente: em estoque com preço; esgotado sem preço em lugar nenhum e CTA DM/WhatsApp (na Relojoaria, esgotado nem entra). Alternar árabe e Brand Collection e não repetir produto na mesma semana quando a grade permitir (nov #5, sem rebaixar anti-repetição).
+3. Um sinal por slot (salvamento, compartilhamento, permanência, comentário espontâneo — Bloco 5, comando 101): utilidade salva, identificação compartilha, gancho segura. Slot sem sinal declarado é slot genérico — refazer o ângulo.
+4. Apresentar o pacote completo da semana (artes, legendas, produtos, horários) para aprovação: aprovada a semana, vale a autorização master (marcadores escritos na aprovação; crons executam). Fora de semana aprovada, sem marcador = rascunho e pedido de aprovação.
+5. Anti-duplicata por slot: ou agendado, ou marcador — nunca os dois (duplicado Narciso Pink 12/12). Antes de postar ao vivo, conferir POSTADOS/feed; 429 de API → navegador no feed, sem esperar um dia.
+6. Depois de postar/agendar: registrar no POSTADOS.json + .md no mesmo dia (sem registro, o banco de não-repetição fura). Stories não agendam pela API (Meta One) — vão pelos crons com marcador.
+
+### Erros a evitar
+- Tratar grade mensal como aprovação; deixar slot vazio sem sinalizar; gastar o melhor perfume/formato em dia fraco sem motivo; repetir Tweet texto/fundo em slots consecutivos (rotação em `tweet-fundo-fixo` §2).
+- Preço/estoque de memória ou de coleta velha; prometer aprovação única mensal que o Instagram não suporta fora da autorização master semanal.
+
+### Aceite
+Semana completa sem buraco silencioso, cada slot com perfume/formato/gancho/sinal, POSTADOS e catálogo conferidos, aprovação registrada. Revisão de técnica toda segunda 09:00 com métricas reais (nov #17, `crescimento-instagram`).

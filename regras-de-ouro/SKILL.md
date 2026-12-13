@@ -1,3 +1,8 @@
+---
+name: regras-de-ouro
+description: Índice ramificado de todas as regras de ouro da MAISON de MiMi — 1 linha por regra com ponteiro para a skill que detalha; ler antes de criar qualquer peça.
+---
+
 # REGRAS DE OURO — MAISON de MiMi
 
 **Índice ramificado de todas as regras de ouro. Cada regra tem 1 linha + o ponteiro para a skill que detalha. Leia este arquivo antes de criar qualquer peça — e depois só a skill do ramo que você vai usar.**
@@ -74,3 +79,25 @@ Fonte: regras de ouro de novembro (`qc/arquivo-novembro-2026/docs/Planos/regras-
 - **Girl Zoom In (nov #15) — APLICADO por ordem do Elton 13/12/2026:** zoom nos detalhes/notas do perfume, suave e contínuo numa direção só, como formato permitido de vídeo (exceção nomeada à Regra nº 4, ver acima). Sem balanço, tremor ou vai-e-vem; velocidade padrão 0.75x segue. Zoom entre slides estáticos continua valendo no carrossel-5-formatos. → `edicao-video/SKILL.md`, `reels-transicoes/SKILL.md`.
 - **Voz cruzada Aria/Helio (nov #14) — APLICADA por ordem do Elton 13/12/2026:** nos Reels narrados, perfume masculino → voz feminina sensual (Aria); feminino → voz masculina sensual e provocante (Helio); unissex → Aria. A voz é quem sente o perfume no outro (POV do desejo) e o texto acompanha. Tom sensual e elegante, nunca vulgar. → `reels-narrados/SKILL.md`.
 - **Autorização master (nov, 11/11/2026) — REATIVADA por ordem do Elton 13/12/2026:** a aprovação do plano semanal (artes, legendas, produtos, horários) vale como autorização prévia de todas as postagens daquela semana, sem aprovação manual por post, até revogação. O mecanismo de marcadores segue como registro/execução (marcadores escritos na aprovação da semana); crons não mudam por esta regra. → `plano-postagem/SKILL.md`.
+
+## Relacionadas
+
+`qc` e `mimi-criativos/BRAND-CONTEXT.md` (fonte das regras 0–12) · `sistema-cores-60-30-10` · `plano-postagem` (autorização master)
+
+## Enriquecimento operacional (13/12/2026 — ordem do Elton: detalhe, não genérico)
+
+### Como aplicar este índice numa peça (procedimento, não leitura decorativa)
+1. Classificar a peça em UM ramo (§1 imagem, §2 repetição, §3 cores, §4 copy, §5 série, §6 operação, §7 beleza) e abrir só a skill apontada daquele ramo + `qc`. Ler o índice inteiro a cada peça é desperdício; pular o índice é como o erro entra.
+2. Antes de criar, responder por escrito (no brief/roteiro, 4 linhas): foto-modelo qual é (caminho no `~/workspace/qc/`); perfume e slug do `CATALOGO.json` com estoque conferido; gancho/frase já usado? (busca no POSTADOS); paleta/fundo anterior do mesmo formato.
+3. Durante: qualquer conflito entre técnica nova (externa, novembro, viral) e §1 Regras 0–4 resolve a favor das Regras 0–4 — a técnica se adapta ou sai, nunca o contrário. Exceções só as nomeadas aqui (Girl Zoom In §7; voz Aria/Helio §7; autorização master §6/§7), cada uma no seu formato, sem estender por analogia.
+4. Antes de entregar: rodar o aceite da skill dona do formato + `qc_check.py` 0 falhas + legenda com os 4 links (regra 12) + registro pronto para o POSTADOS (perfume, formato, gancho, cor/fundo, slot).
+
+### Erros registrados que este índice existe para impedir
+- Duplicado ao vivo: agendar o slot E deixar o marcador de aprovação — o cron posta de novo (Narciso Pink, 12/12). Um caminho só por slot: ou agendado, ou marcador; conferir POSTADOS/feed antes de postar (§6 anti-duplicata).
+- Colagem disfarçada: foto sobre fundo desfocado dela mesma ou foto menor sobre bege liso reprova igual a colar num fundo novo (Regra nº 2, §1).
+- Texto dentro da imagem gerada e CTA "comenta X que eu te mando" (qualquer variação) — reprova mesmo se o resto estiver perfeito (Regras nº 0 e 6).
+- Preço de esgotado vazando num slide/legenda/narração; na Relojoaria, esgotado nem posta (§4).
+- Repetir o visual J'adore como template: ele é padrão de qualidade, não molde (§2) — peça nova pede padrão visual novo e gancho do momento (data/estação).
+
+### Aceite
+Peça só sai do rascunho com: foto-modelo nomeada, dado do catálogo conferido na coleta vigente, POSTADOS consultado, QC 0 falhas, aprovação do Elton ou semana aprovada (autorização master). Faltando um item, declarar qual — nunca entregar parcial como se estivesse completo (§2, peças completas).

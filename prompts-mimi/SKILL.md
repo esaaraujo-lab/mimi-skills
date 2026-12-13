@@ -460,6 +460,8 @@ As rotas abaixo NÃO são citadas nesta skill como rotas de geração funcionand
 
 ## 6. Fontes consultadas (para auditoria)
 
+Nota (revisão 13/12/2026): os caminhos `*/SKILL.md` desta lista são das **fontes externas** citadas (repos de terceiros), não são skills locais em `custom-skills/` — não procurar `image-generation`, `image-prompt-engineer`, `ai-video-prompt` ou `midjourney-image` como pastas da MiMi.
+
 - `claude-office-skills/skills` — `image-generation/SKILL.md` (lido integralmente, 2026-12-01)
 - `ahmedraza28/image-generation-skill` — `image-generation/SKILL.md` (resumo publicado no marketplace, com esqueleto e template)
 - `tekkiiiii/the-agency` — `image-prompt-engineer/SKILL.md` (resumo publicado, com 5 camadas e parâmetros por gerador)

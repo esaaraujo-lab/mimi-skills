@@ -82,3 +82,23 @@ Reels verticais 9:16 com narração em português (voz da Fabiana), rotina e his
 ## O que viralizou esta semana (24–30/11/2026)
 
 Ver a nota única datada em `~/workspace/custom-skills/viral-mundial/SKILL.md` — seção "Nota — O que viralizou esta semana (24–30/11/2026)" (fonte única; esta seção foi centralizada lá em 02/12/2026, P10 — incluindo o conflito "comenta PERFUME × regra 6" — RESOLVIDO: PROIBIDO (regra 6, sem exceção, Elton 03/12/2026)).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Roteiro antes de renderizar (5 beats, texto conferido)
+1. Gancho 0–3s falado + escrito na tela (≤8 palavras, família erro/desafio/prova/história — `ganchos-virais` §4.6; ex. G11 "Pare de esfregar os pulsos"). Primeiro frame = hero da foto real.
+2. Corpo 1 ideia por beat vendendo a causa/sensação, não o frasco (nov #1); notas/ml/preço só do catálogo; esgotado sem preço em narração, card e legenda (Coco Virada é o modelo).
+3. Voz: dicas/verdades/conselhos na voz clonada da Fabiana; formato POV do desejo usa voz cruzada Aria/Helio (masculino→Aria, feminino→Helio, unissex→Aria; sensual elegante, nunca vulgar) — texto acompanha o POV ("quando ele passa, eu sinto...").
+4. Legenda queimada padrão v2 (nov #3): creme sem caixa preta no reel narrado / Poppins Bold 46px com contorno na rota ffmpeg (`legendas-instagram` decide o dispositivo), produto inteiro sem corte em todos os quadros, transições suaves xfade, nunca estática passada por vídeo.
+5. Movimento Regra nº 4 (0,75x, sem balanço/tremor/vai-e-vem); Girl Zoom In permitido como formato nomeado. Metadados MiMi no vídeo; legenda do post com CTA permitido + 4 links.
+
+### Formatos com molde pronto
+Hero animada 7,6–10,8s (1 cena + 2 falas; ex. Flower 10,8s, 212 VIP Rosé 10,2s) e Morning Routine/Virada 24–31s (6–7 cards, % de progresso; Qaed corrigido, Bareeq 24,8s). Moldes em `prompts-mimi/ANALISE-VIDEOS.md`; prompt de vídeo em `prompts-mimi` §3.4 (3 beats/clipe, personagem primeiro, câmera depois, keyframes N+1).
+
+### Erros registrados
+- Legenda do corredor com "Comenta PERFUME que eu te mando" — removida por regra 6; nunca reusar a versão original (arquivo no QC ainda pendente de correção, §3.3).
+- Versão antiga do Morning Routine Qaed; preço/nota inventados; promessa de fixação absoluta; marca de gerador no arquivo.
+- Repetir gancho/perfume do POSTADOS; gancho que o roteiro não cumpre.
+
+### Aceite
+Roteiro conferido contra catálogo, hero real no frame 1, voz certa para o formato, legenda legível no celular, QC/aprovação, POSTADOS. Comandos: `comandos-muse-mimi` 27, 44, 107, 110.

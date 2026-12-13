@@ -1,3 +1,8 @@
+---
+name: sistema-cores-60-30-10
+description: Sistema de cores 60-30-10 da MAISON de MiMi — fundo azul forte escuro #1A2E5A dominante, secundária e destaque por formato, banco de 12 paletas em rotação.
+---
+
 # Sistema de Cores 60-30-10 — MAISON de MiMi
 
 > Regra do Elton (05/12/2026): o fundo passa a ser **AZUL FORTE ESCURO** (não mais
@@ -89,3 +94,7 @@ Paletas da edição 1 verdade+mentira (aprovada 05/12): P01 (azul forte),
 P04 (vermelho sangue), P05 (rosa), P06 (marrom escuro), P02 (bege) —
 alternadas slide a slide, verdade em claro / mentira em escuro.
 Ver também: `arte-algoritmica` (fundos generativos nas paletas P01–P12) e `design-canvas` (a paleta aplicada na capa, banner ou poster).
+
+## Relacionadas
+
+`qc` (padrão visual) · `tweet`/`tweet-fundo-fixo` (fundos fortes) · `marca-mimi` (azul/dourado) · `regras-de-ouro`

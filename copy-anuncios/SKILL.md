@@ -209,3 +209,25 @@ Começa em 10. Menos 2 por problema ALTO, 1 por MÉDIO, 0,5 por BAIXO. Piso 0.
 - **ofertas-promocoes** — desenho da oferta anunciada
 - **vendas-whatsapp** — onde o clique do anúncio vira conversa
 - **copy-cheiro-que-fica** — copy "Cheiro que fica"
+
+## Enriquecimento operacional (13/12/2026)
+
+### Brief mínimo antes de escrever (se faltar, declarar a suposição)
+Perfume em estoque (slug, preço/ml do catálogo), destino do clique (página do perfume, loja ou WhatsApp), temperatura (frio/morno/retargeting), formato (estático, UGC 15–60s, história 60–120s) e prova real disponível (avaliação do catálogo, depoimento autorizado — sem prova, sem número).
+
+### Montagem executável
+1. Primeiros 125 caracteres = gancho completo (loop aberto ou quebra de padrão) antes do "Ver mais"; headline ≤27 caracteres ideal; descrição só redutor de atrito ("Respondo no WhatsApp"), nunca dado crítico.
+2. Corpo POR QUÊ/O QUÊ/COMO vendendo o clique: mecanismo insinuado, destino vende. Anúncio que mostra o perfume manda para a página dele/loja, nunca para conteúdo cego.
+3. 3–5 variações por ângulo (curiosidade, contrário, prova, história, resultado); teste nesta ordem: gancho → imagem/thumbnail → tamanho da legenda → duração → ângulo. Um vencedor vira controle; não trocar tudo de uma vez.
+4. UGC na voz da Fabiana, cara de celular: gancho 0–3s, dor 3–10s, mecanismo 10–25s, resultado 25–40s, CTA recomendação 40–60s. Ler em voz alta: soou redator, reescreve.
+5. Compliance PASS/FAIL/WARN nas 9 categorias + palavras-gatilho antes de veicular; nota e reescrita pronta por problema ALTO. Consistência anúncio→página: mesmo perfume, preço e mensagem.
+
+### Exemplo
+Qaed Al Fursan (R$260, 90ml — conferir catálogo): gancho de resultado/prova para morno, destino página do perfume, CTA WhatsApp. Esgotado não anuncia com preço; Bónus Social se explica como R$1 por amigo até R$10, nunca "grátis" (comando 81).
+
+### Erros a evitar
+- Atributo pessoal ("você sofre com..."), antes/depois lado a lado, saúde/terapêutico, urgência sem data/estoque real, marca designer, "comenta X", preço riscado que nunca foi cobrado.
+- Prometer segmentação/resultado sem dado; veicular sem aprovação do Elton.
+
+### Aceite
+Variações entregues com ângulo nomeado, compliance rodado com nota, destino e preço conferidos no catálogo. Comando 88 gera as 3 variações; esta skill é o critério.

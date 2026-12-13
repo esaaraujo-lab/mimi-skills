@@ -156,3 +156,24 @@ Quanto menos ciente, mais longa a copy.
 - **ganchos-virais** — ganchos do momento
 - **postados** — banco de não-repetição (conferir antes de criar)
 - **email-marketing** — sequências de e-mail na voz da Fabiana; **pesquisa-cliente** — vocabulário real da cliente para a copy.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Da ficha do perfume à legenda (sem inventar)
+1. Abrir a ficha no `CATALOGO.json` pelo slug (código não é chave única — 375 é de 3 árabes; usar slug/url). Anotar só o que existe: notas, família, ml, preço, estoque, fixação. Ausente = "não informado"; 7 produtos sem notas viram copy de sensação/ocasião.
+2. Escolher ângulo por sinal: salvar (utilidade: como aplicar/guardar), compartilhar (identificação: "manda para aquela amiga"), comprar (causa + ocasião + preço em estoque). Gancho do momento (data/estação) e nunca repetido do POSTADOS; frase principal ≤8 palavras.
+3. Cadeia do "e daí?" 3 níveis a partir de dado real (ex. J'adore: pêra+jasmim → suave que abraça → presente o dia todo sem enjoar) — benefício no fundo da cadeia, característica como prova.
+4. Voz Fabiana 1ª pessoa, ler em voz alta: soou anúncio de shopping, reescreve. 1 ideia por slide, preço só no slide do perfume, CTA único no último (salvar/marcar amiga/WhatsApp), 4 links na ordem no fim da legenda.
+5. Porta dos 3 testes por linha (imagina? prova? concorrente escreveria igual?) + busca de tells de IA e de CTA proibido/marca designer/preço de esgotado antes de entregar.
+
+### Exemplos da casa
+- Em estoque: J'adore No. 007, 25ml, R$70 (conferir catálogo) — gancho de sensação, notas pêra/jasmim como prova, CTA WhatsApp.
+- Sem estoque: Coco (laranja, jasmim, baunilha) — nenhum preço em slide, legenda ou narração; CTA "chama no DM ou no WhatsApp (11) 95854-6078".
+- Comandos prontos: `comandos-muse-mimi` 28 (legenda 3 versões), 29 (10 ganchos), 45 (frases "cheiro que fica"), 111 (legendas com sinal).
+
+### Erros a evitar
+- Depoimento inventado (só com autorização escrita), urgência falsa ("últimas unidades" só com qty 1–2 real do catálogo), superlativo sem prova, promessa de fixação fora do catálogo.
+- Loop aberto sem fechar; headline esperta e vaga; trocar palavra da Fabiana por sinônimo "melhor" (voz dela é escolha, não erro).
+
+### Aceite
+Entrega declara perfume/slug, preço e estoque conferidos, `[FALTA: ...]` nomeado quando falta prova, 2–3 alternativas de headline/CTA com motivo.

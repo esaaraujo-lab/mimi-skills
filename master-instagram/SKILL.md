@@ -1,3 +1,8 @@
+---
+name: master-instagram
+description: Sub-master do ramo Instagram da MAISON de MiMi — mapa ramificado de operação, escrita, tipos e medição do @maison.demimi; ler primeiro.
+---
+
 # SUB-MASTER — Instagram — MAISON de MiMi
 
 **Mapa ramificado do ramo Instagram. Leia este arquivo primeiro quando for trabalhar no @maison.demimi; depois, só a sub-skill do que vai fazer. Ninguém lê o arquivo inteiro.**
@@ -76,3 +81,7 @@
 - Grades: `~/workspace/goals/postagens-di-rias-mimi-bom-dia-stories-e-boa-noite/files/PLANO-MENSAL-DEZEMBRO-2026.md` + `PLANO-MENSAL-JANEIRO-2027.md`.
 
 Ver também: `skill-master/SKILL.md` (master geral), `master-criacao-imagem/SKILL.md` (sub-master de criação de imagem), `regras-de-ouro/SKILL.md` (índice de regras).
+
+## Relacionadas
+
+`plano-postagem` · `analytics-perfil` · `instagram-claude` · `mcps-instagram` — este sub-master só mapeia o ramo

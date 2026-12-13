@@ -1,3 +1,8 @@
+---
+name: carrossel-fura-bolha
+description: Carrossel Fura-Bolha da MAISON de MiMi — 7 passos adaptados de Filipe Viana para o carrossel alcançar quem não segue o perfil, sem mudar a estrutura v5.
+---
+
 # Carrossel Fura-Bolha — MAISON de MiMi
 
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
@@ -111,3 +116,7 @@ Outras regras que este método toca: nunca nome de grife designer (só o nome do
 
 - Filipe Viana (@filipe.viana), "É assim que se faz carrossel que fura a bolha", carrossel "7 passos pra seu carrossel chegar em quem não te segue", 01/12/2026, https://www.instagram.com/p/DgazV0XGbQ5/ — lido via instagram-cli (legenda + entendimento semântico dos 11 slides) em 01/12/2026.
 - Adaptação aprovada pelo Elton em 01/12/2026 ("Adapta agora").
+
+## Relacionadas
+
+`crescimento-instagram` (alcance de não-seguidores) · `analytics-perfil` (medir o efeito) · `carrossel-perfume-v5` (estrutura que ele revisa)

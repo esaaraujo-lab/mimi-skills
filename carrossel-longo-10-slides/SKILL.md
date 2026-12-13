@@ -1,3 +1,8 @@
+---
+name: carrossel-longo-10-slides
+description: Carrossel longo narrativo da MAISON de MiMi — 10 slides 1080x1350 alternando foto e texto, para lançamento, história ou ticket alto (não é o v5 diário).
+---
+
 # Carrossel Longo Narrativo — 10 slides — MAISON de MiMi
 
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
@@ -29,3 +34,15 @@ Carrossel 1080x1350, 10 slides, que alterna foto do produto e card de texto numa
 ## Quando usar
 
 Lançamento de perfume novo, perfume com história para contar (rotina do dia, fases), ou perfume de ticket alto (Nero R$380). Não usar para o giro diário — o v5 (4 slides) continua sendo o padrão do dia a dia.
+
+## Procedimento
+
+1. Confirmar que o caso pede o formato longo (lançamento, história ou ticket alto); giro diário continua no v5.
+2. Conferir dados no `catalogo-perfumes/CATALOGO.json` (notas, preço, ml, fixação, estoque) e o histórico em `postados`.
+3. Escrever a narrativa em fases ou pirâmide olfativa, 1 ideia por slide, frase principal de no máximo 8 palavras.
+4. Montar os 10 slides alternando foto (close do frasco/tampa/rótulo, sempre da foto real) e card de texto na cor do tema; slide 8 comercial, slide 9 fechamento com CTA único.
+5. Legenda com gancho, narrativa curta, preço/estoque, 4 links e hashtags; QC (Regras 0–4) e aprovação do Elton antes de agendar.
+
+## Relacionadas
+
+`carrossel-perfume-v5` (padrão diário de 4 slides) · `lancamento` (lançamento) · `catalogo-perfumes` · `novos-criativos` (regras de texto)

@@ -79,3 +79,22 @@ Reel do Chance (bc-031, sem estoque) com os 4 slides do Lote 3: 720x1280, 10,2s,
 
 Reel do Chance refeito: 720x1280, 10,2s, 1,00 MB, transições **FADE → GL_CROSSWARP → CIRCLEOPEN** (todas com easing cúbico; o crosswarp é uma transição GLSL do xfade-easing — o frasco dobra numa lente durante a troca), Ken Burns com smoothstep + deriva diagonal, grade quente + vinheta + grão, release check OK. Arquivo em `~/workspace/tools/reels-mimi/teste-chance-v2.mp4` (+ `.srt`, `.ass`, `-roteiro.txt`). Bugs achados e corrigidos no v2: (1) sem o easing no expr, a transição vira corte seco — o expr é sempre easing + ";" + transição; (2) fusão por rodadas de pares trocava a ordem das transições na reprodução — agora é sequencial; (3) a janela da legenda era a duração cheia da cena e duas legendas apareciam juntas — agora é o passo (duração − transição). Limitação conhecida: o crop de cobertura corta as pontas das frases largas dos slides (a frase de baixo da capa perde o "O" e o "cê").
 Ver também: `video-remotion` (template programático de reel, mesma espinha de 4 beats) e `motion-design` (timing e easing das transições).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Receita de render (sem redescobrir bug)
+1. Slides/frames 9:16 nativos da foto real quando possível; slide 4:5 entra com crop de cobertura full-bleed (nunca blur da própria foto = colagem). Frase larga na borda perde ponta no crop — encurtar a frase ou gerar frame nativo, não "aceitar" texto cortado.
+2. Plano primeiro: `gerar_reel.py --plano` (beats capa→notas→detalhe→causa+CTA dos dados do catálogo), conferir texto/preço/estoque antes de renderizar.
+3. Ken Burns com easing em resolução interna 2x + downscale (sem isso treme), `d=200`, smoothstep, deriva leve; xfade sempre easing cúbico + ";" + transição (sem easing vira corte seco); rotação MiMi-safe sem repetir 2 seguidas, no máx. 1 GLSL por reel (lenta); vetado tudo que treme, balança, gira ou dá glitch. Girl Zoom In: zoom contínuo nos detalhes/notas é o formato nomeado — não confundir com vai-e-vem.
+4. Legenda .ass com PlayRes 720x1280, Poppins Bold 46px, MarginV=160 (acima de ~200 some neste build); janela da cena = duração − transição (senão duas legendas juntas); grade antes das legendas para o branco ficar puro.
+5. Áudio: narração com pad na duração do vídeo (sem `-shortest` cortando), ducking da música sob a voz; preflight ffprobe de duração/sample rate/canais. Release check final (720x1280, 25fps, H.264, loudness ~-14 LUFS, quadro não em branco) antes de dizer pronto.
+
+### Exemplo conferido
+Chance bc-031 (sem estoque): v2 10,2s FADE→GL_CROSSWARP→CIRCLEOPEN com easing, sem blur, sem preço; limitação conhecida do crop na frase da capa registrada — modelo de como declarar limitação em vez de esconder.
+
+### Erros a evitar
+- Fundo desfocado, transição cortando frasco/texto fora da safe zone, legenda gigante por PlayRes errado, "até Até 8h" duplicado no card (conferir texto gerado do catálogo).
+- Preço em esgotado, nome designer, metadado de IA, estática passada por vídeo.
+
+### Aceite
+Plano conferido, release check OK, assistir no celular (legenda, frasco inteiro, sem tremor), aprovação/semana aprovada, POSTADOS.

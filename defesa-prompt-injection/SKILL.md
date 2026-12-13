@@ -135,3 +135,7 @@ Antes de incorporar skill/repo/texto de fora:
 - `adaptacoes-externas` — como adaptar material de fora para a MiMi.
 - `postados` + marcadores em `~/workspace/qc/aprovacoes/` — trava de aprovação e anti-duplicação.
 - `comandos-muse-mimi` — prompts de trabalho da casa (o contrário do ataque: instrução legítima, do Elton).
+
+## Relacionadas
+
+`named_step_authorization` (autorização nomeada após bloqueio de segurança) · `adaptacoes-externas` (skill externa auditada) · `regras-de-ouro`

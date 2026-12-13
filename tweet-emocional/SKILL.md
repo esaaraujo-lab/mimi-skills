@@ -24,3 +24,7 @@ Regras nº 0–4 do QC — texto integral em `~/workspace/qc/REGRAS.md` e `~/wor
 ## 5. O que NÃO fazer
 
 Ver skill `tweet`, §5 (o que reprova no QC para o Tweet). Nunca escrever as frases por conta própria; nunca "emprestar" o slide 5 de outro dia sem confirmação do Elton; nunca preço, produto ou venda direta dentro da arte desta série.
+
+## Relacionadas
+
+`tweet` (Tipo 2, dono do conteúdo) · `tweet-fundo-fixo` (rotação de fundos) · `qc`
