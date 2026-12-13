@@ -62,3 +62,13 @@
 - **Registrar tudo no POSTADOS.json** — depois de postar/agendar, anotar no JSON (autoritativo) + MD; o que não entra no POSTADOS some do banco de não-repetição. → `postados/SKILL.md`.
 - **Loja fora do ar** — se fabiana.eu.org der 404, o conserto é no hosting do Elton; a Muse não conserta daqui; usar o catálogo da última coleta (08/12/2026 10:13 UTC). → `catalogo-perfumes/SKILL.md`.
 - **Backup no Drive** — toda skill nova e toda alteração em skill/agente/script é espelhada no Drive (pasta "Muse") com `sync_drive.sh`; nunca senhas/tokens no backup. → `INDICE-SISTEMA.md` §12.
+
+### 7 — Beleza da imagem (recuperado de novembro/2026, ordem do Elton 13/12)
+
+Fonte: regras de ouro de novembro (`qc/arquivo-novembro-2026/docs/Planos/regras-de-ouro-maison-de-mimi.md`), importadas da pasta Muse.ai do Drive. Valem JUNTO com as Regras 0–4, sem rebaixá-las.
+
+- **Vender a sensação, não o frasco (nov #1)** — o gancho e a imagem vendem a sensação e a impressão que o perfume deixa; o frasco aparece como prova, nunca como argumento principal. → `copy-cheiro-que-fica/SKILL.md`, `mimi-criativos/SKILL.md`.
+- **Photo dump atmosférico (nov #11)** — carrossel 7–10 slides estilo câmera: foto real do produto + fotos atmosféricas dos ingredientes/notas + detalhe + cartão de engajamento + gancho, 4:5, pouco texto na imagem. Atmosférica só de banco gratuito (Pexels/Unsplash/Openverse) ou gerada a partir da foto do produto; nunca substitui o frasco (Regra nº 0) e leva metadados MiMi (Regra nº 3). → `busca-imagens-banco/SKILL.md`, `master-criacao-imagem/SKILL.md`.
+- **Aesthetic Carousel (nov #15)** — sequência visual intencional, não slides aleatórios: paleta e luz conversam de slide pra slide. Evitar carrossel supereditado e frase motivacional genérica. → `master-criacao-imagem/SKILL.md`.
+- **Reel narrado padrão v2 (nov #3)** — legenda creme sem caixa preta, produto inteiro sem corte em todos os quadros, transições suaves (xfade); nunca imagem estática passada por vídeo. Convive com a Regra nº 4 (sem balanço/tremor/zoom/pan). → `reels-narrados/SKILL.md`, `legendas-instagram/SKILL.md`.
+- **Conflito registrado, não incorporado:** "Girl Zoom In" (nov #15, zoom nos detalhes) conflita com a Regra nº 4 vigente (zoom proibido em vídeo). Vale a regra atual; zoom só como corte entre slides estáticos (formato "zoom between slides" do carrossel-5-formatos).

@@ -88,3 +88,7 @@ Testado com chamada real em 13/12/2026:
   chat 418 `ERR_CHALLENGE` (desafio JS, não executar). Arena 401 sem login.
   DeepAI/Replicate 401 exigem chave. Tabela completa no README do
   gerador-gratis; relatórios em `tools/gerador-gratis/testes/inventario/`.
+
+## Beleza recuperada de novembro/2026 (Elton, 13/12)
+
+Prompt de geração parte da sensação que o perfume causa (frasco = prova, não argumento) e pode gerar a foto atmosférica dos ingredientes/notas a partir da foto real do produto (photo dump, nov #11) — nunca o frasco inventado (Regra nº 0), metadados MiMi sempre (Regra nº 3). Índice em `regras-de-ouro/SKILL.md` §7.

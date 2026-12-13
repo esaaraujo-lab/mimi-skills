@@ -6,7 +6,7 @@ Instagram, copy, vídeo e operação de uma perfumaria. Cada pasta é uma skill
 
 Não entram aqui: catálogo de produtos, cartão Pix e contexto interno da marca.
 
-## Skills (85)
+## Skills (87)
 
 - **[adaptacoes-externas](adaptacoes-externas/)** — Mapa de adaptação das skills externas do GitHub/Claude para as regras da MAISON de MiMi — o que manter, o que trocar e o que ignorar em cada pacote, sempre com o BRAND-CONTEXT por cima.
 - **[analise-videos](analise-videos/)** — Análise dos 21 vídeos do QC da MAISON de MiMi (reels narrados e GTA) — descrição visual, narração transcrita e prompt provável de geração de cada um.
@@ -23,6 +23,7 @@ Não entram aqui: catálogo de produtos, cartão Pix e contexto interno da marca
 - **[carrossel-bom-dia](carrossel-bom-dia/)** — Carrossel de bom dia da MAISON de MiMi — feed 1080x1350, 3 slides (capa/notas/fechamento), slot diário 07:30, a partir da foto real do produto.
 - **[carrossel-conselhos](carrossel-conselhos/)** — Carrosséis de conselhos da "moça do perfume" da MAISON de MiMi — Conselhos Tóxicos e Her (Bruna), com ensaio-fotos como base.
 - **[carrossel-edits-tecnicas](carrossel-edits-tecnicas/)**
+- **[carrossel-escolha-perfume-arabe](carrossel-escolha-perfume-arabe/)** — Carrossel educativo de 7 slides "antes de comprar perfume árabe" na voz da Fabiana — evolução na pele, ocasião, não comprar pelo hype, começar pelo 25ml e curadoria no DM/WhatsApp. Adaptado de @_roperfumaria (13/12/2026).
 - **[carrossel-fura-bolha](carrossel-fura-bolha/)**
 - **[carrossel-longo-10-slides](carrossel-longo-10-slides/)**
 - **[carrossel-perfume-v5](carrossel-perfume-v5/)** — Carrossel v5 por perfume da MAISON de MiMi — 4 slides (capa, notas, detalhe, causa) no padrão J'adore, 1080x1350, a partir da foto real do produto.
@@ -32,6 +33,7 @@ Não entram aqui: catálogo de produtos, cartão Pix e contexto interno da marca
 - **[carrossel-verdade-mentira](carrossel-verdade-mentira/)** — Carrossel quinzenal (semana sim, semana não) mesclando verdades e mentiras sobre perfume num só carrossel — 8 slides, com o banco dos 10 ganchos mais viralizados (segredo, revelação, babado).
 - **[comandos-muse-mimi](comandos-muse-mimi/)** — 114 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
 - **[comunidade-retencao](comunidade-retencao/)** — Retenção e comunidade do @maison.demimi — rotina diária de engajamento, comunidade (audiência → comunidade), respostas a comentários e DMs na voz da Fabiana. Use quando o Elton pedir para responder comentários/DMs, montar a rotina de engajamento, comentar em posts de outros perfis, ou construir comunidade e fidelizar quem já segue. A MiMi responde manualmente — nada de resposta automática sem ordem expressa do Elton.
+- **[conselho-decisao](conselho-decisao/)** — Conselho de decisão com 5 pontos de vista opostos para a MAISON de MiMi e o Reborn 338 — usar quando o Elton disser "consulta o conselho", "conselho:", "conselho rápido:", pedir ajuda para decidir (lançar, investir, focar, largar, trocar de rota) ou perguntar se uma ideia é boa. Em vez de concordar, ouve 5 conselheiros que discordam entre si, revisa às cegas e entrega veredito com próximo passo. O conselho opina; quem aprova continua sendo o Elton.
 - **[copy-anuncios](copy-anuncios/)** — "Escrever copy de anúncio Meta/Instagram da MAISON de MiMi — texto principal, headline, descrição e roteiro UGC — e checar antes de veicular. Use quando pedir anúncio, ad, criativo pago, hook de anúncio ou 'isso passa na Meta?'. Inclui a checagem de palavras-gatilho proibidas e das regras da MiMi."
 - **[copy-cheiro-que-fica](copy-cheiro-que-fica/)**
 - **[copywriting](copywriting/)** — "Escrever ou reescrever copy da MAISON de MiMi — legenda de post, carrossel, headline, CTA, texto da loja — na voz da Fabiana em 1ª pessoa. Use quando pedir copy, headline, CTA, reescrever um texto ou criticar uma copy. Para anúncio pago Meta/Instagram, ver copy-anuncios. Para o desenho da oferta em si, ver ofertas-promocoes."

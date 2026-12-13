@@ -62,3 +62,7 @@
 - **gta-cinematico** — universo GTA "The Luxury Experience".
 
 Ver também: `skill-master/SKILL.md` (master geral), `master-instagram/SKILL.md` (sub-master do ramo Instagram), `regras-de-ouro/SKILL.md` (índice de regras).
+
+## Beleza recuperada de novembro/2026 (Elton, 13/12)
+
+Das regras de ouro de novembro (pasta Muse.ai, acervo em `qc/arquivo-novembro-2026/`): vender a sensação, não o frasco; photo dump atmosférico (ingredientes/notas de banco gratuito + foto real, pouco texto, 4:5); Aesthetic Carousel (sequência visual intencional, paleta/luz conversando entre slides, nada supereditado). Índice em `regras-de-ouro/SKILL.md` §7. Regras 0–4 seguem por cima.
