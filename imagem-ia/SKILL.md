@@ -77,3 +77,14 @@ Testado com chamada real em 13/12/2026:
   mesmo token. Não executar desafio anti-bot; duck.ai só pelo navegador.
 - Script salva imagem sem EXIF de IA; metadados MiMi via `qc_check.py --fix`.
   Regra nº 0 continua: produto só a partir da foto real (`--foto`).
+- **Inventário sem login testado via código (13/12 tarde):** só o **sana
+  legado** gera sem login (1 img/45s/IP, 402 `FREE_LIMIT`; flux/turbo caem
+  p/ sana). Pollinations gen (130 img/14 free, 334 texto/172 free, 37 vídeo/
+  0 free) = 401 anônimo já na 1ª — `paid_only=false` ≠ anônimo, exige chave
+  grátis; `wan-2.2-fast` saiu do catálogo, script usa `ltx-2.5-fast`. Texto
+  legado `openai-fast` 402 (100/dia/IP esgotado). Horde anônimo aceito mas
+  ETA ~28 min (167 modelos img). HF Spaces anônimos (SANA/LTX/FLUX schnell)
+  erro ~3s, cota ZeroGPU do IP. duck.ai: capabilities 200 sem modelos;
+  chat 418 `ERR_CHALLENGE` (desafio JS, não executar). Arena 401 sem login.
+  DeepAI/Replicate 401 exigem chave. Tabela completa no README do
+  gerador-gratis; relatórios em `tools/gerador-gratis/testes/inventario/`.
