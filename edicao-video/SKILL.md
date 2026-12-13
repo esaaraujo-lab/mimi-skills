@@ -12,7 +12,7 @@ description: Montagem de vídeos da MAISON de MiMi — vários clipes viram reel
 > - CTA "comenta X que eu te mando" **PROIBIDO** pela regra 6, sem exceção.
 > - Metadados MiMi (Regra nº 3) no arquivo entregue; regra anti-repetição: conferir `postados` — trecho, gancho ou frase já postada não volta.
 > - Cores: fundo azul forte escuro #1A2E5A + 60-30-10; voz da Fabiana em 1ª pessoa.
-> - Vídeo MiMi é dinâmico e suave: **nada de balanço, tremor ou vai-e-vem lateral** (Regra nº 4); cortes em pontos naturais de fala, nunca no meio da palavra.
+> - Vídeo MiMi é dinâmico e suave: **nada de balanço, tremor ou vai-e-vem lateral** (Regra nº 4); cortes em pontos naturais de fala, nunca no meio da palavra. **Exceção nomeada (Elton 13/12/2026): Girl Zoom In** — zoom suave e contínuo nos detalhes/notas do perfume permitido nesse formato; o resto da Regra nº 4 segue.
 > - Nada é postado sem aprovação do Elton — a montagem é rascunho até ele aprovar.
 >
 > **Fonte e licença:** método adaptado de OpenChatCut (`skills/openchatcut/SKILL.md`, `src/agent/skills/multi-clips-to-reels`, `ecommerce-product-montage`, `export`) — licença do projeto (ver `pacote-skills-mimi/externas/quarentena/OpenChatCut/LICENSE`). **Só o método (roteiro de montagem) foi adaptado; nenhum código, script, setup ou aplicativo foi copiado, instalado ou executado.** O OpenChatCut é um editor com servidor MCP local (`localhost:5199`) — **não instalado e não usado**: a MiMi edita com ffmpeg/Python (`reels-transicoes`, `reels-cortes-legendas`, `stop-motion`). As ferramentas MCP citadas na fonte (`submit_export`, `load_skill`, `begin_edit_session` etc.) **não existem aqui** — a exportação segue o §4 desta skill.

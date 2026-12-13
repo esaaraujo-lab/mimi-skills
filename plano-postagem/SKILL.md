@@ -20,14 +20,14 @@ conferir POSTADOS.json antes de criar.
 ## 4. Regras do QC que se aplicam (resumo — texto integral em `mimi-criativos/BRAND-CONTEXT.md` e `~/workspace/qc/REGRAS.md`)
 
 - **Regras nº 0–4 do QC:** imagem modelo, padrão J'adore, nunca colagem, metadados da MiMi, imagem NÃO se movimenta em vídeo — ler o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` antes de criar.
-- **Nunca publicar sem aprovação do Elton.** Este plano é sugestão de grade e horários — cada post passa pelo QC e pela aprovação dele antes de ir ao ar.
+- **Autorização master (novembro/2026, reativada por ordem do Elton 13/12/2026):** a aprovação do plano semanal (artes, legendas, produtos e horários) vale como autorização prévia para TODAS as postagens daquela semana — feed, carrosséis, Reels e stories nos horários agendados — sem aprovação manual por post, até o Elton revogar. Fonte: `qc/arquivo-novembro-2026/docs/Planos/autorizacao-master-postagens-instagram-maison-de-mimi.md`. O mecanismo de marcadores (`~/workspace/qc/aprovacoes/`) segue como registro e gatilho dos crons: marcadores escritos na aprovação da semana. Fora de semana aprovada, vale a trava: sem marcador, rascunho e pedido de aprovação. Os cartões de aprovação do sistema são permissão do Elton em Configurações (Conectores → Instagram → escrita em "Permitir") — esta regra não os desliga sozinha.
 - **Nunca afirmar nota, família, preço, ml ou estoque fora do catálogo** (`~/workspace/custom-skills/catalogo-perfumes/` — coleta 08/12/2026 10:13 UTC, 105 produtos). O que não está lá é "não informado". Regra 6: nunca usar nome de marca designer em post de Brand Collection; nunca pedir "comenta X que eu te mando o link".
 - **Todos os horários deste plano são no horário de Brasília (-03)**, fuso da loja e da maior parte do público.
 
 ## 5. O que NÃO fazer
 
 - Nunca agendar sem consultar o POSTADOS (repetição) nem sem reconferir preço/estoque no catálogo.
-- Nunca publicar sem aprovação do Elton; nunca colocar preço em perfume sem estoque.
+- Nunca publicar fora de semana aprovada sem aprovação do Elton (autorização master cobre a semana aprovada); nunca colocar preço em perfume sem estoque.
 - Nunca usar nome de grife designer em post de Brand Collection; nunca pedir "comenta X que eu te mando o link" (regra 6 — PROIBIDO).
 
 ## Como ler este plano — o que é dado e o que é sugestão
