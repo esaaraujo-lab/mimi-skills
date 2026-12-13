@@ -1,6 +1,6 @@
 ---
 name: comandos-muse-mimi
-description: 107 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
+description: 114 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
 ---
 
 # Comandos do Muse — MAISON de MiMi
@@ -57,6 +57,16 @@ MiMi (@maison.demimi) — perfumes árabes e importados, 25ml, voz da Fabiana
   carrossel/reels/stories, análise de Reels). Base do Bloco 5 (101–107),
   reescrito para a MiMi — sem a promessa de alcance, sem os depoimentos e sem
   o CTA "comenta 3210".
+- **Post @maestroprompts (Manoel Junior), 08/12/2026** —
+  `https://www.instagram.com/p/DgrDJH9jiqn/` — carrossel "7 prompts do Muse
+  para alcançar 1 milhão de pessoas": ganchos virais, calendário de 30 dias,
+  roteiro de Reels, legendas, análise de perfil, tendências e replicar
+  viral. Conferido em 13/12/2026 contra as skills atuais: os 7 temas já
+  estavam cobertos (mapa em
+  `~/workspace/proactivity/maestroprompts-7-prompts/MAPA-7-PROMPTS.md`), então
+  a adaptação é o Bloco 6 enxuto (108–114), cada comando referenciando a
+  skill dona do tema — sem a promessa de "1 milhão" e sem o CTA
+  "comenta ALCANCE".
 - **Artigo Forbia / Matheus Tilli** — "100 skills prontas pro Muse"
   (`https://conteudos.forbia.com.br/6060`, convertido em
   `~/workspace/tools/pdf-to-md/converted/6060.md`) — texto integral das áreas
@@ -369,7 +379,33 @@ literal do infográfico — se o Elton conseguir o material original no DM do
 
 **107 — Análise de Reels.** "Com o prompt-mãe (101) ativo, analise os últimos 10 Reels da MAISON de MiMi: para cada um, tema, primeira frase, duração, retenção e replay (eu te mando os números — não invente nenhum). Diga o que os 3 melhores têm em comum nos primeiros 3 segundos e sugira 3 Reels novos que repitam a fórmula com outro perfume do catálogo, com o roteiro em 5 linhas cada."
 
-## 9. Plano semanal adaptado (grade da MiMi)
+## 9. Bloco 6 — Atalhos de crescimento (108–114)
+
+> Os 7 prompts do @maestroprompts reescritos na voz da Fabiana, como atalho
+> de copiar e colar. Cada comando referencia a skill dona do tema — o
+> conteúdo completo mora lá, aqui fica só o comando pronto. Valem as regras
+> de sempre: catálogo é a verdade, sem marca designer, sem preço de perfume
+> sem estoque, sem CTA proibido, frase principal de no máximo 8 palavras.
+> **Nenhum comando promete número de alcance, seguidor ou venda** — a
+> promessa de "1 milhão de pessoas" do original foi descartada, como a de
+> "100 mil" da Camila Falk. Rode com o prompt-mãe (101) ativo quando quiser
+> a lente da recomendação por cima.
+
+**108 — Ganchos virais da semana.** "Crie 10 ganchos para a MAISON de MiMi (@maison.demimi), um por post, na voz da Fabiana em primeira pessoa: frase principal de no máximo 8 palavras, cada gancho ligado a um perfume em estoque do CATALOGO.json que eu te mandar, sem repetir gancho já usado (eu te mando a lista do POSTADOS). Para cada um: gancho, formato (carrossel v5, Tweet Tipo 1, Tweet Tipo 2 ou Reels) e o sinal que ele busca (salvamento, compartilhamento ou permanência)." → Banco completo e matriz por formato: skill `ganchos-virais` (G1–G33).
+
+**109 — Calendário de 30 dias.** "Monte o calendário de conteúdo da MAISON de MiMi para os próximos 30 dias na grade real (bom dia 07:20, slots 09:20 / 11:20 / 13:20 / 15:20 / 17:20 / 19:20, boa noite 22:00): data, formato, perfume ou tema, primeira frase e CTA permitido (salvar, marcar amiga, DM ou WhatsApp). Consulte o POSTADOS antes para não repetir perfume nem tema, e o CATALOGO.json para preço e estoque; sem estoque, sem preço em lugar nenhum. Marque os dias de data comemorativa e o gancho de momento de cada um." → Grade mensal e regras de montagem: skill `plano-postagem`; versão de 7 dias: comando 103.
+
+**110 — Roteiro de Reels.** "Escreva o roteiro de um Reels da MAISON de MiMi sobre [perfume do catálogo]: gancho nos primeiros 3 segundos (máximo 8 palavras), 5 cenas com o que aparece e o que a Fabiana fala em primeira pessoa, legenda queimada curta por cena e CTA final permitido. Movimento contínuo, sem balanço nem tremor. Preço, ml e notas só do CATALOGO.json; sem estoque, sem preço." → Comandos 26–50 (Conteúdo), análise de Reels no 107, técnicas nas skills `reels-*`.
+
+**111 — Legendas prontas.** "Escreva 3 legendas para este post da MAISON de MiMi [colar o tema/perfume]: primeira linha é o gancho (máximo 8 palavras), corpo curto na voz da Fabiana, preço e ml só se estiver em estoque no CATALOGO.json, e fechamento com CTA permitido (salvar, marcar amiga, DM ou WhatsApp (11) 95854-6078). Sem nome de marca designer, só o nome do perfume. Termine cada legenda com os 4 links da loja na ordem que eu te mandar." → Regras de legenda: skill `legendas-instagram`.
+
+**112 — Análise de perfil.** "Faça a análise do perfil @maison.demimi com os números que eu te mandar (não invente nenhum): ranqueie os últimos 30 posts por salvamentos e compartilhamentos, depois comentários e permanência. Liste os 5 padrões que mais geram sinal, os 3 que travam a distribuição e 5 mudanças da mais simples para a mais trabalhosa, separando o que você viu do que é palpite." → Framework completo: skill `analytics-perfil`; diagnósticos rápidos: comandos 105/106.
+
+**113 — Tendências da semana.** "Liste as tendências de conteúdo desta semana que cabem numa loja de perfumes: para cada uma, o que está em alta, por que funciona, como a Fabiana adapta na MiMi sem copiar ninguém e qual perfume em estoque do catálogo entra na peça. Separe o confirmado do palpite e descarte tendência que peça CTA proibido ou promessa de resultado." → Comandos 51–75 (Alcance) e 102 (posts em alta).
+
+**114 — Replicar um viral.** "Analise este post viral que eu te mandar [colar link ou descrever]: qual é o gancho, a estrutura, o sinal que ele gera e por que as pessoas salvam e compartilham. Depois monte a versão da MiMi com a mesma estrutura e outro perfume em estoque do catálogo, na voz da Fabiana, sem copiar texto, imagem nem marca de ninguém, e com CTA permitido." → Engenharia reversa completa: skills `crescimento-instagram` e `viral-mundial`.
+
+## 10. Plano semanal adaptado (grade da MiMi)
 
 > O plano do carrossel original era genérico. Este usa a grade real da MiMi
 > (bom dia 07:20, slots 09:20 / 11:20 / 13:20 / 15:20 / 17:20 / 19:20, boa
@@ -389,7 +425,7 @@ literal do infográfico — se o Elton conseguir o material original no DM do
 Rotina diária sugerida (comandos que viram rotina no Muse): segunda 08h → 26;
 todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton.
 
-## 10. O que foi descartado e por quê
+## 11. O que foi descartado e por quê
 
 | Descartado | Por quê |
 |---|---|
@@ -404,8 +440,11 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
 | Prompts genéricos de "empresa" sem adaptação | Reescritos com loja, perfumes, Fabiana, WhatsApp e grade da MiMi; o genérico não serve. |
 | Promessa "mostrar o perfil pra 100 mil pessoas" e resultados de alunos (124 mil contas, 516 mil seguidores) | Promessa de alcance e depoimento de terceiros sem prova. O Bloco 5 usa o método (sinais, intenção, QMN), nunca o número. |
 | CTA "comenta 3210 que eu te mando" (slides 6, 8 e 11 do carrossel da Camila) | **Regra 6 — proibido sem exceção.** Trocado por salvar, marcar amiga, DM ou WhatsApp em todos os comandos. |
+| Promessa "alcançar 1 milhão de pessoas" (carrossel do @maestroprompts) | Promessa de alcance sem prova, mesmo tipo da "100 mil" da Camila. O Bloco 6 usa os 7 temas, nunca o número. |
+| CTA "comenta ALCANCE que eu te envio no direct" (@maestroprompts) | **Regra 6 — proibido sem exceção.** Trocado por salvar, marcar amiga, DM ou WhatsApp em todos os comandos. |
+| Skill nova duplicando os 7 temas (@maestroprompts) | Os 7 temas já vivem nas skills donas (ganchos-virais, plano-postagem, analytics-perfil etc.). Bloco 6 referencia, não duplica. |
 
-## 11. Fontes
+## 12. Fontes
 
 - Post @aceleraia.ia — `https://www.instagram.com/p/DgpiMY4o8lc/` (07/12/2026):
   "100 COMANDOS DO MUSE PRA ALAVANCAR O INSTAGRAM DA SUA EMPRESA".
@@ -414,6 +453,12 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
 - Post @camilafalk — `https://www.instagram.com/p/DgpN9U5FoBb/`
   (07/12/2026): prompt do Muse em 3 partes + sistema de 7 capacidades para
   recomendação. Base do Bloco 5 (101–107), adaptada para a MiMi em 10/12/2026.
+- Post @maestroprompts (Manoel Junior) — `https://www.instagram.com/p/DgrDJH9jiqn/`
+  (08/12/2026): "7 prompts do Muse para alcançar 1 milhão de pessoas"
+  (ganchos virais, calendário de 30 dias, roteiro de Reels, legendas,
+  análise de perfil, tendências, replicar viral). Base do Bloco 6 (108–114),
+  adaptada para a MiMi em 13/12/2026 — sem a promessa de alcance e sem o CTA
+  "comenta ALCANCE".
 - Post @agenciatopconversao — "80 COMANDOS DO MUSE" (4 blocos de 20):
   estrutura de referência para os blocos.
 - Artigo Forbia / Matheus Tilli — "100 skills prontas pro Muse"
