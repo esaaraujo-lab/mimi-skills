@@ -1,6 +1,6 @@
 ---
 name: comandos-muse-mimi
-description: 114 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
+description: 120 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), Muse estrategista (115–120), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
 ---
 
 # Comandos do Muse — MAISON de MiMi
@@ -67,6 +67,16 @@ MiMi (@maison.demimi) — perfumes árabes e importados, 25ml, voz da Fabiana
   a adaptação é o Bloco 6 enxuto (108–114), cada comando referenciando a
   skill dona do tema — sem a promessa de "1 milhão" e sem o CTA
   "comenta ALCANCE".
+- **Post @camilafalk, 13/12/2026** — `https://www.instagram.com/p/Dg5EkdIlq87/`
+  — carrossel de 8 slides, "transformar o Muse num estrategista pro teu
+  perfil": reset do perfil para recomendação a quem não segue, prompt em 3
+  partes (recomendação, otimização pro algoritmo com Marketing de Intenção e
+  QMN, distribuição), criar posts, analisar perfil e planejar conteúdo, CTA
+  "escreve 2992". Conferido via `media-understanding`: é o mesmo método do
+  post de 07/12 (Bloco 5) reembalado, sem texto de prompt novo extraível dos
+  slides (só gancho pro DM). Base do Bloco 7 enxuto (115–120), cada comando
+  referenciando a skill dona — sem a promessa de seguidores qualificados como
+  resultado e sem o CTA "escreve 2992".
 - **Artigo Forbia / Matheus Tilli** — "100 skills prontas pro Muse"
   (`https://conteudos.forbia.com.br/6060`, convertido em
   `~/workspace/tools/pdf-to-md/converted/6060.md`) — texto integral das áreas
@@ -405,6 +415,30 @@ literal do infográfico — se o Elton conseguir o material original no DM do
 
 **114 — Replicar um viral.** "Analise este post viral que eu te mandar [colar link ou descrever]: qual é o gancho, a estrutura, o sinal que ele gera e por que as pessoas salvam e compartilham. Depois monte a versão da MiMi com a mesma estrutura e outro perfume em estoque do catálogo, na voz da Fabiana, sem copiar texto, imagem nem marca de ninguém, e com CTA permitido." → Engenharia reversa completa: skills `crescimento-instagram` e `viral-mundial`.
 
+## 9.1 Bloco 7 — Muse estrategista (115–120)
+
+> Os temas do carrossel da Camila Falk de 13/12/2026 reescritos na voz da
+> Fabiana. O método é o mesmo do Bloco 5 (prompt-mãe 101, sinais, intenção,
+> QMN); aqui ficam só os atalhos de sessão de estratégia, cada um
+> referenciando a skill dona. Valem as regras de sempre: catálogo é a
+> verdade, sem marca designer, sem preço de perfume sem estoque, sem CTA
+> proibido, frase principal de no máximo 8 palavras. **Nenhum comando
+> promete seguidor, alcance ou venda** — "seguidores qualificados" entra
+> como filtro de intenção (falar com quem compra perfume), nunca como
+> número prometido.
+
+**115 — Abrir sessão de estratégia.** "Você é o estrategista de conteúdo da MAISON de MiMi (@maison.demimi, fabiana.eu.org) nesta conversa. Eu sou a Fabiana, a Moça dos Perfumes, e falo em primeira pessoa. Antes de qualquer ideia, confirme que entendeu: catálogo que eu te mandar é a verdade (nota, preço, ml e estoque só dele; sem estoque, sem preço), nada de nome de marca designer, CTA só salvar, marcar amiga, DM ou WhatsApp (11) 95854-6078, e nenhum post sai sem o meu OK. Depois me faça 3 perguntas sobre a semana antes de propor qualquer coisa." → Prompt-mãe completo: comando 101.
+
+**116 — Reset de recomendação.** "Com o prompt-mãe (101) ativo, monte o checklist de reset do perfil @maison.demimi para ser recomendado a quem não segue: bio, destaques, 9 primeiras capas e primeiras frases. Para cada item: o que está hoje (eu te mando), o que trava a recomendação e o ajuste em uma frase. Sem prometer alcance: quero o ajuste, não o número." → Diagnósticos: comandos 105/106; framework: skill `analytics-perfil`.
+
+**117 — Otimizar antes de postar.** "Revise este post da MAISON de MiMi antes de eu publicar [colar capa, primeira frase e legenda]: a primeira frase segura quem não me segue nos 3 primeiros segundos? O sinal buscado está claro (salvamento, compartilhamento ou permanência)? A frase principal tem no máximo 8 palavras? Entregue 3 versões da primeira frase e diga qual você postaria e por quê, sem inventar número nenhum." → Ganchos: skill `ganchos-virais`; legendas: skill `legendas-instagram`.
+
+**118 — Filtro de intenção.** "Para cada ideia de post desta semana [colar a lista], aplique o filtro de intenção: quem salva ou compartilha isso é alguém que compra perfume, ou só quem gosta de conteúdo grátis? Marque cada ideia como compradora, curiosa ou fora do nicho, e reescreva as curiosas para falar com a compradora, na minha voz, sem CTA proibido." → QMN e Marketing de Intenção: Bloco 5 (101); crescimento: skill `crescimento-instagram`.
+
+**119 — Planejar a semana como estrategista.** "Monte o plano de conteúdo da MAISON de MiMi desta semana na grade real (bom dia 07:20, slots 09:20 / 11:20 / 13:20 / 15:20 / 17:20 / 19:20, boa noite 22:00) pensando como estrategista: para cada slot, formato, perfume em estoque do catálogo ou tema, sinal buscado e por que esse slot existe na semana. Consulte o POSTADOS que eu te mandar para não repetir perfume nem tema." → Grade e regras: skill `plano-postagem`; calendário de 30 dias: comando 109.
+
+**120 — Revisão pós-post por sinais.** "Analise estes posts da MAISON de MiMi com os números que eu te mandar (não invente nenhum): ranqueie por salvamentos e compartilhamentos, depois comentários e permanência. Diga o que os 3 melhores têm em comum, o que os 3 piores repetem, e feche com 3 ajustes para a próxima semana, do mais simples para o mais trabalhoso." → Análise completa: skill `analytics-perfil`; atalho rápido: comando 112.
+
 ## 10. Plano semanal adaptado (grade da MiMi)
 
 > O plano do carrossel original era genérico. Este usa a grade real da MiMi
@@ -443,6 +477,8 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
 | Promessa "alcançar 1 milhão de pessoas" (carrossel do @maestroprompts) | Promessa de alcance sem prova, mesmo tipo da "100 mil" da Camila. O Bloco 6 usa os 7 temas, nunca o número. |
 | CTA "comenta ALCANCE que eu te envio no direct" (@maestroprompts) | **Regra 6 — proibido sem exceção.** Trocado por salvar, marcar amiga, DM ou WhatsApp em todos os comandos. |
 | Skill nova duplicando os 7 temas (@maestroprompts) | Os 7 temas já vivem nas skills donas (ganchos-virais, plano-postagem, analytics-perfil etc.). Bloco 6 referencia, não duplica. |
+| CTA "escreve 2992 que eu te mando" (carrossel @camilafalk 13/12/2026) | **Regra 6 — proibido sem exceção.** Trocado por salvar, marcar amiga, DM ou WhatsApp em todos os comandos. |
+| Promessa de "crescer com seguidores qualificados" e estatísticas de aluna (2.500 views → 100 mil de alcance) | Promessa de resultado e depoimento de terceiros sem prova. O Bloco 7 usa o método (estratégia, sinais, intenção), nunca o número. |
 
 ## 12. Fontes
 
@@ -459,6 +495,12 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
   análise de perfil, tendências, replicar viral). Base do Bloco 6 (108–114),
   adaptada para a MiMi em 13/12/2026 — sem a promessa de alcance e sem o CTA
   "comenta ALCANCE".
+- Post @camilafalk — `https://www.instagram.com/p/Dg5EkdIlq87/`
+  (13/12/2026): Muse como estrategista do perfil, conteúdo otimizado pro
+  novo algoritmo, seguidores qualificados; 8 slides conferidos via
+  `media-understanding`, mesmo método do post de 07/12 sem prompt novo
+  extraível. Base do Bloco 7 (115–120), adaptada para a MiMi em 13/12/2026 —
+  sem a promessa de crescimento e sem o CTA "escreve 2992".
 - Post @agenciatopconversao — "80 COMANDOS DO MUSE" (4 blocos de 20):
   estrutura de referência para os blocos.
 - Artigo Forbia / Matheus Tilli — "100 skills prontas pro Muse"
