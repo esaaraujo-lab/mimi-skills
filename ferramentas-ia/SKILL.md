@@ -237,3 +237,25 @@ Auditoria somente leitura (existência, licença, segurança) de cada repo; só 
 
 | LumReels | lumtekvn/lumreels, MIT, ~810★ | ⚠️ **Método incorporado, render não testado.** Texto→1080×1920 em 160+ estilos (estilo = arquivo de texto: paleta/fonte/layout/timing), cena HTML/SVG/WebGL programada por IA, MP4 com música/SFX e voz EN/VI, Node 22+ (temos 24) + ffmpeg + **Google Chrome obrigatório** (puppeteer-core/hyperframes) — pré-requisito cumprido 14/12/2026 com o Chrome Headless Shell em `tools/chrome-headless/`. Tentativa via sudo 14/12 (3 confirmações do Elton): `npm install` rodou, mas caiu na extração com `errno -122` (EDQUOT) escrevendo `node_modules` (47G livres no disco — cota de escrita, não espaço); em seguida a verificação de risco barrou de novo o conteúdo clonado. Parado sem loop; `node_modules` parcial (~23M) em `tools/lumreels/`. Cena exige chave Anthropic/Claude Code ou agente externo MCP; voz sem pt-BR. Método em `edicao-video` | `edicao-video` |
 | DuckDuckGo / duck.ai | duck.ai, chat grátis sem login | ❌ **Não vira rota, nem pelo Chrome da VM (testado 14/12/2026).** No Chrome Headless Shell (`tools/chrome-headless/`, via ponte local de proxy em `tools/gerador-gratis/testes/duck-chrome/` porque o Chrome não aceita credenciais em `--proxy-server`) a página carrega completa, sem captcha, caixa "Ask anything privately", modelo padrão "Fast / Luna", New Image disponível — mas ao enviar pergunta simples o servidor responde "Oops… Duck.ai is temporarily unavailable" (código anônimo 84f2), 2x com perfis limpos. É a mesma rejeição anti-bot do teste por código 13/12 (desafio JS/`ERR_CHALLENGE`), só que em forma de erro amigável. Sem bypass/stealth. duck.ai só no navegador do Elton | `imagem-ia` §5 |
+
+## Armazenamento extra: rclone × Teledrive (testado 14/12/2026)
+
+- **rclone mount: impossível nesta VM.** Sem `/dev/fuse`, `mknod` negado
+  (Operation not permitted) e sem `fusermount3` — testado com rclone
+  v1.76.1 em `tools/rclone/`: mount falha fatal. Não insistir.
+- **rclone copy/sync: funciona.** Binário oficial em `tools/rclone/rclone`;
+  teste real ida e volta 1MB com checksum, hash idêntico. Remote Google
+  Drive exige OAuth próprio do rclone (autorização do Elton no navegador;
+  token em config protegido, nunca chat/backup) — o token do conector
+  Drive não é reutilizável. Como o espelho `sync_repo.sh` já cobre o Drive,
+  rclone só agrega como **arquivo frio** (renders, vídeos QC, tar de
+  targets velhos) com remote `crypt`, liberando cota local.
+- **Onde ajuda / onde não ajuda:** ajuda tirando arquivo morto da cota;
+  não ajuda escrita quente (node_modules/target) — rede é lenta e mount
+  nem existe aqui. Escrita quente se resolve com limpeza local.
+- **Teledrive/Teldrive (Telegram como disco): não recomendado como
+  armazenamento da operação.** "Ilimitado" com teto 2GB/arquivo (4GB
+  Premium), flood limits, risco real de banimento da conta e perda total,
+  sem SLA, uso como storage conflita com os termos do Telegram; os
+  próprios projetos mandam usar conta secundária e manter backup
+  independente. No máximo cópia fria descartável, nunca única.
