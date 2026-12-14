@@ -216,3 +216,31 @@ subpastas fixas — nada solto na raiz do rascunho:
   isso, overlay/animação sai por Remotion/ffmpeg.
 - Referência de estilo (vídeo de terceiro) é análise, nunca peça
   (Regra nº 0); bruto da Fabiana segue voz dela, Kokoro só rascunho.
+
+## LumReels — estilo como arquivo de texto (auditado 14/12/2026, não instalado)
+
+`lumtekvn/lumreels` (MIT, ~810★): texto → vídeo vertical 1080×1920 em
+160+ estilos; a IA programa cena HTML/SVG/WebGL nova por conteúdo e
+renderiza MP4 com música/SFX sintetizados e voz EN (Kokoro) ou VI.
+Conceito que entra na casa, sem instalar o repo:
+
+- **Estilo = arquivo de texto**, não vídeo/template: paleta, fontes,
+  layout e timing beat a beat descritos; a cena é programada a partir
+  da descrição. Na MiMi: cada formato novo ganha ficha de estilo
+  escrita (paleta 60-30-10, fonte, zonas, beats) antes da cena —
+  reusável em Remotion/ffmpeg e auditável no QC.
+- **Frame = função pura do tempo**: render determinístico, preview de
+  frames conferido e corrigido antes do render cheio (mesmo gate do
+  still-first). Tipografia conferida antes: glifo faltando, overflow
+  e fonte pequena sinalizados no preview, nunca no post.
+- **Áudio fechado em −14 LUFS**, música/SFX sintetizados e sincronizados
+  ao movimento; trocar música/voz sem re-renderizar a imagem.
+- **Veredito na VM: bloqueado, igual ao HyperFrames.** Exige Google
+  Chrome (puppeteer-core + hyperframes nas dependências) — a VM não
+  tem Chrome e o render HTML→MP4 trava no mesmo ponto. Cena escrita
+  por IA exige chave Anthropic/Claude Code ou agente externo via
+  MCP/REST (nós seríamos esse agente, mas o render continua sem
+  Chrome). Voz só EN/VI, sem pt-BR — narração segue Fabiana/Kokoro.
+  Módulo de edição pede ~6 GB (Whisper large-v3). Destrave: Chrome
+  instalado na VM (mesma decisão do HyperFrames); até lá, método
+  aplicado em Remotion/ffmpeg.

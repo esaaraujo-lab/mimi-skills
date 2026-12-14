@@ -234,3 +234,5 @@ Auditoria somente leitura (existência, licença, segurança) de cada repo; só 
 | 13 | Bujiazi/MotionClone | nenhuma | ❌ Mesmo repo do 12 (redirect), duplicado na imagem | — |
 | 14 | heygen-com/hyperframes | Apache-2.0 | ⚠️ Já nosso: CLI roda, render bloqueado sem Chrome headless. Skills novas como referência; cloud/auth HeyGen não usar | `motion-design` + já estava |
 | 15 | zhuyansen/awesome-claude-video-skills | CC0 (lista) | ➖ Índice de descoberta (678 repos); selo "security-graded" é modelo lendo README, não auditoria — candidato futuro passa pela auditoria da casa | aqui (índice) |
+
+| LumReels | lumtekvn/lumreels, MIT, ~810★ | ⚠️ **Método incorporado, não instalado.** Texto→1080×1920 em 160+ estilos (estilo = arquivo de texto: paleta/fonte/layout/timing), cena HTML/SVG/WebGL programada por IA, MP4 com música/SFX e voz EN/VI, Node 22+ (temos 24) + ffmpeg + **Google Chrome obrigatório** (puppeteer-core/hyperframes) — sem Chrome na VM, render bloqueado igual ao HyperFrames. Cena exige chave Anthropic/Claude Code ou agente externo MCP; voz sem pt-BR. Destrave: Chrome na VM. Método em `edicao-video` | `edicao-video` |
