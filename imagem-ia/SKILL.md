@@ -93,6 +93,25 @@ Testado com chamada real em 13/12/2026:
   Vids) testadas — **nenhuma tem rota grátis via código**; paywall/login/
   watermark/termos anti-comercial. Nenhuma rota nova no gerar.py; tabela e
   evidência no README do gerador e na skill `ferramentas-ia`.
+- **Wan adicionado (13/12 noite, ordem do Elton):** `--rota wan` no
+  gerar.py via Pollinations — catálogo tem `alibaba/wan-2.2-fast`
+  (0,01 pollen/s, padrão), wan-2.6/2.7/3.0 e happywan, todos
+  `paid_only`; anônimo testado **401**, exige chave grátis
+  `POLLINATIONS_API_KEY` (enter.pollinations.ai/keys) + pollen da conta;
+  com chave entra no `auto`, `--foto` = image-to-video. HF Space oficial
+  Wan-AI/Wan2.1 em erro 503, Wan2.2-S2V é speech-to-video, local inviável
+  sem GPU (RAM livre ~1,2GB). Dialeto de prompt Wan: prompts-mimi §3.10.
+- **Open Generative AI + FreeVideo auditados (13/12 noite, reels
+  @carlosgpt_/@ohenriquedaia):** nenhum vira rota. Open Generative AI
+  (`Anil-matcha/Open-Generative-AI`, MIT) é interface grátis com geração
+  **paga** via Muapi (Wan 2.2 US$0,30/geração; sem chave 403 testado);
+  local só imagem sd.cpp (Z-Image pede 16 GB RAM) ou vídeo Wan2GP com GPU
+  CUDA/ROCm. FreeVideo (`FlashML-org/FreeVideo`, MiniMax H3 local) exige
+  RTX 30+ 8 GB VRAM + 16 GB RAM (transformer 22,9 GB em disco; clipe 10 s
+  ≈10 min numa 4060 Ti 8 GB) — VM sem GPU e com 7,8 GiB RAM não roda, nem
+  tentar. Código dos dois limpo na auditoria; pesos H3 com licença
+  restritiva. Relatório: `tools/gerador-gratis/testes/inventario/
+  open-generative-ai-freevideo.md`; tabela na skill `ferramentas-ia`.
 
 ## Beleza recuperada de novembro/2026 (Elton, 13/12)
 

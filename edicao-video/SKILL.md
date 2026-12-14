@@ -115,3 +115,9 @@ Testado na VM a partir do pipeline @leopavan.ia (reel DgqYXBctuyZ): `~/workspace
 - **Kokoro TTS** (int8, 116MB total): vozes pt-BR pf_dora (fem), pm_alex/pm_santa (masc). Uso MiMi: rascunho de narração e timing antes da voz clonada da Fabiana; provisório Aria/Helio. Não substitui a voz da casa em peça final sem ordem do Elton.
 - **faster-whisper tiny** (int8): transcrição pt com timestamps pra corte automático e legenda .ass. Passar áudio como array numpy (soundfile) — caminho de arquivo quebra no PyAV atual (`metadata_errors`).
 - Um de cada vez: RAM livre típica 1,1–1,6GB; não rodar junto de render Blender/Remotion.
+
+## Geradores de vídeo IA locais — FreeVideo/Open Generative AI (auditados 13/12/2026)
+
+- **FreeVideo** (`FlashML-org/FreeVideo`, MiniMax H3 local): exige RTX 30+ 8 GB VRAM + 16 GB RAM — **não roda na VM** (sem GPU, 7,8 GiB RAM). Se o Elton gerar num PC/Mac com GPU dele, o mp4 entra aqui como clipe comum: conferir balanço/tremor (Regra nº 4), aplicar 0,75x padrão, Girl Zoom In só como zoom contínuo numa direção, legenda queimada fora do frasco, metadados MiMi e QC antes de postar. Pesos H3 têm licença com restrições — conferir uso comercial antes de peça de venda.
+- **Open Generative AI** (`Anil-matcha/Open-Generative-AI`): vídeo é nuvem paga via Muapi (não é grátis; local exige GPU). Sem ordem + orçamento do Elton, não usar; as rotas de vídeo da casa seguem no `gerar.py` (skill `imagem-ia` §5).
+- Detalhe e números: `~/workspace/tools/gerador-gratis/testes/inventario/open-generative-ai-freevideo.md`; tabela na skill `ferramentas-ia`.

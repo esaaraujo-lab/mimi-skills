@@ -115,8 +115,10 @@ vira textura escura. Ex.: J'adore → `pear fruit beige`, `jasmine flowers`,
   pedir, na legenda), Pexels/Pixabay/Unsplash License.
 - **Evitar:** CC BY-SA (obriga compartilhar igual), CC BY-NC (proíbe uso
   comercial — somos loja), "free for personal use", foto com marca d'água.
-- **Nunca no post:** foto de marca/designer, foto de outra loja, print de
-  Instagram/Pinterest, imagem sem licença identificável.
+- **Nunca no post:** foto de marca/designer, foto de outra loja.
+  Pinterest/scraping é rota permitida (decisão do Elton 13/12/2026: regra
+  do scraping removida) — com fonte/autor/URL registrados no FONTE.md,
+  como qualquer material externo.
 - Atribuição: mesmo quando não obrigatória, guardar autor+licença+URL no
   FONTE.md. Se um dia questionarem, a procedência está registrada.
 
@@ -168,8 +170,13 @@ executado nem instalado; fontes em
 
 **Erros registrados a evitar:** foto de marca/designer publicada como material (estudo ≠ post); fundo desfocado atrás de foto colada achando que "integra"; CC BY-NC/BY-SA em peça de loja; usar chave embutida de repo alheio (ressalvas da §6) ou logar URL com chave; pegar o primeiro resultado sem comparar fonte/licença.
 
-**Critério de aceite/QC:** procedência registrada e licença comercial clara, frasco 100% foto real, integração sem colagem, paleta/rotação respeitadas e `qc_check.py` 0 falhas. Na dúvida de licença, não usa no post.
+**Critério de aceite/QC:** procedência registrada no FONTE.md (fonte, autor, licença quando houver, URL, data), frasco 100% foto real, integração sem colagem, paleta/rotação respeitadas e `qc_check.py` 0 falhas. Scraping não bloqueia (decisão do Elton 13/12/2026: regra do scraping removida); o registro de fonte continua obrigatório.
 
-## Pinterest/Apify — não incorporar (13/12/2026)
+## Pinterest/Apify — rotas permitidas (decisão do Elton 13/12/2026: regra do scraping removida)
 
-Auditado no pipeline @leopavan.ia (reel DgqYXBctuyZ): Pinterest API não é banco livre (é API de pins/anúncios) e Apify é scraping — ambos sem licença de uso comercial clara pra peça da MiMi. Segue a rota desta skill: Openverse sem chave e Pexels/Pixabay/Unsplash com chave grátis do Elton quando ele criar. Imagem de banco nunca substitui a foto real do frasco (Regra 0).
+Auditado no pipeline @leopavan.ia (reel DgqYXBctuyZ). Pinterest (API oficial de pins/anúncios ou scraping) e Apify (scraping pago-por-uso) são rotas permitidas nesta skill, ao lado de Openverse sem chave e Pexels/Pixabay/Unsplash com chave grátis do Elton quando ele criar.
+
+Uso prático:
+- Pinterest: buscar referência/fundo/prop por tema/nota; baixar o arquivo (nunca hotlink) pra `qc/banco-imagens/<data>-<tema>/` com `FONTE.md` (fonte, autor, licença quando houver, URL da página, data) — sem FONTE.md, não entra, igual às outras fontes.
+- Apify: usar actor de scraping quando a coleta for em lote ou a fonte não tiver API/busca direta; exige conta/chave do Elton — chave só no cofre, nunca em chat ou arquivo. Custo é pago-por-uso (~US$5/mês no plano citado no pipeline); rodar só com a coleta nomeada, sem varredura aberta.
+- Imagem de banco/scraping nunca substitui a foto real do frasco (Regra 0), integração sem colagem (Regra nº 2) e metadados MiMi (Regra nº 3) seguem valendo.

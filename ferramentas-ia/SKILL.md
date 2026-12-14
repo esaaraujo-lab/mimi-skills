@@ -43,7 +43,7 @@ Legenda: Kimi lê e resume PDFs longos; DeepSeek é o chat do dia a dia, com lim
 | Kimi K3.1 Pro | Chat de contexto longo (1M), modelo novo | Grátis via NVIDIA (build.nvidia.com) | Texto longo / pesquisa — rota do MegaGen | **Adicionado ao MegaGen 02/12/2026** — rota `text --provider nvidia --model kimi-k3.1-pro` (integrate.api.nvidia.com); **falta a chave nvapi- gratuita** (sem cartão, pela entrada segura) — testado com chave falsa (403 = rota certa). Status: a confirmar quando a chave real chegar |
 | DeepSeek | Chat de texto do dia a dia | Grátis, com limite diário | Escrever prompts, legendas, roteiros | **Texto apenas — não gera imagem** |
 | Qwen (Qwen-Image / Qwen-Image-Edit) | Cria e edita imagens no chat; o Edit preserva rótulo e texto | Grátis no chat e via Pollinations (`qwen/qwen-image`) | Edição de imagem a partir da foto real do produto — a rota de edição mais promissora | MegaGen: fallback Pollinations → SiliconFlow → Horde; hoje cai no Horde. **SiliconFlow .cn BLOQUEADO** — exige verificação de identidade chinesa; **conta internacional com Google em criação** (conclusão não confirmada — a confirmar) |
-| Wan (vídeo) | Gera vídeo | Via Pollinations | Rota de vídeo do MegaGen | Precisa de chave Pollen — status a confirmar |
+| Wan (vídeo) | Gera vídeo texto/foto→vídeo | Chave grátis Pollinations + pollen | Rota de vídeo do gerador-gratis (`--rota wan`) | **Confirmado 13/12 noite:** catálogo Pollinations `alibaba/wan-2.2-fast` 0,01 pollen/s (padrão), wan-2.6/2.7/3.0, happywan — todos `paid_only`, anônimo 401 testado. HF Space oficial Wan2.1 em erro 503; local inviável sem GPU. Falta só a chave grátis do Elton |
 | Dreamina (ByteDance / Jimeng) | Foto → vídeo (Seedance) e imagem (Seedream) | ~120 créditos/dia; exporta COM marca d'água visível, 720p, uso pessoal | Animar a foto do produto para reels/GTA | Grátis com a marca d'água cortada (decisão do Elton 02/12); ver § "O que NÃO fazer" |
 | MiniMax Audio | Clona voz a partir de ~10 s de áudio; TTS em 40+ idiomas | 3 vozes, ~10 mil créditos/mês, uso pessoal com crédito | Narração de reels narrados | Conta pessoal (decisão do Elton 02/12); Fabiana já autorizou clonar a voz — ver § "O que NÃO fazer" |
 | Z.ai (conector custom.z-ai) | Chat GLM (texto) + CogView (imagem) + CogVideoX (vídeo) | Flash grátis (glm-4.7-flash) para texto | Texto (GLM) funciona; imagem/vídeo são rota alternativa conectada | **Imagem/vídeo BLOQUEADOS até recarregar: testados 02/12/2026 e falharam por saldo insuficiente (HTTP 429, erro 1113).** Texto (chat) verificado 02/12 — modelos GLM 4.5 a 5.4 listados. Ver `~/workspace/custom-connectors/custom.z-ai/CONNECTOR.md` |
@@ -125,8 +125,77 @@ Fonte: reel instagram.com/reel/DgqYXBctuyZ (07/12/2026). Veredito: conseguimos q
 | Kokoro TTS local | Sim, testado 13/12 | `tools/voz-cortes/` (modelo int8 89MB + vozes 27MB, venv `tools/voz-cortes-venv`); vozes pt-BR pf_dora/pm_alex/pm_santa; frase de 3,9s gerada em ~23s com carga do modelo. Voz genérica — narração da MiMi segue voz clonada da Fabiana; Kokoro serve rascunho/rascunho de timing e voz Aria/Helio provisória |
 | Whisper transcrição/cortes | Sim, testado 13/12 | faster-whisper tiny int8 (~75MB cache HF), transcreveu o áudio Kokoro exato em ~10s, com timestamps. Bug: PyAV novo quebra `decode_audio` — passar array numpy (soundfile) em vez de caminho |
 | Pexels/Pixabay/Unsplash | Parcial | skill `busca-imagens-banco`; Openverse sem chave já testado; Pexels/Pixabay/Unsplash pedem chave grátis do Elton (guia entregue 11/12, nenhuma chave ainda) |
-| Pinterest API | Não incorporar | API oficial é de anúncios/pins próprios, não banco livre; scraping fere termos e direito de imagem — Regra 0 e licença mandam banco com licença clara |
-| Apify US$5/mês | Não incorporar | scraping pago-por-uso, mesma objeção de licença; conta/chave nova sem ganho sobre banco licenciado |
+| Pinterest API / scraping | Rota permitida | decisão do Elton 13/12/2026: regra do scraping removida. API oficial é de anúncios/pins próprios; scraping do Pinterest é rota permitida pra referência/fundo/prop (skill dona: `busca-imagens-banco`). Registrar fonte no FONTE.md; imagem de banco nunca substitui a foto real do frasco (Regra 0) |
+| Apify US$5/mês | Rota permitida | decisão do Elton 13/12/2026: regra do scraping removida. Scraping pago-por-uso permitido quando a fonte exigir; conta/chave do Elton no cofre quando exigir — nunca chave em chat ou arquivo. Registrar fonte no FONTE.md |
 | OpenClaw + LLM grátis | Não | agente externo redundante com o Muse; LLM grátis via chave de terceiros (GitHub/Groq/Ollama/Cloudflare) só com decisão do Elton e chave no cofre |
 
 RAM da VM é o limite: ~1,1–1,6GB livres em uso típico — Kokoro int8 e Whisper tiny rodam um de cada vez, não em paralelo com render pesado.
+
+## FreeLLMAPI — auditado 13/12/2026 (reel @deogracias.ia DfzoM1RBTKU)
+
+**O que é de verdade:** `tashfeenahmed/freellmapi` (MIT), roteador
+self-hosted local (`localhost:3001`) que agrega free tiers de dezenas de
+provedores atrás de um endpoint OpenAI-compatível e da Anthropic Messages
+API — por isso o Claude Code roda apontando para ele
+(`npx freellmapi setup-claude` / `npx freellmapi launch`). Quem responde
+são os modelos gratuitos (Gemini/Grok/Kimi/Qwen etc.), não o Claude.
+"7 bilhões de tokens/mês" é a soma teórica das cotas de TODOS os
+provedores do catálogo (README atual fala ~10,1 bi/87 provedores) — só
+com chave própria em cada um; na prática, 3–5 provedores.
+
+**Veredito da auditoria: legítimo, com ressalvas.** Evidência no repo
+(commit de 11/12/2026, leitura de README/docs/código, sem instalar):
+- README: "routes transparently across whichever providers **you've added
+  keys for**"; chaves próprias AES-256-GCM em SQLite local, uma chave
+  unificada `freellmapi-…` para os apps. Nenhuma chave de terceiro
+  embutida/compartilhada encontrada; relays do catálogo (Api.Airforce,
+  Free.ai, FreeModel, ElectronHub…) exigem conta/chave própria do usuário.
+- Provedores sem chave (Kilo Gateway, OVH, AI Horde, Pollinations) são
+  acesso anônimo documentado oficialmente pelos próprios serviços
+  (ex.: Kilo 200 req/h por IP; AI Horde chave pública `0000000000`),
+  registrados `keyless: true` em `server/src/providers/`.
+- Revisão de ToS do próprio projeto (`docs/en/architecture/
+  00-high-level-index.md`, mai/2026): regras "**one account per
+  provider**, no reselling, no sharing your endpoint, don't hammer a
+  free tier as a paid production backend". **Proibido aqui: criar várias
+  contas no mesmo provedor para furar limite** — a rotação é entre
+  provedores/modelos e chaves legítimas da mesma conta, respeitando
+  RPM/RPD de cada cota (o roteador conta por chave e faz cooldown no 429).
+- Disclaimer do README: "**personal experimentation and learning, not
+  production**"; os termos de cada provedor continuam valendo via proxy.
+  Ressalvas por provedor na revisão: Cohere ❌ evitar (veda uso pessoal),
+  NVIDIA NIM só avaliação, Gemini/Z.ai ⚠️ cautela, Groq/Cerebras/
+  Mistral/OpenRouter ✅ prováveis OK para proxy pessoal single-user.
+
+**Como usar aqui (quando o Elton mandar instalar):**
+1. Só chaves gratuitas oficiais do próprio Elton, uma conta por provedor,
+   criadas por ele e entregues pela entrada segura/cofre — nunca em chat,
+   arquivo, skill ou backup. No dashboard local elas ficam cifradas;
+   a chave unificada também é segredo (env/cofre, não commit).
+2. Uso pessoal/experimental (ex.: Claude Code de reserva quando a cota
+   acaba), **não** backend de produção da MiMi nem revenda/compartilhar
+   endpoint. Não habilitar Cohere/NVIDIA-eval; conferir o ToS do provedor
+   antes de ligar cada um.
+3. Instalação só por ordem nomeada e sem `curl | bash`: ler o script/
+   usar Docker ou fonte conferida; `setup-claude --dry-run` antes de
+   escrever em `~/.claude/settings.json` (ou `launch`, que não grava
+   credencial em config). Porta só em `127.0.0.1`, nunca exposta à rede.
+4. Catálogo de modelos sincroniza assinado de freellmapi.co 2×/dia
+   (free = snapshot com 30 dias de atraso; premium US$19/ano = mesmo dia)
+   — confiança de supply-chain a aceitar conscientemente; prompts saem
+   para os provedores habilitados (Kilo loga prompts p/ treino), então
+   nada sensível da MiMi/Reborn por essa rota.
+5. CTA do reel ("comenta CODE") é proibido na MiMi; número de tokens do
+   post não se cita como fixo.
+
+## Open Generative AI + FreeVideo — auditados 13/12/2026 (reels @carlosgpt_ DgqeJEUopAh, @ohenriquedaia DfW4IZJgVa-)
+
+Relatório completo: `~/workspace/tools/gerador-gratis/testes/inventario/open-generative-ai-freevideo.md`.
+VM de referência: 7,8 GiB RAM (~1,5 disponível), 57 G livres, sem GPU.
+
+| Projeto | Alegação do reel | Realidade auditada | Veredito |
+|---|---|---|---|
+| **Open Generative AI** (`Anil-matcha/Open-Generative-AI`, MIT) | gerador grátis open source, alternativa ao Higgsfield | Interface grátis; geração nuvem via **Muapi.ai paga por geração** (Wan 2.2 US$0,30/geração; sem chave = 403 testado). Local só no app desktop: sd.cpp só imagem (Z-Image pede 16 GB RAM), vídeo via Wan2GP exige GPU CUDA/ROCm | Não roda vídeo aqui; não é grátis. Muapi só se o Elton aprovar orçamento (chave no cofre) |
+| **FreeVideo** (`FlashML-org/FreeVideo`, código Apache-2.0) | MiniMax H3 em "PC comum", carregando aos poucos | "Comum" = **RTX 30+ com 8 GB VRAM + 16 GB RAM** (AMD/Intel/GTX/RTX 20 não rodam; Mac M preview). Transformer 22,9 GB em disco + encoder ~15,7 GB; clipe 10 s leva ~10 min numa 4060 Ti 8 GB. Pesos sob MiniMax H3 Community License (restrições territoriais/uso) | **Inviável nesta VM** (sem GPU, metade da RAM). Só em PC/Mac do Elton com GPU, se houver |
+
+Auditoria de código dos dois: nada malicioso/ofuscado confirmado (FreeVideo: `trust_remote_code=False`, pesos com SHA-256; Open Generative AI: `child_process` só p/ motores locais). Ressalvas: chave Muapi em localStorage; launcher do FreeVideo se auto-atualiza. Nenhuma rota nova no `gerar.py` — nenhum dos dois tem API grátis legítima nem roda local aqui. CTA "comenta p/ link" dos reels é proibido na MiMi.
