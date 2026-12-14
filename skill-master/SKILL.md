@@ -49,6 +49,7 @@
 - **15 · carrossel-edits-tecnicas** — `custom-skills/carrossel-edits-tecnicas/SKILL.md` — 4 técnicas do tutorial Edits de Olga Lehner (Poppins, bloco amarelo #FFF3C6, estrelas). Usar: quando um v5 precisa dessas técnicas.
 - **14 · carrossel-fura-bolha** — `custom-skills/carrossel-fura-bolha/SKILL.md` — 7 passos para furar a bolha (gancho, recaptura, CTA). Usar: revisar capa, slide 2 e fechamento antes de aprovar.
 - **45 · carrossel-escolha-perfume-arabe** — `custom-skills/carrossel-escolha-perfume-arabe/SKILL.md` — educativo 7 slides "antes de comprar perfume árabe" (Fabiana, adaptado de @_roperfumaria 13/12; decant→25ml). Usar: slot educativo de primeira compra, alternando com Conselhos/Curiosidades.
+- **46 · storymodel** — `custom-skills/storymodel/SKILL.md` — prancha de identidade/storyboard da Fabiana (20 cenas, ângulos, expressões, figurino, luz) como folha de referência pra gerar imagem/vídeo mantendo o rosto dela; duas fases (prancha aprovada → vídeo). Usar: antes de gerar cena/vídeo com a Fabiana.
 
 **Séries da Moça dos Perfumes — VERDADES, MITOS e MENTIRAS são três séries distintas (Elton, 05/12/2026)**
 - **2 · mitos-verdades — VERDADES** — `custom-skills/mitos-verdades/SKILL.md` — série "5 verdades" (stories 1080x1920 + carrossel/tweet), reescrita 05/12, slot 06/12 13:20. Usar: série educativa de verdades.

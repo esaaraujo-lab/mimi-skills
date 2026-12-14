@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (86 skills)
+## Índice por ramo (87 skills)
 
 ### Regras e fundação
 
@@ -119,6 +119,10 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[seo-loja](seo-loja/)** — Auditar e melhorar o SEO da loja fabiana.eu.org — rastreabilidade, indexação, títulos, velocidade, mobile e conteúdo — para a loja aparecer no Google quando alguém busca perfume árabe ou importado. Use quando o Elton disser que o SEO está ruim, o tráfego caiu ou uma página não aparece no Google.
 - **[ferramentas-ia](ferramentas-ia/)** — Ferramentas de IA gratuitas para a operação da MAISON de MiMi — o que cada uma faz, qual rota usar e o que NÃO copiar
 - **[teste-webapp](teste-webapp/)** — Testar o site fabiana.eu.org e páginas da loja com Playwright — fluxo de compra, links, responsivo e console — só contra ambiente local ou o próprio site da MiMi. Use quando o Elton pedir para testar, conferir ou depurar o site da loja.
+
+### Outras
+
+- **[storymodel](storymodel/)** — Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do Elton, com método externo auditado.
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.
 
