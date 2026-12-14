@@ -114,3 +114,18 @@ Roteiro conferido contra catálogo, hero real no frame 1, voz certa para o forma
 - **Handy** (cjpais/Handy, MIT): ditado desktop offline tipo Wispr Flow
   — útil no computador do Elton, inútil na VM headless; transcrição da
   casa segue faster-whisper local. Detalhe: skill `ferramentas-ia`.
+
+## Gate de aprovação e QA (kurbaitaev/ghost-editor, MIT, auditado 14/12/2026)
+
+Nome na imagem vinha errado (`kurbaiteev` 404). Só método; não instalar (Mac, ~4GB, frames p/ Gemini).
+- Folha de aprovação (frame por beat + legendas + timeline) → Elton aprova → preview 720×1280 → master; máx. 3 rodadas de correção.
+- Corte em tempo de palavra (−0,10/−0,15s início, +0,20/0,30s fim, respiro ~0,2s); re-transcrever o áudio cortado p/ auditar repetições escondidas.
+- QA: −14 LUFS/−1,5 dBTP, legenda ≥48px contraste ≥3:1, nada sobre o rosto, últimos 0,4s sem flash, silêncio >0,8s na fala é defeito.
+- Correção do Elton vira regra registrada reutilizável. Detalhe completo em `edicao-video`.
+
+## Overlay sincronizado à fala (reel @descomplicandosites, 14/12/2026)
+Nome citado na narração (perfume, nota, preço em estoque) aparece na
+tela no momento da fala, pelos timestamps do faster-whisper, com
+fonte/cores MiMi, fora do frasco/rosto e da safe zone. Plano de
+edição em texto aprovado antes do corte; preview barato antes do
+master. Detalhe e estrutura de pastas do projeto em `edicao-video`.

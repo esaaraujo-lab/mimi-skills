@@ -125,3 +125,16 @@ Aplicação tipo: live da Fabiana apresentando Lattafa Qaed Al Fursan (90ml, R$2
 
 ### Aceite
 Trechos aprovados antes do render, cortes limpos, legenda legível, export validado, metadados MiMi, POSTADOS registrado.
+
+## Refinamento claude-shorts + ffmpeg-skill (auditados 14/12/2026)
+
+Fonte 06 da imagem: `AgriciDaniel/claude-shorts` (MIT) — mesma fonte já adaptada nesta skill; auditoria confirmou sem evidência maliciosa, setup pesado (PyTorch/mediapipe) não instalar. Ganhos incorporados:
+- **Rubrica de pontuação em 5 dimensões ponderadas** sobre a transcrição: força do gancho, coerência, emoção, densidade de valor, payoff. Apresentar 8–12 candidatos em tabela para aprovação antes de cortar.
+- **Boundary snapping:** alinhar cortes a fronteiras de palavra/fim de frase/silêncio — nunca cortar no meio da palavra (timestamps por palavra do faster-whisper).
+- Legenda palavra-a-palavra: estilos Bold/Clean aproveitáveis; **Bounce descartado (viola Regra 4)**.
+- Da fonte 03 (`kajisho5/ffmpeg-skill`, MIT): legenda depois do crop, safe zone da UI do Reels (base/direita), verificar saída com números + folha de contato antes de entregar. Detalhe em `edicao-video`.
+
+## Pastas e plano antes do corte (reel @descomplicandosites, 14/12/2026)
+Projeto nasce com `bruto/ audio/ imagens-broll/ projeto/ final/`;
+transcrição completa antes de qualquer corte e plano de edição em
+texto aprovado antes de renderizar. Detalhe em `edicao-video`.

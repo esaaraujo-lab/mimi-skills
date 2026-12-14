@@ -196,3 +196,9 @@ Teste Narciso Pink (25ml, R$75, em estoque — conferir catálogo; lavanda/pêra
 
 ### Aceite
 Props do catálogo, movimento dentro dos limites medido no frame, legenda legível, QC ok, aprovação do Elton.
+
+## QC de render barato + talking-head (iart-ai/motion-skills, MIT, auditado 14/12/2026)
+
+- Antes de entregar render: contact-sheet de frames + probe do MP4 (duração/resolução/fps/LUFS) + seek-shot nos frames críticos. Método shell/ffmpeg simples, sem instalar o studio/MCP pago da fonte.
+- Gráfico de apoio cronometrado palavra a palavra sobre a Fabiana falando, longe do rosto e fora da foto do perfume (Regra 0), movimento dentro da Regra 4.
+- Direção/easing: ver `motion-design` (seção 09/10/11/14) — não duplicar aqui.

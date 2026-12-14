@@ -193,3 +193,11 @@ Entrada de card de Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir
 
 ### Aceite
 Decisão de movimento registrada (emoção, curva, duração, camadas), Regra 4 conferida, execução entregue à skill dona.
+
+## Método motion dos repos 09/10/11/14 (auditados 14/12/2026)
+
+Só método reescrito; nenhum studio/MCP/pacote instalado. Tudo filtrado pela Regra 4 (sem balanço/tremor, 0.75x, Girl Zoom exceção) e Regra 0 (nunca texto sobre a foto do perfume).
+- **iart-ai/motion-skills (MIT; resto é funil pago, não usar):** princípios de animação/easing e direção de arte como reforço; gráfico de apoio cronometrado palavra a palavra sobre a Fabiana falando, longe do rosto, entrando/saindo com a fala; lower-thirds/kinetic typography só fora da foto.
+- **Barty-Bart/motion-graphics (MIT):** B-roll gráfico sincronizado à transcrição (beats por palavra); SFX medidos e travados no beat com licenças documentadas; formato curto 12–20s de tipografia cinética no beat adaptável a lançamento, removendo tremor/balanço. Máscara SAM2 só como QC, nunca recortar perfume p/ colar em fundo (Regra 2) e pesada demais p/ rotina.
+- **mattypark/Motion-graphics-skill (sem licença):** gates roteiro → storyboard → preview → render; contact sheet do trecho antes do render cheio.
+- **heygen-com/hyperframes (Apache-2.0, já nosso):** método reverse-any-video (reconstruir referência frame a frame como projeto editável) como referência de análise; catálogo de blocos (transições/kinetic/captions) só após destrave do render; render é etapa cara (mais lento dos testados na lista 15) — preview sempre antes. Auth/share/cloud HeyGen não usar, só CLI local.

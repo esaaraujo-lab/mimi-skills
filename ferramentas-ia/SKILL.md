@@ -212,3 +212,25 @@ malicioso/ofuscado achado; licenças conferidas no GitHub/HF em 13/12.
 | **HyperFrames** | heygen-com/hyperframes, Apache-2.0, 102k★ | ⚠️ **CLI roda, render bloqueado nesta VM.** É HTML+CSS+GSAP → MP4 determinístico (concorrente do Remotion, sem React), Node 22.19+ (temos 24) + ffmpeg. Testado: `npx hyperframes@0.10.42 init --example blank --resolution portrait --skip-skills` gerou composição 1080×1920 em `tools/hyperframes/teste-mimi`. Render não saiu: ele baixa Chrome Headless Shell (~512MB) só pra cache com pais privados, e o home da VM é group-writable por desenho do runtime; /tmp é tmpfs de 512MB. Destrave: `HYPERFRAMES_BROWSER_PATH` apontando um Chrome instalado, ou cache privado de verdade — decisão/infra, não insistir com chmod no home. Studio web é nuvem com créditos (conta HeyGen), fora da rota local. Sempre `--skip-skills`/`HYPERFRAMES_SKIP_SKILLS=1` (init tenta instalar skills globais) e `TMPDIR` no workspace. |
 | **Chatterbox** | resemble-ai/chatterbox, MIT (código e pesos), 28,7k★ | ❌ **Não cabe na RAM típica; não instalado.** Clona voz zero-shot de ~5–10s, tem modelo **pt-BR** (`ResembleAI/Chatterbox-Multilingual-pt-br`, MIT) e marca d'água Perth em toda saída. Números: pesos necessários ≈3,2GB (t3_pt_br 2,14GB + s3gen_v3 1,06GB) + torch 2.6 (PyPI chatterbox-tts 0.1.7) — inferência pede bem mais que os 1,1–1,7GB livres típicos; só com VM ociosa/swap e CPU lenta. Projeto **aposentado em ago/2026** (arquivo MIT, sem manutenção; guardar cópia local dos pesos se um dia usar). Voz final da casa segue a clonada da Fabiana (MiniMax); Chatterbox seria candidato a clone local dela se a VM ganhar RAM/GPU — clonar só voz autorizada. |
 | **Handy** | cjpais/Handy, MIT, 42,4k★, v0.10.3 | ➖ **Não é pra VM; é pro computador do Elton.** App desktop (Rust/Tauri, Win/Mac/Linux, AppImage 113MB): segura tecla, fala, texto cola no cursor — substitui Wispr Flow (US$15/mês) offline, sem conta. Na VM headless não há microfone/cursor, e o motor (Whisper/Parakeet local) é o mesmo que o faster-whisper já testado em `tools/voz-cortes/` faz pra legenda/corte. Se o Elton quiser ditado no PC/Mac dele: baixar do github.com/cjpais/Handy. Sem limpeza de texto por IA (transcreve como falado). |
+
+## 15 repos "Claude editor de vídeo" — auditados 14/12/2026 (imagem do Elton)
+
+Auditoria somente leitura (existência, licença, segurança) de cada repo; só método reescrito entrou nas skills donas, nenhum pacote instalado. Nenhum bloqueado por malícia confirmada.
+
+| # | Repo | Licença | Veredito | Onde entrou |
+|---|---|---|---|---|
+| 01 | yt-dlp/yt-dlp | Unlicense | ✅ Já instalado/testado; manter. Só conteúdo público c/ crédito, nunca cookies IG | já estava |
+| 02 | openai/whisper | MIT | ➖ Não instalar; faster-whisper da casa superior em CPU | já estava |
+| 03 | kajisho5/ffmpeg-skill | MIT | ✅ Método: fluxo verificável, cadeia única, checklist QC. Não instalar pacote/MCP (setup roda sudo apt) | `edicao-video`, `reels-cortes-legendas` |
+| 04 | ychol-kr → **ychoi-kr**/claude-ffmpeg-skill | MIT | ❌ Descartado: genérico, parado >1 ano, README sugere curl\|bash | — |
+| 05 | kurbaiteev → **kurbaitaev**/ghost-editor | MIT | ✅ Método: gate de aprovação, corte por palavra, QA mensurável. Não instalar (Mac, ~4GB, Gemini) | `edicao-video`, `reels-narrados` |
+| 06 | AgriciDaniel/claude-shorts | MIT | ✅ Método: rubrica 5 dimensões, boundary snapping. Setup pesado não instalar | `reels-cortes-legendas` (fonte já era dela) |
+| 07 | CloudAI-X/threejs-skills | MIT | ➖ Texto puro limpo; sem ramo novo agora — 3D é p/ site, frasco 3D rejeitado (Regra 0). Referência se vitrine 3D no site um dia | aqui (referência) |
+| 08 | impertio-studio/threejs-claude-skill-package | — | ❌ 404, não existe | — |
+| 09 | iart-ai/motion-skills | MIT | ✅ Método seletivo; resto funil pago/MCP não usar | `motion-design`, `video-remotion` |
+| 10 | Barty-Bart/motion-graphics | MIT | ✅ Método: B-roll por palavra, SFX no beat c/ licença. SAM2 pesado, só QC | `motion-design`, `edicao-video` |
+| 11 | mattypark/Motion-graphics-skill | nenhuma | ✅ Só método reescrito: contact sheet, analyze_ref, beats/LUFS, manifest. Install do README 404; chaves em .env proibido (cofre) | `edicao-video`, `motion-design` |
+| 12 | LPengYang/MotionClone | nenhuma | ❌ GPU-only (cuda hardcoded, SD1.5/AnimateDiff .ckpt); clonar movimento fere Regras 0/4 | — |
+| 13 | Bujiazi/MotionClone | nenhuma | ❌ Mesmo repo do 12 (redirect), duplicado na imagem | — |
+| 14 | heygen-com/hyperframes | Apache-2.0 | ⚠️ Já nosso: CLI roda, render bloqueado sem Chrome headless. Skills novas como referência; cloud/auth HeyGen não usar | `motion-design` + já estava |
+| 15 | zhuyansen/awesome-claude-video-skills | CC0 (lista) | ➖ Índice de descoberta (678 repos); selo "security-graded" é modelo lendo README, não auditoria — candidato futuro passa pela auditoria da casa | aqui (índice) |
