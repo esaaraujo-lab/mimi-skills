@@ -410,6 +410,125 @@ creme. Fechamento: azul-marinho, "Chama no WhatsApp" em bold creme +
 
 O azul-marinho #2B2D4A é tom próprio deste formato (exceção), distinto do #1A2E5A do sistema 60-30-10.
 
+### 3.10 Dialetos por modelo — FLUX, Qwen-Image-Edit, Veo, Wan (13/12/2026)
+
+Pesquisa externa de 13/12/2026 (ordem do Elton): fontes oficiais primeiro,
+método/texto só, nada instalado/executado. O prompt-base (§3.3/§3.4) continua
+o mesmo; o que muda é a **tradução para o dialeto do modelo**. Regras 0–4 por
+cima de tudo: foto real sempre, sem colagem, sem texto na imagem gerada,
+metadados MiMi, vídeo sem balanço/tremor (exceção nomeada Girl Zoom In).
+
+| Modelo | Dialeto em 1 linha | Negativo? |
+|---|---|---|
+| FLUX.2 (BFL) | Assunto + Ação + Estilo + Contexto, prosa, o importante primeiro | **Não existe** — só descrição positiva |
+| Qwen-Image-Edit | Instrução de edição (comando), 1–3 frases, lista do que fica | Não inventar campo; seguir a rota |
+| Veo (T2V) | Cinematografia + Assunto + Ação + Contexto + Estilo/Ambiente + som rotulado | Exclusão específica em prosa |
+| Veo/Wan (I2V) | Só movimento + câmera + áudio (a hero já fixa assunto/cena/estilo) | Wan local/API: lista curta; ver versão |
+| Wan 2.2 (T2V) | Assunto + Cena + Movimento + controle estético + estilização | Lista curta, só modos de falha vistos |
+
+#### FLUX.2 — guia oficial BFL + skill oficial `black-forest-labs/skills` (MIT)
+
+- **Sem prompt negativo** (BFL, literal): o bloco negativo MiMi (§3.3) NÃO vai
+  para a FLUX — converter cada proibição em descrição positiva do resultado:
+  "no text" → "clean, blank lower third, plain unmarked surfaces";
+  "distorted bottle" → "the exact bottle from the reference photo, sharp
+  label, intact cap, true proportions"; "collage" → "bottle born with the
+  scene, coherent light, contact shadow and reflection on the surface".
+- **Ordem pesa**: assunto → ação → estilo crítico → contexto essencial →
+  detalhe secundário. Comprimento útil: 30–80 palavras na maioria das peças.
+- **Hex amarrado ao objeto**, com a palavra "color"/"hex" antes do código:
+  "background color #1A2E5A" (variante azul) — nunca "#1A2E5A somewhere".
+  É assim que a paleta 60-30-10 entra na FLUX com precisão.
+- **JSON só para cena complexa/multi-assunto** ou iteração por elemento
+  (schema BFL: `scene`, `subjects[]` com `description/position/action`,
+  `style`, `color_palette`, `lighting`, `mood`, `background`, `composition`,
+  `camera{angle,lens,depth_of_field}`). Peça de 1 frasco: prosa é igual e
+  mais simples. JSON não é desculpa p/ pedir texto/tipografia — proibido aqui.
+- **Multi-referência com papel nomeado** (edição [pro]: até 8 refs a 1MP de
+  saída): "the perfume bottle from image 1, the stone surface from image 2" —
+  cada entrada com função explícita. Na MiMi a ref. 1 é sempre a foto real do
+  produto (Regra nº 0); ref. de estilo nunca substitui o frasco.
+- Rota/custo/chave: skill `imagem-flux`. Aqui só o dialeto.
+
+#### Qwen-Image / Qwen-Image-Edit — repo oficial `QwenLM/Qwen-Image` (Apache-2.0)
+
+- **Edição é comando, não legenda**: "Replace the background with …; keep the
+  bottle, cap and label exactly as in the photo unchanged." Instrução completa
+  carrega 5 slots (do rewriter oficial `polish_edit_prompt`): tipo de tarefa
+  (add/remove/replace/change) + entidade-alvo + posição + quantidade +
+  atributos. Vago = o modelo inventa o resto.
+- **Lista do que fica (keep-list) é obrigatória** em edição local — é a trava
+  do rótulo: frasco, tampa, cor, forma e texto do rótulo intactos.
+- **Uma edição por passada**; encadear 2–3 passadas curtas vence um prompt
+  composto (fundo → luz → detalhe). Cada passada confere o rótulo antes da próxima.
+- **Multi-imagem**: dizer de qual imagem vem cada elemento ("the bottle from
+  Picture 1 on the stone from Picture 2"); estilo descrito por traços visuais
+  (não só pelo nome) e no fim do prompt.
+- **Rewriter**: o oficial recomenda reescrita p/ estabilidade da edição; se a
+  rota não reescreve, escrever já reescrito (direto, específico, keep-list).
+  Não mandar foto do produto p/ rewriter externo sem ordem do Elton.
+- A força do Qwen em **editar texto na imagem não se usa** na MiMi (imagem
+  gerada é limpa; texto é do builder). Detalhe pequeno (rótulo longe) se
+  resolve com recorte da foto real, não com prompt mais longo.
+- T2I do zero não é modo MiMi; Qwen aqui é rota de edição a partir da foto real,
+  e só com chave/rota confirmada em `imagem-ia`.
+
+#### Veo — fórmula oficial Google × lei da casa
+
+- T2V oficial: `[Cinematografia] + [Assunto] + [Ação] + [Contexto] +
+  [Estilo & Ambiente]`, som rotulado no fim (`SFX: …`, `Ambient noise: …`).
+  Isso NÃO revoga a lei PERSONAGEM PRIMEIRO (§3.4) no nosso padrão I2V:
+  com a hero como primeiro frame, o prompt é movimento (3 beats) + 1 frase de
+  câmera + áudio — não re-descrever a cena. Câmera-primeiro só se um dia houver
+  T2V autorizado pelo Elton.
+- **Um movimento de câmera por clipe**, vocabulário exato (§3.4), sempre suave
+  e contínuo (Regra nº 4). "Handheld float/breath-like" de biblioteca externa
+  é balanço disfarçado — proibido, salvo exceção nomeada Girl Zoom In.
+- Diálogo: guias recentes do Veo divergem (aspas × dois-pontos sem aspas).
+  Não trocar o padrão da casa (§3.4, aspas) sem teste aprovado pelo Elton;
+  registrar no prompt qual sintaxe foi usada.
+- Exclusão no Veo é específica e em prosa ("empty stone surface, plain
+  background"), não lista negativa genérica.
+
+#### Wan 2.2 — `Square-Zero-Labs/video-prompting-skill` (Apache-2.0, método)
+
+- Fórmulas: básica `Assunto + Cena + Movimento`; avançada soma controle
+  estético (luz, plano, ângulo, lente, câmera) + estilização. I2V: só
+  `Movimento + Câmera` (igual à nossa regra I2V).
+- **Movimento com amplitude, velocidade e efeito** nomeados ("mist drifts
+  slowly left to right", "condensation slides down the bottle") — advérbio
+  faz o trabalho; ação sem tamanho/ritmo congela ou exagera.
+- **2–6 âncoras estéticas, iguais entre tentativas** da mesma peça (luz, plano,
+  tom) p/ reduzir deriva entre variantes — mesmo princípio do vocabulário fixo
+  dos keyframes N+1 (§3.4).
+- Negativo Wan (local/API, conforme a versão): lista curta só com o modo de
+  falha já visto ("blurred label, extra bottle, shaky camera"), nunca a lista
+  genérica inteira. Versões sem campo negativo: converter p/ positivo, como na FLUX.
+- Wan não é rota ativa da MiMi (§5.1): dialeto guardado p/ quando o Elton ordenar.
+
+#### Folha de referência do produto (adaptado de character sheet)
+
+De `Square-Zero-Labs` (folha de personagem p/ consistência I2V), adaptado:
+antes de série/vídeo longo, montar a **folha do frasco** só com fotos reais —
+frente, detalhe do rótulo, tampa — e referenciar cada uma com papel nomeado
+nos prompts seguintes. Consistência vem da foto, nunca de descrição inventada
+do frasco (Regra nº 0).
+
+#### Bibliotecas de prompts — o que NÃO entrou (auditoria 13/12/2026)
+
+- `awesome-image-video-prompts` (AgentCraft): prompts copiados verbatim de
+  criadores (direitos deles) + código/títulos GPL-3.0 — não copiar prompt alheio.
+- `cclank/lanshu-awesome-ai-video-kit` (MIT, 604 prompts): biblioteca não
+  copiada (prompt alheio/modelo fora do padrão; GitHub respondeu 429 ao
+  conversor — não lida integralmente). Candidata a consulta pontual, com auditoria.
+- `ninglee47/ai-shortfilm-prompts-antigravity`: MIT próprio + prompts originais
+  Mx-Shell em licença dual/ARR; "handheld float" fere a Regra nº 4. Descartado.
+- `rockbenben/img-prompt` (código MIT, biblioteca agregada de terceiros,
+  tradutor manda texto p/ endpoint externo): não instalar/usar; taxonomia de
+  tags já coberta pelo vocabulário da §3.4.
+- `alindevx00x/promptimage`, `jr-mccoy/prompt-agent-engineering`: licença não
+  confirmada na busca — sem incorporação.
+
 ## 4. Regras do QC que se aplicam (resumo — valem integralmente como escritas no BRAND-CONTEXT e na skill `qc`)
 
 - **Regras nº 0–3 do QC:** imagem modelo, padrão J'adore, nunca colagem, metadados da MiMi — ler o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` antes de criar.
@@ -476,3 +595,4 @@ Nota (revisão 13/12/2026): os caminhos `*/SKILL.md` desta lista são das **font
 - `michaelboeding/video-generation` — resumo publicado no SkillMD (repositório GitHub não localizado na busca — não acessado)
 - `calesthio/generative-media-skills` — README lido integralmente; `midjourney-image/SKILL.md` não aberto diretamente (resumos publicados)
 - `imooooc/video-to-prompt` — **não acessado** (só o artigo que o descreve)
+- Pesquisa 13/12/2026 (§3.10, ordem do Elton — método/texto só, nada instalado/executado; páginas lidas via conversor `pdf-to-md`): guia oficial de prompting FLUX.2 da Black Forest Labs (docs.bfl.ai) + `black-forest-labs/skills` — `flux-image-best-practices` (MIT; GitHub deu 429 ao conversor, conteúdo confirmado pelo guia oficial e resumos de registro); `QwenLM/Qwen-Image` README oficial (Apache-2.0, rewriter `polish_edit_prompt`); fórmula oficial Veo do Google (via guias que a citam); `Square-Zero-Labs/video-prompting-skill` — referência Wan 2.2 (Apache-2.0, lida via conversor). Descartadas com motivo na §3.10: `awesome-image-video-prompts`, `cclank/lanshu-awesome-ai-video-kit`, `ninglee47/ai-shortfilm-prompts-antigravity`, `rockbenben/img-prompt`, `alindevx00x/promptimage`, `jr-mccoy/prompt-agent-engineering`.

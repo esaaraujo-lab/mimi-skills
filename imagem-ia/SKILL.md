@@ -98,7 +98,7 @@ Prompt de geração parte da sensação que o perfume causa (frasco = prova, nã
 ### Antes de gerar: 3 travas
 1. **Ordem do Elton para IA neste caso** (Python é o padrão) + foto-modelo real anexada. Sem foto: parar (Regra nº 0). Foto de pessoa nunca em rota que distorce (Horde vetado para Fabiana).
 2. **Rota viva conferida hoje:** tabela §1 + gerador grátis §5 — chave/saldo/cota são fatos com data; prometer geração com rota travada (Z.ai saldo, SiliconFlow sem chave) é erro de planejamento, não azar. Chave só pela entrada segura, nunca no chat/arquivo.
-3. **Prompt pronto antes de gastar geração:** `prompts-mimi` — bloco fixo MiMi + negativo + dados do catálogo; em edição por referência, descrever só o que muda (não re-descrever frasco/rótulo travados na foto); prosa coerente, luz explícita, cada palavra carregando peso.
+3. **Prompt pronto antes de gastar geração:** `prompts-mimi` — bloco fixo MiMi + dialeto do modelo (§3.10; negativo só onde o modelo aceita) + dados do catálogo; em edição por referência, descrever só o que muda (não re-descrever frasco/rótulo travados na foto); prosa coerente, luz explícita, cada palavra carregando peso.
 
 ### Geração e conferência
 1. Hero primeiro, sozinha. Conferir a olho contra a foto real: rótulo lê igual, tampa/forma/cor intactas, frasco inteiro sem corte, cena integrada (luz/sombra coerentes, sem cara de colagem). Distorceu → descartar só ela, corrigir 1 variável do prompt (luz, composição ou beat) e regenerar só ela.

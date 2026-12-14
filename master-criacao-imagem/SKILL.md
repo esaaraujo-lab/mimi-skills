@@ -80,7 +80,7 @@ Das regras de ouro de novembro (pasta Muse.ai, acervo em `qc/arquivo-novembro-20
 
 ### Decisão de rota em 4 perguntas (antes de abrir qualquer sub-skill)
 1. **Tem foto real aprovada?** Não → parar e avisar (Regra nº 0). Foto de banco (`busca-imagens-banco`) serve para fundo/prop/ingrediente atmosférico, nunca substitui o frasco.
-2. **A cena existe na foto ou precisa nascer?** Existe/compor texto/fundo estendido/recorte → `imagem-python` (padrão). Precisa de cena nova integrada → IA só com ordem do Elton (`imagem-ia` status de chave primeiro; prompt em `prompts-mimi` com bloco fixo + negativo; hero primeiro, conferir rótulo antes do resto — `foto-produto` passos 6–7).
+2. **A cena existe na foto ou precisa nascer?** Existe/compor texto/fundo estendido/recorte → `imagem-python` (padrão). Precisa de cena nova integrada → IA só com ordem do Elton (`imagem-ia` status de chave primeiro; prompt em `prompts-mimi` com bloco fixo + dialeto do modelo (§3.10; FLUX sem negativo); hero primeiro, conferir rótulo antes do resto — `foto-produto` passos 6–7).
 3. **É foto de produto para loja/anúncio ou peça de feed?** Loja/anúncio → `foto-produto` (slots hero/ângulo/escala/detalhe/lifestyle, veredito manter/talvez/rejeitar). Feed/story → skill do tipo (§2 da árvore).
 4. **Vai virar vídeo?** Nascer já 9:16 nativo quando possível — crop de cobertura de slide 4:5 corta pontas de frase (limitação registrada em `reels-transicoes`); fundo desfocado da própria foto é colagem e reprova.
 

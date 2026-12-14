@@ -95,3 +95,6 @@ Ver também: `boa-noite-ritual` (carrossel 7 slides, formato ocasional), `tweet`
 
 ### Aceite
 Formato/frase/foto inéditos na sequência, QC 0 falhas, aprovação registrada, POSTADOS atualizado.
+
+### Storymodel — inventário (busca 13/12/2026)
+A prancha original do storymodel (lote La Nuit 30/11) nunca chegou ao workspace nem ao Drive; o modelo vive nos slides de `qc/carrossel/la-nuit-tresor-boa-noite/` e na peça recriada `qc/gerados/boa-noite-la-nuit/boa-noite-hoje-30-11-storymodel.jpg` (Formato A). Não existe storymodel do Elton. Inventário completo: `qc/storymodel/INVENTARIO.md`.
