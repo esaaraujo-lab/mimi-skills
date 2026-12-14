@@ -132,13 +132,23 @@ Testado na VM a partir do pipeline @leopavan.ia (reel DgqYXBctuyZ): `~/workspace
   é referência, nunca peça (Regra nº 0).
 - **HyperFrames** (heygen-com/hyperframes, Apache-2.0): vídeo = HTML +
   GSAP → MP4 determinístico, alternativa ao Remotion sem React.
-  CLI 0.10.42 testada (`init` portrait 1080×1920 ok em
-  `tools/hyperframes/teste-mimi`, sempre `--skip-skills` e `TMPDIR` no
-  workspace), mas **render bloqueado nesta VM**: exige Chrome Headless
-  Shell (~512MB) em cache de pais privados e o home é group-writable;
-  /tmp tem 512MB. Destrave nomeado: `HYPERFRAMES_BROWSER_PATH` com
-  Chrome instalado. Enquanto isso, rota de vídeo programático da casa
-  segue Remotion/ffmpeg. Detalhe e licenças: skill `ferramentas-ia`.
+  **Render destravado e testado 14/12/2026** (ordem do Elton): Chrome
+  Headless Shell oficial 159.0.8154.59 instalado em
+  `~/workspace/tools/chrome-headless/` (282MB) via
+  `npx --yes @puppeteer/browsers install chrome-headless-shell@stable
+  --path ~/workspace/tools/chrome-headless`. Comando que funciona:
+  `cd ~/workspace/tools/hyperframes/teste-mimi && TMPDIR=~/workspace/tools/tmp
+  HYPERFRAMES_SKIP_SKILLS=1
+  HYPERFRAMES_BROWSER_PATH=~/workspace/tools/chrome-headless/chrome-headless-shell/linux-159.0.8154.59/chrome-headless-shell-linux64/chrome-headless-shell
+  npx --yes hyperframes@0.10.42 render --workers 1 --output teste-mimi.mp4`
+  → MP4 H.264 1080×1920, 30fps, 2,0s, 60 frames, 8,0KB, render em
+  3m14s (captura screenshot/software GPU, lenta: ~2,4s por frame de
+  vídeo — composição pesada pode travar; `--workers 1` pela RAM).
+  Pegadinhas: `--skip-skills` é flag do `init`, **não** do `render`
+  (render rejeita; usar env `HYPERFRAMES_SKIP_SKILLS=1`); sem
+  `HYPERFRAMES_BROWSER_PATH` ele tenta baixar Chrome pra cache de
+  pais privados e falha (home group-writable, /tmp 512MB). Detalhe e
+  licenças: skill `ferramentas-ia`.
 
 ## Método dos 15 repos "Claude editor de vídeo" (auditados 14/12/2026)
 
@@ -211,9 +221,10 @@ subpastas fixas — nada solto na raiz do rascunho:
 ### Rotas e estado real na VM
 - Ferramentas do fluxo já instaladas/testadas: ffmpeg, faster-whisper,
   Remotion, Node. **HyperFrames** é a rota de animação HTML+GSAP do
-  reel, mas o render segue **bloqueado nesta VM** (Chrome Headless
-  Shell; destrave nomeado na seção HyperFrames acima) — enquanto
-  isso, overlay/animação sai por Remotion/ffmpeg.
+  reel, com render **destravado 14/12/2026** (Chrome Headless Shell
+  em `tools/chrome-headless/`, comando na seção HyperFrames acima) —
+  lento em software GPU, então overlay/animação segue Remotion/ffmpeg
+  por padrão e HyperFrames entra quando o HTML+GSAP compensar.
 - Referência de estilo (vídeo de terceiro) é análise, nunca peça
   (Regra nº 0); bruto da Fabiana segue voz dela, Kokoro só rascunho.
 
@@ -235,12 +246,13 @@ Conceito que entra na casa, sem instalar o repo:
   e fonte pequena sinalizados no preview, nunca no post.
 - **Áudio fechado em −14 LUFS**, música/SFX sintetizados e sincronizados
   ao movimento; trocar música/voz sem re-renderizar a imagem.
-- **Veredito na VM: bloqueado, igual ao HyperFrames.** Exige Google
-  Chrome (puppeteer-core + hyperframes nas dependências) — a VM não
-  tem Chrome e o render HTML→MP4 trava no mesmo ponto. Cena escrita
-  por IA exige chave Anthropic/Claude Code ou agente externo via
-  MCP/REST (nós seríamos esse agente, mas o render continua sem
-  Chrome). Voz só EN/VI, sem pt-BR — narração segue Fabiana/Kokoro.
-  Módulo de edição pede ~6 GB (Whisper large-v3). Destrave: Chrome
-  instalado na VM (mesma decisão do HyperFrames); até lá, método
-  aplicado em Remotion/ffmpeg.
+- **Veredito na VM: não instalado; pré-requisito de Chrome cumprido
+  14/12/2026.** Exige Google Chrome (puppeteer-core + hyperframes nas
+  dependências) — o Chrome Headless Shell instalado pro HyperFrames
+  (`tools/chrome-headless/`) cobre esse ponto, mas o LumReels em si
+  segue sem instalar/testar (código clonado não passou na verificação
+  de execução; testar exige autorização nomeada do Elton). Cena
+  escrita por IA exige chave Anthropic/Claude Code ou agente externo
+  via MCP/REST. Voz só EN/VI, sem pt-BR — narração segue
+  Fabiana/Kokoro. Módulo de edição pede ~6 GB (Whisper large-v3).
+  Método aplicado em Remotion/ffmpeg/HyperFrames.
