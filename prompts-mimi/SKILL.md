@@ -514,6 +514,13 @@ frente, detalhe do rótulo, tampa — e referenciar cada uma com papel nomeado
 nos prompts seguintes. Consistência vem da foto, nunca de descrição inventada
 do frasco (Regra nº 0).
 
+**Folha de referência da Fabiana (pranchas do Elton, 13/12/2026):** em
+`qc/storymodel/` — storyboard "Model Study" 20 cenas (vestido verde-azulado
+com rosa: frente/perfil/expressões) e prancha ensaio vestido dourado em
+jardim (painéis 1–7, 12–20; faltam 8–11). Usar como referência de
+rosto/pose/expressão dela em prompts de imagem/vídeo, com papel nomeado;
+referência aprovada, nunca apagar. Inventário: `qc/storymodel/INVENTARIO.md`.
+
 #### Bibliotecas de prompts — o que NÃO entrou (auditoria 13/12/2026)
 
 - `awesome-image-video-prompts` (AgentCraft): prompts copiados verbatim de
