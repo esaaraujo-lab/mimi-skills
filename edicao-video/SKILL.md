@@ -121,3 +121,21 @@ Testado na VM a partir do pipeline @leopavan.ia (reel DgqYXBctuyZ): `~/workspace
 - **FreeVideo** (`FlashML-org/FreeVideo`, MiniMax H3 local): exige RTX 30+ 8 GB VRAM + 16 GB RAM — **não roda na VM** (sem GPU, 7,8 GiB RAM). Se o Elton gerar num PC/Mac com GPU dele, o mp4 entra aqui como clipe comum: conferir balanço/tremor (Regra nº 4), aplicar 0,75x padrão, Girl Zoom In só como zoom contínuo numa direção, legenda queimada fora do frasco, metadados MiMi e QC antes de postar. Pesos H3 têm licença com restrições — conferir uso comercial antes de peça de venda.
 - **Open Generative AI** (`Anil-matcha/Open-Generative-AI`): vídeo é nuvem paga via Muapi (não é grátis; local exige GPU). Sem ordem + orçamento do Elton, não usar; as rotas de vídeo da casa seguem no `gerar.py` (skill `imagem-ia` §5).
 - Detalhe e números: `~/workspace/tools/gerador-gratis/testes/inventario/open-generative-ai-freevideo.md`; tabela na skill `ferramentas-ia`.
+
+## HyperFrames + yt-dlp (reel DguiD4wBC13, testado 13/12/2026)
+
+- **yt-dlp** ✅ incorporado: `~/workspace/tools/yt-dlp <url>` (wrapper com
+  `--js-runtimes node`; venv sem certifi por causa da CA do proxy).
+  Baixar referência pública pra análise/corte de estudo
+  (`--download-sections "*0-5"` pra trecho). Instagram sem login não
+  baixa — reel IG pela rota instagram-cli da casa. Material de terceiro
+  é referência, nunca peça (Regra nº 0).
+- **HyperFrames** (heygen-com/hyperframes, Apache-2.0): vídeo = HTML +
+  GSAP → MP4 determinístico, alternativa ao Remotion sem React.
+  CLI 0.10.42 testada (`init` portrait 1080×1920 ok em
+  `tools/hyperframes/teste-mimi`, sempre `--skip-skills` e `TMPDIR` no
+  workspace), mas **render bloqueado nesta VM**: exige Chrome Headless
+  Shell (~512MB) em cache de pais privados e o home é group-writable;
+  /tmp tem 512MB. Destrave nomeado: `HYPERFRAMES_BROWSER_PATH` com
+  Chrome instalado. Enquanto isso, rota de vídeo programático da casa
+  segue Remotion/ffmpeg. Detalhe e licenças: skill `ferramentas-ia`.

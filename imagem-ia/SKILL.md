@@ -101,6 +101,17 @@ Testado com chamada real em 13/12/2026:
   com chave entra no `auto`, `--foto` = image-to-video. HF Space oficial
   Wan-AI/Wan2.1 em erro 503, Wan2.2-S2V é speech-to-video, local inviável
   sem GPU (RAM livre ~1,2GB). Dialeto de prompt Wan: prompts-mimi §3.10.
+- **LongCat-Video adicionado (13/12 noite, ordem do Elton):** Meituan,
+  13.6B, pesos MIT — texto/foto→vídeo 720p, continuação e Avatar
+  áudio→personagem. Sem rota grátis via código: local pede ~83GB de
+  pesos + GPU 12–16GB (ComfyUI fp8) a 80GB (oficial), VM sem GPU;
+  Pollinations não tem LongCat (533 modelos conferidos 13/12); HF Space
+  oficial só Avatar 1.5 (foto+áudio, cota ZeroGPU). Rota no gerar.py:
+  `--rota longcat` via fal.ai **pago** (`FAL_KEY` do cofre; distilled
+  480p US$0,005/s padrão, 720p US$0,04/s; `--foto` = image-to-video),
+  endpoint documentado e **não testado ao vivo**; no `auto` só com chave,
+  depois das rotas grátis. LongCat-Flash é texto: API longcat.chat com
+  500 mil tokens/dia grátis por conta, chave própria.
 - **Open Generative AI + FreeVideo auditados (13/12 noite, reels
   @carlosgpt_/@ohenriquedaia):** nenhum vira rota. Open Generative AI
   (`Anil-matcha/Open-Generative-AI`, MIT) é interface grátis com geração

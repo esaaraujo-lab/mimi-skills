@@ -102,3 +102,15 @@ Hero animada 7,6–10,8s (1 cena + 2 falas; ex. Flower 10,8s, 212 VIP Rosé 10,2
 
 ### Aceite
 Roteiro conferido contra catálogo, hero real no frame 1, voz certa para o formato, legenda legível no celular, QC/aprovação, POSTADOS. Comandos: `comandos-muse-mimi` 27, 44, 107, 110.
+
+## Voz: Chatterbox e Handy avaliados (reel DguiD4wBC13, 13/12/2026)
+
+- **Chatterbox** (resemble-ai/chatterbox, MIT): clona voz de 5–10s e tem
+  modelo pt-BR, mas os pesos somam ≈3,2GB + torch — não cabe nos
+  1,1–1,7GB livres típicos da VM; não instalado. Projeto aposentado
+  (ago/2026, arquivo MIT, marca d'água Perth na saída). Narração final
+  segue voz clonada da Fabiana; rascunho segue Kokoro
+  (`tools/voz-cortes/`). Revisitar só se a VM ganhar RAM/GPU.
+- **Handy** (cjpais/Handy, MIT): ditado desktop offline tipo Wispr Flow
+  — útil no computador do Elton, inútil na VM headless; transcrição da
+  casa segue faster-whisper local. Detalhe: skill `ferramentas-ia`.
