@@ -98,3 +98,18 @@ Ver também: `arte-algoritmica` (fundos generativos nas paletas P01–P12) e `de
 ## Relacionadas
 
 `qc` (padrão visual) · `tweet`/`tweet-fundo-fixo` (fundos fortes) · `marca-mimi` (azul/dourado) · `regras-de-ouro`
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento de escolha e aplicação:**
+1. Partir do formato e do slot: paleta por formato (tabela acima) ou banco P01–P12 quando a edição pede rotação; P01 é a padrão que amarra o feed.
+2. Conferir em `postados` a paleta da peça anterior do mesmo formato — nunca repetir em dois posts seguidos do mesmo formato; Tweet e 5 Mentiras têm rotação própria (detalhe nas skills donas).
+3. Aplicar por área, não por intenção: 60% fundo, 30% UM bloco/faixa/cartão por slide, 10% só rótulo/filete/CTA. Destaque acima de ~10% da área vira segunda dominante e quebra o sistema.
+4. Texto: claro sobre escuro, escuro sobre claro, contraste conferido antes do QC (`legendas-instagram`); rodapé sempre dourado ou creme.
+5. Registrar a paleta usada junto com a peça em POSTADOS — sem registro, a rotação não é controlável.
+
+**Exemplo da casa:** edição 1 verdade+mentira (aprovada 05/12) rodou P01 → P04 → P05 → P06 → P02 slide a slide, verdade em tom claro e mentira em tom escuro da mesma paleta: a cor codifica o tipo e nenhuma paleta repete em sequência. J'adore (P02 bege) é referência de qualidade, não a base de toda peça nova.
+
+**Erros registrados a evitar:** bege como base por hábito depois da ordem do azul forte (05/12); secundária em três elementos ao mesmo tempo; dourado espalhado como fundo; paleta nova inventada fora de P01–P12; repetir paleta porque "combinou" sem olhar o post anterior do formato; fundo de banco/generativo fora da paleta escolhida.
+
+**Critério de aceite/QC:** proporções 60/30/10 visíveis na peça, contraste legível no tamanho final, paleta diferente da anterior do formato e registrada. Fundo fora do bege não é erro — é o padrão; erro é fugir do sistema.

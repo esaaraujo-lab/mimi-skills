@@ -431,3 +431,18 @@ Estes mecanismos também viralizaram (números na Parte A) e viram posts com 1 a
 7. [ ] Consultei o POSTADOS.json (autoritativo, 217 itens) (não repetir perfume/tema).
 8. [ ] Nada de fogo real, nada de prêmio que não posso cumprir, nada de promessa falsa.
 9. [ ] Rascunho pronto — **esperar a aprovação do Elton** antes de postar.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (adaptar um viral sem copiar):**
+1. Identificar o mecanismo (Parte A3: desafio, identidade, status, emoção, truque visual, rotina, lista, dor+solução, contraste) e escolher 1 das 10 regras da Parte B pelo objetivo/sinal (comando 114 = engenharia reversa; 113 = tendências da semana, confirmado × palpite separados).
+2. Trocar produto/texto/marca pelos da MiMi: só perfume do `CATALOGO.json`, foto real (Regra 0), voz da Fabiana; conferir POSTADOS — mecanismo reutilizado exige gancho/texto/cor/CTA novos.
+3. Aplicar as travas antes de produzir: sem nome designer, sem preço de esgotado, sem promessa de fixação, sem fogo/isqueiro real, e CTA "comenta X" proibido sem exceção (trocar por salvar/marca amiga/DM/WhatsApp — divergência já resolvida nesta skill).
+4. Passar pelo QMN do comando 101: desconhecida entende em segundos? Sinal buscado declarado (salvamento/compartilhamento/permanência) — lembrando o 101: hoje saves/comentários são zero e só 5,3% das views são de não-seguidores, então viral é hipótese de distribuição, não promessa.
+5. Produzir pela skill do formato (v5/Tweet/reels/conselhos), medir em `analytics-perfil` e registrar o que o mecanismo rendeu nesta conta.
+
+**Exemplo da casa:** Regra 4 (saudade) com La Nuit Trésor R$75/25ml, qtd 1 (conferir catálogo): Tweet Tipo 2 com texto NOVO (o texto repetido 9x/7 dias do 101 está aposentado), fecha com "manda para aquela amiga que está longe" — compartilhamento como sinal, preço só na legenda por estar em estoque, 4 links no fim.
+
+**Erros registrados a evitar:** postar produto do breakout que não está no catálogo (Choco Musk/Bianco Latte/Bois Imperial da nota da semana); importar preço em dólar; copiar vídeo/frasco alheio; número viral sem fonte/data/confiança (Parte F).
+
+**Aceite/QC:** checklist da Parte F inteiro, mecanismo nomeado, dado de catálogo conferido no dia, aprovação do Elton antes de produzir/postar.

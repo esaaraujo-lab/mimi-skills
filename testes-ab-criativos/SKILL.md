@@ -137,3 +137,18 @@ Aprendizado: [...]
 - [teste-webapp](../teste-webapp/SKILL.md) — garante que as duas variantes da loja funcionam antes de rodar o teste.
 - [crescimento-instagram](../crescimento-instagram/SKILL.md) — o diagnóstico de crescimento aponta o que testar (gancho, perfil, envios); o teste valida o conserto.
 - [plano-postagem](../plano-postagem/SKILL.md) — as variantes vão ao ar em dias e horários equivalentes, seguindo a grade.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (teste que o volume sustenta):**
+1. Hipótese no formato da skill, nascida de `analytics-perfil`/`pesquisa-cliente` — ex. novembro regra #17: técnica nova testa medido (seg 09:00) com log (`tecnicas-teste-alcance.md`), não no achismo.
+2. Conferir base e amostra ANTES: com mediana de 6 views/post (diagnóstico 101), lift pequeno é indetectável — só diferença grande (gancho/capa/formato novos) e métrica de engajamento/sinal, não venda por variante. Sem amostra, chamar de comparação direcional.
+3. Uma variável por vez; variantes passam no QC (foto real, sem texto na imagem, sem colagem) e no POSTADOS; mesmo perfume/legenda/horário, dias equivalentes, mesma janela de medição (24h).
+4. Não espiar nem parar cedo; fator externo vai p/ o log como ressalva. Ler com IC, não só p-valor; segmento não planejado = exploratório.
+5. Documentar no bloco da skill e registrar vencedor como padrão (onde mais aplicar) ou aprendizado do perdedor no backlog (ICE, 2–4 testes/mês).
+
+**Exemplo da casa:** hipótese — porque o v5 fora do molde (9PM, "desliga o dia") foi o nº 1 do 101 e a fórmula "cheiro X que abraça e fica" ficou abaixo da média, testar gancho de momento do dia × gancho de sensação no mesmo formato v5, perfumes em estoque equivalentes (ex.: Libre Intense R$75/25ml × Classique Femme R$75/25ml — conferir catálogo), métrica primária views/outlier + visitas ao perfil em 24h. Declarar de antemão: direcional, não A/B estatístico.
+
+**Erros registrados a evitar:** testar troca de uma palavra; duas variáveis juntas; parar no primeiro "vencedor" parcial; chamar comparação de teste A/B; variante com preço de esgotado ou CTA "comenta X".
+
+**Aceite/QC:** hipótese/amostra/métrica registradas antes de postar, aprovação do Elton nas duas variantes, log completo com decisão — inclusive quando inconclusivo.

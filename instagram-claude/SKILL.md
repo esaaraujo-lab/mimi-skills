@@ -57,3 +57,18 @@ description: Skill do Claude para o Instagram, adaptada à MAISON de MiMi — op
 4. Registrar em `POSTADOS.json` + `.md` depois de postar/agendar.
 
 Ver também: `master-instagram` (sub-master do ramo Instagram), `instagram-marketing-perfumes` (equipe de marketing da MiMi), `plano-postagem` (horários e grade), `ganchos-virais` (banco de 33 ganchos), `mcps-instagram` (MCPs de Instagram documentados — nenhum instalado).
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (hub, não enciclopédia):**
+1. Antes de escrever: `catalogo-perfumes` + `postados` + `regras-de-ouro`; depois ler só a sub-skill do que vai fazer (legenda, carrossel, stories, reels, plano...).
+2. Adaptar, não transplantar: o que o original fazia com token/URL pública aqui é `instagram-cli` com arquivo local; o que pedia "comment a keyword" aqui é salvar/marcar amiga/WhatsApp.
+3. Peça pronta → QC 0 falhas → aprovação do Elton/marcador → publicar ou agendar pelo caminho único do slot (nunca os dois).
+4. Stories vão pelo cron com marcador (não agendam; figurinha é só no app, pelo Elton); feed agenda com `--publish-at`; reel com `--cover`.
+5. Depois de postar/agendar: registrar em POSTADOS (JSON + MD) e fechar o slot.
+
+**Exemplo da casa:** comandos 30 (v5), 31/32 (Tweet) e 44/73/110 (reel) de `comandos-muse-mimi` só viram peça passando por este hub: sub-skill certa, dado do catálogo, anti-repetição e trava. O diagnóstico 101 (Tweet repetido 9x em 7 dias, 0 saves/comentários em 30 dias) é o que as sub-skills de legenda/gancho existem para corrigir — medindo, não achando.
+
+**Erros registrados a evitar:** ressuscitar `ig_api.py`/token em `.env`; resposta automática de DM/comentário (a MiMi responde manual); humanizador genérico no lugar da voz da Fabiana; `--files` no lugar de `--file` repetido; `--retries` em publicação; mais de 5 hashtags; legenda sem os 4 links da regra 12.
+
+**Critério de aceite/QC:** sub-skill dona seguida, regras da casa por cima do original, QC aprovado, trava respeitada e POSTADOS atualizado. Publicou sem marcador ou sem registro = processo reprovado, mesmo se o post ficou bonito.

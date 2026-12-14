@@ -175,3 +175,21 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 - [reels-transicoes](../reels-transicoes/SKILL.md) — as transições Ken Burns e xfade com easing do reel seguem a Regra 4 e as curvas de easing desta skill.
 - [edicao-video](../edicao-video/SKILL.md) — as montagens usam motion graphics leves, transições e rampas de velocidade, que seguem estes princípios de timing, easing e Regra 4.
 - [qc](../qc/SKILL.md) — a Regra nº 4 do QC (movimento em vídeo) é a versão inegociável destes princípios para reels, stories e stop motion.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Decidir o movimento antes de executar em qualquer rota
+1. Checklist de 8 passos preenchido por escrito: emoção, Premium, propriedade primária, duração, easing, herói (frasco), camadas secundária+ambiente, regras de 1/3. Sem isso, não abrir Remotion/GSAP/stop-motion.
+2. Curva assinatura (0.4, 0, 0.2, 1) em 80% das animações, overshoot 0%, entrada 20px abaixo + fade desacelerando; bouncy/playful só com pedido expresso do Elton.
+3. Em vídeo, Regra 4 manda por cima das tabelas de UI: deriva ≤32px ou zoom ≤5%, uma direção só, sem vai-e-vem/tremor/zoom-out, cena de 2–4s a 0.75x. Exceções nomeadas de movimento (ex.: Girl Zoom In) vivem nas regras donas e não se estendem por analogia.
+4. Diagnosticar pelo sintoma (§10) antes de mexer: robótico = easing/arco, plano = camada faltando, distrai = amplitude/elementos demais. Corrigir 1 variável por vez e rever no tamanho real da peça.
+
+### Exemplo da casa
+Entrada de card de Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo) em reel: frasco herói entra primeiro com a curva assinatura, sombra 50ms depois, conteúdo 100ms após pousar, pétala ambiente sutil sem roubar foco — e nada disso vira balanço do quadro.
+
+### Erros a evitar
+- Linear em movimento espacial, só opacidade em mudança importante, stagger total ≥500ms, shake como enfeite.
+- Conectar Creator MCP remoto ou mandar brief para servidor de terceiro; renderizar aqui (execução é da rota dona).
+
+### Aceite
+Decisão de movimento registrada (emoção, curva, duração, camadas), Regra 4 conferida, execução entregue à skill dona.

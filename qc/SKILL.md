@@ -156,3 +156,18 @@ a imagem.
 - Nunca usar como referência as imagens geradas de Invictus em `~/workspace/qc/gerados/invictus-victory-116/` — nenhuma passou no QC.
 - Nunca aprovar vídeo com movimento de balanço, tremor, zoom ou pan (Regra nº 4).
 - Nunca inventar critério de aprovação sem o Elton confirmar: as imagens que ele manda para `qc` são APROVADAS e são o padrão.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento de avaliação (nesta ordem, sem pular):**
+1. Identificar a categoria e abrir a referência aprovada da mesma categoria em `~/workspace/qc/` — comparar com o padrão da casa, não com gosto genérico.
+2. Rodar `qc_check.py` (com `--ocr` quando houver texto/rótulo) antes do olho: EXIF, dimensões, duplicata, legenda × catálogo.
+3. Só problema de metadado → `--fix` e revalidar; conteúdo reprovado → descartar só a peça errada e regenerar só ela (Regra nº 0).
+4. Olho humano decide o que a máquina não decide: colagem × integração (Regra nº 2), beleza/composição, rótulo legível e número certo.
+5. Veredito registrado com motivo exato (regra + onde), nunca "não gostei"; aprovado segue para aprovação do Elton/marcador, reprovado volta com a correção nomeada.
+
+**Exemplo da casa:** lote 3 Chance (02/12) — 4 slides APROVADOS pelo verificador; imagem Invictus gerada por IA REPROVADA (sem EXIF, rótulo distorcido pelo Horde, 3 tentativas) e a pasta `gerados/invictus-victory-116/` virou exemplo de reprovação, nunca referência. J'adore No.007 (25ml, R$70, pêra/jasmim — conferir catálogo) é a régua de qualidade, não molde a repetir.
+
+**Erros registrados a evitar:** aprovar colagem sobre blur da própria foto; descartar imagem boa só por metadado; texto escrito na imagem gerada; modelo 3D "parecido" com o J'adore (rejeitado 4x — parecido não é o produto); usar material cancelado como referência (boa-noite La Nuit Trésor, cancelada 01/12, é só arquivo); inventar critério sem o Elton confirmar.
+
+**Critério de aceite/QC:** `qc_check.py` 0 falhas + conferência visual contra a referência da categoria + dados (preço/ml/notas/estoque) batendo com `catalogo-perfumes` + anti-repetição em `postados`. Sem os quatro, não está aprovado — está "quase".

@@ -107,7 +107,7 @@
 - **vendas-alto-valor** — `custom-skills/vendas-alto-valor/SKILL.md` — psicologia de venda (Cialdini, SPIN, ancoragem, Bónus Social). Usar: vender/fechar perfume caro.
 - **instagram-marketing-perfumes** — `custom-skills/instagram-marketing-perfumes/SKILL.md` — equipe de marketing (estrategista, copywriter, diretor de criação, conversão). Usar: roteiros de reels, legendas, stories de venda.
 - **adaptacoes-externas** — `custom-skills/adaptacoes-externas/SKILL.md` — mapa de 14 pacotes externos (manter/trocar/ignorar). Usar: antes de usar qualquer skill/pacote externo.
-- **generate-fresh-ideas** — `custom-skills/generate-fresh-ideas/SKILL.md` — 5 lentes criativas para gerar ângulos novos a partir de uma fonte. Usar: quando o Elton manda material-fonte e pede ângulos novos.
+- **novos-criativos** (remix em 5 lentes) — `custom-skills/novos-criativos/SKILL.md` §"Remix em 5 lentes" — 5 ângulos novos a partir de uma fonte (fusão de `generate-fresh-ideas`, 13/12/2026). Usar: quando o Elton manda material-fonte e pede ângulos novos.
 - **ferramentas-ia** — `custom-skills/ferramentas-ia/SKILL.md` — mapa de ferramentas de IA gratuitas com status real. Usar: antes de escolher ferramenta para gerar/editar.
 - **copy-cheiro-que-fica** — `custom-skills/copy-cheiro-que-fica/SKILL.md` — fórmula de legenda de produto validada ("some vs fica"). Usar: legenda de feed/post (não de carrossel v5).
 - **marca-mimi** — `custom-skills/marca-mimi/SKILL.md` — logo oficial (arquivo único, regras de uso). Usar: para qualquer uso do logo.

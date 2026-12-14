@@ -94,3 +94,22 @@ integrada à cena (Regras nº 0 e nº 2) e dados do catálogo.
 `skill-master` (ramo carrossel), `catalogo-perfumes` (verdade de dados),
 `carrossel-conselhos` e `curiosidades-perfumes` (séries educativas irmãs),
 `sistema-cores-60-30-10`, `ganchos-virais`, `qc`, POSTADOS.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Montar a edição sem virar aula genérica
+1. Slot educativo alternando com Conselhos/Curiosidades/Verdade+Mentira; POSTADOS confere gancho, perfumes de exemplo, paleta e CTA inéditos.
+2. Um perfume real por erro, escolhido pela nota que prova o ponto: evolução/fundo pede composição densa, ocasião pede campo `ocasiao` do catálogo, hype pede contraste de família. Foto real integrada, dado só do catálogo.
+3. Texto lido em voz alta na voz da Fabiana: 1 ideia/slide, frase ≤8 palavras, jargão explicado em 3 palavras ou cortado. Preço só no slide do perfume em estoque; CTA só no slide 7.
+4. Slide 6 é a trava da casa: começar pelo 25ml, nunca decant/amostra que a MiMi não vende — reconferir no catálogo a cada edição, porque estoque muda.
+
+### Exemplo da casa
+Erro 2 (ignorar o fundo) com Bareeq Al Dhahab (100ml, R$257, em estoque — conferir catálogo): topo laranja/bergamota/limão passa, fundo incenso/âmbar/almíscar/madeiras fica. Acerto do slide 6 com Yara Rosa 25ml (R$85, em estoque — conferir catálogo) como começo pequeno real.
+
+### Erros a evitar
+- Copiar texto/perfumes da referência, prometer decant, afirmar fixação além do catálogo.
+- Quatro erros com o mesmo perfume ou mesma foto (vira v5 disfarçado), preço na capa, CTA no meio.
+- Nome de grife designer; casas árabes permitidas (Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf).
+
+### Aceite
+7 slides completos, cada erro provado por um perfume do catálogo, QC/metadados ok, legenda com gancho nos 125 primeiros caracteres + 4 links.

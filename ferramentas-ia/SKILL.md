@@ -77,3 +77,18 @@ Avaliação anterior (02/12/2026, post do @isaque.ia, "Seis IAs chinesas, todas 
 - **Regra 11:** perfume sem estoque vai sem preço em lugar nenhum.
 - **Regra 12:** toda postagem termina com os 4 links da loja, nesta ordem (Instagram, loja, Marketplace, Facebook).
 - Texto integral das regras em `mimi-criativos/BRAND-CONTEXT.md` e na skill `qc`.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento de escolha de rota:**
+1. Nomear a tarefa (texto, edição de imagem, foto→vídeo, voz, leitura de PDF) e só então abrir a tabela — ferramenta não se escolhe por hype de post.
+2. Conferir o status real registrado e, se a decisão envolve pagar/prometer, a página oficial no dia: limite, marca d'água, licença comercial e saldo mudam sem aviso.
+3. Rota viva e gratuita primeiro; rota bloqueada (sem saldo, sem chave, verificação pendente) se declara bloqueada com o destrave nomeado — nunca se promete como funcionando.
+4. Material sensível não vai para nuvem de terceiro: PDF/leitura passa antes pelo conversor local (Regra de Ouro); chave só pela entrada segura/cofre.
+5. Saída de qualquer ferramenta passa pelo mesmo funil da casa: foto real (Regra nº 0), anti-colagem, metadados MiMi, QC e aprovação do Elton.
+
+**Exemplo da casa:** Z.ai imagem/vídeo testados 02/12 e bloqueados por saldo insuficiente — texto GLM funciona, imagem/vídeo não se promete até recarregar. Dreamina grátis sai com marca d'água (reprova no QC; decisão registrada de cortar e ainda assim passar pelo QC) e MiniMax só com a voz da Fabiana autorizada, conferindo o plano antes de uso comercial.
+
+**Erros registrados a evitar:** copiar número de crédito/preço de post como fixo; colar dado sensível em chat de nuvem; clonar voz de outra pessoa; usar pesos/ferramenta com restrição comercial como se fosse livre; adotar o CTA/formato do post-fonte como se fosse da MiMi; instalar MCP/ferramenta com chave embutida de terceiro.
+
+**Critério de aceite/QC:** rota escolhida com status conferido e datado, custo/limite conhecidos antes do uso, e peça final aprovada no QC da casa. Status não confirmado = "a confirmar", escrito assim.

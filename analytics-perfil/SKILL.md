@@ -114,3 +114,17 @@ Regra de ouro se um dia ligar: **começar pelo somente-leitura** (nelsonrogers).
 ## Relacionadas
 
 `crescimento-instagram` (auditoria e ações) · `instagram-claude` · `plano-postagem`
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (leitura semanal/mensal):**
+1. Extrair do Insights nativo/conector ou de números colados pelo Elton; transcrever print p/ tabela antes de analisar. Campo ausente = lacuna nomeada, nunca zero inventado.
+2. Rankear por múltiplo de outlier (views/mediana) e envios por alcance — nunca views brutas. Comandos 105/112 (diagnóstico) e 120 (revisão por sinais) são os atalhos; o framework é o METER daqui.
+3. Separar VISTO × PALPITE com amostra e confiança (<10 posts = pouco p/ concluir; 10–30 sinal inicial; 30+ padrão) e distinguir problema de gancho × problema de perfil antes de recomendar.
+4. Entregar exatamente 3 recomendações (fazer mais/parar/testar) e passar p/ `plano-postagem` e backlog de `testes-ab-criativos`; conferir POSTADOS p/ não recomendar repetir gancho/texto/cor/CTA.
+
+**Exemplo da casa (diagnóstico 101, 10/12/2026 — reusar como linha de base, não como dado atual):** 30 posts, mediana 6 views, topo 9PM v5 com 25 (gancho de momento do dia), saves = 0 e comentários = 0 na conta em 30 dias, 94,7% das views de seguidores (5,3% não-seguidores), Tweet Tipo 2 com o mesmo texto 9x/7 dias e duplicata no mesmo dia. Leitura correta: gargalo de distribuição p/ não-seguidores + saturação de texto; nenhuma promessa de "formato que gera salvamento" com saves zerados. Discrepância soma-por-post (207) × conta (4.030) registrada, não escondida. Ao transformar achado em peça, o perfume entra conferido no catálogo do dia (ex.: v5 seguinte com Libre Intense R$75/25ml — conferir catálogo), nunca pelo preço lembrado do relatório.
+
+**Erros registrados a evitar:** ranquear por views brutas; atribuir shares da conta a posts sem dado (18 na conta, 0 nos 30 posts); concluir de n=1 (reel único, retenção 3s/skip 50%); instalar MCP/token sem ordem expressa (começar pelo somente-leitura, se um dia).
+
+**Aceite/QC:** fonte e janela citadas em cada número, lacunas listadas, 3 recomendações com evidência, nenhuma métrica inventada ou arredondada p/ cima.

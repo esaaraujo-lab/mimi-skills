@@ -173,3 +173,22 @@ Stop motion do Chance (bc-031, sem estoque) com os 4 slides do Lote 3: 48 desenh
 
 **Limitação conhecida:** o slide 4:5 tem frases largas ("O cheiro da sorte que acompanha você") que ocupam quase toda a largura; no crop de cobertura para 9:16 as pontas da frase são cortadas (o "O" inicial e o "cê" final). O frasco, o título e as notas ficam intactos. Isso é o custo do cover crop — nos modos estático/dinâmico (texto desenhado sobre a foto em tela cheia) continua valendo; no filme de animação com tiles + enquadramento "imagem fixa" (v4, fundo estendido) está resolvido, porque a foto aparece inteira e o texto vive nos tiles.
 Ver também: `video-remotion` (reel programático a partir da mesma espinha de vendas) e `motion-design` (princípios de movimento; a Regra 4 vale nos dois).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Escolher o modo e provar o movimento antes de entregar
+1. Roteiro é o documento-mestre: escrever cenas, Ação/Continuidade/Narração, texto exato e movimento global antes de gerar quadro. Sem roteiro, não é filme — é teste.
+2. Modo pela intenção: deriva global (janela desliza ≤32px ou zoom ≤5%, uma direção só), filme com planos ancorados (geral→close, frasco no mesmo lugar), animação de elementos (quadro parado, camadas da foto real) ou tile (texto fora da foto, sempre). Modos não se misturam sem o script avisar.
+3. Python-first da foto real: quadros Pillow + ffmpeg, rembg reduzido a 1024px (full-res já deu OOM), fundo estendido da própria foto quando menor/centralizada — bege liso por baixo é colagem e reprovou na v3.
+4. Provar, não declarar: medir deriva/âncora entre quadros, conferir 1 quadro por cena no celular, metadados MiMi no MP4 via ffprobe, velocidade 0.75x, narração pendente declarada quando não houver áudio.
+
+### Exemplo da casa
+Chance (bc-031, esgotado — conferir catálogo; marmelo/toranja, jacinto/jasmim, almíscar/íris/cedro/âmbar) é o filme de referência: tile de detalhe sem preço, CTA de aviso no WhatsApp. Perfume em estoque entra com preço só no tile, nunca sobre a foto.
+
+### Erros a evitar
+- Balanço, tremor, passo marcado, zoom-out, pulo de enquadramento no corte, slide pronto como quadro.
+- Texto sobre a foto no modo tile, largura de tile estourando a moldura (640px, não 680), legenda duplicando o cartão de notas.
+- Prometer narração/voz que não chegou; GIF gigante sem baixar largura/desenhos.
+
+### Aceite
+Roteiro ida-e-volta relê igual, movimento medido monotônico, frasco intacto/legível, QC + metadados ok, aprovação do Elton.

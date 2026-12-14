@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (87 skills)
+## Índice por ramo (86 skills)
 
 ### Regras e fundação
 
@@ -43,7 +43,6 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[formatos-pesquisados](formatos-pesquisados/)** — Índice dos 8 formatos pesquisados em 05/12/2026 para a MAISON de MiMi — nenhum vira peça sem escolha do Elton; detalhe na pesquisa canônica.
 - **[novos-criativos](novos-criativos/)** — Novos criativos da MAISON de MiMi — 8 formatos para diversificar feed e stories e as regras de texto que valem para todos os formatos.
 - **[adaptacoes-externas](adaptacoes-externas/)** — Mapa de adaptação das skills externas do GitHub/Claude para as regras da MAISON de MiMi — o que manter, o que trocar e o que ignorar em cada pacote, sempre com o BRAND-CONTEXT por cima.
-- **[generate-fresh-ideas](generate-fresh-ideas/)** — Turn any piece of source material into 5 distinct derivative content concepts using five structured creative lenses — not summaries or rewrites, but genuinely new angles on the core topic.
 - **[analise-videos](analise-videos/)** — Análise dos 21 vídeos do QC da MAISON de MiMi (reels narrados e GTA) — descrição visual, narração transcrita e prompt provável de geração de cada um.
 - **[viral-mundial](viral-mundial/)** — Os maiores virais do mundo (perfume e qualquer nicho) transformados em REGRAS reutilizáveis, adaptadas a cada formato da MAISON de MiMi, com perfumes reais do catálogo.
 
@@ -123,4 +122,4 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.
 
-Atualizado em 13/12/2026.
+Atualizado em 14/12/2026.

@@ -143,3 +143,20 @@ Se o pedido fixar o formato ("só os 4 e-mails"), entregar só os e-mails, sem c
 - [lancamento](../lancamento/SKILL.md) — o lançamento planejado vira a sequência de campanha por e-mail.
 - [vendas-whatsapp](../vendas-whatsapp/SKILL.md) — o WhatsApp é o canal de fechamento; o e-mail leva até ele.
 - [catalogo-perfumes](../catalogo-perfumes/SKILL.md) — perfumes, preços, ml, notas e estoque reais usados no e-mail.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Estado real antes de escrever:** sem lista ativa e sem ferramenta escolhida, a entrega é desenho de sequência + captura (checkout/Instagram), não disparo. Nenhuma sequência envia sozinha; Elton aprova e escolhe a ferramenta; lista só com consentimento.
+
+**Procedimento:**
+1. Definir gatilho, objetivo único, segmento e saída da sequência antes do primeiro e-mail; versão por segmento difere na substância, não só na saudação.
+2. Conferir cada perfume citado no `CATALOGO.json` no dia da escrita e de novo antes do envio: em estoque mostra preço; esgotado sai do e-mail ou vai sem preço com CTA WhatsApp. Conferir POSTADOS p/ não repetir ângulo já comunicado.
+3. Escrever na estrutura gancho→contexto→valor→CTA único→assinatura Fabiana; assunto 40–60 caracteres com a condição nele, prévia que estende (não repete).
+4. Fechar com os 4 links da loja + WhatsApp (11) 95854-6078; oferta anunciada vem de `ofertas-promocoes` (Bónus Social com regras completas, saldo nunca prometido sem conferência).
+5. Medir contra a base da própria lista; testar 1 elemento por vez (`testes-ab-criativos`).
+
+**Exemplo da casa:** pós-compra dia 2–3 (uso/conservação) para quem comprou J'adore No.007 25ml (conferir catálogo): aplicar em pontos quentes, não esfregar os pulsos, guardar longe de luz/calor — sem promessa de fixação absoluta; dia 7 sugere próximo da mesma ocasião só se em estoque; dia 14 pede avaliação real e convida ao WhatsApp/Bónus Social.
+
+**Erros registrados a evitar:** depoimento inventado no e-mail 4 de boas-vindas (só avaliação real da loja, com fonte); "Re:/Fwd:" falso; comprar/importar lista sem consentimento; chave de API no texto/script; depender de Gmail pessoal "Enviar como" (encerra jan/2027).
+
+**Aceite/QC:** rascunho completo no formato de entrega, preços/estoque conferidos, descadastro visível no reengajamento, aprovação do Elton antes de qualquer disparo.

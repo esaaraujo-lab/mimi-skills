@@ -113,3 +113,18 @@ python scripts/office/validate.py out.pptx --original deck.pptx
 - [marca-mimi](../marca-mimi/SKILL.md) — o logo oficial vai no layout mestre do deck (rodapé/capa); nunca recriado nem recolorido.
 - [foto-produto](../foto-produto/SKILL.md) — todo slide precisa de um elemento visual e a foto do produto é sempre a foto real; a foto-produto fornece as tomadas.
 - [copywriting](../copywriting/SKILL.md) — os textos do deck de venda/pitch falam na voz da Fabiana em primeira pessoa; o copywriting rege essa escrita.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (deck da casa, do tema ao QA):**
+1. Definir deck e audiência (catálogo p/ lojistas, pitch, relatório) e a mensagem de cada slide antes de abrir o gerador; dado de produto só do `CATALOGO.json`.
+2. Tema MiMi primeiro (azul 60%, bege 30%, dourado/creme 10%; serifada + sans segura), layouts por tipo de slide e rodapé/logo no layout mestre.
+3. Construir com as armadilhas conhecidas: hex sem `#`, objeto de opções novo a cada `add*`, `charSpacing`, gráfico nativo com cores da marca, foto real integrada sem colagem.
+4. Editar deck existente pelo caminho estrutural (descompactar → XML → rezipar com os scripts), nunca copiando slide à mão.
+5. QA em 3 camadas: conteúdo (`slide_text.py` + busca de placeholder), arquivo (`validate.py`) e visual (PDF + imagens de todos os slides).
+
+**Exemplo da casa:** pitch com catálogo em números tirado do JSON vigente (105 perfumes na coleta registrada — conferir antes de citar) e destaque de perfume com foto real + notas, preço só se em estoque; esgotado entra sem preço e com CTA de aviso, igual ao post. Slide final com os 4 links na ordem da regra 12.
+
+**Erros registrados a evitar:** hex com `#`/alfa corrompendo o arquivo; placeholder com nome errado falhando em silêncio; texto estourando caixa resolvido encolhendo fonte abaixo do mínimo; linha de acento decorativa sob título (marca de slide de IA); depoimento/promessa inventados; deck enviado a lojista sem aprovação do Elton.
+
+**Critério de aceite/QC:** validate limpo, todos os slides inspecionados visualmente, dados batendo com o catálogo e folga de ~10% para substituição de fonte. O teste final continua sendo abrir no PowerPoint real — declarar isso na entrega.

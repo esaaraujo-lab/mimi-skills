@@ -139,3 +139,18 @@ Blender 5.2 LTS ou mais novo (verificado em 5.3). Duas formas:
 - [foto-produto](../foto-produto/SKILL.md) — o estudo de luz, sombra e posição feito no Blender alimenta o ensaio fotográfico que esta skill planeja (tomadas, estilo da casa).
 - [video-remotion](../video-remotion/SKILL.md) — destino dos renders de apoio (fundo estendido, névoa, partículas), que compõem com a foto real no reel programático.
 - [stop-motion](../stop-motion/SKILL.md) — a outra rota de filme a partir da foto real; usar quando a peça é stop motion, não cenário 3D.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (3D só quando resolve o que a foto não resolve):**
+1. Justificar o 3D: cenário, luz, turntable do cenário ou render de apoio — se é foto + texto, é Python/Pillow, não Blender.
+2. Primeira chamada da sessão: relatório de ambiente (versão, motores, GPU); só scripts do repositório auditado, headless preferido, backup antes de edição destrutiva.
+3. Cena organizada (coleções e nomes explícitos, escala aplicada), materiais PBR medidos e um view transform por projeto (AgX ou Khronos PBR Neutral).
+4. Luz de produto 3-point e câmera 85–135mm; sombra de contato onde toca; movimento contínuo numa direção, sem balanço/tremor (Regra nº 4), 0.75x no filme.
+5. Render em frames PNG/EXR antes de codificar; QA do ativo (números + contact sheet) e depois QC da MiMi na peça final com a foto real integrada.
+
+**Exemplo da casa:** o limite aprendido com o J'adore — modelo 3D "parecido" rejeitado 4x como produto. O uso certo é o cenário (pedra bege, luz da manhã, névoa) recebendo a foto real do No.007 integrada; se a integração não ficar coerente, descarta o cenário e usa a foto no próprio cenário.
+
+**Erros registrados a evitar:** frasco 3D apresentado como produto (Regra nº 0); foto colada sobre render sem sombra/reflexo (Regra nº 2); script baixado de fora do repo auditado; tutoriais antigos de API 4.x quebrando na 5.x; MP4 direto perdendo tudo num crash; QA do Blender tratado como se fosse o QC da marca.
+
+**Critério de aceite/QC:** arquivos existem e têm tamanho > 0, QA geométrico limpo, render olhado em contact sheet e peça final aprovada no QC com metadados MiMi. Sem foto real integrada, não há peça — há estudo.

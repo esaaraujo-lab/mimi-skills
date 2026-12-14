@@ -140,3 +140,18 @@ Quando `reduceMotion` for verdadeiro: duração 0 ou pular a animação. `mm.rev
 - [motion-design](../motion-design/SKILL.md) — a personalidade de movimento Premium (curva assinatura `(0.4,0,0.2,1)`, durações 350–600 ms, overshoot 0%) que o GSAP executa no site.
 - [qc](../qc/SKILL.md) — Regras 0 e 2 no site: a animação só apresenta a foto real do produto, nunca a deforma, corta ou recria.
 - [catalogo-perfumes](../catalogo-perfumes/SKILL.md) — preços, ml, notas e estoque exibidos nas páginas animadas vêm só do catálogo; sem estoque, sem preço em lugar nenhum.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (animação de site, não de post):**
+1. Confirmar que é página da loja; vídeo de Instagram é de outra skill (`video-remotion`/`stop-motion`/`reels-transicoes`) e foto de produto não se deforma.
+2. Um momento orquestrado por página/seção, personalidade Premium: 350–600ms, curva assinatura, overshoot 0% — movimento que responde a ação ou revela o herói, não enfeite em tudo.
+3. Timeline em vez de delays encadeados; ScrollTrigger só no nível superior, com `refresh()` após imagens/layout e cleanup ao desmontar.
+4. Animar só transform/opacity (`x`, `y`, `scale`, `autoAlpha`); grade de produtos com stagger/`batch`, sem dezenas de tweens simultâneos no celular.
+5. Testar no celular e com `prefers-reduced-motion` ligado; conteúdo conferido no catálogo (esgotado sem preço) e 4 links presentes.
+
+**Exemplo da casa:** vitrine da loja entrando em cascata ao rolar (`ScrollTrigger.batch` nos cards, stagger curto) e herói da landing revelando foto real → título → CTA numa timeline só. Se travar no celular, reduz duração/quantidade antes de trocar de técnica.
+
+**Erros registrados a evitar:** animar `width`/`height`/`top`/`left`; `from()` empilhado sem `immediateRender: false`; ScrollTrigger dentro de timeline; plugin Club sem conferir licença; markers de depuração em produção; tween órfão sem kill/revert; bounce/elastic quebrando o Premium.
+
+**Critério de aceite/QC:** fluida no celular, parada e legível com movimento reduzido, sem animação presa fora da tela, cleanup feito e dados da página batendo com o catálogo. Animação que atrapalha comprar reprova.

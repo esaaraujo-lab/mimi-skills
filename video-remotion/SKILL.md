@@ -178,3 +178,21 @@ npx remotion still ReelPerfume out/capa.png   # still da capa
 - [stop-motion](../stop-motion/SKILL.md) — a outra rota de filme a partir de UMA foto (Pillow + ffmpeg, GIF em loop); usar quando o roteiro pede filme quadro a quadro, não template por props.
 - [edicao-video](../edicao-video/SKILL.md) — a montagem multi-clipes e a espinha de vendas (gancho → dor → demonstração → prova → CTA) quando o reel nasce de vários clipes/material real, não de um template.
 - [mimi-criativos](../mimi-criativos/SKILL.md) — o hub de criação que roteia o pedido de reel para a rota certa (Remotion, stop-motion ou reels-transicoes) e guarda as regras da marca.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Template por perfume sem hardcodar nem furar a Regra 4
+1. Rota certa primeiro: Remotion é template programático repetível; stop motion, transições ffmpeg, narrado e cortes têm donos próprios. Escolher Remotion pelo reuso, não por novidade.
+2. Props geradas do catálogo pelo slug (nome, preço, ml, notas, estoque); sem estoque, `preco: null` e o template omite preço e mostra CTA DM/WhatsApp. Perfume nunca hardcodado na composição.
+3. Movimento só com `useCurrentFrame()` + `interpolate()` monotônico com clamp: deriva ≤32px ou zoom ≤5% no filme todo, sem yoyo/repeat em câmera, sem reiniciar no corte, 0.75x define tempo de cena. CSS transition/animation não renderiza.
+4. Preview no Studio antes de render; render só quando o Elton pedir. Conferir frame assentado (não o meio do spring), fonte real no frame (fallback silencioso já enganou), blocos de notas sem estourar o rodapé.
+
+### Exemplo da casa
+Teste Narciso Pink (25ml, R$75, em estoque — conferir catálogo; lavanda/pêra/bergamota, chantilly/pralinê/coco, almíscar) é a referência das armadilhas §9.1: `loadFont()` sem `.fontFamily`, cena de notas com topo calculado pelo conteúdo, extração de quadros em PNG com `-ss` em segundos.
+
+### Erros a evitar
+- Foto colada menor sobre fundo ou fundo desfocado (colagem), frasco gerado por IA, texto nu sobre a foto.
+- Chave de licença no repo/chat, render sem pedido, still de capa sem metadados MiMi (`qc_check.py --fix`).
+
+### Aceite
+Props do catálogo, movimento dentro dos limites medido no frame, legenda legível, QC ok, aprovação do Elton.

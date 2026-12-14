@@ -103,3 +103,21 @@ Yara / Angham / Asad; Atheeri / Khamrah Qahwa; Eclaire / Musamam White Intense. 
 ## O que viralizou esta semana (24–30/11/2026)
 
 Ver a nota única datada em `~/workspace/custom-skills/viral-mundial/SKILL.md` — seção "Nota — O que viralizou esta semana (24–30/11/2026)" (fonte única; esta seção foi centralizada lá em 02/12/2026, P10 — incluindo o conflito "comenta PERFUME × regra 6" — RESOLVIDO: PROIBIDO (regra 6, sem exceção, Elton 03/12/2026)).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Continuar o universo sem completar lacuna por invenção
+1. Inventário antes de prometer: carrossel 4/7, storyboard 4/10, clipes 4/8 sem identificação de cena, filme batidas 1–4 de 10. O que falta é lacuna declarada ou produção nova aprovada — nunca "já existe".
+2. Storyboard cena a cena antes de gerar: 1 perfume por cena, foto real dele como modelo, bloco fixo + negativo de `prompts-mimi`, 3 beats por clipe e keyframes N+1 em vídeo longo; texto composto fora da geração.
+3. Formato por peça sem converter por conta própria: clipe 16:9 não vira 9:16 sem aprovação; filme é 720x1280; carrossel 1080x1350.
+4. Metadados MiMi substituindo "encoder: Google" antes de republicar; movimento de câmera um só, lento e contínuo por clipe (Regra nº 4), sem pan lateral/vai-e-vem/tremor.
+
+### Exemplo da casa
+Os 5 da noite reconferidos pelo slug antes de qualquer lista nova: Hypnotic Poison Apple R$75, Good Girl Stiletto R$85, 212 VIP Rosé R$75, Classique Femme R$75, La Nuit Trésor R$75, todos 25ml — conferir catálogo/estoque no dia; esgotou um, ele sai da lista com preço ou a cena muda.
+
+### Erros a evitar
+- Atribuir cena a clipe sem conferir o vídeo, regenerar W03 sem pedir ao Elton, preço/perfume errado em "OS 5 DA NOITE".
+- Protagonista/frasco distorcidos, colagem, marca designer, CTA "comenta X", legenda sem os 4 links.
+
+### Aceite
+Peça identificada por cena/batida, lacunas declaradas, dados conferidos, QC/metadados ok, aprovação do Elton.

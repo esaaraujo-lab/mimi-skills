@@ -103,3 +103,18 @@ Limite de concorrência: 24 requisições simultâneas (tier padrão). Começar 
 - Pagar qualquer API sem ordem expressa do Elton.
 
 Ver também: `imagem-python` (rota padrão), `imagem-ia` (outras rotas de IA e status das chaves), `foto-produto`, `prompts-mimi`, `qc`, `master-criacao-imagem`.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (rota paga — trava antes do gasto):**
+1. Confirmar as 3 travas antes de prometer qualquer coisa: ordem do Elton, chave válida no cofre/env (sem exibir valor) e custo estimado aprovado. Rota travada se declara travada.
+2. Foto-modelo real como `input_image`; prompt em `prompts-mimi` (bloco fixo + negativo), descrevendo só o que muda — cenário/luz/notas sutis — e nunca texto, preço ou rótulo novo.
+3. Modelo pela tarefa: edição a partir da foto real (FLUX.2 [pro] padrão da casa; Kontext especialista em edição); resolução do formato final, sem pagar megapixel à toa.
+4. POST → polling até `Ready` → baixar o arquivo na hora (URL expira em 10 min); guardar arquivo, nunca a URL.
+5. Conferir frasco/rótulo/cor/forma contra a foto-modelo; distorceu → descarta só ela. Metadados MiMi e `qc_check.py` 0 falhas antes de entregar, com custo real informado.
+
+**Exemplo da casa:** o padrão de erro que esta rota precisa evitar é o do Horde no Invictus BC116 e na boa-noite — rótulo distorcido 3x cada. Na FLUX, a mesma peça só passa se o rótulo da foto real sair intacto e legível no zoom; "parecido" reprova, como o modelo 3D do J'adore rejeitado 4x.
+
+**Erros registrados a evitar:** gerar sem foto-modelo ou sem chave e prometer prazo; pedir tipografia na imagem (texto é do builder); salvar chave em arquivo/chat/commit ou ecoar valor em log; guardar URL de resultado em vez do arquivo; pagar API sem ordem expressa; re-gerar o lote inteiro por uma imagem errada.
+
+**Critério de aceite/QC:** frasco idêntico ao da foto-modelo, sem texto gerado, metadados MiMi (nunca de IA), `qc_check.py` 0 falhas e custo registrado. Sem chave/custo aprovado, o entregável é o prompt pronto + a trava nomeada, não uma promessa.

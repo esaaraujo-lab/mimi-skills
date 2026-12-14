@@ -131,3 +131,18 @@ não conhece só vê uma composição bonita. Nunca literal, nunca escrito na ar
 - [mimi-criativos](../mimi-criativos/SKILL.md) — as regras 0–12 do BRAND-CONTEXT (foto real, anti-colagem, metadados, voz da Fabiana) valem por cima desta skill.
 - [foto-produto](../foto-produto/SKILL.md) — o fundo generativo só existe para receber a foto real do produto; o frasco nunca é gerado aqui.
 - [catalogo-perfumes](../catalogo-perfumes/SKILL.md) — a semente conceitual do fundo (densidade, velocidade e cor do fluxo) pode sugerir a família olfativa do perfume, cujas notas e família vêm do catálogo verificado.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (fundo novo sem quebrar a casa):**
+1. Nomear a lacuna: qual formato/slot precisa de fundo e qual paleta P01–P12 entra (conferir rotação em `postados`); sem lacuna, não gerar variação por gerar.
+2. Filosofia curta amarrada a paleta + formato + família olfativa do catálogo (densidade/velocidade/cor sugerem, nunca anunciam).
+3. Implementar com seed fixa e parâmetros nomeados; canvas no formato MiMi exato; cores só da paleta, sem seletor livre.
+4. Exportar PNG do fundo e compor a peça em Python com a foto real integrada (sombra/luz coerentes — Regra nº 2); texto só no builder.
+5. QC visual no tamanho final: centro com respiro para o frasco, contraste contido, metadados MiMi e paleta registrada.
+
+**Exemplo da casa:** "Turbulência Orgânica" em P06/P09 para story noturno de árabe (trilhas douradas lentas sobre fundo escuro) × "Cristalização Estocástica" em P05/P07 para fundo claro tom sobre tom — mesmo motor, paletas e climas opostos, nenhum dos dois repetindo o bege do J'adore.
+
+**Erros registrados a evitar:** fundo denso/contrastado competindo com o frasco; foto colada sobre o PNG como camada solta; galeria de 100 seeds virando repetição disfarçada; branding/cor livre do template original; texto ou preço dentro da arte; fundo generativo usado para "criar" o perfume que falta foto.
+
+**Critério de aceite/QC:** seed reproduzível registrada, paleta e rotação conferidas, frasco real integrado sem colagem, `qc_check.py` 0 falhas. Fundo bonito que rouba o frasco reprova.

@@ -305,3 +305,18 @@ O post é B2B (para vendedores). A adaptação é B2C, na voz da Fabiana, em pri
 - Worchel, S., Lee, J. & Adewole, A. (1975). Efeito da escassez (experimento do biscoito).
 - Loja: regras do Bónus Social e API interna — `~/workspace/custom-connectors/custom.mimi-loja/CONNECTOR.md` e README do pacote do agente de cupons.
 - Brand Context e regras 0–3 — `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md`, `~/workspace/custom-skills/qc/SKILL.md`.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (post ou DM de alto valor):**
+1. Conferir slug no `CATALOGO.json` (preço/ml/notas/estoque/fixação) e o gancho no POSTADOS — sem isso, não escrever. Âncora só com estoque real; esgotado nunca ancora preço.
+2. Escolher o sinal do slot (comando 101): alto valor busca salvamento (notas/ocasião) e visita ao perfil, não comentário forçado. CTA só salvar/marca amiga/DM/WhatsApp — "comenta X" proibido, sem exceção.
+3. Montar na ordem causa → ocasião → prova real → preço por último (ancoragem §3.2.2); no DM, SPIN completo antes de demonstrar (§3.3.3), no máximo 2 opções.
+4. Objeção de preço: voltar ao valor/pergunta (§3.3.6), nunca desconto avulso — único desconto é o Bónus Social (regras na skill dona `ofertas-promocoes`; comando 81).
+5. Registrar: post no POSTADOS; conversa com estágio/próximo passo (detalhe em `vendas-whatsapp`).
+
+**Exemplo da casa:** Qaed Al Fursan (Lattafa) R$260, 90ml, qtd 2, açafrão/abacaxi → jasmim → oud/cedro/âmbar, fixação 6–8h (conferir catálogo). Gancho de causa ("o cheiro que chega antes de você"), notas no slide 2, preço só no slide da causa; escassez só citando a qtd real conferida na hora. Contraste de entrada: J'adore No.007 R$70/25ml (conferir catálogo) — sem chamar nenhum dos dois de "barato/réplica" (mapa §3.1).
+
+**Erros registrados a evitar:** citar número sem fonte como fato (25%/90% do post-fonte, §3.7.4); CTA "comenta BLACK/PERFUME" copiado da fonte; apresentar marca fora do catálogo como produto da loja; fórmula de gancho repetida "o cheiro X que abraça e fica" em 5 perfumes (diagnóstico 101: 4 abaixo da média; o fora do molde, 9PM, foi o nº 1).
+
+**Aceite/QC:** checklist §4.1 inteiro + preço/ml/estoque conferidos no dia, escassez = qtd real, nenhum depoimento sem origem, aprovação do Elton antes de publicar/fechar.

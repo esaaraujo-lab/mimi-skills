@@ -106,3 +106,22 @@ A fonte traz `setup.sh`/`install.sh` (baixa pacotes, cria venv `~/.shorts-skill`
 | Pasta temporária | `/tmp/claude-shorts/` | Mudar se `/tmp` tiver pouco espaço — nada que acumule centenas de MB vai para `/tmp` (ver AGENTS.md) |
 
 Ver também: `legendas-instagram` (texto legível), `reels-transicoes` (montagem cinematográfica), `reels-narrados` (narração), `stop-motion`, `qc`, `postados`, `master-criacao-imagem`.
+
+## Enriquecimento operacional (13/12/2026)
+
+### Cortar vídeo longo sem renderizar antes da escolha
+1. Entrada é vídeo real da MiMi (live, rotina, depoimento autorizado); sem fonte, parar. Preflight completo antes de transcrever: duração, resolução, áudio não silencioso, espaço fora de /tmp para o que acumula.
+2. Transcrição local com timestamps por palavra; limpeza de preenchimentos sem mudar timestamp nem sentido. Candidatos pontuados nas 5 dimensões e apresentados em tabela — nunca renderizar sem o Elton escolher trechos, estilo e plataforma.
+3. Corte em ponto natural de fala (nunca no meio da palavra), reframe 9:16 sem cortar rosto/produto, legenda no padrão `legendas-instagram` (bold, bloco/contorno, máx. 2 linhas, meio do quadro do produto).
+4. Exportar Instagram primeiro; validar arquivo reproduzível, áudio presente, duração e codec antes de entregar. Instalação da fonte continua opt-in não rodado: só por ordem expressa, após revisar o que instala.
+
+### Exemplo da casa
+Aplicação tipo: live da Fabiana apresentando Lattafa Qaed Al Fursan (90ml, R$260, em estoque — conferir catálogo) vira candidato só se o trecho falado sustentar gancho+desfecho sozinho; preço citado na fala é reconferido no catálogo — divergiu ou esgotou, trecho não posta como está.
+
+### Erros a evitar
+- Inventar trecho, depoimento ou frase que a transcrição não tem; legenda "corredor" ilegível ou sobre o frasco.
+- CTA proibido no fechamento, marca designer na fala mantida no corte, trecho já postado voltando igual (POSTADOS).
+- Reencodar no corte quando é cópia de stream; temporário esquecido no disco.
+
+### Aceite
+Trechos aprovados antes do render, cortes limpos, legenda legível, export validado, metadados MiMi, POSTADOS registrado.

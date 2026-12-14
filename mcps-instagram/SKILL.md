@@ -112,3 +112,18 @@ claude mcp add instagram-mcp --env INSTAGRAM_MCP_ACCESS_TOKEN='<token>' --transp
 5. Atualizar este arquivo com a data da instalação, o MCP escolhido e o que mudou.
 
 Ver também: conector Instagram (`/opt/hatch/connectors/instagram/CONNECTOR.md`), `instagram-claude/SKILL.md` (hub), `master-instagram/SKILL.md` (sub-master), `instagram-claude/pesquisa-reels-virais/SKILL.md` (uso de pesquisa do keyless).
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento de avaliação (antes de propor qualquer MCP):**
+1. Perguntar o que falta que o `instagram-cli` oficial não faz. Se a resposta é "nada", a avaliação termina aqui: MCP não se instala por novidade.
+2. Classificar o candidato: keyless/só leitura × exige token Meta/app próprio. Token novo = superfície de credencial nova — precisa de ganho concreto e ordem expressa do Elton.
+3. Auditar antes de rodar qualquer comando: licença, manutenção, o que a tool lê/escreve, onde o token fica, se há chave embutida ou envio a terceiro.
+4. Se um dia instalar: teste isolado primeiro, token só pela entrada segura/cofre, mesma trava de aprovação dos crons e atualização deste arquivo com data e o que mudou.
+5. Pesquisa de reels é o único caso de uso candidato hoje (keyless); publicar/DM/comentário automático continua fora.
+
+**Exemplo da casa:** decisão registrada 05/12 — nenhum dos 4 MCPs instalado, nenhuma credencial salva; `jindratilk/reels-research-mcp` é o único candidato futuro por ser keyless e só leitura, encaixando em `pesquisa-reels-virais`. Os outros três duplicam o conector oficial exigindo token de longa duração.
+
+**Erros registrados a evitar:** colar token em config versionada, chat ou `.env`; instalar para "testar rapidinho" sem ordem; publicar por MCP furando o marcador de aprovação; prometer DM automática (App Review + decisão da casa de responder manual); tratar estrela no GitHub como prova de segurança.
+
+**Critério de aceite/QC:** proposta só avança com lacuna nomeada, auditoria registrada, ordem do Elton e plano de credencial no cofre. Sem isso, o estado correto é o atual: documentado e não instalado.

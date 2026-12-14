@@ -163,3 +163,18 @@ Plano de ação priorizado:
 - [teste-webapp](../teste-webapp/SKILL.md) — checa na prática o que a auditoria aponta (links, mobile, console).
 - [catalogo-perfumes](../catalogo-perfumes/SKILL.md) — títulos e descrições de página usam só os dados reais do catálogo.
 - [design-frontend](../design-frontend/SKILL.md) — velocidade, imagens, mobile e CLS da auditoria tocam a direção de arte do site.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (auditoria enxuta, nesta ordem):**
+1. Escopo e acesso primeiro: Search Console/Analytics existem? Sem acesso, relatório declara auditoria parcial (só visível de fora).
+2. Rastreabilidade/indexação: robots.txt, sitemap só com canônicas indexáveis, `site:fabiana.eu.org` × esperado (105 produtos no catálogo — conferir catálogo), noindex/canonical/redirect quebrados.
+3. Amostra on-page por slug do `CATALOGO.json`: title único no padrão MiMi, meta 150–160, H1 único, descrição/notas só do catálogo, alt text, links internos categoria→produto→relacionados da mesma família/ocasião.
+4. Schema Product validado no Rich Results Test (renderiza JS — curl não prova ausência): disponibilidade correta e preço só em estoque; esgotado mantém página no ar, sem preço, CTA WhatsApp — nunca 404 nem preço antigo.
+5. Relatório no formato da skill (problema/impacto/evidência/correção/prioridade), quick wins primeiro nas páginas em posição 8–20; mudança no site é outra tarefa, com aprovação do Elton.
+
+**Exemplo da casa:** página do Qaed Al Fursan (slug `arabe-260-lattafa-qaed-al-fursan`): title "Qaed Al Fursan — árabe marcante de noite | MAISON de MiMi" (sem preço no título), meta com açafrão/abacaxi/oud e CTA WhatsApp, schema com preço R$260 só enquanto em estoque (conferir catálogo). Código compartilhado (ex.: 375 em 3 produtos) = usar slug como chave, nunca o código, em mapa de URLs/canonical.
+
+**Erros registrados a evitar:** afirmar "não há schema" por fetch de texto; keyword stuffing/página-isca; trocar data visível sem edição substancial; prometer posição/prazo de ranking; nome de designer em title/meta de Brand Collection.
+
+**Aceite/QC:** cada achado com evidência reproduzível, nenhum dado de produto fora do catálogo, esgotado sem preço em página/schema/meta, plano priorizado entregue — sem executar mudança sem aprovação.

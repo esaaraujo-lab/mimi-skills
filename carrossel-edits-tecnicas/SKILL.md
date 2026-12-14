@@ -81,3 +81,22 @@ mesmos glifos do emojidb.org, sem precisar do site.
 ## Relacionadas
 
 `carrossel-perfume-v5` · `carrossel-5-formatos` · `novos-criativos` (regras de texto) · `adaptacoes-externas` (origem do tutorial)
+
+## Enriquecimento operacional (13/12/2026)
+
+### Aplicar as 4 técnicas sem importar o app nem o CTA dele
+1. Base é o v5 do perfume (dono: `carrossel-perfume-v5`); aqui só entram fonte, bloco de destaque e estrelas. Ficha pelo slug + POSTADOS antes: gancho/paleta novos, técnica não salva peça repetida.
+2. Tipografia: Poppins Bold no gancho/preço/CTA, Regular nos detalhes, serifada itálica na frase de marca, altura de linha 1,35×. Conferir a fonte renderizada no slide final — fallback silencioso já enganou em outra rota (Remotion, 09/12).
+3. Amarelo #FFF3C6 só como bloco arredondado atrás do texto, nunca cor do texto; revalidar contraste sobre o fundo da peça (azul #1A2E5A ou paleta 60-30-10 da edição) em tamanho de celular.
+4. Estrelas ⭐/✨ com parcimônia ao redor de gancho/preço/CTA, nunca sobre frasco, rótulo ou número. Texto composto no builder Pillow, metadados MiMi, `qc_check.py` 0 falhas.
+
+### Exemplo da casa
+Chants Tenderina (100ml, R$250, em estoque — conferir catálogo; topo bergamota/cítricos, coração jasmim/rosa/laranja, fundo sândalo/baunilha): gancho em Poppins Bold sobre bloco #FFF3C6, preço no slide do perfume, estrelas só no CTA final. Esgotou: bloco do preço sai, entra CTA de aviso.
+
+### Erros a evitar
+- Amarelo como cor de texto (ilegível), estrela virando poluição ou cobrindo o rótulo.
+- CTA "salva e segue" do tutorial ou "comenta X" — na MiMi é salvar/marcar/DM/WhatsApp.
+- Usar o app Edits como rota: a técnica é reproduzida em Python sobre a foto real.
+
+### Aceite
+4 slides legíveis no celular, contraste do bloco provado, frasco intacto, dados do catálogo, QC 0 falhas.

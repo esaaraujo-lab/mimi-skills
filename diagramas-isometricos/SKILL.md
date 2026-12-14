@@ -185,3 +185,18 @@ Usar shader só para o que linhas não desenham: fogo e exaustão, água e cáus
 - [foto-produto](../foto-produto/SKILL.md) — quando um perfume ancora a figura, a foto real dele entra no post ao lado da figura, nunca um frasco desenhado dentro do SVG.
 - [mitos-verdades](../mitos-verdades/SKILL.md) — as séries 5 verdades/5 mentiras usam os mesmos fatos C de curiosidades-perfumes; uma figura pode ilustrar um item aprovado da série.
 - [copywriting](../copywriting/SKILL.md) — título, dica de interação e legenda da figura são escritos na voz da Fabiana; o copywriting rege essa escrita.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (conceito virando máquina):**
+1. Escolher o fato em `curiosidades-perfumes` (código C, fonte, confiança) e dimensionar: Figure por padrão; Hero com prazo dito; Epic só com escolha do Elton, propondo a versão Hero antes.
+2. Verdade primeiro: números do modelo vêm do fato e, se citar perfume, do `CATALOGO.json`; sem fonte confiável, marcar não verificado e não publicar.
+3. Inventar o objeto cujo mecanismo é o conceito e escrever a lista de peças (40–80 numa Figure) antes de qualquer geometria.
+4. Construir com o kit da fonte no lugar (nada copiado para cá), pintar de trás para frente, texto no cartão/legenda — nunca flutuando no desenho.
+5. Verificar como crítico: zoom 4x, capturas desktop + 390px, auditoria geométrica a zero e linhas a zero; só então mostrar ao Elton.
+
+**Exemplo da casa:** fixação por concentração (C3.1) como reservatório graduado de 4 câmaras (EDC/EDT/EDP/Extrait) gotejando na velocidade de cada concentração; pirâmide olfativa como torre de 3 andares com elevador. Se um perfume ancora a peça (ex.: J'adore, fixação até 8h no catálogo), a foto real entra ao lado da figura, nunca um frasco desenhado dentro do SVG.
+
+**Erros registrados a evitar:** caixas/setas/rótulos abstratos ou laje plana sem peças; frasco realista gerado (Regra nº 0); readout com número que o modelo não produz; publicar na galeria da comunidade sem ordem expressa; movimento com balanço/tremor (Regra nº 4); figura sem verificação por falta de Node/Chrome indo ao ar mesmo assim.
+
+**Critério de aceite/QC:** auditoria e linhas a zero, legível a 390px, dados conferidos, paleta registrada e legenda na voz da Fabiana com os 4 links. Sem verificação, não é entregável — é rascunho interno.

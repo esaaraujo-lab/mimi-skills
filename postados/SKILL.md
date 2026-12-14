@@ -41,3 +41,17 @@ Regras nº 0–4 (imagem modelo, padrão J'adore, nunca colagem, metadados da Mi
 ## Relacionadas
 
 `plano-postagem` (grade) · `testes-ab-criativos` · `catalogo-perfumes` — consultar antes de qualquer criação
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (antes e depois de cada peça):**
+1. Antes de criar: consultar `POSTADOS.json` (autoritativo) por perfume, formato, tema, gancho, cor/paleta e CTA — responder às 3 perguntas da §3 e também "este fundo/prop já saiu?".
+2. Repetição achada → trocar perfume, formato ou semana; reutilizar formato exige textos, ganchos, cores e CTAs novos. Exceção só com aprovação expressa do Elton, registrada.
+3. Depois de postar/agendar: registrar no mesmo dia, JSON + MD, com id, tipo, perfume(s), tema, formato, data/horário, status, pasta no QC e paleta/fonte de fundo quando houver.
+4. Divergência de contagem MD × JSON (registrada: MD 115 × JSON 139 em 05/12; snapshot posterior já maior) → confiar no JSON e sinalizar o acerto como tarefa separada, nunca "corrigir" de cabeça.
+
+**Exemplo da casa:** diagnóstico do comando 101 achou o mesmo texto de Tweet repetido 9 vezes em 7 dias — é exatamente o que a consulta prévia impede; e a semana 14–20/12 só foi montada conferindo perfume nunca postado contra o banco inteiro, não contra a memória da semana anterior.
+
+**Erros registrados a evitar:** criar sem consultar; registrar "depois" e esquecer (banco desatualizado = repetição garantida, como o log de fundos que ficou para trás); agendar slot E deixar marcador de aprovação — o cron posta duplicado (Narciso Pink, 12/12); tratar grade/plano como se já fosse postado, ou postado como se fosse só plano.
+
+**Critério de aceite/QC:** peça nova só avança com a consulta feita e sem colisão (ou com exceção aprovada e anotada); post só está "fechado" com o registro no banco no dia. Sem registro, a próxima peça nasce cega.

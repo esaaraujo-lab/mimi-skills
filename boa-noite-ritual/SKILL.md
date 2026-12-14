@@ -43,3 +43,21 @@ Slot de boa noite (22:00) quando o ritual for o tema — alterna com o story de 
 ## Relacionadas
 
 `boa-noite` (slot 22:00) · `sistema-cores-60-30-10` (fundo) · `catalogo-perfumes` (notas) · `postados` (anti-repetição)
+
+## Enriquecimento operacional (13/12/2026)
+
+### Montar o ritual sem virar venda disfarçada nem promessa de sono
+1. Slot 22:00 alternando com o boa noite dono (`boa-noite`); POSTADOS confere passos, horas, notas e paleta inéditos — ritual repetido com outra cor não é novo.
+2. Seis passos, 1 por slide, cada um com hora e 1 nota real do catálogo do perfume citado; frase ≤8 palavras, tom calmo, nenhum preço nos slides.
+3. Cena de abertura da foto real integrada (quarto/luz quente), cards azul #1A2E5A com borda dourada; legenda 1 frase poética + hora + nota, preço só na legenda e só em estoque conferido.
+4. Sono é meio-termo (C8.4, tendência): ritual relaxante pode, tratar insônia ou garantir descanso não pode.
+
+### Exemplo da casa
+Ritual ancorado em Angel Estrela (25ml, R$75, em estoque — conferir catálogo; topo abacaxi/coco, coração pralinê, fundo baunilha/patchouli): passos descem do coco fresco da chegada em casa à baunilha do travesseiro, fechamento sem CTA de venda.
+
+### Erros a evitar
+- Confundir com a La Nuit boa noite cancelada (não postar, não completar, não usar de referência).
+- Nota inventada por passo, preço na capa, texto sobre o frasco, marcador + agendamento juntos.
+
+### Aceite
+7 slides no slot certo, notas conferidas, QC/metadados ok, aprovação/marcador único registrado.

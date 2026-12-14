@@ -501,3 +501,22 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 - **3 versões de postagem definidas para todos os 8 temas** (carrossel 1080x1350, stories 9:16, reels 9:16 narrado)
 - **Expansão de 01/12/2026:** +16 afirmações (C1.7, C1.8, C2.6, C3.7, C3.8, C4.6, C5.6, C5.7, C5.8, C6.6, C7.6, C8.1–C8.5) e Tema 8 novo. Os IDs removidos C2.5, C3.6, C5.5, C6.5 e C7.5 **não foram reutilizados**. As mentiras 4–5 e verdades 4–5 foram aprovadas 02/12/2026 (séries de 5 completas). Restam candidatas V5 suor, V7 dormir, layering e validade — ver skill `mitos-verdades`; aguardam aprovação do Elton, não são imagens aprovadas.
 Ver também: `diagramas-isometricos` (os fatos C1–C8 ilustrados como figura que funciona).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Transformar uma afirmação C em peça sem perder a fonte
+1. Escolher pelo código (C1–C8) e ler os 5 campos inteiros: veredito, explicação, contraponto, fonte e confiança mandam no texto — tendência e opinião aparecem como tal, nunca como fato duro.
+2. POSTADOS + séries aprovadas: afirmação já postada (ex.: C1.1, C3.3, C4.5, C5.1 nas séries de 5) só volta como aprofundamento com gancho, textos, cores e CTA novos.
+3. Âncora de produto opcional e conferida pelo slug: nota/preço/ml/estoque do catálogo; esgotado vira padrão `carrossel-sem-estoque`, sem preço. Fixação citada nunca além do campo do catálogo.
+4. Formato pelo tema (3 versões já definidas): carrossel, stories ou reel narrado na voz da Fabiana; visual do sistema dono (`mitos-verdades`, `tweet`, v5 ou `reels-narrados`), sem inventar visual novo.
+5. Afirmação nova fora do banco: pesquisar com fonte e data, preencher os 5 campos, e só postar com confirmação do Elton; sem fonte confiável, fica "não verificado" e fora do post.
+
+### Exemplo da casa
+C3.2 (fundo pesado dura mais que cítrico, confirmado) com Bareeq Al Dhahab (100ml, R$257, em estoque — conferir catálogo): topo laranja/bergamota/limão some primeiro, fundo incenso/âmbar/almíscar/madeiras segura — a pirâmide dele prova a afirmação sem promessa de horas.
+
+### Erros a evitar
+- Nome de grife designer no Tema 1 (regra 6 decidida), CTA "comenta X", URL ou data de fonte inventada.
+- Reutilizar ID removido (C2.5, C3.6, C5.5, C6.5, C7.5), tratar decant como produto da MiMi, catálogo velho como atual.
+
+### Aceite
+Código C citado no registro interno, veredito/confiança fiéis, âncora conferida, QC ok, POSTADOS atualizado.

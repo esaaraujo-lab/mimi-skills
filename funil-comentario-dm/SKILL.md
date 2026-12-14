@@ -179,3 +179,20 @@ CTA da legenda:  Quer o guia? Escreve GUIA nos comentários que te mando na DM �
 
 - `comunidade-retencao` — a rotina e as respostas do dia a dia; `crescimento-instagram` — o diagnóstico do estágio travado; `analytics-perfil` — uma semana depois, conferir disparos contra comentários.
 - `catalogo-perfumes` (o que pode ser prêmio/oferta), `postados` (não repetir palavra-chave nem gancho), `cartao-pix` (pagamento), `instagram-claude` (legenda com a palavra-chave acima da dobra).
+
+## Enriquecimento operacional (13/12/2026)
+
+**Trava vigente por cima desta skill:** CTA "comenta X que eu te mando" é proibido sem exceção (regra 6, Elton 03/12/2026). A distinção "palavra-chave de entrega" da §1 NÃO autoriza legenda pedindo comentário em troca de entrega; enquanto o Elton não nomear expressamente um funil, esta skill serve para: (a) responder manualmente quem comentou/chamou por iniciativa própria, (b) sorteio e collab desenhados sem esse CTA, (c) roteiro de qualificação/fechamento na DM (§4). Automação Fliqr segue não instalada; nada liga sem "sim" dele, e nasce pausada.
+
+**Procedimento (DM que já chegou):**
+1. Entregar primeiro o que foi prometido/pedido (link real da loja ou guia existente — comando 85: guia entregue a quem chama no WhatsApp), depois UMA pergunta fácil.
+2. Qualificar e ramificar QUENTE/MORNA/AGORA NÃO/FORA DO PERFIL (§4); preço só de perfume em estoque, conferido no catálogo; esgotado = sem preço + lista de espera.
+3. Objeções com fato real, sem depoimento inventado; follow-ups no máximo 2 (+2d com algo novo, +5d fechando o ciclo) e parar.
+4. Sorteio: prêmio = perfume do catálogo, regras com os 2 itens do Meta, revisão p/ o Brasil antes de postar, aviso de conta falsa, retenção de 5 dias — mecânica de entrada sem "comenta X" (ex.: seguir + responder pergunta do nicho nos stories/DM, conforme aprovação do Elton).
+5. Collab: kit de mídia só com números reais e período; hoje o honesto é o diagnóstico 101 (saves/comentários zero em 30 dias, 5,3% de views de não-seguidores) — vender encaixe de nicho, nunca inflar.
+
+**Exemplo da casa:** seguidora chama no DM pedindo o guia: entregar o guia + "é pra você ou pra presente?"; se quente, indicar 1 perfume em estoque, ex. Libre Intense R$75/25ml (lavanda, mandarina, bergamota — conferir catálogo) com link do slug; fechamento segue `vendas-whatsapp`.
+
+**Erros registrados a evitar:** legenda "comenta PERFUME" copiada de viral (divergência registrada em `viral-mundial`, legenda do corredor); DM para quem não pediu; resposta pública com link; prometer na legenda o que a DM não entrega.
+
+**Aceite/QC:** nenhum CTA proibido em peça/legenda/resposta; entrega real antes da pergunta; bloco de aprovação (§7) mostrado ao Elton antes de qualquer ligação; números de collab com fonte e período.

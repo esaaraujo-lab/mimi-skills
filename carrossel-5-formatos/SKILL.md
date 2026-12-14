@@ -146,3 +146,22 @@ Quando um carrossel novo precisa segurar o deslize até o final (lançamento, pe
 
 - Pedro Augusto (@gut1n, verificado), "5 formatos que fazem a pessoa deslizar até o final", carrossel de 7 slides, 28/11/2026, https://www.instagram.com/p/DgS8WoIoSDC/ — slides lidos no navegador em 03/12/2026 (as imagens do CDN expiraram e não baixaram; a descrição acima é fiel ao que foi visto).
 - Adaptação criada em 03/12/2026 por ordem do Elton ("Adicionar a skill de carrossel").
+
+## Enriquecimento operacional (13/12/2026)
+
+### Escolher e montar um dos 5 sem virar truque vazio
+1. Sinal primeiro (comandos 101/117): o formato serve a permanência/deslize — capa promete resolução, slide 2 recaptura, último entrega. Sem promessa cumprível no último slide, trocar de formato.
+2. Ficha pelo slug no catálogo + POSTADOS: formato, gancho, paleta e CTA inéditos; foto real em alta resolução (zoom/borrado exigem). Sem foto modelo, parar (Regra nº 0).
+3. Um formato só, storyboard antes do builder: caminha = cenário contínuo, frasco nunca partido; ícone = 3 paradas topo→coração→fundo, trajetória fora do rótulo; envelope = máscara que revela a foto, não colagem; zoom = crops estáticos 100→130→170%, rótulo legível; borrado = GaussianBlur 24→12→5→0 da mesma foto, texto nítido desde o slide 1.
+4. Builder Pillow reproduzível, texto composto fora da geração, metadados MiMi, `qc_check.py` 0 falhas, olhar a sequência deslizando no celular (a continuidade só se prova em sequência, não slide a slide).
+
+### Exemplo da casa
+Formato 2 com Lattafa Qaed Al Fursan (90ml, R$260, em estoque — conferir catálogo): gota dourada para em TOPO açafrão/abacaxi → CORAÇÃO jasmim/bálsamo de abeto → FUNDO oud/cedro/âmbar; preço só no fechamento, CTA salvar/WhatsApp. Se esgotar antes de postar, preço sai de tudo e CTA vira aviso DM/WhatsApp.
+
+### Erros a evitar
+- Cinco formatos num post, frasco cortado na janela, ícone sobre rótulo/número, envelope nas cores do post original.
+- Borrado como foto sobre fundo desfocado (colagem, Regra nº 2) e zoom virando movimento de vídeo (Regra nº 4).
+- CTA "comenta X" copiado da referência; prometer alcance sem dado da MiMi.
+
+### Aceite
+Um formato, resolução no último slide, frasco inteiro/legível em todos, dados do catálogo, QC 0 falhas, gancho+paleta registrados no POSTADOS.

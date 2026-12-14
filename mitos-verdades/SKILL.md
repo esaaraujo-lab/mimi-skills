@@ -133,3 +133,22 @@ não repetem nada do já postado (nem da série original, nem de 5 mentiras /
 
 Ver também: nota única do viral da semana em `~/workspace/custom-skills/viral-mundial/SKILL.md` (seção "Nota — O que viralizou esta semana (24–30/11/2026)").
 Ver também: `diagramas-isometricos` (figuras isométricas que ilustram um item aprovado da série).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Reabrir a série sem requentar item aprovado
+1. As séries de 5 estão completas: item novo só entra como série nova (MITOS ou próxima edição) com título+explicação aprovados pelo Elton, nunca como "item 6" enxertado.
+2. Candidatos têm dono e status: layering C5.6 e validade C6.6 (MITO, tendência) para a série MITOS; suor C2.6 e dormir C8.4 (MEIO-TERMO) aguardando — slide diz o veredito real, sem endurecer tendência em fato.
+3. Formato não mistura: mentiras carrossel 4:5, verdades stories 9:16, alternância azul #1A2E5A/bege pela posição, rótulo em caixa-alta com underline.
+4. POSTADOS + `carrossel-verdade-mentira` + conselhos: título, explicação, cor e CTA inéditos entre todas as séries educativas (comandos 33/34/37 geram roteiro; esta skill é o critério).
+
+### Exemplo da casa
+Verdade de viagem já aprovada ganha âncora conferida: frasco de 25ml dentro do limite de 100ml da bagagem de mão — ex. I Love J'adore (25ml, R$70, em estoque — conferir catálogo). Sem prometer regra de companhia aérea além da fonte C8.3.
+
+### Erros a evitar
+- Inventar mentira/verdade para completar, reusar as versões substituídas de 02/12 como se fossem as vigentes.
+- Formato trocado (mentira em 9:16, verdade em 4:5), capa fora do sistema, legenda inventada sem aprovação.
+- Promessa de fixação absoluta ou afirmação sobre perfume fora do catálogo.
+
+### Aceite
+5 itens aprovados com fonte, sistema visual e formato certos, QC/metadados ok, registro no POSTADOS.

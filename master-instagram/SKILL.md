@@ -85,3 +85,18 @@ Ver também: `skill-master/SKILL.md` (master geral), `master-criacao-imagem/SKIL
 ## Relacionadas
 
 `plano-postagem` · `analytics-perfil` · `instagram-claude` · `mcps-instagram` — este sub-master só mapeia o ramo
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento de navegação (ler pouco, ler o certo):**
+1. Classificar o pedido num ramo só: operar (publicar/agendar/limites), escrever (método), tipo (formato concreto) ou medir/apoio.
+2. Ler só a skill do ramo; se ela apontar para outra, seguir o ponteiro — não abrir o ramo inteiro "por garantia" (economia de tokens é regra da casa).
+3. Antes de qualquer peça, o trio fixo: `catalogo-perfumes` + `postados` + `regras-de-ouro`; formato concreto manda na estrutura, este mapa só roteia.
+4. Publicação passa pela trava: marcador de aprovação por slot; sem marcador, rascunho. Agendar E deixar marcador gera duplicado — um caminho só por slot.
+5. Skill/tipo novo nasceu → acrescentar 1 linha aqui na hora; mapa desatualizado roteia para o lugar errado.
+
+**Exemplo da casa:** semana 14–20/12 aprovada como grade (62 de 64 slots com marcador, crons postando ao vivo, nada via publish-at) mostra o mapa em uso: tipo define a peça, operação define a trava, apoio define dado e anti-repetição. O duplicado Narciso Pink (12/12) é o erro que o passo 4 existe para impedir.
+
+**Erros registrados a evitar:** tratar este sub-master como fonte de regra (fonte é BRAND-CONTEXT + `qc`); ler 13 sub-skills para escrever uma legenda; prometer agendamento de story ou figurinha pela API (400 Meta One / não existe na API); 429 tratado com espera de um dia quando a ordem é ir pelo navegador; retries em publicação.
+
+**Critério de aceite/QC:** pedido roteado para uma skill dona, trio pré-criação conferido, trava de aprovação respeitada e registro em POSTADOS depois. Se o mapa não tem o ramo, o entregável é a linha nova no mapa + a skill dona, não improviso.

@@ -154,3 +154,18 @@ executado nem instalado; fontes em
 - `postados` — não repetir fundo/prop/hook; registrar a fonte.
 - `arte-algoritmica` — quando o fundo é gerado, não buscado.
 - Skill de sistema `image-search` (`/opt/muse/skills/image-search/SKILL.md`) — a busca web por semelhança.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento enxuto (do pedido à peça):**
+1. Confirmar a foto-modelo real primeiro (Regra nº 0) e o que falta: fundo, prop de nota, textura ou referência de semelhança — busca sem lacuna nomeada vira passeio.
+2. Notas vêm do `catalogo-perfumes`; montar a consulta em inglês (sujeito + material + luz + clima) e rodar em 2 fontes, licença clara primeiro (Openverse/Wikimedia sem chave).
+3. Filtrar por orientação do formato, resolução ≥1080px no lado menor, sem marca d'água/texto/pessoa desnecessária, e paleta P01–P12 sem repetir a peça anterior.
+4. Baixar (nunca hotlink) para `qc/banco-imagens/<data>-<tema>/` com `FONTE.md` (fonte, autor, licença, URL da página, data). Sem FONTE.md, não entra.
+5. Montar em Python com integração real (sombra de contato, luz coerente — Regra nº 2), texto no builder, QC 0 falhas e registro da fonte no POSTADOS.
+
+**Exemplo da casa:** o motivo medido da skill (11/12): capas v5 repetindo o mesmo cenário bege e grid alternando só com Tweet de fundo sólido. Para o J'adore (pêra/jasmim no catálogo), o prop certo nasce da nota — `pear fruit beige`, `jasmine flowers` — um ingrediente por peça, sem trocar o frasco real por foto de banco.
+
+**Erros registrados a evitar:** foto de marca/designer publicada como material (estudo ≠ post); fundo desfocado atrás de foto colada achando que "integra"; CC BY-NC/BY-SA em peça de loja; usar chave embutida de repo alheio (ressalvas da §6) ou logar URL com chave; pegar o primeiro resultado sem comparar fonte/licença.
+
+**Critério de aceite/QC:** procedência registrada e licença comercial clara, frasco 100% foto real, integração sem colagem, paleta/rotação respeitadas e `qc_check.py` 0 falhas. Na dúvida de licença, não usa no post.

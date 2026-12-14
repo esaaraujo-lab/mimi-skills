@@ -137,3 +137,18 @@ Perfume é **hedônico** (comprado por prazer, experiência, cheiro) — e produ
 - **vendas-whatsapp** — fechar a oferta na conversa
 - **catalogo-perfumes** — preços e estoque (fonte única)
 - **cartao-pix** — pagamento via Pix
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (desenhar qualquer oferta):**
+1. Confirmar no `CATALOGO.json`: perfume em estoque, preço cheio real, qtd. Esgotado não entra em oferta com preço. Conferir POSTADOS (oferta/gancho/CTA não repete).
+2. Diagnosticar antes de mexer: equação do valor + anatomia de 6 componentes; consertar UMA alavanca por iteração.
+3. Escolher a mecânica pela distância: lançamento a 3+ semanas = brinde; ~1 semana = brinde ou desconto; hedônico responde melhor a brinde/bundle que a corte seco. Comandos 80 (oferta da semana), 90 (kit), 95 (relâmpago com data/hora e morte do prazo, sem prorrogação).
+4. Bónus Social é a oferta permanente e o único desconto: cupom = @ (sem @, maiúsculo), R$1 por amiga confirmada que também segue, máx. R$10/compra, derretimento R$0,10/dia após 7 dias ao atingir R$10; saldo só via `coupon_balance`, sempre com o link fabiana.eu.org/conta (comando 81). Não criar cupom novo por cima sem ordem do Elton.
+5. Entregar no formato da tabela final, com o teste contra o controle (dono do teste: `testes-ab-criativos`).
+
+**Exemplo da casa:** kit presente com 2 em estoque — Classique Femme R$75/25ml (qtd 2) + Invictus Victory Victorioso R$70/25ml (qtd 3), total R$145 sem desconto inventado (conferir catálogo); enquadrar pelo ocasião/presente e somar o Bónus Social como recompensa de indicação, não como corte. "Últimas unidades" (comando 89) só com qtd 1–2 real — ex.: Royal Blend Nero qtd 1 (conferir catálogo), citando o número real.
+
+**Erros registrados a evitar:** preço riscado que nunca foi cobrado; contador/escassez falsa; desconto >40% sem liquidação declarada; prometer saldo de Bónus não conferido; CTA "comenta X" na peça da oferta.
+
+**Aceite/QC:** preço cheio = catálogo do dia, prazo com data/hora/motivo ou "sem prazo", condição antes da recompensa, aprovação do Elton antes de anunciar.

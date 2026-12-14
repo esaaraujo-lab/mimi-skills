@@ -120,3 +120,22 @@ Outras regras que este método toca: nunca nome de grife designer (só o nome do
 ## Relacionadas
 
 `crescimento-instagram` (alcance de não-seguidores) · `analytics-perfil` (medir o efeito) · `carrossel-perfume-v5` (estrutura que ele revisa)
+
+## Enriquecimento operacional (13/12/2026)
+
+### Revisar um carrossel pelos 7 passos (revisão, não formato novo)
+1. Antes de montar: qual sinal o post busca (comando 101 — salvamento, compartilhamento, permanência)? Capa, slide 2 e fechamento são revisados para esse sinal; o resto da estrutura do formato dono não muda.
+2. Capa: 1 gancho ≤8 palavras numa das 5 categorias, frasco + frase, sem explicar o post. Teste QMN: desconhecida entende em segundos?
+3. Slide 2: curiosidade, não resumo da capa — nota mais surpreendente, pergunta que segura. Fluxo: 1 ideia só; se precisa de mais slides que o formato tem, cortar a ideia.
+4. Fechamento: CTA que espalha na ordem compartilhar → salvar → marcar → WhatsApp (venda), mesmo sistema visual. Música instrumental e localização só onde a loja atende, quando o formato permitir.
+5. Pré-postagem: comando 117 (revisar capa/primeira frase/legenda) e registro do sinal buscado; pós-post, comando 120 lê o resultado por sinais, sem inventar número.
+
+### Exemplo da casa
+Yara Rosa (25ml, R$85, em estoque — conferir catálogo; frutas tropicais, orquídea/baunilha, almíscar/sândalo): capa de dica na voz da Fabiana, slide 2 abrindo pela nota doce que abraça, fechamento "manda para aquela amiga" — preço só no slide do perfume.
+
+### Erros a evitar
+- Trocar para 3:4 (divergência decidida: MiMi mantém 4:5), citar "87,5% de não-seguidores" ou prometer alcance.
+- CTA "comenta LISTA/X" da referência, prêmio que a MiMi não oferece, foto de banco fingindo ser o produto.
+
+### Aceite
+Capa/slide 2/fechamento revisados e registrados com o sinal buscado, formato dono intacto, QC ok, aprovação do Elton.

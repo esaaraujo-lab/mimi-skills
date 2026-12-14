@@ -147,3 +147,18 @@ só veem uma peça bonita.
 - [curiosidades-perfumes](../curiosidades-perfumes/SKILL.md) — o movimento "Organic Systems" desta skill é a linguagem visual dos guias e curiosidades (P03, P07, P10), com agrupamentos suaves para as notas olfativas.
 - [mitos-verdades](../mitos-verdades/SKILL.md) — o movimento "Chromatic Language" desta skill é o sistema das séries verdade/mentira: tom claro para verdade, tom escuro para mentira, na mesma paleta.
 - [copywriting](../copywriting/SKILL.md) — o canvas define onde o texto vai (zona, hierarquia, tamanho); o texto em si é escrito pelo copywriting, na voz da Fabiana.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (direção antes do desenho):**
+1. Fixar o trio: um perfume do catálogo (dados conferidos), um formato MiMi e uma paleta P01–P12 fora da repetição do formato.
+2. Filosofia visual curta: movimento nomeado + como ele vira espaço/forma/cor/ritmo — sem virar template nem repetir o padrão J'adore.
+3. Grade antes da arte: margens, zonas de título/frasco/frase/rodapé e respiro definidos; a zona do texto é desenhada, o texto não entra na imagem gerada.
+4. Executar em Python/Pillow a partir da foto real integrada (Regras nº 0 e 2); segunda passada refina e corta, não adiciona elemento.
+5. QC: hierarquia legível no tamanho final, no máximo 2 famílias tipográficas, metadados MiMi, paleta e peça registradas em POSTADOS.
+
+**Exemplo da casa:** capa de lançamento em "Concrete Poetry" (P09 preto+dourado ou P11 cobalto+dourado, frasco monumental, zona de título vazia para o builder) × bom dia em "Analog Meditation" (P01/P05/P07, foto respirando). J'adore (No.007, R$70, pêra/jasmim — conferir catálogo) segue como régua de qualidade, não como layout a clonar.
+
+**Erros registrados a evitar:** texto mínimo "como acento" dentro da arte (vetado na MiMi); colagem com moldura/margem; fonte baixada de origem duvidosa ou imitando grife; bege como base por padrão; peça nova com o mesmo visual da anterior trocando só o perfume; preço de esgotado ou grife designer na peça.
+
+**Critério de aceite/QC:** cena única integrada, hierarquia clara a 1 olhar, zonas respeitadas pelo builder, `qc_check.py` 0 falhas e anti-repetição conferida. Se precisa explicar a composição, ela não está pronta.

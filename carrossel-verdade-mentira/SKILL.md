@@ -104,3 +104,22 @@ Série/formato já postado NÃO é novo — ao reutilizar, alterar textos, ganch
 - Postar na mesma semana que 5 mentiras ou 5 verdades.
 
 Ver também: `mitos-verdades` (séries separadas 5+5), `curiosidades-perfumes` (banco de afirmações), `sistema-cores-60-30-10` (paleta), `viral-mundial` (regras virais).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Montar a edição quinzenal sem queimar o banco
+1. Calendário primeiro: semana sim/semana não, nunca na mesma semana de 5 mentiras ou 5 verdades. POSTADOS + legendas conferem ganchos G1–G10 e tópicos já usados em qualquer série.
+2. Escolher 1 gancho de capa (G1/G2/G3) + 3 verdades + 3 mentiras do banco de `curiosidades-perfumes`, cada afirmação com veredito e confiança; tendência/opinião não vira fato no slide.
+3. Cor codifica o tipo sem exceção: verdade fundo creme, mentira azul #1A2E5A, capa/fechamento azul. Alternar V-M-V-M-V-M, frase ≤8 palavras, sem preço (não há slide de perfume), CTA só no fechamento.
+4. Aprovação dos 6 itens + gancho de capa pelo Elton antes de montar slide; depois QC, `qc_check.py` 0 falhas e registro dos ganchos usados no POSTADOS.
+
+### Exemplo da casa
+Mentira C1.6 ("árabe só para noite/inverno") ancorada em conversa, não em preço: Bareeq Al Dhahab tem topo cítrico (laranja/bergamota/limão — conferir catálogo) e serve de contraexemplo falado na legenda, sem slide de produto nem preço.
+
+### Erros a evitar
+- Repetir gancho entre edições/séries, usar reserva §4 sem aprovação, trocar gancho-semente do Elton.
+- Verdade em fundo escuro ou mentira em claro, afirmação sem fonte, prometer viralização pelos números da conta.
+- CTA "comenta X"; postar fora da quinzena por sobra de grade.
+
+### Aceite
+8 slides na ordem e nas cores certas, 7 ganchos inéditos registrados, fontes conferidas, aprovação do Elton.

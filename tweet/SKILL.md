@@ -261,3 +261,21 @@ Ver também: nota única do viral da semana em `~/workspace/custom-skills/viral-
 ## Relacionadas
 
 `tweet-fundo-fixo` (dono da rotação de fundos e do registro) · `stories-tweet`/`tweet-emocional` (ponteiros) · `sistema-cores-60-30-10`
+
+## Enriquecimento operacional (13/12/2026)
+
+### Criar Tweet novo: conteúdo aqui, montagem no dono do fundo
+1. Tipo pela função: Tipo 1 vende (foto real na bolinha, frase, notas, preço só em estoque — comando 31); Tipo 2 acolhe (5 slides emocionais, sem produto/preço — comando 32). Não misturar as funções.
+2. Fundo e técnica são de `tweet-fundo-fixo` (casa única da rotação e do log): ler lá, nunca registrar fundo só aqui — cópia desatualizada já gerou erro nesta skill.
+3. Frase inédita conferida no POSTADOS e nos últimos 7 dias: texto repetido mata o formato (diagnóstico 101: mesmo Tweet 9x em 7 dias). Tipo 2 fecha com "Manda para aquela amiga que precisa ler isso hoje.", slide 5 próprio de cada dia.
+4. Lacuna não se completa por invenção: card que não chegou (Olympéa 29/11) e stories do Nero que não estão no disco são refeitos da foto real ou ficam fora.
+
+### Exemplo da casa
+Tipo 1 com Flower (25ml, R$75, em estoque — conferir catálogo; rosa bulgária, violeta de Parma, baunilha): frase de sensação nova, subfrase só com notas do catálogo, linha de preço conferida no dia. Esgotou: card não volta com preço.
+
+### Erros a evitar
+- Fundo repetido/fora da rotação, texto centralizado no Tipo 2 (é à esquerda), contraste errado no fundo escuro.
+- Duplicata exata postada como nova (card Nero repetido, mesmo SHA256), preço/ml divergente, metadado de IA.
+
+### Aceite
+Tipo certo, frase inédita, fundo registrado no dono + POSTADOS, QC/metadados ok, aprovação do Elton.

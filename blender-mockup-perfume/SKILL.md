@@ -60,3 +60,18 @@ Base: `blender-3d` §7 (luz de produto 3-point) + `blender-workflow-recipes` §8
 - [qc](../qc/SKILL.md) — Regras 0–4: o frasco 3D nunca vai para a peça final, a foto real nunca é colada sobre o render, e a peça final passa pelo QC da marca.
 - [catalogo-perfumes](../catalogo-perfumes/SKILL.md) — nome, ml, notas, preço e estoque do perfume do mockup; as notas ao lado da cena são as do catálogo, nunca inventadas.
 - [foto-produto](../foto-produto/SKILL.md) — o mockup é o estudo de luz, sombra e posição para o ensaio fotográfico que esta skill planeja (tomadas, estilo da casa).
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (estudo de cena, nunca produto final):**
+1. Brief com perfume do catálogo e cena nomeada: J'adore explícito ou variação nova conferida em `postados` — padrão novo por peça.
+2. Montar pedra/fundo/luz/câmera pela receita e pela skill-mãe; frasco de estudo só nas proporções reais, para luz/sombra/posição.
+3. Notas ao lado são as do catálogo, sutis e desfocadas; nota ausente no catálogo não vira prop inventado.
+4. Look-dev em turntable curto e render de apoio (fundo transparente quando for compor); frames antes de vídeo.
+5. Integrar a foto real ao cenário com sombra de contato e reflexo coerentes; não integrou, descarta o cenário. QA Blender → QC MiMi → aprovação do Elton.
+
+**Exemplo da casa:** cena J'adore de referência — pedra bege, fundo bege claro, pêra e jasmim (notas do No.007 no catálogo), câmera 85mm — serve para estudar a capa do v5 antes de fotografar. O entregável que vai ao Instagram continua sendo a foto real; o mockup que "parece" o frasco já foi rejeitado 4x nessa função.
+
+**Erros registrados a evitar:** mockup apresentado como foto do produto; bege do J'adore virando base de toda peça (fora dele, azul 60-30-10); texto no render; proporção do frasco de estudo errada ensinando luz errada; turntable com vai-e-vem/balanço; preço de esgotado ou grife designer na peça composta.
+
+**Critério de aceite/QC:** cena coerente em luz/sombra, foto real integrada sem colagem, dados do catálogo, metadados MiMi e `qc_check.py` 0 falhas. Mockup bonito sem foto real é estudo interno, não post.

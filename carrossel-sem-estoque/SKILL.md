@@ -84,3 +84,22 @@ Dados vigentes: `CATALOGO.json` — 105 produtos (44 em estoque, 61 esgotados), 
 
 
 Ver também: nota única do viral da semana em `~/workspace/custom-skills/viral-mundial/SKILL.md` (seção "Nota — O que viralizou esta semana (24–30/11/2026)").
+
+## Enriquecimento operacional (13/12/2026)
+
+### Montar sem vazar preço por nenhuma fresta
+1. Confirmar esgotado pelo slug no catálogo no dia da montagem E no dia da postagem: voltou ao estoque, a peça muda de tipo (preço entra) ou sai da grade — nunca posta desatualizada.
+2. Varredura de preço em tudo: slides, legenda, alt text, nome de arquivo, card de fechamento e respostas prontas. Sem preço em lugar nenhum; no lugar, CTA "chama no DM ou no WhatsApp (11) 95854-6078" (te aviso quando voltar).
+3. Notas só as do catálogo: produto com notas ausentes (ex.: CH Men, 212 VIP no catálogo — conferir catálogo) não ganha pirâmide inventada; sensação/ocasião ou outro perfume.
+4. Lacuna declarada: só prévias no QC não são "10 slides prontos". Entregar o que existe sinalizando o que falta, ou produzir da foto real com aprovação.
+
+### Exemplo da casa
+Coco Mademoiselle (25ml, esgotado — conferir catálogo; topo laranja/mandarina/bergamota, coração jasmim/rosa turca, fundo patchouli/almíscar/baunilha): capa com frase de causa, notas do catálogo, fechamento "O seu cheiro está aqui" + aviso no WhatsApp, zero preço.
+
+### Erros a evitar
+- Preço herdado de legenda antiga, de lote anterior ou do nome do arquivo; afirmar estoque ou data sem decisão do Elton.
+- Caixa/frasco cortado sem registro (caso bc-026), linha "imagens criadas com IA" republicada sem confirmar, metadado de IA.
+- Agendar lote sem data aprovada; agendar E deixar marcador de aprovação (duplicata).
+
+### Aceite
+Esgotado reconfirmado, varredura de preço zerada, CTA de aviso único, QC/metadados ok, aprovação com data.

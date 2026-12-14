@@ -153,3 +153,21 @@ de bom dia narrado em 1ª pessoa, cena cotidiana + perfume.
 ## Relacionadas
 
 `mitos-verdades` (5 Mentiras/verdades) · `novos-criativos` · `carrossel-bom-dia` (referência de bom dia) · `postados`
+
+## Enriquecimento operacional (13/12/2026)
+
+### Repetir um formato de série com outro tema sem herdar o erro
+1. Escolher o formato (quatro por nota, escolha um lado, um perfume só) e montar a lista pelo catálogo: mesma nota/família ou par de opostos, estoque e preço conferidos pelo slug no dia.
+2. Díptico frasco/notas: metade real inteira + metade transparente só com ingredientes das notas reais dele. Nota que não está no catálogo não entra na vitrine — divergências de 05/12 (ylang-ylang no J'adore; limão/incenso/baunilha/tonka no Invictus) são o exemplo do que conferir antes.
+3. Slides de pergunta em fundo sólido 60-30-10 ou extensão do fundo da foto; foto desfocada é colagem e reprova.
+4. Preço na faixa inferior só em estoque: o caso Gossip Man (esgotado com card de R$99) é a trava — esgotou, card de preço sai ou a peça espera reposição.
+
+### Exemplo da casa
+"Quatro frescos" como variação dos Baunilhudos: L'Eau d'Issey (25ml, R$75), Light Blue (25ml, R$75), Invictus Victory Victorioso (25ml, R$70) e Lattafa Qaed Al Fursan (90ml, R$260) — todos conferir catálogo/estoque antes; pergunta de perfil no slide 2 e fechamento com os 4 nomes.
+
+### Erros a evitar
+- Nota inventada no díptico, preço em esgotado, marca designer, bege fora do padrão J'adore explícito.
+- Reusar âncora/pergunta/paleta da série validada como se fosse nova.
+
+### Aceite
+8/6/7 slides conforme o formato, notas e preços conferidos um a um, QC/metadados ok, POSTADOS registrado.

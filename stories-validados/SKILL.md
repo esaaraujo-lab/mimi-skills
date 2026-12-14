@@ -85,3 +85,22 @@ Integrado (V59), simples (V60) e padrão J'adore (V61) — prontos sem data, nun
 - `reprovadas/` (La Nuit, 3 tentativas): rótulo garbled / fundo dia — nunca usar.
 
 Ver também: `stories-tweet` (como montar Tweet Tipo 1), `tweet` (formato), `mitos-verdades` (séries 5 verdades/mentiras), `carrossel-conselhos` (conselhos), `series-tematicas` (padrão J'adore e séries), `qc` (checker + `--fix`), `postados` (registro de uso).
+
+## Enriquecimento operacional (13/12/2026)
+
+### Reutilizar do banco sem postar o passado de novo
+1. Status manda: conferir índice + POSTADOS no dia — contagens e status de 05/12 envelhecem; `postado` não volta igual, `agendado` não se usa antes do slot, `pronto sem data` entra no próximo slot livre do mesmo tipo com marcador do dia.
+2. Reconferir o perfume no catálogo: story com preço de perfume que esgotou não volta; ou refaz sem preço + CTA WhatsApp, ou não usa. Preço/ml da imagem contra o catálogo atual, sempre.
+3. Série incompleta não vai ao ar (Bruna sem parte 3), substituída/cancelada/reprovada não volta (5-verdades antigas, enquete piloto, La Nuit) — §6 é lista de bloqueio, não de sugestão.
+4. Copiar de `validados/` sem editar o original; registrar novo uso no POSTADOS com mesmo ID e nova data.
+
+### Exemplo da casa
+V64/V65 Chants Tenderina (100ml, R$250, em estoque — conferir catálogo no dia): reutilizável só se status livre e estoque confirmado; a conversão 9:16 com fundo estendido da própria foto é o padrão, crop que corta título/frasco não entra.
+
+### Erros a evitar
+- Crop central cortando título, frasco ou frase; foto colada sobre fundo ou fundo desfocado (Regra nº 2).
+- Story nova no banco sem `qc_check.py --tipo story` 0 falhas, sem ID próximo ou sem linha no índice.
+- Agendar story com `--publish-at` como se a API suportasse; duplicar marcador + agendamento.
+
+### Aceite
+ID, status, estoque e slot conferidos no dia, QC 0 falhas, uso registrado no POSTADOS.

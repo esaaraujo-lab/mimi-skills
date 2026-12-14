@@ -141,3 +141,20 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 - Legenda sem os 4 links da regra 12 ou fora da ordem; legenda sem o redirecionamento para a MiMi.
 - Metadado de IA ou metadados da MiMi ausentes (Regra nº 3).
 
+## Enriquecimento operacional (13/12/2026)
+
+### Pausa vigente e retomada — ganho desta seção é não postar por engano
+1. **Pausada por ordem do Elton em 13/12/2026** ("Pausa as postagens da Relojoaria por enquanto"): crons dos slots e da preparação semanal desativados. Nada nesta skill autoriza retomar, preparar fila ou publicar — retomada só com ordem expressa dele.
+2. Antes de qualquer retomada, conferir nesta ordem: login da página funcionando (o bloqueio era login rejeitado; só o Elton tem acesso), Marlon alinhado para responder comentários, fila reconferida no POSTADOS (perfume já usado lá não volta) e estoque/preço pelo slug no catálogo do dia.
+3. Regra mais estrita que a MiMi continua: só em estoque entra; esgotado nunca posta aqui, nem sem preço. Gancho de relógio inédito, sem preço nos slides, preço só na legenda.
+4. Publicação continua manual via Business Suite, só na página Relojoaria, Instagram @relogiosimportados011 desmarcado, aprovação do Elton no momento — crons não consultam marcadores, então peça preparada não é autorização.
+
+### Exemplo da casa (referência histórica, não fila)
+Royal Blend Nero (100ml, R$380 — conferir catálogo) e Lattafa Asad Bourbon (100ml, R$375 — conferir catálogo) foram as peças de 02/12; servem de padrão de gancho/legenda, não voltam para a fila.
+
+### Erros a evitar
+- Tratar pausa como esquecimento e reativar cron/preparação; postar no Instagram errado ou na MiMi.
+- Reusar gancho/perfume, preço em slide, legenda sem redirecionamento + 4 links.
+
+### Aceite (só na retomada ordenada)
+Login provado, fila e estoque conferidos, peça QC aprovada, publicação manual aprovada no momento.

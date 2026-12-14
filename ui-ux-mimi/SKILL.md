@@ -258,3 +258,18 @@ recomendação veio dos padrões desta skill, não do banco — nunca apresentar
 - [curiosidades-perfumes](../curiosidades-perfumes/SKILL.md) — o estilo Organic Biophilic/Nature Distilled (P07 sálvia) é a linguagem de UI das curiosidades e dos conselhos claros.
 - [mitos-verdades](../mitos-verdades/SKILL.md) — os estilos Vibrant & Block-based (P04) e Neubrutalism são a linguagem de UI das séries verdade+mentira e dos CTAs fortes.
 - [copywriting](../copywriting/SKILL.md) — as fórmulas de copy da fonte (PAS, AIDA, FAB) só entram com copy real da MiMi; o copywriting escreve os textos dos slides e banners.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento de consulta (banco externo, decisão da casa):**
+1. Nomear a decisão: estilo, token, banner, slide ou diretriz de UX — e a superfície (loja, peça digital, apresentação). Consulta sem decisão vira catálogo infinito.
+2. Buscar no banco local somente leitura (sem instalar CLI, sem `--persist` sem projeto autorizado); 0 resultados → estreitar uma vez e, persistindo, declarar que a recomendação veio dos padrões desta skill.
+3. Traduzir pela tabela de correspondência: o estilo dá a linguagem, a paleta P01–P12 dá a cor; estilo vetado não entra nem "adaptado".
+4. Aplicar tokens em 3 camadas com `var()` (nunca hex cru em componente), tipografia serifada + sans, no máximo 2 famílias.
+5. Checklist pré-entrega: contraste, foco visível, alvo ≥44×44px, safe-area, foto real, dados do catálogo e anti-repetição quando for peça.
+
+**Exemplo da casa:** grade de catálogo em Minimalism/Swiss com P01; lançamento em Dark Mode (OLED) traduzido para P09 preto+dourado (linguagem do Nero, cor da casa); verdade+mentira em Vibrant/Block-based com P04. Em nenhum caso a cor crua da fonte entra na peça.
+
+**Erros registrados a evitar:** rodar `uipro init` (zip sem checksum) ou gerar logo/ícone por API de terceiros com chave; importar paleta/fonte da fonte sem passar pela correspondência e pela licença OFL; apresentar 0 resultados de busca como dado; slide de apresentação confundido com carrossel de Instagram; emoji como ícone.
+
+**Critério de aceite/QC:** decisão rastreável (estilo → paleta MiMi → token), acessibilidade e toque conferidos, nenhum veto furado e nenhuma instalação feita. Divergência fonte × MiMi resolve a favor da MiMi, sempre.

@@ -104,3 +104,22 @@ trocados, títulos reescritos como afirmações, cores verde #195531 / bordô
 
 
 Ver também: nota única do viral da semana em `~/workspace/custom-skills/viral-mundial/SKILL.md` (seção "Nota — O que viralizou esta semana (24–30/11/2026)").
+
+## Enriquecimento operacional (13/12/2026)
+
+### Montar uma edição nova na voz da Fabiana
+1. Entrada obrigatória: ensaio-fotos reais + lista pergunta/resposta aprovada (comando 35). Faltou foto ou conselho com fonte, registrar lacuna e parar — completar só com a liberdade expressa do Elton e afirmação de `curiosidades-perfumes`/`mitos-verdades`.
+2. POSTADOS + séries irmãs: pergunta, gancho, cores e CTA inéditos (a reedição de 05/12 trocou verde/bordô por petróleo/terracota — esse é o nível de troca exigido).
+3. Storyboard alternando foto e texto, 1 conselho por slide, frase ≤8 palavras, resposta no slide seguinte ou no mesmo — nunca pergunta órfã. Texto fora do rótulo da caixa/frasco (foi o que travou a parte 3 da Bruna).
+4. Legenda em 1ª pessoa da Fabiana + 4 links; metadados MiMi; QC slide a slide; aprovação do Elton antes de qualquer marcador/agendamento (nunca os dois juntos — duplicata Narciso Pink, 12/12).
+
+### Exemplo da casa
+Conselho ancorado no No.027 Hypnotic Poison Apple (25ml, R$75, em estoque — conferir catálogo; topo coco/ameixa/damasco, fundo baunilha/amêndoa): "Doce demais para o dia?" → resposta com dose/ocasião, sem prometer fixação além do catálogo. Preço só se o slide for do perfume e ele estiver em estoque.
+
+### Erros a evitar
+- Inventar foto, conselho sem fonte ou legenda que não chegou; reusar hook/cor da edição anterior.
+- Texto encavalado no rótulo, ortografia, metadado de IA nas fotos de ensaio geradas fora.
+- Tratar série bloqueada/incompleta como pronta: conferir o status vigente das fotos que faltam antes de prometer data.
+
+### Aceite
+Capa + conselhos completos ou lacuna declarada, voz Fabiana, QC/metadados ok, aprovação registrada, POSTADOS atualizado.

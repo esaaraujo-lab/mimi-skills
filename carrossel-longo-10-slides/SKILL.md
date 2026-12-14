@@ -46,3 +46,22 @@ Lançamento de perfume novo, perfume com história para contar (rotina do dia, f
 ## Relacionadas
 
 `carrossel-perfume-v5` (padrão diário de 4 slides) · `lancamento` (lançamento) · `catalogo-perfumes` · `novos-criativos` (regras de texto)
+
+## Enriquecimento operacional (13/12/2026)
+
+### Decidir se o longo se justifica e montar sem encher linguiça
+1. Porta de entrada: lançamento, história ou ticket alto. Giro diário é v5 — longo sem motivo cansa o deslize e gasta foto boa.
+2. Ficha pelo slug + POSTADOS: narrativa (fases ou pirâmide) inédita, 1 cor de tema, gancho próprio. Notas da pirâmide só do catálogo; produto sem notas não vira pirâmide inventada.
+3. Storyboard 0–9 antes do builder: capa com tema em 1 frase, meio alternando foto real (close tampa/rótulo sem cortar o frasco) e card de texto, slide 8 comercial completo, slide 9 fechamento com CTA único. Frase principal ≤8 palavras.
+4. "Última unidade" só com qtd 1 conferida no catálogo no dia; estoque mudou, slide 8 e legenda mudam juntos — ou a peça espera.
+
+### Exemplo da casa
+Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo) em pirâmide: topo canela/noz-moscada/bergamota → coração tâmaras/pralinê/tuberosa → fundo baunilha/fava tonka/mirra/benjoim; slide 8 com preço/ml/fixação do catálogo, fechamento WhatsApp.
+
+### Erros a evitar
+- Dez slides repetindo a capa com outras palavras, preço espalhado pelo meio, CTA em vários slides.
+- Close que corta rótulo/número, foto colada sobre fundo, frase de outro perfume.
+- Reusar fases/paleta de L'Eau d'Issey ou Nero sem trocar textos, cores e CTA.
+
+### Aceite
+10 slides com arco fechado, slide 8 conferido no dia, legenda gancho+narrativa+4 links, QC 0 falhas, aprovação do Elton.

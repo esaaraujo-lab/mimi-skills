@@ -160,3 +160,18 @@ Passou na trava, rodar as fases.
 - **vendas-whatsapp** — lista de espera e fechamento
 - **catalogo-perfumes** — dados do perfume lançado
 - **postados** — registro e não-repetição
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (do briefing ao pós):**
+1. Briefing de 5 perguntas (§ final) + trava SAC: 1 perfume, 1 promessa, experiência inteira (foto real Regra 0, página no ar, preço/estoque no catálogo). Sem estoque confirmado = sem preço anunciado.
+2. Conferir POSTADOS: gancho/formato/CTA do lançamento não repete lançamento anterior; encaixar na grade real sem furar slot aprovado (dona da grade: `plano-postagem`; comandos 82/103).
+3. Fases 1–5 na ordem, cada uma com meta própria; lista de espera só no WhatsApp (11) 95854-6078 — nunca "comenta X". Pré-venda com brinde, não desconto (mecânica em `ofertas-promocoes`).
+4. Dia D: post+carrossel+stories+mensagem à lista, responder comentários/DMs no dia (rotina em `comunidade-retencao`), monitorar estoque real — se esgotar, preço sai de todas as peças na hora.
+5. Pós: educação de uso no WhatsApp, resumo da semana, registro no POSTADOS e anotação do que funcionou (gancho/formato/horário) para o próximo.
+
+**Exemplo da casa:** reposição/lançamento de árabe — Bareeq Al Dhahab R$257/100ml, qtd 2, laranja/bergamota → oud/caramelo → incenso/âmbar, fixação 8–10h (conferir catálogo): teaser de nota principal + lista de espera, pré-venda à lista com brinde, dia D com v5 (capa de causa, notas, detalhe, causa+preço). Qtd 2 não vira "corre que acaba" sem o número real junto.
+
+**Erros registrados a evitar:** lançar sem foto real/página pronta (buraco óbvio); agendar slot E deixar marcador de aprovação (duplicado Narciso Pink, 12/12); depoimento de "quem testou" sem pessoa real; prometer data de reposição sem confirmação.
+
+**Aceite/QC:** checklist pré/dia/pós inteiro, marcador de aprovação do dia presente, preço só com estoque, registro no POSTADOS no mesmo dia.

@@ -153,3 +153,18 @@ briefing fixar uma direção, ela vence — inclusive se for um desses looks.
 - [mimi-criativos](../mimi-criativos/SKILL.md) — o BRAND-CONTEXT (regras 0–12) vale por cima da direção de arte do site, como vale para os posts.
 - [foto-produto](../foto-produto/SKILL.md) — o herói de cada página é a foto real do produto; a foto-produto fornece as tomadas do site.
 - [copywriting](../copywriting/SKILL.md) — a escrita da interface (CTAs, erros, telas vazias) segue as regras de copy da MiMi: voz simples e ativa, sem prometer fixação absoluta.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Procedimento (página da loja, do briefing ao ar):**
+1. Fixar assunto concreto: qual página/produto, para quem, qual o trabalho principal (vender, apresentar, levar ao WhatsApp). Sem isso, propor e confirmar antes de desenhar.
+2. Plano curto com tokens MiMi nomeados, papéis tipográficos e conceito de layout em uma frase; revisar o plano contra os anti-defaults — se serve para qualquer loja, refazer.
+3. Construir com os dados do `catalogo-perfumes` (preço só em estoque, notas só do catálogo) e foto real no herói; um momento de movimento orquestrado, com `prefers-reduced-motion`.
+4. Criticar com screenshot (desktop + celular): contraste, foco de teclado, alvo de toque, um só lugar memorável e o resto quieto.
+5. Conferir os 4 links na ordem da regra 12 e testar a página (`teste-webapp`) antes de declarar pronta; nada publica sem aprovação do Elton.
+
+**Exemplo da casa:** página de perfume em P02 (padrão de foto com perfume) com frasco inteiro e legível e pirâmide TOPO/CORAÇÃO/FUNDO do catálogo; esgotado troca preço por CTA de aviso, como o Coco sem estoque (laranja/jasmim/baunilha) — a página vende a sensação sem inventar dado nem preço.
+
+**Erros registrados a evitar:** template genérico creme+serifada+terracota ou kit SaaS de cards idênticos; eyebrow em caixa alta em todo título; fade-and-slide em cada seção; hex cru fora dos tokens; promessa de fixação absoluta; trocar a stack da loja por causa de skill externa.
+
+**Critério de aceite/QC:** herói é a foto real e a sensação, tokens/tipografia da marca, responsivo até o celular, contraste acessível, dados batendo com o catálogo e teste registrado. Bonito no desktop e quebrado no celular = reprovado.

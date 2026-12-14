@@ -90,3 +90,20 @@ Sempre que o usuário não informar outros dados de marca, aplique automaticamen
 - Nunca use promessas absolutas ou enganosas (ex.: "dura 48 horas garantido"). Foque na experiência sensorial real e na família olfativa.
 - Evite textos longos demais dentro da arte ou dos Stories; deixe o frasco respirar e use contraste limpo para preços e contatos.
 - Adapte o tom conforme o pedido: luxuoso e misterioso para perfumes árabes noturnos; leve, feminino e acessível para cremes corporais e fragrâncias diurnas.
+
+## Enriquecimento operacional (13/12/2026)
+
+**Papel desta skill:** roteadora dos 4 papéis — o detalhe mora nas skills donas e aqui só se aponta, sem duplicar: estratégia/grade → `plano-postagem` + comando 101/119; copy → `copywriting`/`legendas-instagram`; criação visual → skill do formato + `prompts-mimi`; stories/venda → `vendas-whatsapp`/`ofertas-promocoes`. Pedido que caiba numa dona vai direto p/ ela.
+
+**Procedimento:**
+1. Classificar o pedido num papel (ou combinação) e abrir a skill dona antes de escrever; conferir catálogo (slug/preço/ml/notas/estoque) e POSTADOS.
+2. Equilibrar pilares na semana sem repetir formato/texto/cor/CTA; cada peça declara o sinal que busca (101) e passa no QMN (desconhecida entende em segundos).
+3. Storyboard/copy com gancho ≤8 palavras, 1 ideia por slide/tela, preço só em estoque e só no slide/tela da oferta, CTA permitido único.
+4. Prova social só real (avaliação/depoimento com origem e autorização — comando 83); bastidor com foto/vídeo real, sem expor dado pessoal (comando 91).
+5. Entregar pronto p/ QC/aprovação do Elton; nada publica direto.
+
+**Exemplo da casa:** sequência de stories de conversão (3–5 telas) p/ Invictus Victory Victorioso R$70/25ml, qtd 3, grapefruit/laranja/pimenta rosa → lavanda → âmbar/almíscar/cedro (conferir catálogo): enquete presente×uso próprio, curiosidade de nota, benefício/ocasião, oferta com preço + WhatsApp. Sem "comenta X", sem nome designer, sem prometer fixação além da do catálogo.
+
+**Erros registrados a evitar:** legenda genérica de "equipe de marketing" sem dado do catálogo; prompt de IA inventando frasco/texto na imagem (Regras 0–4); repetir o mesmo texto de Tweet (saturação medida no 101); hashtag/pilar como substituto de gancho.
+
+**Aceite/QC:** papel e skill dona nomeados na entrega, dados conferidos, CTA permitido, 4 links na legenda, aprovação do Elton.

@@ -5,6 +5,8 @@ description: Índice dos 8 formatos pesquisados em 05/12/2026 para a MAISON de M
 
 # Formatos Pesquisados — MAISON de MiMi
 
+> Decisão do Elton (13/12/2026): skill MANTIDA como índice histórico (4 dos 8 formatos são de Natal e expiram em janeiro; os atemporais seguem úteis o ano todo). Não arquivar após a temporada.
+
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
@@ -39,3 +41,22 @@ Nenhum formato vira peça sem a escolha do Elton. Quando ele escolher, a peça-p
 ## Relacionadas
 
 `novos-criativos` (tipos 28–35 quando aprovados) · `viral-mundial` (pesquisa de viral) · `adaptacoes-externas` (adaptar formato de fora)
+
+## Enriquecimento operacional (13/12/2026)
+
+### Usar o índice sem transformar pesquisa em peça por conta própria
+1. Apresentar ao Elton a partir da tabela: estrutura, exemplo, sinal buscado (comando 101) e o que a MiMi precisa ter de real para montar (foto, número, lote). Nenhum formato vira peça sem a escolha dele.
+2. Escolhido, ler o detalhe na pesquisa canônica antes do piloto; adaptar estrutura, nunca copiar texto/imagem/marca da referência (comando 114).
+3. Piloto com padrão visual próprio (remover o padrão usado — nada de visual J'adore repetido), foto real, regras de texto de `novos-criativos`, POSTADOS conferido.
+4. Formato 4 (Wrapped) só com números reais da loja pedidos ao Elton; multiplicadores da fonte (81x, 11x) são da referência, nunca promessa da MiMi.
+5. Piloto aprovado entra em `novos-criativos` (tipos 28–35) e este índice passa a apontar para lá; reprovado fica registrado como piloto não aprovado, sem entrar na grade.
+
+### Exemplo da casa
+Formato 1 (persona "Quero cheirar como...") só como proposta: 1 persona por slide com perfume em estoque do catálogo — ex. noite marcante com Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo). Sem escolha do Elton, não monta.
+
+### Erros a evitar
+- Montar os 8 de uma vez, citar view da fonte como resultado esperado, inventar número do Wrapped.
+- Formato sazonal fora de época sem gancho do momento, CTA proibido herdado da referência.
+
+### Aceite
+Escolha registrada, piloto QC aprovado ou descartado com motivo, índice atualizado apontando para o dono.
