@@ -75,6 +75,11 @@ Testado com chamada real em 13/12/2026:
   desafio JS anti-bot (`x-vqd-hash-1`); chat sem token = timeout. Imagem
   existe no produto (`image_generation`, gpt-5-mini-imagegen) atrás do
   mesmo token. Não executar desafio anti-bot; duck.ai só pelo navegador.
+  **Reteste 14/12 pelo Chrome Headless Shell da VM:** página carrega
+  completa sem captcha e aceita a pergunta, mas o servidor responde
+  "temporarily unavailable" (código 84f2) 2x com perfis limpos — mesma
+  rejeição anti-bot, sem bypass. Não vira rota do gerador; evidência em
+  `tools/gerador-gratis/testes/duck-chrome/`.
 - Script salva imagem sem EXIF de IA; metadados MiMi via `qc_check.py --fix`.
   Regra nº 0 continua: produto só a partir da foto real (`--foto`).
 - **Inventário sem login testado via código (13/12 tarde):** só o **sana
