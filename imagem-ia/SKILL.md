@@ -88,6 +88,11 @@ Testado com chamada real em 13/12/2026:
   chat 418 `ERR_CHALLENGE` (desafio JS, não executar). Arena 401 sem login.
   DeepAI/Replicate 401 exigem chave. Tabela completa no README do
   gerador-gratis; relatórios em `tools/gerador-gratis/testes/inventario/`.
+- **Auditoria @startwithankitt (13/12 noite):** 8 ferramentas de vídeo
+  "grátis" (Pavo, Vheer, TAAFT, Digen, Vidu, Google Flow, Dola, Google
+  Vids) testadas — **nenhuma tem rota grátis via código**; paywall/login/
+  watermark/termos anti-comercial. Nenhuma rota nova no gerar.py; tabela e
+  evidência no README do gerador e na skill `ferramentas-ia`.
 
 ## Beleza recuperada de novembro/2026 (Elton, 13/12)
 

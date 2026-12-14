@@ -92,3 +92,25 @@ Avaliação anterior (02/12/2026, post do @isaque.ia, "Seis IAs chinesas, todas 
 **Erros registrados a evitar:** copiar número de crédito/preço de post como fixo; colar dado sensível em chat de nuvem; clonar voz de outra pessoa; usar pesos/ferramenta com restrição comercial como se fosse livre; adotar o CTA/formato do post-fonte como se fosse da MiMi; instalar MCP/ferramenta com chave embutida de terceiro.
 
 **Critério de aceite/QC:** rota escolhida com status conferido e datado, custo/limite conhecidos antes do uso, e peça final aprovada no QC da casa. Status não confirmado = "a confirmar", escrito assim.
+
+## Auditoria @startwithankitt "8 AI video tools" (13/12/2026)
+
+Post https://www.instagram.com/p/Dgzx9uREqyj/ auditado ferramenta a
+ferramenta com teste via código (relatórios em
+`~/workspace/tools/gerador-gratis/testes/inventario/startwithankitt-*.md`).
+**Nenhuma incorporável ao gerar.py** — alegações do carrossel não se
+confirmam nos sites oficiais:
+
+| Ferramenta | Alegação | Realidade |
+|---|---|---|
+| PAVO AI | ilimitado grátis | pago; starter credits, watermark, API só Studio |
+| VEER AI (Vheer) | 300/dia | login web; free 50 créditos/mês, uso pessoal |
+| TAFVIDEO (TAAFT) | 100/dia | login web; cota verdadeira, comercial após login, sem API |
+| DIGEN AI | 80/mês | login web; 50 créditos/dia, watermark, pode publicar imagem free |
+| VIDU AI | 50/mês | API paga (401 sem chave); web free c/ watermark, sem comercial |
+| GOOGLE FLOW | 30/mês | login Google; real 50 créditos/dia; API Veo paga |
+| DOLA AI | 15/mês | termos vedam uso comercial e automação — descartada |
+| GOOGLE VIDS | 7/mês "completamente grátis" | login Google; 60s/mês de clipes IA, sem API |
+
+Uso possível: manual logado no navegador (Flow, Vids, TAAFT) se o Elton
+quiser, fora do script. CTA "comenta FREE" do post é proibido na MiMi.

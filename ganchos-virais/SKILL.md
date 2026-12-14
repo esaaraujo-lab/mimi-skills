@@ -1,6 +1,6 @@
 ---
 name: ganchos-virais
-description: Banco de ganchos virais da MAISON de MiMi — 33 ganchos com prova (G1–G10 na skill carrossel-verdade-mentira + G11–G33 aqui) e a matriz de adaptação de cada gancho aos 9 formatos do roll.
+description: Banco de ganchos virais da MAISON de MiMi — 73 ganchos (G1–G10 na skill carrossel-verdade-mentira + G11–G73 aqui, incl. os 8 tipos da Aline Venditti adaptados) e a matriz de adaptação de cada gancho aos 9 formatos do roll.
 ---
 
 # Ganchos Virais — MAISON de MiMi
@@ -13,7 +13,8 @@ O banco único de ganchos da MiMi. **Um gancho por post, frase principal máx. 8
 
 - **G1–G10** vivem na skill `carrossel-verdade-mentira` (sementes do Elton: "Vou te contar um segredo", "Coisas que ninguém te conta", "Vou trazer um babado" + 7 pesquisados) — aqui só o ponteiro, não a cópia.
 - **G11–G33** são os 23 novos desta skill (ordem do Elton, 05/12/2026 21:57: "expandir os maiores e adaptar em outros formatos").
-- **Total do banco: 33 ganchos** (10 + 23). As 8 variações de reserva segredo/revelação continuam no §4 de `carrossel-verdade-mentira` — não entram aqui para não duplicar.
+- **G34–G73** são os 40 novos por tipo (emoção, curiosidade, do contra, identidade, história, desejo/solução, autoridade/venda, quebra de padrão), adaptados do carrossel da @alinevenditti de 13/12/2026 por ordem do Elton — estrutura de tipos dela, ganchos reescritos na voz da Fabiana (§7).
+- **Total do banco: 73 ganchos** (10 + 23 + 40). As 8 variações de reserva segredo/revelação continuam no §4 de `carrossel-verdade-mentira` — não entram aqui para não duplicar.
 
 > **Honestidade sobre os números:** o @maison.demimi tem 133 seguidores e o engajamento próprio é mínimo — o post mais curtido do período (reel 27/11/2026) tem **4 curtidas, 0 comentários**. Os ganchos abaixo são os padrões que estão viralizando fora (com prova e fonte) adaptados à MiMi com tópico de fonte confirmada. Nada aqui é "provado pelos números da MiMi".
 
@@ -111,7 +112,7 @@ Regra geral: o gancho não muda de ideia ao trocar de formato — muda **onde el
 
 1. **1 gancho por post, 1 ideia por slide, frase principal máx. 8 palavras.** Dois ganchos num post brigam entre si e o post perde os dois (followcap).
 2. **Gancho usado não volta** — nem no mesmo formato, nem em outro: antes de montar, conferir `~/workspace/qc/POSTADOS.md` / `.json` e `~/workspace/posts-mimi-30-captions.txt`. O gancho, o título, a explicação e o CTA não podem repetir nada do já postado (regra anti-repetição, Elton 05/12/2026).
-3. **Ordem de uso:** G1–G10 pertencem ao carrossel verdade+mentira (não puxar de lá para outros formatos sem a ordem do Elton — as sementes G1–G3 são dele). G11–G33 rodam livres nos 9 formatos, 1 por post, até esgotar; quando esgotar, pedir banco novo ao Elton (não inventar variação na hora).
+3. **Ordem de uso:** G1–G10 pertencem ao carrossel verdade+mentira (não puxar de lá para outros formatos sem a ordem do Elton — as sementes G1–G3 são dele). G11–G73 rodam livres nos 9 formatos, 1 por post, até esgotar; quando esgotar, pedir banco novo ao Elton (não inventar variação na hora).
 4. **Registrar o gancho usado** no POSTADOS junto com a peça (campo gancho), para o controle das próximas edições.
 5. **Gancho e post precisam combinar:** o gancho promete erro, o post mostra o erro; promete segredo, revela o segredo. Gancho que não se cumpre queima a confiança do próximo post.
 
@@ -149,3 +150,81 @@ Ver também: `carrossel-verdade-mentira` (G1–G10 + reservas), `curiosidades-pe
 
 ### Aceite
 Gancho único, ≤8 palavras, inédito no POSTADOS, sustentado por dado, cumprido no corpo e registrado.
+
+## 7. Banco por tipo — G34–G73 (Aline Venditti, adaptado 13/12/2026)
+
+Fonte: carrossel "40 ganchos psicológicos" da @alinevenditti (Aline Gonçalves Venditti), 13/12/2026, https://www.instagram.com/p/Dg58fh6AQeC/ — 8 tipos, 5 ganchos por tipo. **Limitação registrada:** os slides não trouxeram texto extraível pela API (on_screen_text vazio; só a estrutura de tipos e a legenda) — os 40 abaixo são ganchos próprios da casa escritos sobre os 8 tipos dela, não transcrição. Descartado: CTA "comenta CRI40G" (proibido aqui) e a venda da ferramenta "O Criador". Mesmas regras do banco: frase ≤8 palavras, 1 por post, usado não volta, exemplo só com dado de catálogo/C-code conferido na hora, CTA salvar/marcar/DM/WhatsApp.
+
+### Emoção (G34–G38) — primeira frase desperta sentimento antes da informação
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G34 | "Tem cheiro que abraça a gente" | Boa noite/bom dia, floral suave do catálogo; fecho com a causa do perfume |
+| G35 | "Saudade também tem cheiro, sabia?" | Tweet Tipo 2, Fabiana 1ª pessoa; história curta, sem inventar depoimento |
+| G36 | "Você merece cheirar bem hoje" | Bom dia, perfume em estoque; CTA WhatsApp |
+| G37 | "Esse cheiro me fez chorar" | Story tweet história; só se a história for real da Fabiana |
+| G38 | "Cheguei e todo mundo sentiu" | Reel/story, projeção do catálogo conferida; prova no corpo |
+
+### Curiosidade (G39–G43) — lacuna que só fecha no fim do post
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G39 | "O que tem dentro desse frasco?" | v5 capa; notas do catálogo nos slides seguintes |
+| G40 | "Por que árabe dura tanto assim?" | Curiosidade C-code de concentração/fundo; resposta no corpo |
+| G41 | "A nota que ninguém percebe" | Carrossel notas; nota real do catálogo, revelada no slide 3 |
+| G42 | "Guardado a sete chaves: o fundo" | Verdade/mentira ou v5; notas de fundo do catálogo |
+| G43 | "Você sente o cheiro ou a memória?" | Tweet Tipo 2 pergunta; fadiga olfativa C4.5 |
+
+### Do contra (G44–G48) — discordância prende quem concorda e quem discorda
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G44 | "Perfume importado nem sempre ganha" | Duelo árabe × Brand Collection, notas dos dois do catálogo |
+| G45 | "Doce demais? Eu discordo" | Tweet Tipo 2 opinião da Fabiana; baunilhudo em estoque |
+| G46 | "Fixação não é tudo, gente" | Curiosidade: projeção × fixação, C-code |
+| G47 | "Cheiro de rico sem gastar muito" | v5 em estoque com preço conferido; sem promessa de status |
+| G48 | "Nem todo mundo precisa de grife" | Duelo/conselho; sem nome de marca designer |
+
+### Identidade (G49–G53) — a pessoa se vê no post
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G49 | "Pra quem ama chegar chegando" | Story/reel projeção marcante do catálogo |
+| G50 | "Tímida, mas cheirosa sempre" | Bom dia/Tweet; floral suave em estoque |
+| G51 | "Mãe que se cuida também" | Guia de presente/bom dia; sem culpa, acolhimento |
+| G52 | "Trabalha o dia todo? Vem cá" | Fixação conferida no catálogo; ocasião trabalho |
+| G53 | "Noite é o seu momento?" | Boa noite; perfume noturno do catálogo |
+
+### História (G54–G58) — "aconteceu comigo", Fabiana 1ª pessoa
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G54 | "Comecei vendendo um frasco só" | Tweet Tipo 2; só fato real da loja, sem inventar número |
+| G55 | "A cliente voltou pelo cheiro" | Só com caso real autorizado; sem depoimento inventado |
+| G56 | "Errei feio na primeira compra" | História real da Fabiana; aprendizado no corpo |
+| G57 | "Esse perfume mudou minha rotina" | Morning Routine; uso real, preço do catálogo |
+| G58 | "Quase fechei a loja um dia" | Só se for verdade dela; fecho de acolhimento |
+
+### Desejo e solução (G59–G63) — problema nomeado, saída no post
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G59 | "Cheiro que fica até a noite" | Fixação do catálogo conferida; sem garantir horas fora dele |
+| G60 | "Sem gastar uma fortuna, viu?" | Em estoque com preço do catálogo no slide do perfume |
+| G61 | "Presente certo, sem medo de errar" | Guia de presente; perfil + perfume em estoque |
+| G62 | "Em dúvida? Começa pelo pequeno" | 25ml do catálogo (MiMi não vende decant — não afirmar) |
+| G63 | "Um frasco, três ocasiões suas" | Trabalho/date/noite com o mesmo perfume do catálogo |
+
+### Autoridade e venda (G64–G68) — quem entende, sem promessa vazia
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G64 | "Eu testo antes de vender" | Só processo real da Fabiana; bastidor com foto real |
+| G65 | "O que eu olho no frasco" | Conselho: concentração, fundo, ocasião (C-codes) |
+| G66 | "Três perguntas antes de comprar" | Carrossel escolha do perfume árabe; CTA DM/WhatsApp |
+| G67 | "Quem entende, escolhe pelo fundo" | Notas de fundo do catálogo; curiosidade |
+| G68 | "Curadoria não é achismo, não" | Bastidor/curadoria real; sem número inventado |
+
+### Quebra de padrão (G69–G73) — formato/frase fora do esperado do feed
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G69 | "Não compra esse perfume ainda" | Reel/v5: antes confere ocasião/pele; entrega o critério |
+| G70 | "Para tudo. Sente esse fundo" | Reel Girl Zoom In nos detalhes; notas do catálogo |
+| G71 | "O frasco feio que cheira bem" | Só se a foto real sustentar; nunca depreciar produto da loja sem fato |
+| G72 | "Silêncio. Agora sente o cheiro" | Boa noite ritual; cena calma, fecho suave |
+| G73 | "Última borrifada do dia, gente" | Boa noite; perfume do catálogo, CTA salvar |
+
+Famílias novas no resumo do §3: emoção = bom dia/boa noite/Tweet; curiosidade = v5/curiosidade; do contra = duelo/Tweet; identidade = bom dia/guia; história = Tweet/boa noite; desejo = v5/guia; autoridade = conselho/escolha; quebra de padrão = reel/boa noite. Rotação e proibições do §5–§6 valem iguais.
