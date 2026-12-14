@@ -169,3 +169,7 @@ executado nem instalado; fontes em
 **Erros registrados a evitar:** foto de marca/designer publicada como material (estudo ≠ post); fundo desfocado atrás de foto colada achando que "integra"; CC BY-NC/BY-SA em peça de loja; usar chave embutida de repo alheio (ressalvas da §6) ou logar URL com chave; pegar o primeiro resultado sem comparar fonte/licença.
 
 **Critério de aceite/QC:** procedência registrada e licença comercial clara, frasco 100% foto real, integração sem colagem, paleta/rotação respeitadas e `qc_check.py` 0 falhas. Na dúvida de licença, não usa no post.
+
+## Pinterest/Apify — não incorporar (13/12/2026)
+
+Auditado no pipeline @leopavan.ia (reel DgqYXBctuyZ): Pinterest API não é banco livre (é API de pins/anúncios) e Apify é scraping — ambos sem licença de uso comercial clara pra peça da MiMi. Segue a rota desta skill: Openverse sem chave e Pexels/Pixabay/Unsplash com chave grátis do Elton quando ele criar. Imagem de banco nunca substitui a foto real do frasco (Regra 0).

@@ -114,3 +114,19 @@ confirmam nos sites oficiais:
 
 Uso possível: manual logado no navegador (Flow, Vids, TAAFT) se o Elton
 quiser, fora do script. CTA "comenta FREE" do post é proibido na MiMi.
+
+## Pipeline "canal dark grátis" @leopavan.ia — auditado e testado (13/12/2026)
+
+Fonte: reel instagram.com/reel/DgqYXBctuyZ (07/12/2026). Veredito: conseguimos quase tudo aqui, sem OpenClaw (já temos o Muse; agente externo não se instala sem auditoria) e sem canal dark (nosso uso é MiMi, com rosto e voz da casa).
+
+| Peça | Conseguimos? | Evidência |
+|---|---|---|
+| FFmpeg edição/junção | Já temos | ffmpeg 8.1.2 na VM, base de reels-mimi/stop-motion |
+| Kokoro TTS local | Sim, testado 13/12 | `tools/voz-cortes/` (modelo int8 89MB + vozes 27MB, venv `tools/voz-cortes-venv`); vozes pt-BR pf_dora/pm_alex/pm_santa; frase de 3,9s gerada em ~23s com carga do modelo. Voz genérica — narração da MiMi segue voz clonada da Fabiana; Kokoro serve rascunho/rascunho de timing e voz Aria/Helio provisória |
+| Whisper transcrição/cortes | Sim, testado 13/12 | faster-whisper tiny int8 (~75MB cache HF), transcreveu o áudio Kokoro exato em ~10s, com timestamps. Bug: PyAV novo quebra `decode_audio` — passar array numpy (soundfile) em vez de caminho |
+| Pexels/Pixabay/Unsplash | Parcial | skill `busca-imagens-banco`; Openverse sem chave já testado; Pexels/Pixabay/Unsplash pedem chave grátis do Elton (guia entregue 11/12, nenhuma chave ainda) |
+| Pinterest API | Não incorporar | API oficial é de anúncios/pins próprios, não banco livre; scraping fere termos e direito de imagem — Regra 0 e licença mandam banco com licença clara |
+| Apify US$5/mês | Não incorporar | scraping pago-por-uso, mesma objeção de licença; conta/chave nova sem ganho sobre banco licenciado |
+| OpenClaw + LLM grátis | Não | agente externo redundante com o Muse; LLM grátis via chave de terceiros (GitHub/Groq/Ollama/Cloudflare) só com decisão do Elton e chave no cofre |
+
+RAM da VM é o limite: ~1,1–1,6GB livres em uso típico — Kokoro int8 e Whisper tiny rodam um de cada vez, não em paralelo com render pesado.

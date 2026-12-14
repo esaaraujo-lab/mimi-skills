@@ -108,3 +108,10 @@ Ver também: `reels-cortes-legendas` (vídeo longo → cortes), `reels-transicoe
 
 ### Aceite
 Plano apresentado antes de cortar (trabalho único, mapa tempo→papel→clipe, riscos), export validado, aprovação do Elton/semana aprovada, POSTADOS registrado.
+
+## Voz e cortes locais — Kokoro + Whisper (13/12/2026)
+
+Testado na VM a partir do pipeline @leopavan.ia (reel DgqYXBctuyZ): `~/workspace/tools/voz-cortes/` + venv `~/workspace/tools/voz-cortes-venv`.
+- **Kokoro TTS** (int8, 116MB total): vozes pt-BR pf_dora (fem), pm_alex/pm_santa (masc). Uso MiMi: rascunho de narração e timing antes da voz clonada da Fabiana; provisório Aria/Helio. Não substitui a voz da casa em peça final sem ordem do Elton.
+- **faster-whisper tiny** (int8): transcrição pt com timestamps pra corte automático e legenda .ass. Passar áudio como array numpy (soundfile) — caminho de arquivo quebra no PyAV atual (`metadata_errors`).
+- Um de cada vez: RAM livre típica 1,1–1,6GB; não rodar junto de render Blender/Remotion.
