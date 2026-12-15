@@ -22,16 +22,20 @@ Arquétipo único: **Premium** — elegante, mínimo, luxuoso, sofisticado.
 
 Tom por peça: luxuoso e misterioso (árabes noturnos) → movimento lento, controlado, arcos longos; leve e acessível (diurnos/cremes) → movimento um pouco mais rápido, ainda suave. A voz continua sendo a da Fabiana, a Moça dos Perfumes.
 
-## 2. Checklist de 8 passos (antes de animar qualquer coisa)
+## 2. Ordem de decisão (antes de animar qualquer coisa — reformulada 15/12/2026, reels @wellpires.ai DggMDF1KAsF e @nikolassfaria Dgkv_jEJSEu)
 
-1. **Alvo emocional?** — elegância, calma, desejo (nunca urgência barata).
-2. **Personalidade?** — Premium (sempre, salvo pedido expresso do Elton).
-3. **Propriedade primária?** — posição, escala, rotação ou opacidade (ver §4).
-4. **Duração?** — tabela do §3.
-5. **Família de easing?** — entrada desacelera, saída acelera, em tela suaviza os dois lados.
-6. **Elemento herói?** — o frasco é sempre o herói; todo o resto é coadjuvante.
-7. **Camadas secundária + ambiente?** — sombra, luz, pétala: sem elas a animação fica plana.
-8. **Regras de 1/3?** — ver §6.
+Storyboard primeiro, movimento depois: animar sem cena aprovada é gastar render para descobrir o erro no fim.
+
+1. **Storyboard aprovável:** tema → cenas numeradas (tipicamente 4–6), narração literal de cada cena e ponto de corte marcados, apresentados ao Elton antes de gerar/renderizar qualquer quadro (formato do plano em `edicao-video` §5; identidade travada em `storymodel` quando houver Fabiana). Sem aprovação, não anima.
+2. **Fonte de sincronia:** o movimento segue a palavra (timestamp por palavra, rota `reels-cortes-legendas`) ou a batida (detecção de beat local) — escolher uma por peça e registrar; gráfico de apoio entra/sai com a fala, nunca no ritmo genérico do template.
+3. **Alvo emocional?** — elegância, calma, desejo (nunca urgência barata).
+4. **Personalidade?** — Premium (sempre, salvo pedido expresso do Elton).
+5. **Propriedade primária?** — posição, escala, rotação ou opacidade (ver §5).
+6. **Duração?** — tabela do §4 (UI) ou cena de 2–4 s a 0.75x (vídeo, §9).
+7. **Família de easing?** — entrada desacelera, saída acelera, em tela suaviza os dois lados.
+8. **Elemento herói?** — o frasco é sempre o herói; todo o resto é coadjuvante.
+9. **Camadas secundária + ambiente?** — sombra, luz, pétala: sem elas a animação fica plana. Apoio gráfico (ícone, diagrama, textura, forma) se desenha em código (Python/Remotion/GSAP) antes de gastar crédito de imagem IA — mas gráfico desenhado **nunca** substitui nem imita o frasco: perfume é foto real integrada (Regras 0 e 2), e nada de texto sobre a foto.
+10. **Regras de 1/3 e caminho contínuo?** — ver §6; em vídeo, as cenas ligam por um caminho só (§9, one-take), não por cortes que reiniciam o movimento.
 
 ## 3. Os três pilares (obrigatórios)
 
@@ -82,7 +86,7 @@ Distância escala a duração: 100 px = base; 200 px = 1,3x; 400 px = 1,6x. **En
 **Material do que se move** (o frasco é vidro/rígido): rígido (metal, pedra) 1,2x de duração, 0% overshoot; fluido 1,5x, 5%; papel 1,0x, 3–5%; gás (fumaça, névoa) 2,0x, 0%.
 
 ### Regra de ouro
-**Nunca linear para movimento espacial** — sempre curva de easing (linear só para spinner e barra de progresso). **Nunca só opacidade** numa mudança importante — combinar com posição ou escala.
+**Nunca linear para movimento espacial** — sempre curva de easing nomeada pela intenção (frear ao pousar = ease-out; sair ganhando velocidade = ease-in; quicar/overshoot = só micro-feedback de UI da loja, **nunca** em vídeo, frasco ou peça Premium — reel @igao.ia Dg8dUYwPPe9, 15/12/2026: o "quica" das skills oficiais do GSAP, MIT, fica no site via `animacao-gsap`; em reel manda a Regra nº 4, overshoot 0%). **Nunca só opacidade** numa mudança importante — combinar com posição ou escala. Teste anti-robô antes de entregar: se o elemento começa e para na mesma velocidade, ou pousa sem desacelerar, o easing está errado — corrigir a curva, não a duração.
 
 ## 5. Escolha de propriedade
 
@@ -147,7 +151,8 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 - **Velocidade padrão: 0.75x.**
 - **Animação dos elementos, quadro parado:** o quadro inteiro nunca balança; quem se mexe são os elementos dentro dele (frasco/caixa como camadas da foto real, spray, pétalas, luz) — camadas são os próprios pixels da foto real, nada gerado de fora (Regra 0).
 - **Planos de filme permitidos:** geral → médio → próximo → close, com o frasco ANCORADO no mesmo lugar da tela; o corte lê como "a câmera chegou mais perto".
-- Em vídeo, as durações da tabela do §3 NÃO se aplicam — cada cena dura 2–4 s a 0.75x; o que vale é a continuidade do movimento, não a velocidade de UI.
+- **One-take (transição é movimento, não corte):** desenhar um caminho contínuo único ligando as cenas do storyboard — a câmera/deriva atravessa a troca de cena sem parar, sem voltar e sem reiniciar; elemento de apoio entra pelo mesmo caminho. É isso que segura retenção até o fim, não efeito novo a cada cena. One-take não autoriza balanço, vai-e-vem nem zoom-out: o caminho continua numa direção só, dentro dos limites acima, e Girl Zoom In segue exceção nomeada, não padrão.
+- Em vídeo, as durações da tabela do §4 NÃO se aplicam — cada cena dura 2–4 s a 0.75x; o que vale é a continuidade do movimento, não a velocidade de UI.
 
 ## 10. Diagnóstico rápido
 
@@ -158,6 +163,9 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 | Parece barato/plano | faltam secundária + ambiente | sombra em movimento + vida de fundo |
 | Distrai demais | elementos demais se mexendo | regra de 1/3, reduzir amplitude |
 | Sem personalidade | easing genérico em tudo | arquétipo Premium consistente |
+| Retenção cai na troca de cena | corte reinicia movimento/atenção | one-take: caminho contínuo atravessando a cena (§9) |
+| Gráfico de apoio caro ou "cara de IA" | crédito de imagem gasto em ícone/fundo | desenhar apoio em código (§2.9); foto real só para o perfume |
+| Movimento fora da fala/da batida | sincronia não escolhida | fixar fonte (palavra × beat) no storyboard (§2.2) |
 
 ## 11. O que ficou de fora da fonte (e por quê)
 
@@ -165,6 +173,7 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 - **Framer Motion / Lottie / Spring como sistemas:** a skill é agnóstica — os princípios valem para qualquer sistema; a execução MiMi é GSAP (web) ou Remotion/stop-motion (vídeo).
 - **Padrões de loading/erro de app genérico:** só entram na loja quando houver tela real que precise; o shake de erro não é padrão de peça MiMi.
 - **12 princípios Disney completos:** aplicados por referência (antecipação, follow-through, staging, arco) — o detalhamento teórico ficou fora; o que vale são as receitas dos §8–§9 e as tabelas.
+- **Listas de repos de motion de post (ex.: os 18 do reel @nikolassfaria Dgkv_jEJSEu, 15/12/2026):** não instalar por lista. O que a lista tinha de útil já é rota da casa por função — ffmpeg (entrega), Whisper com timestamp por palavra (legenda/sincronia, `reels-cortes-legendas`), Remotion/HyperFrames (execução), Openverse (áudio/imagem CC com licença conferida item a item, `busca-imagens-banco`), Blender (`blender-3d`). Repo obscuro sem licença clara ou sem código lido (comentários do próprio post alertaram prompt escondido/desvio de dado) só entra pela auditoria de `ferramentas-ia`; "copiar animação quadro a quadro" de terceiro é referência de estudo, nunca peça da MiMi nem atalho sobre foto de perfume.
 
 ## Ver também / Combina com
 
@@ -179,7 +188,7 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 ## Enriquecimento operacional (13/12/2026)
 
 ### Decidir o movimento antes de executar em qualquer rota
-1. Checklist de 8 passos preenchido por escrito: emoção, Premium, propriedade primária, duração, easing, herói (frasco), camadas secundária+ambiente, regras de 1/3. Sem isso, não abrir Remotion/GSAP/stop-motion.
+1. Ordem de decisão do §2 preenchida por escrito: storyboard aprovado (cenas, narração, cortes), fonte de sincronia, emoção, Premium, propriedade primária, duração, easing, herói (frasco), camadas secundária+ambiente, regras de 1/3 e caminho one-take. Sem isso, não abrir Remotion/GSAP/stop-motion.
 2. Curva assinatura (0.4, 0, 0.2, 1) em 80% das animações, overshoot 0%, entrada 20px abaixo + fade desacelerando; bouncy/playful só com pedido expresso do Elton.
 3. Em vídeo, Regra 4 manda por cima das tabelas de UI: deriva ≤32px ou zoom ≤5%, uma direção só, sem vai-e-vem/tremor/zoom-out, cena de 2–4s a 0.75x. Exceções nomeadas de movimento (ex.: Girl Zoom In) vivem nas regras donas e não se estendem por analogia.
 4. Diagnosticar pelo sintoma (§10) antes de mexer: robótico = easing/arco, plano = camada faltando, distrai = amplitude/elementos demais. Corrigir 1 variável por vez e rever no tamanho real da peça.
@@ -197,7 +206,7 @@ Decisão de movimento registrada (emoção, curva, duração, camadas), Regra 4 
 ## Método motion dos repos 09/10/11/14 (auditados 14/12/2026)
 
 Só método reescrito; nenhum studio/MCP/pacote instalado. Tudo filtrado pela Regra 4 (sem balanço/tremor, 0.75x, Girl Zoom exceção) e Regra 0 (nunca texto sobre a foto do perfume).
-- **iart-ai/motion-skills (MIT; resto é funil pago, não usar):** princípios de animação/easing e direção de arte como reforço; gráfico de apoio cronometrado palavra a palavra sobre a Fabiana falando, longe do rosto, entrando/saindo com a fala; lower-thirds/kinetic typography só fora da foto.
+- **iart-ai/motion-skills (MIT; resto é funil pago, não usar; recitado de novo no reel @igao.ia Dg8dUYwPPe9, 15/12/2026 — já auditado, nada novo a instalar):** princípios de animação/easing e direção de arte como reforço; gráfico de apoio cronometrado palavra a palavra sobre a Fabiana falando, longe do rosto, entrando/saindo com a fala; lower-thirds/kinetic typography só fora da foto.
 - **Barty-Bart/motion-graphics (MIT):** B-roll gráfico sincronizado à transcrição (beats por palavra); SFX medidos e travados no beat com licenças documentadas; formato curto 12–20s de tipografia cinética no beat adaptável a lançamento, removendo tremor/balanço. Máscara SAM2 só como QC, nunca recortar perfume p/ colar em fundo (Regra 2) e pesada demais p/ rotina.
 - **mattypark/Motion-graphics-skill (sem licença):** gates roteiro → storyboard → preview → render; contact sheet do trecho antes do render cheio.
 - **heygen-com/hyperframes (Apache-2.0, já nosso):** método reverse-any-video (reconstruir referência frame a frame como projeto editável) como referência de análise; catálogo de blocos (transições/kinetic/captions) só após destrave do render; render é etapa cara (mais lento dos testados na lista 15) — preview sempre antes. Auth/share/cloud HeyGen não usar, só CLI local.

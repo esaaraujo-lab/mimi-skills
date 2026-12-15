@@ -27,13 +27,13 @@ description: Montagem de vídeos da MAISON de MiMi — vários clipes viram reel
 
 1. **Inventário antes de cortar:** para cada clipe — duração, formato, assunto, movimento/energia, qualidade do áudio, duplicatas, momentos fortes, ativos de papel fixo (logo, QR, foto do produto, áudio).
 2. **Confirmar que vários clipes carregam o vídeo.** Se um vídeo longo define a história e o resto é só apoio, usar `reels-cortes-legendas`.
-3. **Perguntar só o que falta e muda a edição:** plataforma, quantidade, duração, público, estilo, legendas/texto, música, opções ou criação direta. Se faltar mais de uma coisa, perguntar tudo de uma vez.
+3. **Fechar o preset antes de cortar (reel @pedrosouzadev Dg8RGSds-t0, 15/12/2026 — método do editor nativo do Muse, reescrito pra casa):** estilo da edição escolhido de um menu fechado MiMi (premium narrado / motion 2D com elementos / tela dividida / legenda+elementos — só os que couberem no formato dono) + identidade travada num bloco só: paleta 60-30-10 do post, fonte, @maison.demimi, CTA permitido (nunca "comenta X"), formato de legenda (palavra a palavra só em reel falado, padrão `legendas-instagram`) e velocidades separadas — movimento 0,75x (Regra nº 4) × fala (ritmo natural da Fabiana; acelerar fala não autoriza acelerar/balançar imagem). Vídeo de referência, se houver, entra só como análise de estilo (cortes/ritmo), nunca copiado nem republicado (Regra nº 0). Perguntar só o que faltar do preset e mudar a edição, tudo de uma vez; preset fechado não se rediscute no meio do render.
 4. **Dar um papel a cada clipe:** gancho, contexto, prova, demonstração, emoção, transição, desfecho, end card, logo/QR, evidência do produto, trilha. **Nem todo clipe merece tempo de tela** — o que não tem papel, fica de fora.
-5. **Plano compacto antes de cortar:** para cada saída — clipes/faixas escolhidos, gancho de abertura, ordem dos planos e papel de cada um, ritmo, duração, tratamento da plataforma, riscos.
-6. **Se o Elton pediu criação direta e deu as constraints, seguir após apresentar o plano.** Se o material variar muito ou a quantidade for alta, montar primeiro o reel mais forte e só depois os demais.
+5. **Storyboard aprovável antes de cortar/renderizar (reformulado 15/12/2026, reel @wellpires.ai DggMDF1KAsF):** tema → cenas numeradas (4–6 típico), narração literal por cena, ponto de corte, papel de cada clipe e transição desenhada como caminho contínuo (one-take, `motion-design` §9). Apresentar ao Elton e só montar depois da aprovação — render é a etapa cara, erro se descobre no storyboard, não no MP4 (formato no §5).
+6. **Se o Elton pediu criação direta e deu as constraints, seguir após apresentar o storyboard.** Se o material variar muito ou a quantidade for alta, montar primeiro o reel mais forte e só depois os demais.
 7. **Arco voltado ao espectador:** gancho → contexto → escalada/prova → desfecho. Num reel só de destaques, o desfecho pode ser o momento mais forte ou um recap.
-8. **Empacotar para a plataforma:** formato/crop, título, legendas, música/sincronia de batida, motion graphics leves, transições, rampas de velocidade ou zooms — só quando melhorarem ritmo ou clareza.
-9. **QA antes de dizer que está pronto:** plano mais forte primeiro, propósito da sequência claro, saídas distintas, nenhuma afirmação sem base, formato da plataforma, quantidade/duração pedidas, nomes das timelines, pronto para exportar.
+8. **Sincronia e apoio por função, preview antes do render cheio (reels @wellpires.ai DggMDF1KAsF e @nikolassfaria Dgkv_jEJSEu):** movimento/legenda seguem timestamp por palavra (`reels-cortes-legendas`) ou batida detectada localmente — uma fonte por peça, registrada no storyboard; gráfico de apoio (ícone, diagrama, textura) desenhado em código (Python/Remotion) antes de gastar crédito de imagem IA, nunca substituindo/imitando o frasco (foto real integrada, Regras 0/2) e nunca com texto sobre a foto; SFX/trilha só com licença conferida item a item (`busca-imagens-banco`, Openverse CC). Repo/skill externo de animação só entra pela auditoria de `ferramentas-ia` (licença, código lido, custo, roda na VM) — lista de post não é instalação. Contact sheet/quadros-chave conferidos contra o storyboard antes do render; só então empacotar para a plataforma (formato/crop, título, legendas, transições, rampas — só quando melhorarem ritmo ou clareza).
+9. **QA assistindo o vídeo inteiro, não só o plano (reel @igao.ia Dg8dUYwPPe9, 15/12/2026):** antes de dizer pronto, revisar a peça completa com som — na casa isso é local, sem mandar material da Fabiana pra serviço externo: folha de contato a ~1 frame/s do export + re-transcrição do áudio cortado (faster-whisper) + escuta/conferência de LUFS. Caçar especificamente o que plano nenhum mostra: legenda que some cedo ou atrasa vs. fala, texto sobre frasco/rosto, balanço/tremor/vai-e-vem (Regra nº 4), flash nos últimos 0,4s, silêncio >0,8s na fala, preço/nota fora do catálogo. Achou defeito → correção por trecho (§5), não re-render cego do todo. (A ferramenta citada no reel manda o vídeo ao Gemini: custo/chave/privacidade — método incorporado, ferramenta não; ver `ferramentas-ia`.)
 
 ### Regras da montagem
 
@@ -75,15 +75,21 @@ O erro a evitar: montagem bonita sem espinha de vendas — imagem forte, cortes 
 - **Validação pós-exportação:** arquivo reproduzível, 1080x1920, áudio presente e não silencioso, tamanho dentro do limite da plataforma, codec H.264, duração dentro do pedido. Falha → re-renderizar antes de entregar.
 - **Nunca sobrescrever um arquivo existente** — usar nome numerado (`nome (1).mp4`). Entregar o vídeo final no chat, não só o primeiro se houver vários.
 
-## 5. Formato do plano (apresentar ao Elton antes de cortar)
+## 5. Formato do storyboard/plano (apresentar ao Elton antes de cortar)
 
+- **Preset fechado (§2.3):** estilo + identidade (paleta/fonte/@/CTA/legenda/velocidades) — o plano nasce dele, não o contrário
+- **Pipeline em etapas com checkpoint visível** (transcrição → composição/motion → prévia → render → mixagem → entrega): cada etapa reporta o que fez antes da próxima gastar render; trabalho roda em segundo plano sem travar a conversa, mas etapa cara (render cheio) só depois da prévia aprovada (gate já existente)
 - O único trabalho desta edição
 - Inventário do material por papel, com o que falta
+- **Storyboard cena a cena:** nº da cena → tempo → narração literal → clipe/foto real → ponto de corte → transição one-take (como o caminho contínuo atravessa) → gráfico de apoio (desenhado em código × foto real, nunca frasco desenhado) → fonte de sincronia (palavra × batida)
 - Mapa da espinha: tempo → posição → clipe → por que merece aquele lugar
 - Tipo de gancho (loop aberto / resultado) e o momento usado
 - Prova e a interrupção que ela cria
 - Batidas do CTA: preço, oferta, ação, cada uma com duração
-- Riscos: afirmação sem base, demo fraca, CTA curto, gancho que não pousa
+- Riscos: afirmação sem base, demo fraca, CTA curto, gancho que não pousa, cena sem material real (parar e avisar, Regra nº 0)
+
+### Correção por trecho (não refazer o vídeo)
+Pedido de ajuste vem sempre como **intervalo de tempo + o que mudar** (ex.: 0:07–0:10, legenda atrasa) — do Elton ou do QA do §2.9. Re-renderizar só o trecho (contact sheet dele antes/depois), emendar sem quebrar continuidade de movimento nem loudness, e revalidar o arquivo inteiro (§4). Ajuste sem timestamp vira pergunta de volta, não chute; três rodadas no mesmo trecho = problema é o plano/preset, voltar ao §5 em vez de remendar.
 
 Ver também: `reels-cortes-legendas` (vídeo longo → cortes), `reels-transicoes` (montagem cinematográfica), `reels-narrados` (narração), `legendas-instagram` (texto legível), `stop-motion` (filme), `qc`, `postados`, `master-criacao-imagem`.
 

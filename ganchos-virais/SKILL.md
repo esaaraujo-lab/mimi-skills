@@ -11,6 +11,8 @@ description: Banco de ganchos virais da MAISON de MiMi — 73 ganchos (G1–G10 
 
 O banco único de ganchos da MiMi. **Um gancho por post, frase principal máx. 8 palavras, 1 ideia por slide** (regras de texto, Elton 05/12/2026). O gancho é a primeira frase que o seguidor lê — ele decide se a pessoa para ou rola. Nenhum gancho se repete: gancho usado não volta em nenhuma série nem formato até o banco esgotar (regra anti-repetição, Elton 05/12/2026).
 
+**Ordem de escolha (reformulada 15/12/2026, a partir do carrossel @abrecarvalho DhDN_wgllCJ — 30 ganchos de reels de perfumaria em 3 objetivos; slides sem texto extraível, nenhuma frase dela copiada): objetivo → família/tipo → formato.** Antes escolhia-se pela família/formato do slot; agora o slot primeiro declara o que a peça tem de fazer — **(A) atrair quem ainda não conhece a loja, (B) gerar conversa, (C) despertar desejo de compra** — e só então se puxa a família que serve a esse objetivo (§3) e o formato que o carrega (§4). Gancho bonito no objetivo errado é gancho errado: peça de descoberta não abre com preço, peça de desejo não abre com curiosidade sem produto, peça de conversa não fecha com monólogo.
+
 - **G1–G10** vivem na skill `carrossel-verdade-mentira` (sementes do Elton: "Vou te contar um segredo", "Coisas que ninguém te conta", "Vou trazer um babado" + 7 pesquisados) — aqui só o ponteiro, não a cópia.
 - **G11–G33** são os 23 novos desta skill (ordem do Elton, 05/12/2026 21:57: "expandir os maiores e adaptar em outros formatos").
 - **G34–G73** são os 40 novos por tipo (emoção, curiosidade, do contra, identidade, história, desejo/solução, autoridade/venda, quebra de padrão), adaptados do carrossel da @alinevenditti de 13/12/2026 por ordem do Elton — estrutura de tipos dela, ganchos reescritos na voz da Fabiana (§7).
@@ -46,18 +48,27 @@ O banco único de ganchos da MiMi. **Um gancho por post, frase principal máx. 8
 | G32 | "Ama cheiro doce? Esse é para você" | Identidade | "Se você [hábito], este é para você." — submagic; "If you're a [specific type of person], stop scrolling" — subreels (identity + curiosity, o gancho duplo de maior retenção) | Quatro Baunilhudos (Khamrah, 027, La Nuit, Classique): "Se você ama cheiro doce, esse é para você — 4 baunilhudos, 1 é a sua cara." |
 | G33 | "Diz que ama baunilha sem me dizer" | Identidade | "Me diga que você é [tipo de pessoa] sem me dizer." — submagic, ganchos de identificação e POV | Quatro Baunilhudos: "Me diz que você ama baunilha sem me dizer — eu começo: Khamrah no pulso às 8h." |
 
-## 3. Famílias (resumo — para escolher rápido)
+## 3. Objetivo primeiro, família depois (escolher rápido)
 
-| Família | Ganchos | Mecanismo (por que prende) | Melhor formato |
-|---|---|---|---|
-| Erro / aviso | G11, G12, G13, G14 | Medo de estar errando > vontade de acertar (followcap); negativo prende mais rápido (rafenthic) | Reels, carrossel v5, stories |
-| Desafio | G15, G16, G17, G18 | Discordância é ímã de atenção; aposta cria urgência | Duelo, stories tweet, reels |
-| Pergunta | G19, G20, G21 | Pergunta sem resposta visível abre um loop que só fecha no fim | Bom dia, carrossel v5, duelo |
-| História | G22, G23, G24 | Conexão instantânea — "aconteceu comigo" | Boa noite, stories tweet, reels |
-| Prova | G25, G26, G27 | Promessa de resultado específico + evidência | Reels, guia de presente, carrossel v5 |
-| Lista | G28, G29, G30 | Previsibilidade + valor rápido (sei quantos itens vêm) | Carrossel de prompts, guia de presente, carrossel v5 |
-| Identidade / POV | G31, G32, G33 | A pessoa se vê no post ("é para mim") | Stories, duelo, bom dia |
-| Segredo / revelação | G1–G8 (ver `carrossel-verdade-mentira`) | Lacuna de curiosidade — o tipo mais comum em reels virais de perfume, 21% dos 600+ (Aubrium, out/2026) | Carrossel verdade+mentira, capa de qualquer carrossel |
+Critério por objetivo — o gancho só entra se o corpo da peça consegue cumprir o critério:
+
+- **(A) Atrair quem não conhece:** fala com quem nunca viu a loja — problema/situação reconhecível sem contexto interno, sem preço e sem nome de produto na abertura; a loja se apresenta pela utilidade (erro, mito, curiosidade com C-code). Sucesso = parar/assistir/salvar de não-seguidor, não venda no mesmo post.
+- **(B) Gerar conversa:** abre uma posição que a pessoa pode responder com a experiência dela (pergunta real, duelo, do contra, identidade) — e a peça deixa a pergunta aberta de verdade. **Nunca** pelo atalho proibido "comenta X que eu te mando": conversa aqui é pergunta/duelo/marcar amiga/DM/WhatsApp, sem automação de comentário nem em terceiro. Sucesso = resposta com conteúdo, não comentário-código.
+- **(C) Despertar desejo:** nomeia o resultado/sensação e ancora num perfume **em estoque** do catálogo (nota, fixação, ocasião conferidos; preço só no slide do perfume, CTA só no último). Sem estoque = sem preço em lugar nenhum e o objetivo vira (A)/(B), nunca (C) disfarçado. Sucesso = clique/DM/WhatsApp pelo produto mostrado.
+
+| Família | Ganchos | Objetivo principal | Mecanismo (por que prende) | Melhor formato |
+|---|---|---|---|---|
+| Erro / aviso | G11, G12, G13, G14 | A (B se virar pergunta) | Medo de estar errando > vontade de acertar (followcap); negativo prende mais rápido (rafenthic) | Reels, carrossel v5, stories |
+| Desafio | G15, G16, G17, G18 | B (A em duelo) | Discordância é ímã de atenção; aposta cria urgência | Duelo, stories tweet, reels |
+| Pergunta | G19, G20, G21 | B (A se for mito) | Pergunta sem resposta visível abre um loop que só fecha no fim | Bom dia, carrossel v5, duelo |
+| História | G22, G23, G24 | B | Conexão instantânea — "aconteceu comigo" | Boa noite, stories tweet, reels |
+| Prova | G25, G26, G27 | C | Promessa de resultado específico + evidência | Reels, guia de presente, carrossel v5 |
+| Lista | G28, G29, G30 | A (C em guia) | Previsibilidade + valor rápido (sei quantos itens vêm) | Carrossel de prompts, guia de presente, carrossel v5 |
+| Identidade / POV | G31, G32, G33 | A/B (C com produto em estoque) | A pessoa se vê no post ("é para mim") | Stories, duelo, bom dia |
+| Segredo / revelação | G1–G8 (ver `carrossel-verdade-mentira`) | A | Lacuna de curiosidade — o tipo mais comum em reels virais de perfume, 21% dos 600+ (Aubrium, out/2026) | Carrossel verdade+mentira, capa de qualquer carrossel |
+| Emoção / curiosidade / quebra de padrão (§7) | G34–G43, G69–G73 | A/B | Sentimento ou lacuna antes da informação | Bom dia, boa noite, v5, reel |
+| Do contra / identidade / história (§7) | G44–G58 | B | Posição respondível na voz da Fabiana | Duelo, Tweet Tipo 2, boa noite |
+| Desejo-solução / autoridade-venda (§7) | G59–G68 | C | Problema nomeado + saída ancorada no catálogo | v5, guia, conselho/escolha |
 
 ## 4. Matriz de adaptação — o mesmo gancho em 9 formatos
 
@@ -89,8 +100,8 @@ Regra geral: o gancho não muda de ideia ao trocar de formato — muda **onde el
 - Exemplo: G22 — card "Meu maior erro com perfume foi…" + card 2 com a resposta (C5.1, esfregar os pulsos). Série Tipo 2: 5 cards, 1 gancho por card no máximo.
 
 ### 4.6 Reels (9:16, narrado, 20–30s)
-- Onde senta: falado + escrito na tela nos 3 primeiros segundos; o resto do roteiro cumpre a promessa.
-- Famílias que funcionam: erro, desafio, prova, história.
+- Onde senta: falado + escrito na tela nos 3 primeiros segundos; o resto do roteiro cumpre a promessa. É o formato onde o objetivo se decide mais cedo: (A) erro/mito/curiosidade sem produto na abertura, (B) pergunta/duelo respondível, (C) resultado + frasco real em estoque já no 1º quadro — trocar o objetivo no meio do reel perde quem parou pelo começo.
+- Famílias que funcionam: erro, desafio, prova, história (mapeadas ao objetivo no §3).
 - Exemplo: G11 — 0–3s "Pare de esfregar os pulsos" (tela + narração) · 3–15s C5.1 · 15–25s o certo (pontos + roupa) · 25–30s CTA WhatsApp. Primeiro frame: foto real do produto ancorado.
 
 ### 4.7 Carrossel de prompts (tipo 41, feed 1080x1350, 7 slides)
@@ -113,8 +124,9 @@ Regra geral: o gancho não muda de ideia ao trocar de formato — muda **onde el
 1. **1 gancho por post, 1 ideia por slide, frase principal máx. 8 palavras.** Dois ganchos num post brigam entre si e o post perde os dois (followcap).
 2. **Gancho usado não volta** — nem no mesmo formato, nem em outro: antes de montar, conferir `~/workspace/qc/POSTADOS.md` / `.json` e `~/workspace/posts-mimi-30-captions.txt`. O gancho, o título, a explicação e o CTA não podem repetir nada do já postado (regra anti-repetição, Elton 05/12/2026).
 3. **Ordem de uso:** G1–G10 pertencem ao carrossel verdade+mentira (não puxar de lá para outros formatos sem a ordem do Elton — as sementes G1–G3 são dele). G11–G73 rodam livres nos 9 formatos, 1 por post, até esgotar; quando esgotar, pedir banco novo ao Elton (não inventar variação na hora).
-4. **Registrar o gancho usado** no POSTADOS junto com a peça (campo gancho), para o controle das próximas edições.
+4. **Registrar o gancho usado** no POSTADOS junto com a peça (campos gancho + objetivo A/B/C), para o controle das próximas edições.
 5. **Gancho e post precisam combinar:** o gancho promete erro, o post mostra o erro; promete segredo, revela o segredo. Gancho que não se cumpre queima a confiança do próximo post.
+6. **Equilíbrio de objetivos na semana:** conferir os objetivos registrados antes de montar a grade — semana só de (C) vira vitrine que ninguém novo descobre, só de (A) atrai sem vender, só de (B) conversa sem produto. Rodar os três ao longo da semana (sem cota fixa inventada: o sinal é a grade da semana anterior e o estoque), e nunca dois posts seguidos do mesmo formato com o mesmo objetivo e a mesma família.
 
 ## 6. O que NÃO fazer
 
@@ -131,12 +143,13 @@ Ver também: `carrossel-verdade-mentira` (G1–G10 + reservas), `curiosidades-pe
 
 ## Enriquecimento operacional (13/12/2026)
 
-### Escolher o gancho do slot (procedimento)
-1. Slot e sinal primeiro: bom dia pede pergunta/identidade/história (erro/desafio de manhã quebra o ritual); boa noite história/prova/segredo; v5 erro/pergunta/lista/prova; reel erro/desafio/prova/história nos 3 primeiros segundos; duelo pergunta/desafio/identidade; guia lista/prova/identidade (§4).
-2. Conferir POSTADOS: gancho usado não volta em nenhum formato, nem trocando 1 palavra. G1–G10 são do verdade+mentira; G11–G33 rodam 1 por post até esgotar — esgotou, pedir banco novo ao Elton em vez de inventar variação na hora.
-3. Amarrar ao dado: gancho só entra se catálogo/C-code sustentar (G16 prova com concentração real; G23 teste real de fixação; preço/nota do exemplo reconferidos no JSON antes de reusar). Gancho do momento: data/estação/tema atual por cima da família escolhida.
-4. Cumprir a promessa no corpo: promete erro, mostra o erro e o certo; promete segredo, revela; loop aberto fecha no fim. Frase principal ≤8 palavras, 1 gancho por post, CTA permitido no fechamento.
-5. Registrar gancho usado no POSTADOS junto da peça (campo gancho) — sem registro, a rotação fura.
+### Escolher o gancho do slot (procedimento — objetivo primeiro)
+1. **Objetivo do slot (A/B/C, §3)** a partir da grade da semana e do estoque: atrair, conversar ou despertar desejo. Sem objetivo declarado, não se escolhe gancho.
+2. Família/tipo que serve ao objetivo (§3) respeitando o sinal do slot: bom dia pergunta/identidade/história (erro/desafio de manhã quebra o ritual); boa noite história/prova/segredo; v5 erro/pergunta/lista/prova; reel nos 3 primeiros segundos; duelo pergunta/desafio/identidade; guia lista/prova/identidade (§4).
+3. Conferir POSTADOS: gancho usado não volta em nenhum formato, nem trocando 1 palavra; conferir também o equilíbrio A/B/C da semana (§5.6). G1–G10 são do verdade+mentira; G11–G73 rodam 1 por post até esgotar — esgotou, pedir banco novo ao Elton em vez de inventar variação na hora.
+4. Amarrar ao dado conforme o objetivo: (A)/(B) C-code ou situação real; (C) perfume em estoque com nota/fixação/preço reconferidos no catálogo antes de reusar exemplo. Gancho do momento: data/estação/tema atual por cima da família escolhida.
+5. Cumprir a promessa no corpo e o critério do objetivo (§3): promete erro, mostra o erro e o certo; promete segredo, revela; pergunta de conversa fica aberta e respondível; desejo mostra o frasco real (Regra nº 0, sem colagem). Frase principal ≤8 palavras, 1 gancho por post, CTA permitido no fechamento.
+6. Registrar gancho + objetivo no POSTADOS junto da peça — sem registro, a rotação e o equilíbrio furam.
 
 ### Exemplos prontos por slot
 - Reel: G11 "Pare de esfregar os pulsos" 0–3s tela+voz → C5.1 → certo (pontos+roupa) → WhatsApp.
@@ -149,7 +162,7 @@ Ver também: `carrossel-verdade-mentira` (G1–G10 + reservas), `curiosidades-pe
 - Tratar gancho viral de fora como provado na MiMi: banco é padrão externo adaptado, prova local vem do teste medido (`crescimento-instagram`).
 
 ### Aceite
-Gancho único, ≤8 palavras, inédito no POSTADOS, sustentado por dado, cumprido no corpo e registrado.
+Objetivo A/B/C declarado e cumprido pelo critério do §3, gancho único ≤8 palavras, inédito no POSTADOS, sustentado por dado, cumprido no corpo e registrado com o objetivo.
 
 ## 7. Banco por tipo — G34–G73 (Aline Venditti, adaptado 13/12/2026)
 

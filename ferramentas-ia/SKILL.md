@@ -47,6 +47,7 @@ Legenda: Kimi lê e resume PDFs longos; DeepSeek é o chat do dia a dia, com lim
 | LongCat-Video (Meituan) | Vídeo texto/foto→vídeo 720p + continuação; Avatar áudio→personagem | **Pago** via fal.ai (`FAL_KEY`); pesos MIT grátis mas local pede GPU | Rota de vídeo do gerador-gratis (`--rota longcat`) | **13/12 noite:** 13.6B MIT, pesos ~83GB, ComfyUI fp8 GPU 12–16GB/oficial 80GB — VM sem GPU não roda. Pollinations sem LongCat (533 modelos conferidos); HF Space oficial só Avatar 1.5 (foto+áudio, cota ZeroGPU). fal.ai distilled 480p US$0,005/s (padrão), 720p US$0,04/s; endpoint documentado, não testado ao vivo. LongCat-Flash (texto): API longcat.chat 500 mil tokens/dia grátis com chave própria |
 | Dreamina (ByteDance / Jimeng) | Foto → vídeo (Seedance) e imagem (Seedream) | ~120 créditos/dia; exporta COM marca d'água visível, 720p, uso pessoal | Animar a foto do produto para reels/GTA | Grátis com a marca d'água cortada (decisão do Elton 02/12); ver § "O que NÃO fazer" |
 | MiniMax Audio | Clona voz a partir de ~10 s de áudio; TTS em 40+ idiomas | 3 vozes, ~10 mil créditos/mês, uso pessoal com crédito | Narração de reels narrados | Conta pessoal (decisão do Elton 02/12); Fabiana já autorizou clonar a voz — ver § "O que NÃO fazer" |
+| gemini-mcp (RLabs-Inc) — auditado 15/12/2026, reel @erickcastilio.ia DguvUVLtkYx | MCP p/ Claude Code: imagem (Nano Banana Pro), análise de vídeo/YouTube, TTS ~30 vozes, via API Gemini | **Servidor MIT grátis ≠ uso grátis:** imagem Pro/modelo Pro sem free tier (billing na chave); defaults do repo desligados pela Google em 2026 — override de modelo conferido no dia | Só rota paga aprovada p/ lacuna provada (triagem abaixo); análise de vídeo/voz já têm rota da casa | **Não instalado.** Node/npx rodaria na VM, mas é MCP de Claude Code, não capacidade do Muse; chave Google só do Elton pelo cofre. Imagem do zero reprova na Regra nº 0 — só edição da foto real, integrada, metadados MiMi, QC. CTA "comenta Gemini" proibido |
 | Z.ai (conector custom.z-ai) | Chat GLM (texto) + CogView (imagem) + CogVideoX (vídeo) | Flash grátis (glm-4.7-flash) para texto | Texto (GLM) funciona; imagem/vídeo são rota alternativa conectada | **Imagem/vídeo BLOQUEADOS até recarregar: testados 02/12/2026 e falharam por saldo insuficiente (HTTP 429, erro 1113).** Texto (chat) verificado 02/12 — modelos GLM 4.5 a 5.4 listados. Ver `~/workspace/custom-connectors/custom.z-ai/CONNECTOR.md` |
 
 ## O que o post acrescenta (e o que já estava avaliado)
@@ -81,18 +82,31 @@ Avaliação anterior (02/12/2026, post do @isaque.ia, "Seis IAs chinesas, todas 
 
 ## Enriquecimento operacional (13/12/2026)
 
-**Procedimento de escolha de rota:**
-1. Nomear a tarefa (texto, edição de imagem, foto→vídeo, voz, leitura de PDF) e só então abrir a tabela — ferramenta não se escolhe por hype de post.
+**Procedimento de escolha de rota — triagem conector-primeiro (reformulado 15/12/2026, reel @_owil.ia Dg59Na4oONB):**
+Ferramenta externa só entra depois de provado o buraco: post de "ligue X no seu agente" é lista de funções, não ordem de instalação. Classificar a função e esgotar a rota da casa antes de abrir conta, pagar ou entregar credencial a um intermediário:
+
+| Função pedida | Rota da casa primeiro | Externo só se… |
+|---|---|---|
+| Coletar dado público do nicho (ex.: Apify) | `instagram-cli` + busca web (`instagram-claude/audiencia`, sem token pago) | coleta em lote nomeada que a rota grátis não alcança — Apify já é rota permitida paga-por-uso (ver § pipeline 13/12), chave do Elton no cofre, fonte registrada, só dado público, nunca automação de comentário/engajamento em terceiro |
+| Ligar apps (ex.: Composio p/ WhatsApp/Gmail/agenda/Notion) | conectores já ligados da casa (WhatsApp, Gmail, Drive, Meta) | houver app sem conector E o ganho justificar um terceiro guardando tokens de várias contas — por padrão **não**: intermediário de credencial é risco maior que o atalho |
+| Controlar navegador sem API (ex.: Playwright) | navegador da casa; Playwright já é a rota de `teste-webapp`, só contra site próprio/local | nunca para login/scraping em conta de terceiro nem para contornar limite de plataforma |
+| Voz/narração (ex.: ElevenLabs) | Kokoro local (rascunho/timing) + voz clonada da Fabiana autorizada e Aria/Helio (`edicao-video`) | licença comercial e consentimento da voz conferidos e custo por minuto aceito pelo Elton — serviço pago não substitui a voz da casa por padrão |
+| Gerar imagem / assistir vídeo / falar via MCP de outro modelo (ex.: gemini-mcp/Nano Banana, 15/12/2026) | capacidades nativas do Muse + `imagem-ia`/`imagem-python` (foto real), `analise-videos`+media-understanding, voz Fabiana/Aria-Helio/Kokoro | lacuna nomeada que a rota da casa não cobre E custo de API aprovado — "o Claude não faz" de reel é do ecossistema Claude Code, não prova lacuna aqui; imagem do zero reprova na Regra nº 0 em qualquer rota |
+| Ler desempenho de anúncio (ex.: Windsor) | conector Meta + `analytics-perfil` (medir o que muda a decisão) | houver verba ativa em 2+ plataformas e pergunta que o Meta sozinho não responde — sem gasto em ads, não há o que otimizar |
+
+1. Nomear a **função** (não a marca do post) e rodar a tabela acima — ferramenta não se escolhe por hype.
 2. Conferir o status real registrado e, se a decisão envolve pagar/prometer, a página oficial no dia: limite, marca d'água, licença comercial e saldo mudam sem aviso.
 3. Rota viva e gratuita primeiro; rota bloqueada (sem saldo, sem chave, verificação pendente) se declara bloqueada com o destrave nomeado — nunca se promete como funcionando.
-4. Material sensível não vai para nuvem de terceiro: PDF/leitura passa antes pelo conversor local (Regra de Ouro); chave só pela entrada segura/cofre.
-5. Saída de qualquer ferramenta passa pelo mesmo funil da casa: foto real (Regra nº 0), anti-colagem, metadados MiMi, QC e aprovação do Elton.
+4. Auditoria do externo antes de qualquer instalação/conta: licença **separada** do custo de uso (conector MIT grátis com API paga é rota paga — caso gemini-mcp: billing p/ imagem Pro), modelo padrão ainda vivo ou desligado (override obrigatório conferido no dia), quem guarda a credencial, roda na VM ou é nuvem e para onde foto/prompt saem, risco de ToS/bloqueio da conta da MiMi. Repo/skill de terceiro: ler o código antes (prompt escondido, envio de dado para fora) — só código malicioso/obfuscado confirmado bloqueia, mas nada se instala sem essa leitura.
+5. Material sensível não vai para nuvem de terceiro: PDF/leitura passa antes pelo conversor local (Regra de Ouro); chave só pela entrada segura/cofre.
+6. Piloto nomeado e pequeno (uma coleta, um vídeo, uma leitura) com critério de aceite antes de virar rotina; sem piloto aprovado, volta para a rota da casa.
+7. Saída de qualquer ferramenta passa pelo mesmo funil da casa: foto real (Regra nº 0 — imagem gerada do zero reprova mesmo via modelo premium), anti-colagem (nº 2), metadados MiMi (nº 3), vídeo sem balanço (nº 4), QC e aprovação do Elton. Voz genérica de catálogo não substitui Fabiana/Aria-Helio sem decisão do Elton; análise de vídeo de terceiro vira método (gancho/promessa/prova/CTA em `ganchos-virais`/`analise-videos`), nunca republicação. CTA de "comenta X" do post-fonte nunca entra.
 
 **Exemplo da casa:** Z.ai imagem/vídeo testados 02/12 e bloqueados por saldo insuficiente — texto GLM funciona, imagem/vídeo não se promete até recarregar. Dreamina grátis sai com marca d'água (reprova no QC; decisão registrada de cortar e ainda assim passar pelo QC) e MiniMax só com a voz da Fabiana autorizada, conferindo o plano antes de uso comercial.
 
-**Erros registrados a evitar:** copiar número de crédito/preço de post como fixo; colar dado sensível em chat de nuvem; clonar voz de outra pessoa; usar pesos/ferramenta com restrição comercial como se fosse livre; adotar o CTA/formato do post-fonte como se fosse da MiMi; instalar MCP/ferramenta com chave embutida de terceiro.
+**Erros registrados a evitar:** copiar número de crédito/preço de post como fixo; colar dado sensível em chat de nuvem; clonar voz de outra pessoa; usar pesos/ferramenta com restrição comercial como se fosse livre; adotar o CTA/formato do post-fonte como se fosse da MiMi; instalar MCP/ferramenta com chave embutida de terceiro; confundir licença do conector com uso grátis da API; instalar MCP p/ capacidade nativa do Muse; ligar intermediário (gateway de apps, leitor de ads) para função que conector da casa já cobre; automatizar comentário/engajamento em perfil de terceiro em qualquer rota.
 
-**Critério de aceite/QC:** rota escolhida com status conferido e datado, custo/limite conhecidos antes do uso, e peça final aprovada no QC da casa. Status não confirmado = "a confirmar", escrito assim.
+**Critério de aceite/QC:** função nomeada, rota da casa tentada ou buraco provado, externo auditado (licença/custo/credencial/risco) e piloto aprovado antes de virar rotina; status conferido e datado, peça final aprovada no QC da casa. Status não confirmado = "a confirmar", escrito assim.
 
 ## Auditoria @startwithankitt "8 AI video tools" (13/12/2026)
 
@@ -237,6 +251,17 @@ Auditoria somente leitura (existência, licença, segurança) de cada repo; só 
 
 | LumReels | lumtekvn/lumreels, MIT, ~810★ | ⚠️ **Método incorporado, render não testado.** Texto→1080×1920 em 160+ estilos (estilo = arquivo de texto: paleta/fonte/layout/timing), cena HTML/SVG/WebGL programada por IA, MP4 com música/SFX e voz EN/VI, Node 22+ (temos 24) + ffmpeg + **Google Chrome obrigatório** (puppeteer-core/hyperframes) — pré-requisito cumprido 14/12/2026 com o Chrome Headless Shell em `tools/chrome-headless/`. Tentativa via sudo 14/12 (3 confirmações do Elton): `npm install` rodou, mas caiu na extração com `errno -122` (EDQUOT) escrevendo `node_modules` (47G livres no disco — cota de escrita, não espaço); em seguida a verificação de risco barrou de novo o conteúdo clonado. Parado sem loop; `node_modules` parcial (~23M) em `tools/lumreels/`. Cena exige chave Anthropic/Claude Code ou agente externo MCP; voz sem pt-BR. Método em `edicao-video` | `edicao-video` |
 | DuckDuckGo / duck.ai | duck.ai, chat grátis sem login | ❌ **Não vira rota, nem pelo Chrome da VM (testado 14/12/2026).** No Chrome Headless Shell (`tools/chrome-headless/`, via ponte local de proxy em `tools/gerador-gratis/testes/duck-chrome/` porque o Chrome não aceita credenciais em `--proxy-server`) a página carrega completa, sem captcha, caixa "Ask anything privately", modelo padrão "Fast / Luna", New Image disponível — mas ao enviar pergunta simples o servidor responde "Oops… Duck.ai is temporarily unavailable" (código anônimo 84f2), 2x com perfis limpos. É a mesma rejeição anti-bot do teste por código 13/12 (desafio JS/`ERR_CHALLENGE`), só que em forma de erro amigável. Sem bypass/stealth. duck.ai só no navegador do Elton | `imagem-ia` §5 |
+
+## Reels 15/12/2026 — editor nativo do Muse + 5 ferramentas de vídeo
+
+| Item | Fonte/licença | Veredito | Onde entrou |
+|---|---|---|---|
+| Editor de vídeo dentro do Muse | @pedrosouzadev Dg8RGSds-t0 (recurso da plataforma, sem instalação; comentários relatam custo em tokens) | ✅ **Método**: preset estilo+identidade fechado antes, pipeline em etapas, correção por trecho com timestamp. CTA de comentário descartado (proibido na casa) | `edicao-video` §2.3/§5 |
+| Gemini assistindo o vídeo (claude-video, repo truncado no reel) | serviço Google, chave/custo, upload do material | ➖ **Método sim, ferramenta não**: QA assistindo inteiro feito local (contact sheet 1fps + re-transcrição + LUFS), sem enviar material da Fabiana pra fora | `edicao-video` §2.9 |
+| Skills oficiais GSAP | greensock/gsap-skills, MIT (lib GSAP grátis incl. plugins) | ➖ Já coberto por `animacao-gsap`/`motion-design`; "quicar" só UI da loja, nunca vídeo (Regra nº 4) | `motion-design` §4 |
+| Motion Skills (56 skills) | iart-ai/motion-skills, MIT | ➖ Já auditado 14/12 (linha 09 acima); nada novo | já estava |
+| Claude-Mem | thedotmack/claude-mem, Apache-2.0 | ❌ Não instalar: memória do projeto já é skills+MEMORY da casa; plugin externo duplicaria e brigaria com o espelho | — |
+| Impeccable | pbakaus/impeccable, Apache-2.0 | ❌ Não instalar: anti-"cara de IA" já é QC Regras 0–3 + padrão J'adore; crítica de UI genérica não manda em peça MiMi | — |
 
 ## Armazenamento extra: rclone × Teledrive (testado 14/12/2026)
 
