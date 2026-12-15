@@ -118,7 +118,7 @@ Envios e tempo assistido mandam; curtida é vaidade. Palavra-chave na 1ª frase 
 
 ### Erros registrados
 - Tweet texto repetido 9x em 7 dias e 0 saves/comentários em 30 dias (diagnóstico 101): repetição mata sinal — POSTADOS antes de recomendar.
-- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue.
+- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue. Inclui agente comentando sozinho em perfis do segmento com limite pra não ser detectado (reel @afonsomolina 14/12) — anti-padrão e versão segura em `comunidade-retencao` §11.
 - Engenharia reversa copiando superfície: extrair mecanismo (gancho + gatilho de envio), rodar contrafactual e replicabilidade; se é contexto/sorte, dizer que não replica.
 
 ### Aceite
