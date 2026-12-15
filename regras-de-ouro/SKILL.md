@@ -66,7 +66,7 @@ description: Índice ramificado de todas as regras de ouro da MAISON de MiMi —
 - **Stories não agendam** — `--publish-at` não funciona para stories ("Meta One Required"); stories vão pelos crons diários com marcador. → `INDICE-SISTEMA.md` §7.
 - **Registrar tudo no POSTADOS.json** — depois de postar/agendar, anotar no JSON (autoritativo) + MD; o que não entra no POSTADOS some do banco de não-repetição. → `postados/SKILL.md`.
 - **Loja fora do ar** — se fabiana.eu.org der 404, o conserto é no hosting do Elton; a Muse não conserta daqui; usar o catálogo da última coleta (08/12/2026 10:13 UTC). → `catalogo-perfumes/SKILL.md`.
-- **Backup no Drive** — toda skill nova e toda alteração em skill/agente/script é espelhada no Drive (pasta "Muse") com `sync_drive.sh`; nunca senhas/tokens no backup. → `INDICE-SISTEMA.md` §12.
+- **Backup no Drive** — toda skill nova e toda alteração em skill/agente/script é espelhada no Drive (pasta "Muse") com `sync_repo.sh` (espelho como repositório, sem zip); **zip de backup APOSENTADO (Elton, 15/12/2026)** — `sync_drive.sh`/`build_backup.sh` substituídos em 06/12/2026, só referência, não usar. Nunca senhas/tokens no backup. → `INDICE-SISTEMA.md` §12.
 
 ### 7 — Beleza da imagem (recuperado de novembro/2026, ordem do Elton 13/12)
 

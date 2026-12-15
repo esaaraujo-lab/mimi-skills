@@ -6,6 +6,8 @@ description: Sub-skill do blender-3d — mockup 3D do perfume da MAISON de MiMi 
 
 # Mockup 3D do Perfume — MAISON de MiMi
 
+> **Frasco 3D como produto APOSENTADO (Elton, 15/12/2026):** frasco modelado nunca é a peça final (rejeitado 4× como apenas "parecido"). Esta skill fica só para cenário/estudo de cena; o frasco da peça é sempre a foto real (Regra 0).
+
 > Sub-skill de `blender-3d` (ler aquela skill antes). **Leia também:** `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e `~/workspace/qc/REGRAS.md`.
 > **Limite inegociável (Regra 0): o mockup 3D NÃO substitui a foto real do produto.** O frasco 3D serve para estudar a cena (luz, sombra, posição) e para renders de apoio do cenário. Na peça final que vai ao Instagram, o frasco é SEMPRE a foto real anexada — integrada ao cenário com sombra de contato e reflexo coerentes. Um frasco modelado nunca é apresentado como se fosse o produto.
 

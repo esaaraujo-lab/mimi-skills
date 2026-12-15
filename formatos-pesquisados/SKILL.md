@@ -6,6 +6,7 @@ description: Índice dos 8 formatos pesquisados em 05/12/2026 para a MAISON de M
 # Formatos Pesquisados — MAISON de MiMi
 
 > Decisão do Elton (13/12/2026): skill MANTIDA como índice histórico (4 dos 8 formatos são de Natal e expiram em janeiro; os atemporais seguem úteis o ano todo). Não arquivar após a temporada.
+> **CONGELADO em janeiro (Elton, 15/12/2026):** os formatos de Natal (3, 5, 7 e o Wrapped 4) não entram em grade de janeiro em diante; só voltam na próxima temporada, com escolha do Elton. Atemporais (1, 2, 6, 8) seguem.
 
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;

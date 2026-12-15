@@ -262,3 +262,72 @@ Conceito que entra na casa, sem instalar o repo:
   via MCP/REST. Voz só EN/VI, sem pt-BR — narração segue
   Fabiana/Kokoro. Módulo de edição pede ~6 GB (Whisper large-v3).
   Método aplicado em Remotion/ffmpeg/HyperFrames.
+
+## 6. Procedimento padrão — qualidade semana 1 (Elton, 15/12/2026)
+
+Vale do próximo lote (semana aprovada 14–20/12 não muda; nada novo posta
+sem aprovação do Elton; Regras 0–4 intactas). Linha de base e lacunas:
+`~/workspace/your_files/linha-de-base-criativos-mimi-2026-12-15.md`.
+Registro por peça: `~/workspace/qc/qualidade/registro-pecas.csv`.
+
+### 6.1 Preset fechado + storyboard em lote (com a grade)
+
+1. **Um preset por lote/formato, fechado antes de produzir** (§2.3):
+   estilo do menu fechado + identidade num bloco só (paleta 60-30-10 do
+   post, fonte, @maison.demimi, CTA permitido, formato de legenda,
+   movimento 0,75x × fala natural). Preset do lote não se rediscute peça
+   a peça; mudança de preset = decisão registrada, vale do lote seguinte.
+2. **Storyboard do lote inteiro junto com a grade da semana**, não peça
+   solta: para cada slot — formato, perfume/id do catálogo, objetivo
+   A atrair / B conversa / C desejo, gancho (G# do banco `ganchos-virais`),
+   cenas numeradas com narração literal, foto real de cada cena, ponto de
+   corte, transição one-take, fonte de sincronia. Formatos leves
+   (v5/bom dia/boa noite): storyboard curto (capa → slides → CTA), mesmo
+   bloco de preset. Conferir POSTADOS + feed vivo antes (anti-repetição).
+3. **Aprovação em lote pelo Elton** sobre grade + storyboards: erro se
+   corrige no papel, não no MP4. Sem aprovação do lote, não renderiza;
+   peça fora do lote aprovado volta ao passo 2. (Aprovação da grade
+   semanal segue sendo a autorização master de postagem — `plano-postagem`.)
+4. Produzir na ordem da grade; hero/primeira peça de cada formato
+   conferida antes de gerar o resto do formato (rótulo/frasco inteiro).
+5. Registrar cada peça no CSV ao terminar: tempo de produção, QC de
+   primeira (s/n), rodadas de correção. Métricas 48h entram depois, da
+   fonte de `analytics-perfil` (Insights/colado) — vazio se não houver.
+
+### 6.2 QA assistindo o vídeo inteiro (obrigatório antes de "pronto")
+
+Local, sem mandar material da Fabiana para serviço externo (§2.9).
+Checklist executável sobre o export final:
+
+1. **Folha de contato ~1 frame/s** e leitura dela contra o storyboard:
+   `ffmpeg -i <export> -vf fps=1,scale=270:-1,tile=6x6 contato.jpg`
+   (ajustar tile à duração). Caçar: texto sobre frasco/rosto, cena fora
+   do storyboard, flash preto, quadro repetido/congelado.
+2. **Re-transcrição do áudio cortado** (faster-whisper, timestamps por
+   palavra) conferida contra narração literal e legenda queimada:
+   legenda que some cedo/atrasa, palavra cortada, silêncio >0,8s na fala.
+3. **Loudness medido:** −14 LUFS / −1,5 dBTP
+   (`ffmpeg -i <export> -af loudnorm=print_format=json -f null -`).
+4. **Movimento:** assistir inteiro com som a 1x — balanço/tremor/vai-e-vem
+   reprova (Regra nº 4; Girl Zoom In só onde o storyboard nomeou),
+   últimos 0,4s sem flash, loop sem salto.
+5. **Verdade do catálogo:** preço/nota/ml/estoque conferidos; esgotado
+   sem preço; sem marca de designer; CTA permitido.
+6. Imagem/carrossel do lote: `qc/qc_check.py` 0 falhas (metadados,
+   dimensões, legenda×catálogo, duplicata) — Regra nº 3 via `--fix`
+   quando o único problema for EXIF.
+7. Defeito achado → §6.3. QA limpo de primeira → registrar `qc_de_primeira=s`.
+
+### 6.3 Correção por trecho (padrão, não exceção)
+
+1. Todo ajuste vira **intervalo + mudança** (`0:07–0:10, legenda atrasa`),
+   venha do QA §6.2 ou do Elton; sem timestamp, perguntar de volta.
+2. Re-renderizar **só o trecho**, folha de contato antes/depois dele,
+   emendar sem quebrar continuidade de movimento nem loudness.
+3. Revalidar o arquivo inteiro (§4 + §6.2 itens 1–4) — emenda pode
+   quebrar loop/loudness fora do trecho.
+4. Contar a rodada no CSV (`rodadas_correcao`, defeito em
+   `defeitos_qa_inteiro`). **3 rodadas no mesmo trecho = problema de
+   plano/preset**: voltar ao storyboard (§5/§6.1), não remendar.
+5. Correção que vira regra reutilizável é registrada nesta skill/QC
+   (não fica só no chat).

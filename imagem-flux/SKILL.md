@@ -5,6 +5,8 @@ description: Geração e edição de imagens com a API BFL FLUX (FLUX.2 pro/max/
 
 # Imagem FLUX (BFL API) — MAISON de MiMi
 
+> **Prompt negativo APOSENTADO para FLUX/Wan (Elton, 15/12/2026):** FLUX não aceita prompt negativo — proibição vira descrição positiva (ver `prompts-mimi` §3.10). Não montar bloco negativo para esta rota.
+
 > **Adaptação MiMi das regras da casa (valem por cima de tudo):** `mimi-criativos/BRAND-CONTEXT.md` + `qc` (Regras 0–4).
 > - **Regra nº 0 (IMAGEM MODELO):** a FLUX edita a foto real do produto; nunca cria do zero. Sem foto-modelo, parar e avisar. **Nunca gerar imagem aleatória.**
 > - **Nunca escrever texto na imagem gerada** — texto é composto depois, no builder (`imagem-python`).

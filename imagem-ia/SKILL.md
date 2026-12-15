@@ -5,6 +5,8 @@ description: Rotas de IA para gerar/editar imagens da MAISON de MiMi — MegaGen
 
 # Criação de imagem por IA — MAISON de MiMi
 
+> **APOSENTADO (Elton, 15/12/2026):** DuckDuckGo e Arena.ai **por código** (401 sem sessão/anti-bot — só no navegador do Elton, sem bypass) e **Horde anônimo como padrão/último recurso** (distorce rótulo, fila longa). Registro abaixo fica só para não retestar rota morta; não propor nem usar.
+
 > Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` (Regras 0–4) + `prompts-mimi` (escrever o prompt). **Rota padrão é Python (`imagem-python`)** — IA só por pedido do Elton, e só a partir da foto real do produto. Exceção registrada: para os frames do filme, o Elton ordenou IAs frame a frame (03/12/2026 14:30) — ver §4.
 
 ## 1. As rotas e o status real (05/12/2026)
@@ -13,7 +15,7 @@ description: Rotas de IA para gerar/editar imagens da MAISON de MiMi — MegaGen
 |---|---|---|---|
 | **MegaGen** (`~/workspace/user/files/mega_gen_hub__5__0_dlf4.py`, venv `megagen-venv/`) | CLI de geração imagem/vídeo/texto/áudio, 8 providers | Sem chave SiliconFlow, cai no Horde. **Nenhuma imagem de teste gerada** (Regra nº 0) | Ponto de entrada único das rotas de IA |
 | **Qwen-Image-Edit** (via MegaGen: Pollinations → SiliconFlow → Horde) | Edição a partir da foto real — preserva rótulo e texto; **a rota de edição mais promissora** | **Travada sem chave:** Pollinations precisa de chave Pollen (não existe); SiliconFlow precisa de chave `sk` (não existe; conta .cn bloqueada por verificação de identidade chinesa; conta internacional com Google em criação, conclusão não confirmada); hoje cai no Horde | Edição de imagem a partir da foto real — pedir ao Elton: chave SiliconFlow `sk` ou Pollen, pela entrada segura, nunca no chat |
-| **Horde** (anônimo, SD 1.5) | Geração/edição sem chave | Funciona, mas **distorce rótulos** (Invictus BC 116 reprovado 3x) e tem fila (~15 min). **Nunca para foto da Fabiana** — só produto | Último recurso, só produto, com QC rigoroso do rótulo |
+| **Horde** (anônimo, SD 1.5) | Geração/edição sem chave | Funciona, mas **distorce rótulos** (Invictus BC 116 reprovado 3x) e tem fila (~15 min). **Nunca para foto da Fabiana** — só produto | **APOSENTADO 15/12/2026** — não usar (ver topo) |
 | **Z.ai CogView** (conector `custom.z-ai`, helper `zai_api.py`) | Imagem (CogView) e vídeo (CogVideoX) | **BLOQUEADO por saldo insuficiente** (HTTP 429, erro 1113, testado 02/12 e 03/12). Texto GLM funciona (flash grátis) | Retestar só depois que o Elton recarregar a conta |
 | **SiliconFlow** (direto) | Qwen-Image-Edit-2509 | Sem chave `sk` — ver Qwen acima | — |
 | **OpenRouter** | Pago, vários modelos | Pago — **só com opt-in explícito do Elton** | — |

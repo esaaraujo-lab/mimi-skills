@@ -5,6 +5,8 @@ description: Mapa dos MCPs de Instagram mais avaliados — o que cada um faz, o 
 
 # MCPs de Instagram — MAISON de MiMi
 
+> **CONGELADO (Elton, 15/12/2026):** nenhum MCP de Instagram instalado nem a instalar sem ordem expressa; a MiMi publica pelo conector oficial. Mapa abaixo é só referência histórica.
+
 > Documento de referência, não de instalação. **Nenhum MCP desta lista está instalado.** Criado 05/12/2026 a pedido do Elton. Verificado por busca na web em 05/12/2026 (estrelas e versões conferidas em registros públicos — Glama, Serverdex, bestmcp.it).
 
 ## Decisão registrada (Elton, 05/12/2026)

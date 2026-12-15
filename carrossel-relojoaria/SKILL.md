@@ -5,6 +5,8 @@ description: Post de perfume na página Relojoaria Store Shop (Facebook) — car
 
 # Carrossel Relojoaria — MAISON de MiMi na Relojoaria Store Shop
 
+> **CONGELADO (Elton, 15/12/2026; pausado desde 13/12/2026):** sem postagens nem crons na Relojoaria até ordem expressa de retomada. Skill mantida como registro/procedimento.
+
 > Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 >
 > Tipo 16 do índice `mimi-criativos/TIPOS-POSTAGEM.md`. Criada em 02/12/2026 (P5) a partir do script `~/workspace/qc/gerados/relojoaria-ads/daily_relojoaria.py` e do plano semanal `~/workspace/goals/postagens-di-rias-na-relojoaria/files/PLANO-SEMANA-03-06-12.md`.

@@ -95,3 +95,16 @@ Foto-modelo → catálogo + POSTADOS + paleta → storyboard/beat → gerar/mont
 
 ### Aceite
 Rota declarada, foto-modelo nomeada, hero conferida a olho (rótulo legível, frasco inteiro), QC 0 falhas. Este sub-master só mapeia: detalhe mora na sub-skill dona.
+
+## Qualidade semana 1 — lote de imagem (Elton, 15/12/2026)
+
+Procedimento dono em `edicao-video` §6 (preset fechado + storyboard em
+lote com a grade, QA inteiro, correção por trecho, registro em
+`qc/qualidade/registro-pecas.csv`; linha de base em
+`your_files/linha-de-base-criativos-mimi-2026-12-15.md`). Para imagem/
+carrossel: preset leve por formato fechado com a grade (paleta 60-30-10,
+fonte, @, CTA, foto real integrada — Regras 0–3), storyboard curto por
+slot (capa → slides → CTA, objetivo A/B/C, gancho G#) aprovado em lote
+antes de gerar, hero conferida antes do resto do formato, `qc_check.py`
+0 falhas por peça e registro de tempo/QC de primeira/rodadas no CSV.
+Peça errada descarta só ela; correção mexe numa variável por vez.

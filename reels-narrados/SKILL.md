@@ -105,6 +105,8 @@ Roteiro conferido contra catálogo, hero real no frame 1, voz certa para o forma
 
 ## Voz: Chatterbox e Handy avaliados (reel DguiD4wBC13, 13/12/2026)
 
+> **Chatterbox APOSENTADO (Elton, 15/12/2026)** — não cabe na RAM da VM e o projeto está sem manutenção; registro abaixo é histórico.
+
 - **Chatterbox** (resemble-ai/chatterbox, MIT): clona voz de 5–10s e tem
   modelo pt-BR, mas os pesos somam ≈3,2GB + torch — não cabe nos
   1,1–1,7GB livres típicos da VM; não instalado. Projeto aposentado

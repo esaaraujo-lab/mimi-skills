@@ -211,3 +211,15 @@ Só método reescrito; nenhum studio/MCP/pacote instalado. Tudo filtrado pela Re
 - **mattypark/Motion-graphics-skill (sem licença):** gates roteiro → storyboard → preview → render; contact sheet do trecho antes do render cheio.
 - **heygen-com/hyperframes (Apache-2.0, já nosso):** método reverse-any-video (reconstruir referência frame a frame como projeto editável) como referência de análise; catálogo de blocos (transições/kinetic/captions) só após destrave do render; render é etapa cara (mais lento dos testados na lista 15) — preview sempre antes. Auth/share/cloud HeyGen não usar, só CLI local.
 - **lumtekvn/lumreels (MIT, auditado 14/12, não instalado):** estilo como arquivo de texto (paleta/fontes/layout/timing beat a beat) e frame como função pura do tempo, com preview conferido antes do render — método registrado em `edicao-video`. Render exige Chrome, bloqueado nesta VM igual ao HyperFrames.
+
+## Qualidade semana 1 — lote e QA de movimento (Elton, 15/12/2026)
+
+Procedimento dono em `edicao-video` §6 (preset fechado + storyboard em
+lote com a grade, QA assistindo o vídeo inteiro, correção por trecho,
+registro em `qc/qualidade/registro-pecas.csv`). Nesta skill, o que o QA
+inteiro confere do movimento: caminho one-take contínuo numa direção só,
+sem balanço/tremor/vai-e-vem/zoom-out (Regra nº 4, 0,75x; Girl Zoom In só
+onde o storyboard nomeou), easing/overshoot do §2, sincronia na fonte
+escolhida (palavra × batida), últimos 0,4s sem flash e loop sem salto.
+Defeito de movimento corrige-se por trecho (`edicao-video` §6.3) mexendo
+numa variável por vez; 3 rodadas no mesmo trecho = rever storyboard/preset.

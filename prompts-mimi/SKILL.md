@@ -428,7 +428,7 @@ metadados MiMi, vídeo sem balanço/tremor (exceção nomeada Girl Zoom In).
 
 #### FLUX.2 — guia oficial BFL + skill oficial `black-forest-labs/skills` (MIT)
 
-- **Sem prompt negativo** (BFL, literal): o bloco negativo MiMi (§3.3) NÃO vai
+- **Sem prompt negativo — APOSENTADO para FLUX/Wan (Elton, 15/12/2026)** (BFL, literal): o bloco negativo MiMi (§3.3) NÃO vai
   para a FLUX — converter cada proibição em descrição positiva do resultado:
   "no text" → "clean, blank lower third, plain unmarked surfaces";
   "distorted bottle" → "the exact bottle from the reference photo, sharp

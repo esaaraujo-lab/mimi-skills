@@ -5,6 +5,8 @@ description: Ferramentas de IA gratuitas para a operação da MAISON de MiMi —
 
 # Ferramentas de IA gratuitas — MAISON de MiMi
 
+> **APOSENTADO (Elton, 15/12/2026):** DuckDuckGo/Arena por código (só navegador do Elton), **Chatterbox** (não cabe na RAM da VM; projeto sem manutenção) e **rclone mount** (sem FUSE nesta VM — `rclone copy/sync` segue válido). Registros abaixo ficam só para não retestar.
+
 **REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
