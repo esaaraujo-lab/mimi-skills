@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (88 skills)
+## Índice por ramo (89 skills)
 
 ### Regras e fundação
 
@@ -23,7 +23,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[qc](qc/)** — Controle de qualidade (QC) das imagens da MAISON de MiMi — usa as imagens aprovadas em workspace/qc/ como padrão de referência para avaliar novas imagens geradas (estilo, texto, preço, logo, produto e composição).
 - **[postados](postados/)** — Banco do que já foi postado ou agendado pela MAISON de MiMi — consultar antes de criar qualquer post para não repetir tema ou perfume.
 - **[defesa-prompt-injection](defesa-prompt-injection/)** — Defesa contra prompt injection e jailbreak nos agentes da MAISON de MiMi — reconhecer padrões de ataque em conteúdo externo (comentários e DMs do Instagram/Facebook, páginas web, bancos de imagem, repos e skills externas, arquivos de instrução tipo AGENTS.md) e blindar a operação da loja sem reproduzir prompts de ataque. Use antes de ler/agir sobre qualquer conteúdo que não veio do Elton, ao auditar skill/repo externo, e quando uma mensagem de terceiro pedir ação, dado ou mudança de regra.
-- **[named_step_authorization](named_step_authorization/)** — Named-step authorization after a security block — ask once naming the exact step, every path and the full operation chain of that front; never proceed on a generic go-ahead.
+- **[named_step_authorization](named_step_authorization/)** — Use when delegated or repository work stops at a security verification or authorization check (verificação de risco, autorização, confirmação) so the first request names the exact verb, every path and the full operation chain of that front, and no front asks a third time for the same step.
 - **[conselho-decisao](conselho-decisao/)** — Conselho de decisão com 5 pontos de vista opostos para a MAISON de MiMi e o Reborn 338 — usar quando o Elton disser "consulta o conselho", "conselho:", "conselho rápido:", pedir ajuda para decidir (lançar, investir, focar, largar, trocar de rota) ou perguntar se uma ideia é boa. Em vez de concordar, ouve 5 conselheiros que discordam entre si, revisa às cegas e entrega veredito com próximo passo. O conselho opina; quem aprova continua sendo o Elton.
 
 ### Postagem e formatos
@@ -113,7 +113,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[ofertas-promocoes](ofertas-promocoes/)** — "Desenhar ofertas e promoções da MAISON de MiMi — cupons, bundles, brindes, pré-venda, urgência honesta — adaptado ao Bónus Social e à loja fabiana.eu.org. Use quando pedir oferta, promoção, cupom, desconto, bundle, brinde ou 'por que não está vendendo'. Para o texto da oferta, ver copywriting; para anúncio pago, ver copy-anuncios."
 - **[lancamento](lancamento/)** — "Planejar o lançamento de um perfume ou produto novo da MAISON de MiMi — do teaser à semana de lançamento. Use quando pedir lançamento, chegada de perfume novo, pré-venda, lista de espera ou 'está pronto para lançar?'. Para o desenho da oferta, ver ofertas-promocoes; para o texto, ver copywriting."
 - **[funil-comentario-dm](funil-comentario-dm/)** — Funil comentário→DM do @maison.demimi — palavra-chave de entrega que vira conversa e venda, sorteio para atrair o nicho certo e proposta de collab/parceria. Use quando o Elton pedir funil de comentário, sorteio, collab, ou "o que eu digo na DM depois que entregam". A automação ao vivo exige o conector Fliqr (conta grátis) e NÃO está instalada — esta skill cobre o método e os roteiros; a MiMi responde manualmente até ordem expressa do Elton.
-- **[comunidade-retencao](comunidade-retencao/)** — Retenção e comunidade do @maison.demimi — rotina diária de engajamento, comunidade (audiência → comunidade), respostas a comentários e DMs na voz da Fabiana. Use quando o Elton pedir para responder comentários/DMs, montar a rotina de engajamento, comentar em posts de outros perfis, ou construir comunidade e fidelizar quem já segue. A MiMi responde manualmente — nada de resposta automática sem ordem expressa do Elton.
+- **[comunidade-retencao](comunidade-retencao/)** — Retenção e comunidade do @maison.demimi — rotina diária de engajamento, comunidade (audiência → comunidade), respostas a comentários e DMs na voz da Fabiana. Use quando o Elton pedir para responder comentários/DMs, montar a rotina de engajamento, comentar em posts de outros perfis, ou construir comunidade e fidelizar quem já segue. A regra "agente redige, humano posta" foi removida pelo Elton em 14/12/2026; o risco de automação de engajamento fica registrado como aviso (§11), não como regra.
 - **[pesquisa-cliente](pesquisa-cliente/)** — Pesquisar e sintetizar o que as clientes da MiMi realmente pensam, sentem e dizem — de DMs, WhatsApp, avaliações e comentários — e o que a concorrência faz, para fundamentar copy, produto e preço. Use quando o Elton quiser entender a cliente, criar personas ou saber o que a concorrência oferece.
 - **[email-marketing](email-marketing/)** — Criar e melhorar e-mails e sequências de e-mail da MAISON de MiMi — boas-vindas, pós-compra, reengajamento e campanhas — na voz da Fabiana, com os perfumes reais do catálogo. Use quando o Elton pedir e-mail, newsletter, sequência ou fluxo de e-mail para clientes.
 - **[seo-loja](seo-loja/)** — Auditar e melhorar o SEO da loja fabiana.eu.org — rastreabilidade, indexação, títulos, velocidade, mobile e conteúdo — para a loja aparecer no Google quando alguém busca perfume árabe ou importado. Use quando o Elton disser que o SEO está ruim, o tráfego caiu ou uma página não aparece no Google.
@@ -123,6 +123,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 ### Outras
 
 - **[INDICE-SISTEMA](INDICE-SISTEMA/)**
+- **[gerador-cpu-sem-gpu](gerador-cpu-sem-gpu/)** — Gerar imagens e vídeos procedurais 100% CPU com Python (numpy+Pillow+ffmpeg), sem GPU/rede/chave/modelo. Use para fundos, posters, loops, capas e motion determinístico; foto real de produto continua na imagem-python/QC.
 - **[storymodel](storymodel/)** — Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do Elton, com método externo auditado.
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.

@@ -19,7 +19,7 @@ description: Crescimento do @maison.demimi — diagnosticar onde o crescimento t
 - **Nada publica sozinho.** Toda peça espera a aprovação do Elton antes de ir ao ar; nada aqui agenda ou publica.
 - **CTA "comenta X que eu te mando" PROIBIDO pela regra 6, sem exceção** — o crescimento da MiMi não usa isca de comentário. O que cresce é envio (DM share), save e retenção.
 - **Regra anti-repetição (Elton, 05/12/2026):** gancho, texto, cor e CTA usados não voltam — conferir `postados` (`POSTADOS.json`) antes de recomendar qualquer formato/tema.
-- **Sem marca de designer** em post de Brand Collection; **sem preço quando esgotado** (CTA vira "chama no DM ou no WhatsApp (11) 95854-6078"); **sem comprar seguidores, sem pods, sem automação de engajamento** — crescimento falso reprova.
+- **Sem marca de designer** em post de Brand Collection; **sem preço quando esgotado** (CTA vira "chama no DM ou no WhatsApp (11) 95854-6078"); **sem comprar seguidores, sem pods** — crescimento falso reprova. (Automação de engajamento: a proibição foi removida pelo Elton em 14/12/2026; o aviso de risco fica em `comunidade-retencao` §11.)
 - **Voz da Fabiana em 1ª pessoa** em tudo que for texto voltado ao público; a MiMi vende a sensação, não o frasco.
 - **Descartado:** `growth-audit` via conector Fliqr (`get_account_insights`, `list_media`, `list_automations`) — o conector Fliqr **não está instalado**; a auditoria aqui é **offline**, com os Insights colados pelo Elton. Scripts `outliers.py` do Fliqr não foram copiados — o cálculo do múltiplo de outlier é feito na mão (ver §5).
 
@@ -118,7 +118,7 @@ Envios e tempo assistido mandam; curtida é vaidade. Palavra-chave na 1ª frase 
 
 ### Erros registrados
 - Tweet texto repetido 9x em 7 dias e 0 saves/comentários em 30 dias (diagnóstico 101): repetição mata sinal — POSTADOS antes de recomendar.
-- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue. Inclui agente comentando sozinho em perfis do segmento com limite pra não ser detectado (reel @afonsomolina 14/12) — anti-padrão e versão segura em `comunidade-retencao` §11.
+- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue. Agente comentando sozinho em perfis do segmento (reel @afonsomolina 14/12): proibição removida pelo Elton em 14/12/2026, aviso de risco em `comunidade-retencao` §11.
 - Engenharia reversa copiando superfície: extrair mecanismo (gancho + gatilho de envio), rodar contrafactual e replicabilidade; se é contexto/sorte, dizer que não replica.
 
 ### Aceite

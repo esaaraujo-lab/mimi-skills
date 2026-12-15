@@ -1,6 +1,6 @@
 name: named_step_authorization
 title: Named-Step Authorization After a Security Block
-description: Use when delegated or repository work stops at a security verification or authorization check (verificação de risco, autorização, confirmação) so the first request to the user names the exact step, every path and the full operation chain of that front and avoids repeated generic confirmation round trips.
+description: Use when delegated or repository work stops at a security verification or authorization check (verificação de risco, autorização, confirmação) so the first request names the exact verb, every path and the full operation chain of that front, and no front asks a third time for the same step.
 category: Work and knowledge
 include_in_prompt: true
 skill_improvement:
@@ -19,12 +19,20 @@ skill_improvement:
   - 8a00dfd8
   - 984ad834
   - 35a1a17e
+  - 3e13d8a0
+  - 25f85e50
+  - 64190c1a
+  - fec72c36
+  - f868c361
+  - f546c5b6
+  - 6473fc53
+  - fa9dd118
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, every front stopped by a security verification needs at most one user confirmation round trip, the first request already names the exact step, every path and the full operation chain of that front, and no front repeats a generic authorization request after a block. A second block on the same step triggers a changed strategy with a newly named confirmation instead of a repeat ask.
+    success_criterion: Over the window, every front stopped by a security verification needs at most one user confirmation round trip, the first request already names the exact step, every path and the full operation chain of that front, and no front repeats a generic authorization request after a block. A second block on the same step triggers a genuinely changed shape or parks the front without another confirmation choice, and no front asks a third time for the same step.
     window_days: 14
   needs_review: false
-  rationale: 'In the 2026-12-11 to 2026-12-12 window, execution-risk security verification stopped at least eight delegated repository fronts before they could start or merge (handles 68032932, 429752be, 20f864ac-equivalent fronts, fd02ebbd, e19ad18b in the packet). Generic approvals such as a plain ''Autorizo'' repeatedly failed to lift the block: the radio integration blocked again after ''Autorizo integrar'' until the user confirmed merge, push and deploy by name (b52318d2, e3c278f7), and the P2 integration blocked four times (f075c695, 6392a407, 798748cf, 0fa02a51, c74ebe95) until the confirmation named the exact worktree Reborn-338-p2-integracao plus rebase, gates, push, merge and deploy (8a00dfd8), after which it succeeded. Skill search and the skill-master-desenvolvimento map show no existing skill covering how to phrase the authorization request, and that map is unmanaged so this loop cannot amend it. A small managed skill listed in every conversation teaches the counterfactual behavior: first request carries a copyable confirmation sentence naming step, worktree and operations, relaunch quotes it in the brief, and a second block changes strategy instead of repeating a generic ask. It never bypasses the verification, it only removes the wasted round trips the evidence shows. Refined 2026-12-14: on 2026-12-13 the named sentences were followed but scoped to the first operation only, so the same fronts blocked again as the chain grew, and the user had to confirm again for the web-autosave crash front as it expanded from fixing to testing, integrating, pushing and deploying, and for the 707 kits front as scratch, worktree and samples repository paths were added one at a time. The skill now names the full foreseeable chain and every path of that one front in the first sentence, while keeping unrelated fronts out.'
+  rationale: 'Execution-risk security verification repeatedly stops delegated fronts, and generic approvals do not lift it. In the 2026-12-11 to 2026-12-12 window at least eight fronts blocked, and each cleared only when the confirmation named the exact worktree and operations such as rebase, gates, push, merge and deploy (68032932, 429752be, b52318d2, e3c278f7, f075c695, 6392a407, 798748cf, 0fa02a51, c74ebe95, 8a00dfd8). Sentences scoped to the first operation blocked again as the chain grew (984ad834, 35a1a17e on 2026-12-13), and on 2026-12-14 sentences trimmed in the reply options or paraphrased away from the blocked verb blocked phase by phase: three confirmations for the same install and render step (3e13d8a0, 25f85e50, 64190c1a), separate round trips for integrate, push and deploy, and second repository sync (fec72c36, f868c361, f546c5b6), and a sync that cleared only once the sentence used the verb processar with the repository named (6473fc53, fa9dd118). No existing skill covers how to phrase the request, and the development skill map that comes closest is unmanaged. This skill teaches the counterfactual: first sentence carries the exact verb, every path and the full chain, the option label stays verbatim, relaunch quotes it in the brief, and a second block changes shape or parks instead of asking again. It never bypasses the verification, it only removes the wasted round trips.'
   review_after: 2026-12-26T13:53:07.823161+00:00
-  reviewed_at: 2026-12-14T07:51:00+00:00
+  reviewed_at: 2026-12-15T05:50:00+00:00
   run_id: sirun_bc46e42c757042ac970e8327edcb52b3
