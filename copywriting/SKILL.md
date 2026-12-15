@@ -155,7 +155,7 @@ Quanto menos ciente, mais longa a copy.
 - **copy-cheiro-que-fica** — copy "Cheiro que fica"
 - **ganchos-virais** — ganchos do momento
 - **postados** — banco de não-repetição (conferir antes de criar)
-- **email-marketing** — sequências de e-mail na voz da Fabiana; **pesquisa-cliente** — vocabulário real da cliente para a copy.
+- **pesquisa-cliente** — vocabulário real da cliente para a copy.
 
 ## Enriquecimento operacional (13/12/2026)
 

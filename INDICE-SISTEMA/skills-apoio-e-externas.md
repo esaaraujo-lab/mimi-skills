@@ -60,7 +60,6 @@ Inclui fontes/licenças das adaptações e os nomes de exibição/cruzamentos da
 | `teste-webapp` | 101 | Testar fabiana.eu.org com Playwright, só contra ambiente local/próprio | anthropics/skills (webapp-testing) | Quem testa a loja |
 | `testes-ab-criativos` | 126 | Testes A/B de criativos (gancho, capa, CTA, formato) adaptados ao volume real da loja | coreyhaines31/marketingskills (ab-testing) | Quem decide entre duas versões |
 | `seo-loja` | 158 | Auditoria de SEO da loja (rastreabilidade, on-page, Core Web Vitals, schema Product) | coreyhaines31/marketingskills (ai-seo) | Quem melhora a loja no Google |
-| `email-marketing` | 133 | Sequências de e-mail na voz da Fabiana (boas-vindas, pós-compra, reengajamento); sem disparo sem ferramenta escolhida | coreyhaines31/marketingskills (cold-email/email) | Quem escreve e-mail para clientes |
 | `pesquisa-cliente` | 130 | Pesquisa de cliente (DMs, WhatsApp, avaliações) + concorrência; personas só com dados reais | coreyhaines31/marketingskills (customer-research, competitor-profiling) | Quem entende a cliente antes de criar |
 
 **Nomes de exibição e cruzamentos (09/12/2026)** — cada skill nova tem `display_name` no frontmatter (alias MiMi, sem renomear o diretório — renomear quebraria referências em INDICE, master e outras skills) e seção "Ver também / Combina com" no fim do SKILL.md, com ponteiro recíproco nas skills MiMi existentes. Cruzamentos verificados na leitura das skills de destino; o que não combinou foi descartado e registrado no relatório da frente.
@@ -81,7 +80,6 @@ Inclui fontes/licenças das adaptações e os nomes de exibição/cruzamentos da
 | `teste-webapp` | Teste Loja MiMi | catalogo-perfumes, design-frontend, seo-loja, testes-ab-criativos |
 | `testes-ab-criativos` | Testes A/B MiMi | analytics-perfil, postados, pesquisa-cliente, copywriting, catalogo-perfumes, copy-anuncios, teste-webapp, crescimento-instagram, plano-postagem |
 | `seo-loja` | SEO Loja MiMi | teste-webapp, catalogo-perfumes, design-frontend |
-| `email-marketing` | E-mail Marketing MiMi | copywriting, postados, catalogo-perfumes, testes-ab-criativos, pesquisa-cliente, ofertas-promocoes, lancamento, vendas-whatsapp |
 | `pesquisa-cliente` | Pesquisa de Cliente MiMi | copywriting, postados, testes-ab-criativos, analytics-perfil, copy-anuncios, ofertas-promocoes, comunidade-retencao |
 
-
+Nota: `email-marketing` removida em 15/12/2026 por ordem do Elton.

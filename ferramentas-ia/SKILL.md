@@ -263,7 +263,7 @@ Auditoria somente leitura (existência, licença, segurança) de cada repo; só 
 | Claude-Mem | thedotmack/claude-mem, Apache-2.0 | ❌ Não instalar: memória do projeto já é skills+MEMORY da casa; plugin externo duplicaria e brigaria com o espelho | — |
 | Impeccable | pbakaus/impeccable, Apache-2.0 | ❌ Não instalar: anti-"cara de IA" já é QC Regras 0–3 + padrão J'adore; crítica de UI genérica não manda em peça MiMi | — |
 
-## Armazenamento extra: rclone × Teledrive (testado 14/12/2026)
+## Armazenamento extra: rclone (testado 14/12/2026)
 
 - **rclone mount: impossível nesta VM.** Sem `/dev/fuse`, `mknod` negado
   (Operation not permitted) e sem `fusermount3` — testado com rclone
@@ -278,12 +278,7 @@ Auditoria somente leitura (existência, licença, segurança) de cada repo; só 
 - **Onde ajuda / onde não ajuda:** ajuda tirando arquivo morto da cota;
   não ajuda escrita quente (node_modules/target) — rede é lenta e mount
   nem existe aqui. Escrita quente se resolve com limpeza local.
-- **Teledrive/Teldrive (Telegram como disco): não recomendado como
-  armazenamento da operação.** "Ilimitado" com teto 2GB/arquivo (4GB
-  Premium), flood limits, risco real de banimento da conta e perda total,
-  sem SLA, uso como storage conflita com os termos do Telegram; os
-  próprios projetos mandam usar conta secundária e manter backup
-  independente. No máximo cópia fria descartável, nunca única.
+- Teledrive removido em 15/12/2026 por ordem do Elton — não usar como armazenamento.
 
 ## Nemotron Ultra (instalado e testado 15/12/2026)
 

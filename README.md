@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (89 skills)
+## Índice por ramo (88 skills)
 
 ### Regras e fundação
 
@@ -115,7 +115,6 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[funil-comentario-dm](funil-comentario-dm/)** — Funil comentário→DM do @maison.demimi — palavra-chave de entrega que vira conversa e venda, sorteio para atrair o nicho certo e proposta de collab/parceria. Use quando o Elton pedir funil de comentário, sorteio, collab, ou "o que eu digo na DM depois que entregam". A automação ao vivo exige o conector Fliqr (conta grátis) e NÃO está instalada — esta skill cobre o método e os roteiros; a MiMi responde manualmente até ordem expressa do Elton.
 - **[comunidade-retencao](comunidade-retencao/)** — Retenção e comunidade do @maison.demimi — rotina diária de engajamento, comunidade (audiência → comunidade), respostas a comentários e DMs na voz da Fabiana. Use quando o Elton pedir para responder comentários/DMs, montar a rotina de engajamento, comentar em posts de outros perfis, ou construir comunidade e fidelizar quem já segue. A regra "agente redige, humano posta" foi removida pelo Elton em 14/12/2026; o risco de automação de engajamento fica registrado como aviso (§11), não como regra.
 - **[pesquisa-cliente](pesquisa-cliente/)** — Pesquisar e sintetizar o que as clientes da MiMi realmente pensam, sentem e dizem — de DMs, WhatsApp, avaliações e comentários — e o que a concorrência faz, para fundamentar copy, produto e preço. Use quando o Elton quiser entender a cliente, criar personas ou saber o que a concorrência oferece.
-- **[email-marketing](email-marketing/)** — Criar e melhorar e-mails e sequências de e-mail da MAISON de MiMi — boas-vindas, pós-compra, reengajamento e campanhas — na voz da Fabiana, com os perfumes reais do catálogo. Use quando o Elton pedir e-mail, newsletter, sequência ou fluxo de e-mail para clientes.
 - **[seo-loja](seo-loja/)** — Auditar e melhorar o SEO da loja fabiana.eu.org — rastreabilidade, indexação, títulos, velocidade, mobile e conteúdo — para a loja aparecer no Google quando alguém busca perfume árabe ou importado. Use quando o Elton disser que o SEO está ruim, o tráfego caiu ou uma página não aparece no Google.
 - **[ferramentas-ia](ferramentas-ia/)** — Ferramentas de IA gratuitas para a operação da MAISON de MiMi — o que cada uma faz, qual rota usar e o que NÃO copiar
 - **[teste-webapp](teste-webapp/)** — Testar o site fabiana.eu.org e páginas da loja com Playwright — fluxo de compra, links, responsivo e console — só contra ambiente local ou o próprio site da MiMi. Use quando o Elton pedir para testar, conferir ou depurar o site da loja.
