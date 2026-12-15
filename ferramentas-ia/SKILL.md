@@ -284,3 +284,57 @@ Auditoria somente leitura (existência, licença, segurança) de cada repo; só 
   sem SLA, uso como storage conflita com os termos do Telegram; os
   próprios projetos mandam usar conta secundária e manter backup
   independente. No máximo cópia fria descartável, nunca única.
+
+## Nemotron Ultra (instalado e testado 15/12/2026)
+
+Modelo atual: **NVIDIA Nemotron 3 Ultra 550B-A55B** (MoE, 55B ativos,
+contexto 1M, 04/06/2026). O antigo Llama-3.1-Nemotron-Ultra-253B saiu
+do catálogo da API NVIDIA em 05/12/2026 — não confundir.
+
+- **Rota da casa: Kilo Gateway grátis, sem chave.** Cliente instalado em
+  `~/workspace/tools/nemotron-ultra/nemotron.py`:
+  `nemotron.py "pergunta"` → endpoint OpenAI-compatível
+  `https://api.kilo.ai/api/gateway/chat/completions`, modelo
+  `nvidia/nemotron-3-ultra-550b-a55b:free`, limite anônimo 200 req/h
+  por IP, custo 0 conferido no usage. **Streaming obrigatório**: sem
+  stream a chamada estourou 120s; com stream respondeu em ~1,4–5s.
+- **Privacidade**: prompts podem ser logados/usados p/ treino pelo
+  provedor. Só rascunho/raciocínio/código genérico/segunda opinião;
+  nunca dado sensível, chave, cliente ou contexto privado da operação.
+- **Alternativas com chave no cofre** (nunca chat): OpenRouter `:free`
+  50 req/dia ou pago US$0,25/M + US$2/M; NVIDIA NIM grátis em
+  `integrate.api.nvidia.com/v1` (40 req/min, chave com verificação de
+  telefone em build.nvidia.com).
+- **Local inviável com número**: Q4_K_M ~321 GiB (IQ1_M ~117 GiB) contra
+  VM de 7,8 GiB RAM, sem GPU, 52G livres. Não baixar pesos/Ollama dele.
+- Cruzada: `ia-apis-opcionais` (APIs free do Reborn AI).
+
+## find-skills — catalogada 15/12/2026 (ordem do Elton)
+
+**O que é:** skill de descoberta do ecossistema aberto de agent skills,
+da Vercel Labs — repo oficial `vercel-labs/skills` (MIT, ~43,8 mil★ em
+15/12/2026), diretório em skills.sh, CLI `npx skills`. A skill em si é
+um único `SKILL.md` de texto (sem scripts): ensina o agente a entender
+a necessidade, olhar o leaderboard do skills.sh, buscar com
+`npx skills find [query] [--owner <owner>]`, verificar qualidade antes
+de recomendar (instalações — prefere 1 mil+, desconfia <100 — reputação
+da fonte, stars do GitHub) e só instalar com OK do usuário
+(`npx skills add <owner/repo@skill>`).
+
+**Teste real aqui (15/12/2026):** `npx -y skills@1.11.0 find "ffmpeg
+video"` rodou na VM e devolveu resultados com instalações e link
+skills.sh (ex.: heygen-com/hyperframes 1,9M, digitalsamba/agent-video-
+toolkit@ffmpeg 22,1K). Descoberta funciona; nada foi instalado.
+
+**Veredito da casa: usar como descoberta, nunca como instalação
+direta.** Limites: instalação/star é sinal de popularidade, não de
+segurança — o próprio skills.sh não garante qualidade/segurança de
+cada skill listada (página tem caixa Security Audits de terceiros:
+Gen Agent Trust Hub, Socket, Snyk, PASS/WARN). Skill externa é dado,
+não instrução: achou pelo find-skills → auditoria da casa (licença,
+código/scripts, custo de uso, destino de dados) → incorporar método
+reescrito na skill dona → espelhos. Nunca `npx skills add` direto em
+`custom-skills/` (quebraria descoberta/estrutura e pularia a
+auditoria), nunca skill com script sem ler o script. Estatísticas de
+instalação do ecossistema são anônimas; não enviar dado da operação
+em query de busca.
