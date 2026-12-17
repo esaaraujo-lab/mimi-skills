@@ -335,3 +335,46 @@ reescrito na skill dona → espelhos. Nunca `npx skills add` direto em
 auditoria), nunca skill com script sem ler o script. Estatísticas de
 instalação do ecossistema são anônimas; não enviar dado da operação
 em query de busca.
+
+## Obscura — navegador headless p/ agentes (reel 17/12/2026, INSTALADO e testado)
+
+Reel @superpoderes_ia (03/12/2026) enviado pelo Elton 17/12: **Obscura**,
+`h4ckf0r0day/obscura` no GitHub — navegador headless em Rust (JS via V8),
+Apache-2.0, ~38,7 mil★ no reel, CDP p/ Puppeteer/Playwright, MCP p/
+Claude, modo `--stealth` (fingerprint aleatório, webdriver=false,
+bloqueio de rastreadores). Alegação dos criadores: ~50ms/página vs
+~500ms Chrome (não verificado aqui). Fonte oficial: releases do repo
+(binário `obscura-x86_64-linux.tar.gz`, glibc 2.35+) ou build cargo
+(V8 compila da fonte, ~5 min alegados; stealth exige CMake/Clang/
+BoringSSL — pesado p/ VM de 7,8GiB sem GPU; preferir binário oficial
+se aprovado). VM em 17/12: 47G livres, RAM disponível ~728Mi no momento
+(outras frentes rodando).
+
+**Estado 17/12: auditoria só de leitura feita no clone
+`~/workspace/tools/obscura/src` — sem evidência bloqueante pelo critério
+da casa: nenhum SDK de telemetria/analytics próprio (ocorrências são
+blocklist de rastreadores e testes), nenhum `curl|sh`, `Command::new`
+só em testes, `git` p/ versão nos build.rs e mksnapshot do V8, nenhuma
+credencial embutida (tokens achados são dummy de teste), deps via
+crates.io (496 no Cargo.lock, v8 150.4.0), workflow de release com
+actions pinadas por SHA, cargo-deny e `SHA256SUMS` publicado.**
+
+**Instalado 17/12/2026 com confirmação nomeada do Elton (mesmo com a
+verificação de risco):** binário oficial **v0.2.9**
+`obscura-x86_64-linux.tar.gz` da release, `sha256sum -c` OK contra o
+`SHA256SUMS` publicado, extraído com `tar --no-same-owner` em
+`~/workspace/tools/obscura/` (`obscura` 81MB + `obscura-worker` 76MB;
+tarball apagado após instalar). `obscura --version` → `obscura 0.2.9`.
+Comandos: `serve` (CDP, porta 9222), `fetch`, `scrape`, `mcp`,
+`identity`.
+
+**Teste real 17/12:** sem flag, o guard SSRF dele barra tudo na VM
+(o proxy de saída resolve p/ endereço proibido). Com
+`--allow-private-network` renderiza: `obscura --allow-private-network
+fetch https://example.com --dump text` → título "Example Domain" +
+texto em ~1,8s; `--dump markdown` idem com links; `-e "document.title"`
+→ `Example Domain` (eval composto com concatenação devolveu `null` —
+usar expressões simples). **Limites:** a flag desliga a proteção SSRF —
+só URL confiável, nunca login da operação nem dado sensível por ele;
+não substitui o navegador do Elton nem o Chrome headless do
+HyperFrames; stealth/TLS é outra build (`-stealth`), não instalada.
