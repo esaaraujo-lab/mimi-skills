@@ -1,6 +1,10 @@
 name: named_step_authorization
 title: Named-Step Authorization After a Security Block
-description: Use when delegated or repository work stops at a security verification or authorization check (verificação de risco, autorização, confirmação) so the first request names the exact verb, every path and the full operation chain of that front, and no front asks a third time for the same step.
+description: Use when delegated or repository work stops at a security verification
+  or authorization check (verificação de risco, autorização, confirmação) so the first
+  request names the exact verb, the acknowledgment, every path and the full operation
+  chain of that front, verbatim in the reply option, and no front asks a third time
+  for the same step.
 category: Work and knowledge
 include_in_prompt: true
 skill_improvement:
@@ -27,12 +31,44 @@ skill_improvement:
   - f546c5b6
   - 6473fc53
   - fa9dd118
+  - becb5fdf
+  - 501fd9e2
+  - adf4dbe1
+  - f60eb73e
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, every front stopped by a security verification needs at most one user confirmation round trip, the first request already names the exact step, every path and the full operation chain of that front, and no front repeats a generic authorization request after a block. A second block on the same step triggers a genuinely changed shape or parks the front without another confirmation choice, and no front asks a third time for the same step.
+    success_criterion: Over the window, every front stopped by a security verification
+      needs at most one user confirmation round trip, the first request already names
+      the exact verb, the acknowledgment, every path and the full operation chain
+      of that front with the delegate sentence verbatim in the reply option, and no
+      front repeats a generic authorization request after a block. A second block
+      first repairs a missing slot once, then triggers a genuinely changed shape or
+      parks the front, and no front asks a third time for the same step.
     window_days: 14
   needs_review: false
-  rationale: 'Execution-risk security verification repeatedly stops delegated fronts, and generic approvals do not lift it. In the 2026-12-11 to 2026-12-12 window at least eight fronts blocked, and each cleared only when the confirmation named the exact worktree and operations such as rebase, gates, push, merge and deploy (68032932, 429752be, b52318d2, e3c278f7, f075c695, 6392a407, 798748cf, 0fa02a51, c74ebe95, 8a00dfd8). Sentences scoped to the first operation blocked again as the chain grew (984ad834, 35a1a17e on 2026-12-13), and on 2026-12-14 sentences trimmed in the reply options or paraphrased away from the blocked verb blocked phase by phase: three confirmations for the same install and render step (3e13d8a0, 25f85e50, 64190c1a), separate round trips for integrate, push and deploy, and second repository sync (fec72c36, f868c361, f546c5b6), and a sync that cleared only once the sentence used the verb processar with the repository named (6473fc53, fa9dd118). No existing skill covers how to phrase the request, and the development skill map that comes closest is unmanaged. This skill teaches the counterfactual: first sentence carries the exact verb, every path and the full chain, the option label stays verbatim, relaunch quotes it in the brief, and a second block changes shape or parks instead of asking again. It never bypasses the verification, it only removes the wasted round trips.'
-  review_after: 2026-12-26T13:53:07.823161+00:00
-  reviewed_at: 2026-12-15T05:50:00+00:00
+  rationale: 'Execution-risk security verification repeatedly stops delegated fronts,
+    and generic approvals do not lift it. In the 2026-12-11 to 2026-12-12 window at
+    least eight fronts blocked, and each cleared only when the confirmation named
+    the exact worktree and operations such as rebase, gates, push, merge and deploy
+    (68032932, 429752be, b52318d2, e3c278f7, f075c695, 6392a407, 798748cf, 0fa02a51,
+    c74ebe95, 8a00dfd8). Sentences scoped to the first operation blocked again as
+    the chain grew (984ad834, 35a1a17e on 2026-12-13), and on 2026-12-14 sentences
+    trimmed in the reply options or paraphrased away from the blocked verb blocked
+    phase by phase: three confirmations for the same install and render step (3e13d8a0,
+    25f85e50, 64190c1a), separate round trips for integrate, push and deploy, and
+    second repository sync (fec72c36, f868c361, f546c5b6), and a sync that cleared
+    only once the sentence used the verb processar with the repository named (6473fc53,
+    fa9dd118). No existing skill covers how to phrase the request, and the development
+    skill map that comes closest is unmanaged. On 2026-12-15 to 2026-12-16 the delegate
+    supplied full named sentences and the reply option trimmed them to summaries (kit
+    load f60eb73e, backup adf4dbe1), and a verbatim full-chain confirmation without
+    the acknowledgment phrase blocked again until a second confirmation added mesmo
+    com a verificação (becb5fdf, 501fd9e2). This skill teaches the counterfactual:
+    first sentence carries the exact verb, the acknowledgment, every path and the
+    full chain, the delegate sentence stays verbatim in the option label, relaunch
+    quotes it in the brief, and a second block repairs a missing slot once, then changes
+    shape or parks. It never bypasses the verification, it only removes the wasted
+    round trips.'
+  review_after: 2026-12-26 13:53:07.823161+00:00
+  reviewed_at: '2026-12-16T03:07:00.000000+00:00'
   run_id: sirun_bc46e42c757042ac970e8327edcb52b3

@@ -1,0 +1,29 @@
+name: proof_before_ready
+title: Proof Before Ready
+description: Use before reporting any function, fix or visual change ready, so every route, app, skin and window state that reaches it is exercised and observed, not only the one that was fixed.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 73c5a580
+  - 3ef0ff5a
+  - 418afabb
+  - e96c4a33
+  - da445c8d
+  - 3e18e050
+  - 7715c391
+  - d253983e
+  - 483b24ea
+  - 7433333d
+  - 1986b933
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, no ready claim is followed by the user finding the same symptom on another route, app, skin or window state that the matrix should have covered, and every ready report names the routes proven and the routes left unproven with the exact build that contains the fix.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-15 to 2026-12-16 the same kit-loading symptom reached the user route by route after successive fixes, in the panel (73c5a580), the APK (3ef0ff5a), the webapp (418afabb) and the Mac build (e96c4a33), until the user concluded it loaded nowhere (da445c8d) and ordered route-by-route, API-by-API testing (1986b933). Secondary windows were reported off-center twice (3e18e050, 7715c391), LEDs and colors were dead only in the user skins (d253983e), radio mode still asked to save (483b24ea), and a mockup invented a light band instead of filling empty space with the panel color (7433333d). The unmanaged QC and error-log skills record causes after the fact and state parity as a rule, but none teaches the pre-ready proof matrix across routes, apps, skins and grown window states, with observable state rather than labels. This skill is that counterfactual, triggered by the previous run watch condition.'
+  review_after: 2026-12-30T03:07:00.000000+00:00
+  reviewed_at: 2026-12-16T03:07:00.000000+00:00
+  run_id: sirun_1797401248733

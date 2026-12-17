@@ -1,6 +1,6 @@
 ---
 name: named_step_authorization
-description: Use when delegated or repository work stops at a security verification or authorization check (verificação de risco, autorização, confirmação) so the first request names the exact verb, every path and the full operation chain of that front, and no front asks a third time for the same step.
+description: Use when delegated or repository work stops at a security verification or authorization check (verificação de risco, autorização, confirmação) so the first request names the exact verb, the acknowledgment, every path and the full operation chain of that front, verbatim in the reply option, and no front asks a third time for the same step.
 ---
 
 # Named-Step Authorization After a Security Block
@@ -23,7 +23,11 @@ description: Use when delegated or repository work stops at a security verificat
 
 - Mirror the exact verb and object the block report or the delegate used, such as processar, executar or integrar with the named repository or worktree. A summary synonym such as sync, retomar or continuar in place of that verb reads as a different step and blocks again, so carry the original wording into the sentence instead of paraphrasing it.
 
-- Check the sentence slot by slot before sending it: the exact verb, every path, and every operation in the chain. If any slot is empty, fill it from the block report before asking. The reply option label is the sentence verbatim, never a shortened version trimmed to fit, because the tapped label is the confirmation that gets recorded. Put explanation in the message body and keep the label complete.
+- Include the acknowledgment in the first sentence, in the user's language, such as mesmo com a verificação de risco. A complete sentence without it still blocks again and forces a second confirmation that only adds that phrase, so it is a required slot, not a repair for later.
+
+- Copy the delegate's named sentence into the reply option label verbatim when the block report already supplies one. Shortening it to a summary label, dropping operations, paths or the acknowledgment, is the recorded failure, and the tapped label is the confirmation that gets recorded.
+
+- Check the sentence slot by slot before sending it: the exact verb, the acknowledgment, every path, and every operation in the chain. If any slot is empty, fill it from the block report before asking. Put explanation in the message body and keep the label complete.
 
 - Say what happens right after approval, including which front relaunches and what it will verify first. Say what stays untouched until then.
 
@@ -31,7 +35,7 @@ description: Use when delegated or repository work stops at a security verificat
 
 - Relaunch the same front with the user's named confirmation quoted verbatim in its brief, with the named paths and the full operation chain repeated as a list. Do not make the agent re-derive the scope, and do not trim the chain back to the first operation when writing the brief.
 
-- If the same step blocks again after a named confirmation, change strategy instead of repeating the request. Narrow the step, split it into smaller named operations, or move it to a fresh worktree, then present a new confirmation sentence naming the new shape. Rewording the same operation, or adding de novo to the same sentence, is not a changed strategy.
+- If the same step blocks again after a named confirmation, first check which slot the recorded confirmation missed, usually the acknowledgment or a trimmed operation. One corrected sentence that fills the missing slot is the repair, and it proves the first ask was incomplete. After that, change strategy instead of repeating the request: narrow the step, split it into smaller named operations, or move it to a fresh worktree, then present a new confirmation sentence naming the new shape. Rewording the same operation, or adding de novo to a sentence that already carries every slot, is not a changed strategy.
 
 - If no genuinely different shape exists, park the front without offering another confirmation choice. Say plainly that the loop is in the verification and not in the user's authorization, what already stands without this step, and what would have to change for the front to resume. Resume only on a new route the user proposes or a changed shape you can name, never on a third ask for the same step.
 
