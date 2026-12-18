@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (89 skills)
+## Índice por ramo (90 skills)
 
 ### Regras e fundação
 
@@ -29,7 +29,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 ### Postagem e formatos
 
 - **[plano-postagem](plano-postagem/)** — Plano de postagem da MAISON de MiMi — melhores horários por tipo de postagem e grade semanal (carrossel, stories, reels).
-- **[comandos-muse-mimi](comandos-muse-mimi/)** — 120 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), Muse estrategista (115–120), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
+- **[comandos-muse-mimi](comandos-muse-mimi/)** — 125 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), Muse estrategista (115–120), Pré-postagem em 5 pedidos (121–125), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
 - **[tweet](tweet/)** — Tweet da MAISON de MiMi — skill unificada dos dois tipos estilo Tweet: Tipo 1 "Stories Tweet com bolinha" (stories 720x1280, foto do perfume na bolinha dourada, frase + notas + preço) e Tipo 2 "Tweet simples / emocional" (carrossel 1080x1350, uma frase por slide). Fundos fortes em rotação (branco, preto, azul-marinho, vermelho-sangue) desde 08/12/2026.
 - **[tweet-fundo-fixo](tweet-fundo-fixo/)** — Posts estilo Tweet da MAISON de MiMi — carrossel e story com fundo fixo (cor sólida) e medidas do formato. Casa única do layout Tweet: Tipo 1 (story 720x1280) e Tipo 2 (carrossel 1080x1350, 5 slides). Bolinha da Fabiana 10% maior, área de texto ampliada, rotação de fundos fortes e técnicas de colorir (60-30-10, 70-20-10, 50-30-20, monocromático, complementar, análogo).
 - **[tweet-emocional](tweet-emocional/)** — Posts tweet emocionais da MAISON de MiMi — carrossel 1080x1350, fundo forte em rotação (branco, preto, azul-marinho, vermelho-sangue), uma frase por slide, série de 01 a 07/12.
@@ -123,6 +123,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 - **[INDICE-SISTEMA](INDICE-SISTEMA/)**
 - **[gerador-cpu-sem-gpu](gerador-cpu-sem-gpu/)** — Gerar imagens e vídeos procedurais 100% CPU com Python (numpy+Pillow+ffmpeg), sem GPU/rede/chave/modelo. Use para fundos, posters, loops, capas e motion determinístico; foto real de produto continua na imagem-python/QC.
+- **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
 - **[proof_before_ready](proof_before_ready/)**
 - **[storymodel](storymodel/)** — Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do Elton, com método externo auditado.
 

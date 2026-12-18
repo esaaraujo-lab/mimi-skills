@@ -27,7 +27,11 @@ description: Use when delegated or repository work stops at a security verificat
 
 - Copy the delegate's named sentence into the reply option label verbatim when the block report already supplies one. Shortening it to a summary label, dropping operations, paths or the acknowledgment, is the recorded failure, and the tapped label is the confirmation that gets recorded.
 
-- Check the sentence slot by slot before sending it: the exact verb, the acknowledgment, every path, and every operation in the chain. If any slot is empty, fill it from the block report before asking. Put explanation in the message body and keep the label complete.
+- Include running what the front installs. Auditing and installing a tool plainly continues to executing the installed binary, its version and help checks, and a first test on an allowed target, so name those verbs and the installed path in the first sentence. Naming only the clone, audit and install forces a fresh confirmation for the tarball install and another for executing the CLI.
+
+- Name the fallback install route in the same sentence when it is already foreseeable, such as an isolated prefix or local tarball beside the official route. A route change discovered mid front reads as new scope and blocks again.
+
+- Check the sentence slot by slot before sending it: the exact verb, the acknowledgment, every path, every operation in the chain, running the installed artifact, and any foreseeable fallback route. If any slot is empty, fill it from the block report before asking. Put explanation in the message body and keep the label complete.
 
 - Say what happens right after approval, including which front relaunches and what it will verify first. Say what stays untouched until then.
 

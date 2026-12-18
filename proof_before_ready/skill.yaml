@@ -1,6 +1,6 @@
 name: proof_before_ready
 title: Proof Before Ready
-description: Use before reporting any function, fix or visual change ready, so every route, app, skin and window state that reaches it is exercised and observed, not only the one that was fixed.
+description: Use before reporting any function, fix or visual change ready, so the real app is exercised as the user uses it, across every route, gesture, background state and shipped artifact, not only the one that was fixed.
 category: Work and knowledge
 include_in_prompt: true
 skill_improvement:
@@ -18,12 +18,24 @@ skill_improvement:
   - 483b24ea
   - 7433333d
   - 1986b933
+  - 0380c710
+  - fa635c5e
+  - a6a43646
+  - 165cf33f
+  - a7be02aa
+  - e13ca78f
+  - 07c4d42b
+  - fe1f159a
+  - eff55c27
+  - 5daf5150
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, no ready claim is followed by the user finding the same symptom on another route, app, skin or window state that the matrix should have covered, and every ready report names the routes proven and the routes left unproven with the exact build that contains the fix.
+    success_criterion: Over the window, no ready claim is followed by the user finding the same symptom on another route, app, skin, gesture, background state or shipped artifact that the matrix should have covered, no build reaches the user that only opens with a flag or closes on an error, and every ready report names the routes proven in real use and the routes left unproven with the exact build that contains the fix.
     window_days: 14
   needs_review: false
-  rationale: 'On 2026-12-15 to 2026-12-16 the same kit-loading symptom reached the user route by route after successive fixes, in the panel (73c5a580), the APK (3ef0ff5a), the webapp (418afabb) and the Mac build (e96c4a33), until the user concluded it loaded nowhere (da445c8d) and ordered route-by-route, API-by-API testing (1986b933). Secondary windows were reported off-center twice (3e18e050, 7715c391), LEDs and colors were dead only in the user skins (d253983e), radio mode still asked to save (483b24ea), and a mockup invented a light band instead of filling empty space with the panel color (7433333d). The unmanaged QC and error-log skills record causes after the fact and state parity as a rule, but none teaches the pre-ready proof matrix across routes, apps, skins and grown window states, with observable state rather than labels. This skill is that counterfactual, triggered by the previous run watch condition.'
-  review_after: 2026-12-30T03:07:00.000000+00:00
-  reviewed_at: 2026-12-16T03:07:00.000000+00:00
+  rationale: 'On 2026-12-15 to 2026-12-16 the same kit-loading symptom reached the user route by route after successive fixes, in the panel (73c5a580), the APK (3ef0ff5a), the webapp (418afabb) and the Mac build (e96c4a33), until the user concluded it loaded nowhere (da445c8d) and ordered route-by-route, API-by-API testing (1986b933). Secondary windows were reported off-center twice (3e18e050, 7715c391), LEDs and colors were dead only in the user skins (d253983e), radio mode still asked to save (483b24ea), and a mockup invented a light band instead of filling empty space with the panel color (7433333d). The unmanaged QC and error-log skills record causes after the fact and state parity as a rule, but none teaches the pre-ready proof matrix across routes, apps, skins and grown window states, with observable state rather than labels. On 2026-12-16 to 2026-12-18 the same class still reached the user: kits claimed fixed while only code tests had run and the standalone was never clicked (0380c710),
+    the user ordered a real test swapping the loaded mod samples for the kits (fa635c5e), the name changed while nothing loaded (a6a43646), the dropdown closed when the finger lifted after scrolling (165cf33f), the webapp did not swap kits and stuttered even with the circuit motor off (a7be02aa), radio did not advance with the browser window in background (e13ca78f), the approved V5 layout was ordered identical (eff55c27) and the motor build was still very different (5daf5150), and the Windows installed and portable builds did not open at all while only the demo flag opened (07c4d42b, fe1f159a). This skill is that counterfactual, the real use protocol the user dictated: open the real app, start from loaded content, reproduce the full finger gesture, watch output and logs, prove sound or state changed, keep it running minimized, unfocused and screen off, launch installed and portable artifacts with no flag, smoke launch each OS executable in CI, and measure an approved mockup geometry with
+    a side by side diff instead of recoloring the existing layout.'
+  review_after: '2027-01-01T03:42:00.000000+00:00'
+  reviewed_at: '2026-12-18T03:42:00.000000+00:00'
   run_id: sirun_1797401248733

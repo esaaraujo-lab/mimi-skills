@@ -1,0 +1,22 @@
+name: preserve_known_good_before_sweep
+title: Preserve the Known Good Before a Sweep
+description: Use before any bulk deletion or cleanup sweep, so the last version the user said works is named on a keep list and survives while defective items are removed.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 5e497d75
+  - dea762d2
+  - 4fcf2905
+  - d9a6e937
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, no bulk deletion removes a version the user had said works, and every sweep names the keep list and delete list by exact version before the first deletion.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-18 the user ordered the defective Windows builds removed keeping Mac, Linux and APK (5e497d75), after showing an old build that opened (dea762d2). The sweep removed every Windows asset including the 1212 build he had said was working, which he caught himself (4fcf2905) and ordered restored onto the newest release (d9a6e937). No existing skill teaches enumerating a keep list around the last known good before a bulk deletion. This skill is that counterfactual: name what stays by exact version before deleting, batch and recount, keep a restorable source until the replacement is proven, and restore first when a sweep already took the known good.'
+  review_after: '2027-01-01T03:42:00.000000+00:00'
+  reviewed_at: '2026-12-18T03:42:00.000000+00:00'
+  run_id: sirun_1797576169396

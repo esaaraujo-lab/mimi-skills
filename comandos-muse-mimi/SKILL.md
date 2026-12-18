@@ -1,6 +1,6 @@
 ---
 name: comandos-muse-mimi
-description: 120 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), Muse estrategista (115–120), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
+description: 125 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), Muse estrategista (115–120), Pré-postagem em 5 pedidos (121–125), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
 ---
 
 # Comandos do Muse — MAISON de MiMi
@@ -439,6 +439,25 @@ literal do infográfico — se o Elton conseguir o material original no DM do
 
 **120 — Revisão pós-post por sinais.** "Analise estes posts da MAISON de MiMi com os números que eu te mandar (não invente nenhum): ranqueie por salvamentos e compartilhamentos, depois comentários e permanência. Diga o que os 3 melhores têm em comum, o que os 3 piores repetem, e feche com 3 ajustes para a próxima semana, do mais simples para o mais trabalhoso." → Análise completa: skill `analytics-perfil`; atalho rápido: comando 112.
 
+## 9.2 Bloco 8 — Pré-postagem em 5 pedidos (121–125)
+
+> Checklist de antes de postar do carrossel da @dianahaas (07/12/2026),
+> reescrito na voz da Fabiana e filtrado pelas regras da casa. Quatro dos
+> cinco pedidos já viviam nas skills donas; o ganho é o pacote fechado de
+> pré-postagem. O quinto, vídeo UGC fingindo cliente real, **não entra**:
+> pessoa inventada segurando o produto é depoimento falso e fere a Regra 0
+> — no lugar dele entra a Fabiana de verdade (foto/ensaio real, storymodel).
+
+**121 — Narração na voz da Fabiana.** "Narre este texto na voz clonada autorizada da Fabiana, a Moça dos Perfumes [colar o texto aprovado]: tom acolhedor, ritmo natural, como quem fala com uma cliente. Não mude nenhuma palavra, não acrescente preço nem nota que não esteja no texto." → Voz e formato: skills `reels-narrados` e `edicao-video`; texto só com dados do catálogo.
+
+**122 — Vídeo curto com a Fabiana real.** "Monte o roteiro e o storyboard de um vídeo de 10 segundos a partir da foto real deste perfume [anexar foto do catálogo] e do ensaio real da Fabiana: uma fala de uma linha na voz dela, movimento contínuo sem balanço, perfume integrado à cena, sem texto sobre o frasco. Still aprovado antes de renderizar." → Regras 0, 2 e 4; skills `storymodel`, `motion-design` e `edicao-video`. Nunca cliente inventada.
+
+**123 — Legenda em 3 ganchos.** "Crie 3 opções de legenda para este perfume [nome + dados do catálogo que eu te mandar], cada uma com um gancho de objetivo diferente: pergunta que gera conversa, dor de quem usa perfume e prova real que eu te mandar (nunca invente depoimento). Máximo 4 linhas cada, frase principal de até 8 palavras, CTA só salvar, marcar amiga, DM ou WhatsApp, e os 4 links da MiMi no fim." → Skills `legendas-instagram` e `ganchos-virais` (objetivo antes da família).
+
+**124 — Roteiro de reel de 30 segundos.** "Transforme este texto [colar] em roteiro de reel de 30 segundos na voz da Fabiana: gancho nos 3 primeiros segundos, 3 falas curtas, uma ideia por fala, fechamento com salvar ou chamar no WhatsApp. Marque o tempo de cada fala e onde entra a foto real do perfume." → Skills `reels-narrados` e `edicao-video` (storyboard aprovado antes do render).
+
+**125 — Dúvidas pré-compra pros stories.** "Liste 5 dúvidas reais que uma cliente teria antes de comprar este perfume [nome + catálogo] e escreva uma resposta curta para cada uma, na voz da Fabiana, pronta para card de story. Só fato do catálogo: sem estoque, sem preço e com CTA de WhatsApp para avisar quando voltar." → Skills `curiosidades-perfumes` e `stories-validados`; dúvida inventada como se fosse de cliente, nunca.
+
 ## 10. Plano semanal adaptado (grade da MiMi)
 
 > O plano do carrossel original era genérico. Este usa a grade real da MiMi
@@ -479,6 +498,8 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
 | Skill nova duplicando os 7 temas (@maestroprompts) | Os 7 temas já vivem nas skills donas (ganchos-virais, plano-postagem, analytics-perfil etc.). Bloco 6 referencia, não duplica. |
 | CTA "escreve 2992 que eu te mando" (carrossel @camilafalk 13/12/2026) | **Regra 6 — proibido sem exceção.** Trocado por salvar, marcar amiga, DM ou WhatsApp em todos os comandos. |
 | Promessa de "crescer com seguidores qualificados" e estatísticas de aluna (2.500 views → 100 mil de alcance) | Promessa de resultado e depoimento de terceiros sem prova. O Bloco 7 usa o método (estratégia, sinais, intenção), nunca o número. |
+| Vídeo UGC com pessoa inventada fingindo cliente (@dianahaas) | Depoimento falso + Regra 0. Comando 122 usa a Fabiana real (ensaio/storymodel) e a foto real do perfume. |
+| CTA "comenta MUSE" (@dianahaas) | **Regra 6 — proibido sem exceção.** Bloco 8 usa salvar, marcar amiga, DM ou WhatsApp. |
 
 ## 12. Fontes
 
@@ -501,6 +522,11 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
   `media-understanding`, mesmo método do post de 07/12 sem prompt novo
   extraível. Base do Bloco 7 (115–120), adaptada para a MiMi em 13/12/2026 —
   sem a promessa de crescimento e sem o CTA "escreve 2992".
+- Post @dianahaas — `https://www.instagram.com/p/Dgp9zZ3kbiD/`
+  (07/12/2026): "5 coisas para pedir ao Muse antes de postar" (clone de
+  voz, vídeo UGC, legenda em 3 ganchos, roteiro de reel, dúvidas pros
+  stories). Base do Bloco 8 (121–125), adaptada para a MiMi em 18/12/2026 —
+  sem UGC de cliente inventada e sem o CTA "comenta MUSE".
 - Post @agenciatopconversao — "80 COMANDOS DO MUSE" (4 blocos de 20):
   estrutura de referência para os blocos.
 - Artigo Forbia / Matheus Tilli — "100 skills prontas pro Muse"

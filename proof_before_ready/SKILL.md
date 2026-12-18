@@ -10,7 +10,11 @@
 
 ## Exercise the control, observe the state
 
-- Drive the actual control end to end and check the observable result, not the label, the status line or the code path. A name shown on a panel is not a loaded kit, and a passing core test is not a working wrapper.
+- Open the real app and drive the actual control the way the user does, then check the observable result, not the label, the status line or the code path. A name shown on a panel is not a loaded kit, code tests in the VM are not the standalone clicked, and a passing core test is not a working wrapper. Watch the app output and logs while you exercise it, and prove the sound or state actually changed.
+
+- Start from loaded real content, not a fresh empty state. Swap the samples, preset or track of the loaded item for the chosen one, since a control that works from empty can silently do nothing over loaded content.
+
+- Reproduce the full gesture, not a clean click. Press, slide with natural finger drift, scroll the list and lift the finger to choose, because a tap that slides can turn into a drag the control ignores and a dropdown can close the moment the finger lifts after scrolling.
 
 - Check identity, not just change. Confirm the loaded sample, track, preset or value is the one selected, on each machine or instance the control touches, including picking the same item again after a failure.
 
@@ -18,7 +22,15 @@
 
 - Check indicators and colors in every skin, not only the default. A light, display or accent that works in one skin can stay dead or unreadable in another.
 
-- Compare any mockup against the surface it imitates before showing it. Fill empty space with the panel color it belongs to and invent no new band, strip or tone the user did not ask for.
+- Treat a mockup as geometry to match, not a mood to approximate. Measure its plates, proportions and colors, build that layout instead of recoloring the existing one, fill empty space with the panel color it belongs to, and invent no new band, strip or tone the user did not ask for. Show a side by side comparison naming every remaining difference plainly, and never call a build close or identical while the comparison shows different plates, columns or proportions.
+
+## Prove the states the user actually lives in
+
+- Launch every shipped artifact the plain way, installed and portable, with no demo or debug flag. A build that only opens with a flag, or closes on a download or radio error instead of showing the cause, is not ready, and an error path must leave the app open with a usable choice.
+
+- Keep it running through the background states. Minimize it, switch away, let the browser window lose focus and let the screen turn off where the platform allows, then confirm playback advances to the next item and audio does not crackle, freeze or stop. Foreground proof says nothing about background timers or throttled callbacks.
+
+- Smoke test each operating system artifact in its own CI or runner when you cannot run it here, launching the built executable rather than only compiling it. Name any platform still unproven instead of letting a green build stand in for an opening app.
 
 ## Report only what was proven
 
