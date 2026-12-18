@@ -223,3 +223,32 @@ onde o storyboard nomeou), easing/overshoot do §2, sincronia na fonte
 escolhida (palavra × batida), últimos 0,4s sem flash e loop sem salto.
 Defeito de movimento corrige-se por trecho (`edicao-video` §6.3) mexendo
 numa variável por vez; 3 rodadas no mesmo trecho = rever storyboard/preset.
+
+## Seis animações de post (adaptado de @spotdesignn, 17/12/2026)
+
+Método reescrito, sem copiar prompts nem o funil pago do post. Tudo com as
+rotas da casa (HyperFrames/GSAP/Remotion/Python), sem chave nem custo novo,
+filtrado por Regra 0 (nunca texto sobre a foto do perfume), Regra 2 (nada
+colado) e Regra 4 (contínuo, uma direção, 0,75x):
+
+1. **Texto cinético palavra a palavra** — frase entra termo a termo no tile
+   de texto, sincronizada à narração quando houver. Já era nosso via
+   kinetic typography; aqui vira formato nomeado p/ hook de reel/story.
+2. **Gradiente mesh vivo** — fundo 60-30-10 com manchas de cor da paleta
+   derivando devagar atrás do tile; nunca atrás da foto colada. Alternativa
+   ao fundo fixo do Tweet quando o formato pede movimento.
+3. **Mask reveal** — texto ou tile revelado por máscara que desliza numa
+   direção só. Na foto do perfume, só revelar a cena inteira integrada,
+   nunca recortar o frasco (Regra 2).
+4. **Contador numérico** — número sobe até o valor final (preço, ml, horas
+   de fixação) sempre com valor do catálogo; sem estoque, sem contador de
+   preço. GSAP já cobre no site; no vídeo, HyperFrames/Remotion.
+5. **Brilho passando no logo** — shine varre a marca MiMi no fechamento,
+   uma passada, sem loop piscante. Logo da casa (`marca-mimi`), nunca
+   frasco gerado.
+6. **Parallax 2.5D** — camadas da foto real com deslocamento leve e
+   contínuo; é o nosso filme em camadas/Girl Zoom In com outro nome.
+   Profundidade inventada que deforme o frasco reprova no QC.
+
+Uso: escolher UMA por peça, registrar no storyboard do lote
+(`edicao-video` §6) e no POSTADOS; não empilhar as seis.
