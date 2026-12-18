@@ -128,3 +128,14 @@ Regra de ouro se um dia ligar: **começar pelo somente-leitura** (nelsonrogers).
 **Erros registrados a evitar:** ranquear por views brutas; atribuir shares da conta a posts sem dado (18 na conta, 0 nos 30 posts); concluir de n=1 (reel único, retenção 3s/skip 50%); instalar MCP/token sem ordem expressa (começar pelo somente-leitura, se um dia).
 
 **Aceite/QC:** fonte e janela citadas em cada número, lacunas listadas, 3 recomendações com evidência, nenhuma métrica inventada ou arredondada p/ cima.
+
+## 9. Auditoria completa do perfil em 4 passos (17/12/2026)
+
+Método reescrito de carrossel público de designer (@eriky.designer, 16/12/2026) que usou 4 pedidos ao Muse no próprio Instagram; sem copiar prompts nem o funil "comenta X" dele (proibido aqui). Equivalente da casa já existia em pedaços (comandos 06/07, §5, `instagram-claude/perfil`); o ganho é a rotina nomeada, mensal ou após pausa longa:
+
+1. **Lacunas do perfil:** ler posts/Insights da conta e apontar buracos com número (dias sem postar, formato ausente, slot que some em silêncio), nunca impressão solta.
+2. **Radar do nicho:** pesquisar perfis de perfumaria comparáveis, registrar posicionamento e o que adaptar sem copiar (comando 07); comentário em perfil alheio continua manual, pela lista pronta.
+3. **Peça slide a slide:** escrever com a direção do Elton/Fabiana, uma ideia por slide, preço/nota só do catálogo, QC 0–4.
+4. **Bio e vitrine:** revisar bio, destaques e link contra a promessa da loja (4 links, WhatsApp, Bônus Social); mudança de bio só com aprovação do Elton.
+
+Aceite: relatório com lacunas numeradas, 3 recomendações (§5) e nenhuma métrica inventada; sem chave, custo ou ferramenta nova — roda com o conector Instagram já ligado.
