@@ -378,3 +378,18 @@ usar expressões simples). **Limites:** a flag desliga a proteção SSRF —
 só URL confiável, nunca login da operação nem dado sensível por ele;
 não substitui o navegador do Elton nem o Chrome headless do
 HyperFrames; stealth/TLS é outra build (`-stealth`), não instalada.
+
+## Post @erickcastilio.ia "Muse 2" (17/12/2026) — já é a casa, nada a instalar
+
+Carrossel DhDkPksDamK (slide 7 = estrategista p/ não-seguidores) vende
+guia de 11 prompts p/ usar o próprio Muse: foto profissional de
+selfie, reel sem gravar, carrossel no estilo do perfil, edição de
+vídeo por prompt e planejamento p/ alcance. **Veredito: não há
+ferramenta nova** — é a capacidade nativa que já operamos (imagem/vídeo
+do Muse + skills da casa: comandos-muse-mimi 1–120, prompts-mimi,
+motion-design, edicao-video, plano-postagem). Sem chave, sem custo,
+sem licença nova. Descartados: CTA "comenta MUSE" (proibido), funil do
+curso e números de alcance do slide (marketing, não verificados).
+Limites da casa intactos: Regra nº 0 (foto real do produto, nunca
+imagem aleatória; selfie→retrato só referência Fabiana/storymodel),
+Regra nº 4 no vídeo e catálogo como verdade de preço/nota/estoque.
