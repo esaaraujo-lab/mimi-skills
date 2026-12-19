@@ -331,3 +331,83 @@ Checklist executável sobre o export final:
    plano/preset**: voltar ao storyboard (§5/§6.1), não remendar.
 5. Correção que vira regra reutilizável é registrada nesta skill/QC
    (não fica só no chat).
+
+## Motor de vídeo + formato "4 passos" (reel @gabrielcenci1 DhIrrXgu1IS, 19/12/2026)
+
+Fonte: reel de 66,5s do Gabriel Cenci — "na edição de vídeo, o Google
+acabou com o Claude": Google Antigravity (plano grátis, cota semanal)
+como agente que monta um "motor de vídeo" com HyperFrames (anima) +
+FFmpeg (corta) + Whisper (legenda) + Edge TTS (narra), pastas
+brutos/referencias/exportacao, estilo extraído de 2–3 virais e salvo
+como regra, briefing mandado por áudio e render sem editor/timeline.
+Só método/estilo reescritos entraram; nada copiado, nenhuma ferramenta
+nova instalada.
+
+### Veredito ferramenta a ferramenta (já temos o motor)
+
+- **HyperFrames** (Apache-2.0): já nosso, render destravado 14/12
+  (seção acima). **FFmpeg**: base da casa. **Whisper**: já temos
+  faster-whisper local com timestamps. **Narração**: Kokoro local
+  (rascunho) + voz clonada da Fabiana (final) — superiores pra MiMi.
+- **Edge TTS**: não entra. É TTS online da Microsoft via biblioteca
+  não-oficial: o texto sai pra nuvem, uso comercial fica em zona
+  cinzenta de termos e a voz é genérica — perde pro Kokoro local
+  (privado) e pra Fabiana (identidade). Sem chave/custo, mas sem ganho.
+- **Google Antigravity**: não entra. É um agente/IDE do Google com
+  cota semanal no grátis — redundante: o Muse já é o agente que
+  instala, monta e renderiza aqui, sem mandar material da loja pra
+  conta externa nem depender de cota. O "motor" dele é o nosso fluxo
+  de pastas (§ Projeto de vídeo falado) + preset fechado (§6.1).
+- **Ganho real do reel, incorporado:** (1) **briefing por áudio** —
+  Elton/Fabiana manda áudio com o tema → faster-whisper transcreve →
+  vira briefing estruturado (gancho → passos → CTA) → storyboard
+  aprovado antes do render (§6.1); (2) **estilo como regra salva a
+  partir de referência** — 2–3 virais analisados (transições, texto,
+  som) viram ficha de estilo escrita nesta skill, nunca cópia da peça
+  (reforça LumReels acima + análise de referência do ghost-editor).
+
+### Estilo do vídeo (análise pra variação, não cópia)
+
+- **Formato:** tutorial animado vertical, sem apresentador em câmera;
+  a tela é a peça — tipografia cinética gigante em caixa alta, uma
+  ideia por tela, listas que surgem item a item sincronizadas à fala.
+- **Gancho (0–5s):** duelo polêmico + promessa de custo zero
+  ("X acabou com Y" / "sem gastar R$ 0") antes de qualquer explicação.
+- **Estrutura:** gancho → promessa → "são 4 passos" → passos numerados
+  com marcador de progresso visível (PASSO 1/4… 4/4) → ressalva honesta
+  (cota do plano grátis) → prova social numérica (estrelas no GitHub)
+  → CTA salvar/seguir. ~66s, narração contínua, corte seco a cada ideia.
+- **Texto na tela:** palavras-chave da narração ampliadas, não legenda
+  integral; números e nomes de ferramenta em destaque; mockups simples
+  de pasta/UI ilustram cada passo. Ritmo rápido, sem respiro longo.
+
+### Formato MiMi reutilizável — "Passos da Fabiana" (variações)
+
+Mesma espinha, identidade e regras da casa; um formato por peça,
+anti-repetição de gancho/paleta/CTA entre peças:
+
+1. **4 passos do perfume** (objetivo C desejo): gancho de erro comum
+   ("Você tá passando perfume do jeito errado") → 4 passos de
+   aplicação/fixação na voz da Fabiana → foto real integrada à cena
+   (Regras 0/2) → CTA salvar. Preço/nota só do catálogo e só em estoque.
+2. **Duelo sem marca designer** (A atrair): "Árabe ou importado?"
+   comparado por nota/fixação/preço do catálogo, sem nomear designer
+   e sem inventar desempenho — ressalva honesta no lugar da prova.
+3. **Bastidores MiMi** (B conversa): como a Fabiana escolhe/monta uma
+   peça em 4 passos, foto real do processo; CTA mandar pra amiga.
+4. **Sem gastar nada** (A atrair): 3–4 jeitos de fazer o perfume durar
+   mais com o que já tem em casa; nenhum produto inventado.
+5. **3 sinais / 3 erros** (B conversa): curiosidade numerada com
+   marcador 1/3…3/3, fechando em pergunta pra DM/WhatsApp.
+
+Specs do formato: 45–65s, 9:16; tipografia grande da identidade MiMi
+(serifada + dourado #CBAD51 sobre paleta 60-30-10 do post, rotativa),
+texto em zona livre — **nunca sobre frasco nem rosto**; marcador de
+passo visível; lista revelada item a item pelos timestamps do Whisper;
+movimento contínuo numa direção, sem balanço/tremor (Regra nº 4,
+0,75x padrão no frasco, fala natural); legenda queimada segue
+`legendas-instagram`; CTA só salvar/marcar/DM/WhatsApp (11) 95854-6078
+— "comenta X" proibido; storyboard em still aprovado antes do render
+e QA do vídeo inteiro (§6.2). Render: Remotion/ffmpeg por padrão,
+HyperFrames quando a tipografia cinética HTML+GSAP compensar a
+lentidão. Voz final Fabiana; Kokoro só rascunho de timing.
