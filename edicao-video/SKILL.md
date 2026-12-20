@@ -466,3 +466,51 @@ grade como formato semanal**. Registro: tipo **47** no roll
   formato). Preço/nota só do catálogo e só em estoque; sem estoque
   sem preço e CTA DM/WhatsApp. Storyboard em still aprovado e QA
   do vídeo inteiro antes de postar; legenda com os 4 links.
+
+### Banco de estilos do reel semanal da Moça dos Perfumes (Elton, 20/12/2026)
+
+Elton: não só Passos — alternar estilos de passos e outras técnicas
+viralizando lá fora, pra não ficar sempre igual; narração ora mais
+lenta, ora como a v3 aprovada. Pesquisa 20/12/2026 (formatos que
+circulam em perfumaria/beleza/educação curta) reescrita como método
+da casa — nada copiado, nenhuma ferramenta/chave/custo novo. O slot
+semanal (quarta 19:20, tipo 47) passa a sortear **estilo** deste
+banco; as 5 variações de tema acima viram conteúdo que cabe em
+qualquer estilo. Filtros inegociáveis em todos: QC Regras 0/2/4
+(foto real integrada, texto nunca sobre frasco/rosto, movimento
+contínuo sem balanço; corte seco entre telas gráficas é do formato),
+catálogo verdade (preço/nota só do catálogo e só em estoque; sem
+estoque sem preço), sem marca designer, sem depoimento/reação
+inventada, sem promessa de elogio/fixação que o catálogo não sustenta,
+CTA só salvar/marcar/DM/WhatsApp — "comenta X" proibido. Voz:
+rascunho que o Elton ouve = Aria feminina pt-BR; final = Fabiana
+clonada. Storyboard em still aprovado + QA do vídeo inteiro.
+
+**Ritmos de narração** (registrar o usado): **lenta** ~120–135 ppm,
+pausas entre ideias, telas seguradas ≥2s — sensação/ritual;
+**normal** ~145–160 ppm, o ritmo da v3 aprovada — tutorial/duelo;
+**rápida** ~170–185 ppm, corte a cada ideia, 1–3 palavras grandes
+por tela — lista/erro/contagem. Nunca o mesmo ritmo duas edições
+seguidas.
+
+| # | Estilo | Estrutura | Técnica visual | Ritmo | Quando usar |
+|---|---|---|---|---|---|
+| E1 | Passos numerados (v3 aprovada) | gancho-duelo → PASSO 1/4…4/4 → ressalva honesta → CTA salvar | fundo escuro tela cheia, sans condensada caixa alta, palavra-chave em caixa dourada, cabeçalho PASSO x/4, listas ✓/✗, karaokê, corte seco | normal | ensinar aplicação/fixação/rotina |
+| E2 | Resultado primeiro, depois o como | flash do resultado/cena final (2s) → "agora o passo 1" → passos → volta ao resultado | abertura em cena real do perfume, telas gráficas depois, retorno à mesma cena no fecho | normal | perfume com cena forte; desejo (C) |
+| E3 | Errado ✗ → certo ✓ | "para de fazer assim" ✗ riscado → jeito certo ✓ → por quê em 1 frase → CTA | tela dividida ou alternada ✗ vermelho/✓ dourado, um erro por tela | rápida | erro comum de aplicação/armazenamento |
+| E4 | POV cena + persona | "POV: você entra e…" cena narrada → persona do cheiro (sem nota primeiro) → frasco revelado no fim | foto real em cena própria, zoom lento contínuo, texto só nas faixas vazias, revelação do nome nos últimos 3s | lenta | desejo/identidade; perfume em estoque com foto boa |
+| E5 | Linha do tempo do cheiro | borrifou 18h → 21h → manhã seguinte: o que muda (topo/coração/fundo do catálogo) | relógio/contador animado, três telas com a mesma foto em luz que muda por grade, sem inventar horas de fixação além do catálogo | lenta | explicar evolução/fixação com honestidade |
+| E6 | Lista contada / ranking honesto | "3 perfumes pra X" contagem regressiva 3→1, um critério só (ocasião/preço do catálogo) | grade de cards revelada item a item, número gigante, foto real de cada um | rápida | atrair (A); só perfumes em estoque se houver preço |
+| E7 | Combinação (layering) | perfume A + perfume B = efeito → ordem de aplicação → ressalva (testa na pele) | dois frascos reais em cenas próprias alternadas, sinal +/= animado entre telas | normal | dois em estoque que combinam por nota do catálogo |
+| E8 | Pergunta real respondida | dúvida frequente de DM/WhatsApp (sem inventar cliente) → resposta em 3 batidas → CTA DM | card de pergunta no topo, resposta item a item, storymodel da Fabiana se houver apresentação | lenta ou normal | conversa (B); dúvida verdadeira registrada, nunca depoimento falso |
+| E9 | Tipografia cinética curta | 7–20s, gancho → 3 batidas de 1–3 palavras → fecho com frasco; feito pra loop | só texto grande sincronizado à fala + foto real no fecho, corte seco a cada batida, legível sem som | rápida | frase forte/hook novo; testar gancho antes de virar peça longa |
+
+**Rotação controlada (nunca aleatório puro):** a cada edição,
+paleta 60-30-10, estilo (E1–E9), técnica de abertura (duelo, POV,
+pergunta, resultado primeiro, contagem) e ritmo de narração
+**nunca repetem os da edição anterior**; tema e perfume também não
+repetem (regra já vigente). Ao postar, registrar no POSTADOS:
+estilo E#, paleta, ritmo, tema, perfume e hook — é esse registro
+que a próxima edição consulta pra girar. Estilo novo que o Elton
+trouxer de fora entra neste banco como ficha E# (estrutura, técnica,
+ritmo, quando usar), filtrado pelas regras acima, sem copiar a peça.

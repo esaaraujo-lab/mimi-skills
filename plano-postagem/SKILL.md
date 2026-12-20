@@ -241,3 +241,10 @@ Se houver apresentação na peça, foto do storymodel da Fabiana
 Estreia 30/12/2026; semana 21–27/12 aprovada não muda; janeiro
 gradeado no plano mensal. Ao montar a semana, reservar o slot e
 registrar variação/tema/perfume no POSTADOS ao postar.
+Banco de estilos E1–E9 em `edicao-video` (Elton 20/12/2026): o slot
+alterna passos e outras técnicas virais (resultado primeiro, errado
+✗→certo ✓, POV, linha do tempo, lista contada, layering, pergunta
+real, tipografia cinética curta), narração lenta/normal/rápida.
+Rotação controlada: paleta, estilo, técnica de abertura e ritmo
+nunca repetem duas edições seguidas; registrar estilo/paleta/ritmo/
+tema/perfume/hook no POSTADOS.
