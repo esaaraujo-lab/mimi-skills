@@ -1,6 +1,6 @@
 name: proof_before_ready
 title: Proof Before Ready
-description: Use before reporting any function, fix or visual change ready, so the real app is exercised as the user uses it, across every route, gesture, background state and shipped artifact, not only the one that was fixed.
+description: Use before reporting any function, fix or visual change ready, so the real app is exercised as the user uses it, across every route, gesture, background state and shipped artifact, with already working behavior re-proven and export checked against playback.
 category: Work and knowledge
 include_in_prompt: true
 skill_improvement:
@@ -28,14 +28,22 @@ skill_improvement:
   - fe1f159a
   - eff55c27
   - 5daf5150
+  - 460d0997
+  - 4a104cef
+  - dfc7d37d
+  - 37f225c8
+  - '34361525'
+  - 6a5f1bfb
+  - 185c245d
+  - 980d15e2
+  - 4eb3ab32
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the window, no ready claim is followed by the user finding the same symptom on another route, app, skin, gesture, background state or shipped artifact that the matrix should have covered, no build reaches the user that only opens with a flag or closes on an error, and every ready report names the routes proven in real use and the routes left unproven with the exact build that contains the fix.
+    success_criterion: Over the window, no ready claim is followed by the user finding the same symptom on another route, app, skin, gesture, background state or shipped artifact that the matrix should have covered, no build reaches the user that only opens with a flag or closes on an error, no rewrite drops a behavior that already worked such as per step progress or an automatic name, no claim about a current control lacks a walked button path, export is proven equal to playback with the file visibly saved, and every ready report names the routes proven in real use and the routes left unproven with the exact build that contains the fix.
     window_days: 14
   needs_review: false
-  rationale: 'On 2026-12-15 to 2026-12-16 the same kit-loading symptom reached the user route by route after successive fixes, in the panel (73c5a580), the APK (3ef0ff5a), the webapp (418afabb) and the Mac build (e96c4a33), until the user concluded it loaded nowhere (da445c8d) and ordered route-by-route, API-by-API testing (1986b933). Secondary windows were reported off-center twice (3e18e050, 7715c391), LEDs and colors were dead only in the user skins (d253983e), radio mode still asked to save (483b24ea), and a mockup invented a light band instead of filling empty space with the panel color (7433333d). The unmanaged QC and error-log skills record causes after the fact and state parity as a rule, but none teaches the pre-ready proof matrix across routes, apps, skins and grown window states, with observable state rather than labels. On 2026-12-16 to 2026-12-18 the same class still reached the user: kits claimed fixed while only code tests had run and the standalone was never clicked (0380c710),
-    the user ordered a real test swapping the loaded mod samples for the kits (fa635c5e), the name changed while nothing loaded (a6a43646), the dropdown closed when the finger lifted after scrolling (165cf33f), the webapp did not swap kits and stuttered even with the circuit motor off (a7be02aa), radio did not advance with the browser window in background (e13ca78f), the approved V5 layout was ordered identical (eff55c27) and the motor build was still very different (5daf5150), and the Windows installed and portable builds did not open at all while only the demo flag opened (07c4d42b, fe1f159a). This skill is that counterfactual, the real use protocol the user dictated: open the real app, start from loaded content, reproduce the full finger gesture, watch output and logs, prove sound or state changed, keep it running minimized, unfocused and screen off, launch installed and portable artifacts with no flag, smoke launch each OS executable in CI, and measure an approved mockup geometry with
-    a side by side diff instead of recoloring the existing layout.'
-  review_after: '2027-01-01T03:42:00.000000+00:00'
-  reviewed_at: '2026-12-18T03:42:00.000000+00:00'
-  run_id: sirun_1797401248733
+  rationale: 'From 2026-12-15 to 2026-12-20 the same ready claim kept failing on a route, state or behavior the proof had not covered. Kit loading reached the user route by route in the panel (73c5a580), APK (3ef0ff5a), webapp (418afabb) and Mac build (e96c4a33) until he concluded it loaded nowhere (da445c8d) and ordered route-by-route testing (1986b933), with off-center secondary windows (3e18e050, 7715c391), dead indicators in his skins (d253983e), radio still asking to save (483b24ea) and an invented mockup band (7433333d). Kits were claimed fixed on code tests while the standalone was never clicked (0380c710), the user ordered swapping loaded mod samples (fa635c5e), the name changed while nothing loaded (a6a43646), the dropdown closed on finger lift after scrolling (165cf33f), the webapp stuttered and did not swap kits (a7be02aa), radio did not advance in background (e13ca78f), the approved V5 layout ordered identical (eff55c27) was built very different (5daf5150), and Windows builds
+    opened only with a demo flag (07c4d42b, fe1f159a). Then the cart showed feedback over an empty cart in the in-app browser (460d0997), the circuit motor was silent and chopping on desktop (4a104cef), a fresh single-machine plugin played every machine until a song loaded (dfc7d37d), export claimed success with no saved file (37f225c8), collapsed two machine kits into one (34361525), and dropped per-step percentage (6a5f1bfb) and the automatic track name (185c245d), a claimed sample load had no button he could find (980d15e2), and a reference video was not matched until compared (4eb3ab32). The unmanaged QC and error-log skills record causes after the fact. This skill is the counterfactual proof before ready: route matrix, regression inventory, fresh and loaded states, full gesture, walked control path, background and shipped-artifact states, mockup and reference comparison, export equals playback, and the in-app browser customer route.'
+  review_after: '2027-01-03T03:00:00.000000+00:00'
+  reviewed_at: '2026-12-20T02:57:00.000000+00:00'
+  run_id: sirun_1797746271614

@@ -393,3 +393,37 @@ curso e números de alcance do slide (marketing, não verificados).
 Limites da casa intactos: Regra nº 0 (foto real do produto, nunca
 imagem aleatória; selfie→retrato só referência Fabiana/storymodel),
 Regra nº 4 no vídeo e catálogo como verdade de preço/nota/estoque.
+
+## Reel @99hud "5 plugins grátis Claude Code" (20/12/2026) — veredito por item
+
+Reel Dfk0orHFbIc (45,5s): FreeLLMAPI, Agent Reach, SkillSpector,
+Lemo Opuscar e Ponytail, CTA "comenta SETUP" descartado (proibido).
+Nada instalado sem auditoria de código + ordem nomeada do Elton.
+
+- **FreeLLMAPI: já incorporado** (seção própria acima, 13/12) —
+  roteador com chaves próprias do usuário, não instalado, aguarda
+  ordem + chaves no cofre. "7 bilhões de tokens" é soma teórica de
+  cotas, não promessa.
+- **SkillSpector (NVIDIA, Apache-2.0): ganho real como método.**
+  Scanner estático de skills (71 padrões/17 categorias, score 0–100,
+  `--no-llm` = sem chave e sem enviar arquivo pra nuvem). Entra no
+  fluxo da casa como **gate de auditoria antes de instalar skill/
+  repo externo**, ao lado da leitura manual: rodar `--no-llm`,
+  score só como evidência, critério do Elton continua valendo (só
+  código malicioso/ofuscado confirmado bloqueia). Instalação em si
+  aguarda ordem nomeada (Python 3.12+, via GitHub/uv).
+- **Agent Reach (MIT): não entra.** Dá leitura de Reddit/YouTube/X
+  via ferramentas locais e, em vários canais, login/cookie da conta.
+  Já temos busca web, conectores oficiais e Obscura p/ URL confiável;
+  cookie de conta da operação em scraper é risco sem ganho novo.
+- **Ponytail (MIT): método já é da casa.** Plugin p/ Claude Code que
+  força a menor mudança completa (reusar > nativo > código novo);
+  nossa regra de economia de tokens + briefs curtos já faz isso.
+  Plugin em si é de outro agente, não instala aqui; número "-52%"
+  do reel é benchmark do autor, não verificado.
+- **Lemo Opuscar (MIT, filmes em código, estilos prontos): referência
+  de estilo, não instalação.** Biblioteca de estilos de filme por
+  código (canvas/WebGL, sem modelo de vídeo), afinada p/ Claude;
+  nosso motor HyperFrames/Remotion/FFmpeg já cobre, e a Regra nº 0
+  exige foto real do perfume — estilo entra como ficha no banco
+  E# da edicao-video, nunca copiando demo nem gerando frasco.

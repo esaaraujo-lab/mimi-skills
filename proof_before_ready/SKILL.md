@@ -8,11 +8,17 @@
 
 - Name the routes you cannot exercise from here, such as a device or operating system only the user has. Say exactly which build or tag contains the fix, so a retest on an older artifact does not re-fail a fixed defect.
 
+- Inventory the behavior that already works before changing a flow, and put every item on the proof list. Progress feedback per-step, an automatic file or track name, a visible saved file, per machine selections and the chosen processing are the kind of behavior a rewrite silently drops while adding its new function, so the order to keep every improvement means each one is re-proven, not assumed.
+
+- Include the fresh state and the loaded state as separate routes. A fresh instance with nothing loaded can behave differently from the same instance after content loads, such as a single machine plugin playing every machine until a song is loaded, so exercise play, export and selection in both states.
+
+- Verify a claim about what the current app already does before stating it. Walk the exact control path in the real app and name the button the user would press, because a capability that exists in code or in another surface may have no reachable control in the build the user holds, and the user finding no such button breaks trust in every other claim.
+
 ## Exercise the control, observe the state
 
 - Open the real app and drive the actual control the way the user does, then check the observable result, not the label, the status line or the code path. A name shown on a panel is not a loaded kit, code tests in the VM are not the standalone clicked, and a passing core test is not a working wrapper. Watch the app output and logs while you exercise it, and prove the sound or state actually changed.
 
-- Start from loaded real content, not a fresh empty state. Swap the samples, preset or track of the loaded item for the chosen one, since a control that works from empty can silently do nothing over loaded content.
+- Swap the samples, preset or track of the loaded item for the chosen one. A control that works from empty can silently do nothing over loaded content.
 
 - Reproduce the full gesture, not a clean click. Press, slide with natural finger drift, scroll the list and lift the finger to choose, because a tap that slides can turn into a drag the control ignores and a dropdown can close the moment the finger lifts after scrolling.
 
@@ -23,6 +29,12 @@
 - Check indicators and colors in every skin, not only the default. A light, display or accent that works in one skin can stay dead or unreadable in another.
 
 - Treat a mockup as geometry to match, not a mood to approximate. Measure its plates, proportions and colors, build that layout instead of recoloring the existing one, fill empty space with the panel color it belongs to, and invent no new band, strip or tone the user did not ask for. Show a side by side comparison naming every remaining difference plainly, and never call a build close or identical while the comparison shows different plates, columns or proportions.
+
+- Compare against a reference the user sent before claiming the result matches it. Put the reference video, track or image beside the result and check the traits that carry its style, such as framing, type scale, cut rhythm, voice, structure and energy, then name what still differs instead of delivering an approximation the user has to reject.
+
+- Prove export equals playback. Set up the differing state the user actually uses, such as two different kits on two machines plus the chosen mastering, export, then open or listen to the exported file and confirm each part kept its own selection and processing, the progress showed per-step, the name came from the content, and the file visibly exists where the user can find it. A success message is not a saved file.
+
+- Prove the customer route in the browser the customer actually uses. Walk the whole flow inside the in-app browser of the social or messaging app the link opens in, from product to cart to payment handoff, and confirm the cart holds the product and the value at each step, since feedback that looks right can sit over an empty cart only in that browser.
 
 ## Prove the states the user actually lives in
 
@@ -57,3 +69,7 @@
 - Open `~/workspace/custom-skills/reborn-erros-acertos/SKILL.md` with `muse.read` for the recorded causes per route before starting a fix, and to record the new lesson.
 
 - Open `~/workspace/custom-skills/reborn-layout-anti-overflow/SKILL.md` with `muse.read` when the proof is about windows, overflow or containment.
+
+- Open `~/workspace/custom-skills/approval_gated_work_proof/SKILL.md` with `muse.read` when the ready claim is a scheduled slot, upload or backup behind an approval card or marker.
+
+- Open `~/workspace/custom-skills/complete_answer_first_time/SKILL.md` with `muse.read` when the deliverable is an explanation, an opinion or a file the user must be able to download.

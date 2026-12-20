@@ -505,8 +505,10 @@ seguidas.
 | E8 | Pergunta real respondida | dúvida frequente de DM/WhatsApp (sem inventar cliente) → resposta em 3 batidas → CTA DM | card de pergunta no topo, resposta item a item, storymodel da Fabiana se houver apresentação | lenta ou normal | conversa (B); dúvida verdadeira registrada, nunca depoimento falso |
 | E9 | Tipografia cinética curta | 7–20s, gancho → 3 batidas de 1–3 palavras → fecho com frasco; feito pra loop | só texto grande sincronizado à fala + foto real no fecho, corte seco a cada batida, legível sem som | rápida | frase forte/hook novo; testar gancho antes de virar peça longa |
 
+| E10 | Lista numerada com prova na tela | "5 coisas que…" gancho de benefício → 01/05…05/05, cada item com prova visível (número do catálogo, card, antes/depois honesto) → ressalva → CTA salvar | apresentadora/storymodel ou foto real + card do item surgindo ao lado, número do item gigante, palavra-chave destacada, legenda palavra a palavra embaixo, corte seco por item | rápida | lista de benefícios/dicas com prova; prova só do catálogo/POSTADOS, nunca número inventado nem print de terceiro |
+
 **Rotação controlada (nunca aleatório puro):** a cada edição,
-paleta 60-30-10, estilo (E1–E9), técnica de abertura (duelo, POV,
+paleta 60-30-10, estilo (E1–E10), técnica de abertura (duelo, POV,
 pergunta, resultado primeiro, contagem) e ritmo de narração
 **nunca repetem os da edição anterior**; tema e perfume também não
 repetem (regra já vigente). Ao postar, registrar no POSTADOS:

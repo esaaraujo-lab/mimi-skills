@@ -1,0 +1,24 @@
+name: approval_gated_work_proof
+title: Approval Gated Work Proof
+description: Use for scheduled posts, uploads and backups that pass an approval card or marker, so every slot and batch is audited before it fires, approved once, and verified in its end state instead of silently expiring or multiplying cards.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - f9748ba6
+  - 9ec644a0
+  - 0d1eefd8
+  - 00c8af1a
+  - 4da7768f
+  - be9751a0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, no scheduled slot is lost to an expired or pending approval card or a missing one off job, no bulk run asks for a card per item, and every period report states the verified landed count against the planned count with any missing item named before the user finds it.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-18 the morning summary declared all 10 slots approved and ready, yet the extra 15:30 carousel run f9748ba6 stalled on a pending approval card, the card expired, the feed confirmed nothing posted, and the day closed 9 of 10. The same audit that evening found the next week existed only as a plan with no payloads or markers and the Christmas extra slot had no job at all, a silent slot loss of the same class as the earlier duplicate from combining scheduling with a marker. On 2026-12-19 the drive backup asked for a card per file (9ec644a0), the user paused it as unproductive (0d1eefd8, 00c8af1a) and ordered a single batch (4da7768f), which then sent 1474 files in one upload with one card, while the daily backup run be9751a0 still reported unfinished on 2026-12-19. No existing skill joins plan, payload, schedule, approval validity and verified end state, or teaches batching approval. This skill is that counterfactual.
+  review_after: '2027-01-03T03:00:00.000000+00:00'
+  reviewed_at: '2026-12-20T02:57:00.000000+00:00'
+  run_id: sirun_1797746271614

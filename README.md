@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (90 skills)
+## Índice por ramo (92 skills)
 
 ### Regras e fundação
 
@@ -122,6 +122,8 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 ### Outras
 
 - **[INDICE-SISTEMA](INDICE-SISTEMA/)**
+- **[approval_gated_work_proof](approval_gated_work_proof/)**
+- **[complete_answer_first_time](complete_answer_first_time/)**
 - **[gerador-cpu-sem-gpu](gerador-cpu-sem-gpu/)** — Gerar imagens e vídeos procedurais 100% CPU com Python (numpy+Pillow+ffmpeg), sem GPU/rede/chave/modelo. Use para fundos, posters, loops, capas e motion determinístico; foto real de produto continua na imagem-python/QC.
 - **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
 - **[proof_before_ready](proof_before_ready/)**

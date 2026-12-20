@@ -1,0 +1,43 @@
+# Complete Answer First Time
+
+## Keep status short and substance complete
+
+- Keep progress and status messages short. Brevity belongs there, not in an explanation, an opinion, a comparison of options or a delivery the user asked for.
+
+- Treat a question about what you think, which option is better or how something works as a request for the full reasoning the first time. A one-line verdict forces the user to ask for a better explanation, and each repeat costs more than the complete answer would have.
+
+## Explain the mechanism, not only the verdict
+
+- Lead with the recommendation or the direct answer, then give the concrete mechanism behind it. Say how it works in the user's own project or situation, with a named example from their app, store or work rather than an abstract description.
+
+- Spell out the trade-off between the options, what each one costs, what it breaks or preserves, and what happens next under each. End with the decision that is the user's to make, stated as a clear choice.
+
+- Define every acronym and technical term the first time it appears, in plain words. Never let an unexplained abbreviation carry the explanation.
+
+- Separate what is true today from what is proposed. When the user asks whether a surface already does something, answer for each surface by name and say exactly where the behavior stops today, so the next question is a decision and not another clarification.
+
+- Answer the follow-up the short answer would provoke before it is asked. When the user probes a claim with a short question, expand the whole picture around it instead of replying with another single line that invites the next probe.
+
+## Deliver the complete package in the same message
+
+- Attach the downloadable file in the same message that says it is ready. A preview the user can only listen to or look at is not a delivery, and a promise to send the file makes the user chase it.
+
+- Name the file exactly as specified, in full, including authorship and version wording the user gave. A shortened or generic name is a wrong delivery even when the content is right.
+
+- Send every format and version requested together, such as the project file and the rendered audio, or both versions of a piece. Verify each attachment is present and carries its full name before sending, and say plainly which one is missing if any cannot be produced yet.
+
+- Put the facts the user judges by in the delivery message, such as duration, size, what changed and how it was checked. Keep that summary concrete and short, since the file itself is the deliverable.
+
+## Available connectors
+
+- Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Alternatives for better results
+
+- When the explanation turns on a comparison, show the measured before and after numbers beside the recommendation. Numbers the user can check settle questions that adjectives keep reopening.
+
+## Relacionadas
+
+- Open `~/workspace/custom-skills/proof_before_ready/SKILL.md` with `muse.read` before claiming a delivered file or build is ready, so the explanation rests on routes proven in real use.
