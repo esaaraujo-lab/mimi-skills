@@ -411,3 +411,8 @@ movimento contínuo numa direção, sem balanço/tremor (Regra nº 4,
 e QA do vídeo inteiro (§6.2). Render: Remotion/ffmpeg por padrão,
 HyperFrames quando a tipografia cinética HTML+GSAP compensar a
 lentidão. Voz final Fabiana; Kokoro só rascunho de timing.
+**Voz de teste/rascunho (Elton, 19/12/2026):** Kokoro pf_dora reprovada
+— "feia e com sotaque errado"; ele quer **voz feminina** natural pt-BR.
+Rascunho que vai pra tela dele usa a Aria feminina pt-BR da casa
+(variante brasileira), cena a cena pra sincronia; Kokoro fica só pra
+timing interno que ninguém ouve. Peça final segue voz clonada da Fabiana.
