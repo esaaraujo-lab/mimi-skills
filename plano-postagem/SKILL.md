@@ -229,3 +229,13 @@ A grade modelo das §§1–2 é pesquisa/sugestão de horários. A operação di
 
 ### Aceite
 Semana completa sem buraco silencioso, cada slot com perfume/formato/gancho/sinal, POSTADOS e catálogo conferidos, aprovação registrada. Revisão de técnica toda segunda 09:00 com métricas reais (nov #17, `crescimento-instagram`).
+
+### Passos da Fabiana — formato semanal (tipo 47, Elton 20/12/2026)
+Reel tutorial animado 1x/semana, **quarta 19:20** (substitui o
+reel/Tweet daquele slot), rodando as 5 variações de `edicao-video`
+(4 passos · duelo sem marca designer · bastidores · sem gastar
+nada · 3 sinais/3 erros) sem repetir tema nem perfume. Voz Aria
+feminina pt-BR no rascunho, Fabiana clonada na final; QC 0/2/4.
+Estreia 30/12/2026; semana 21–27/12 aprovada não muda; janeiro
+gradeado no plano mensal. Ao montar a semana, reservar o slot e
+registrar variação/tema/perfume no POSTADOS ao postar.

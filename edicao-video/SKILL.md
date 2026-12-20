@@ -416,3 +416,46 @@ lentidão. Voz final Fabiana; Kokoro só rascunho de timing.
 Rascunho que vai pra tela dele usa a Aria feminina pt-BR da casa
 (variante brasileira), cena a cena pra sincronia; Kokoro fica só pra
 timing interno que ninguém ouve. Peça final segue voz clonada da Fabiana.
+
+**Correção de estilo (Elton, 19/12/2026, teste v3):** o v2 (metade
+azul-marinho + metade foto, serifada, 9 cenas lentas com dissolve)
+foi reprovado — "não está igual ao vídeo que mandei". O estilo do
+original, conferido quadro a quadro, é: fundo escuro cinematográfico
+tela cheia (preto/teal com brilho dourado), sans condensada caixa
+alta branca com palavra-chave em caixa dourada (texto preto),
+cabeçalho fixo no topo (título + pill dourada + PASSO x/4), número
+do passo gigante em pontos, cards/listas flutuantes revelados item
+a item (✓ dourado, ✗ vermelho riscado), grade de cards, barra de
+progresso com %, legenda karaokê palavra a palavra no terço
+inferior (atual em caixa dourada), duelo ✓×✗ na abertura, card
+final de perfil com botões Salvo/Agendado/Seguindo, corte seco
+rápido (~13–17 telas em ~66s), sem dissolve. Foto real entra em
+cena própria tela cheia (zoom lento contínuo), texto só nas faixas
+vazias, nunca sobre o frasco; telas gráficas sem foto. Narração
+Aria feminina pt-BR aprovada pelo Elton ("muito boa").
+
+### Passos da Fabiana na grade — tipo 47, semanal (Elton, 20/12/2026)
+
+Elton aprovou o teste v3 ("Ficou muito bom") e ordenou: **entra na
+grade como formato semanal**. Registro: tipo **47** no roll
+(`INDICE-SISTEMA/tipos-postagem.md`); esta skill é a dona da spec.
+
+- **Slot:** quarta **19:20**, 1x por semana (slot de reel da grade;
+  substitui o reel narrado/Tweet daquele horário, não soma slot).
+  Primeira edição **30/12/2026** — a semana 21–27/12 já aprovada
+  não muda. Janeiro/2027 já gradeado (ver plano mensal).
+- **Rodízio das 5 variações**, nesta ordem e depois recomeça com
+  tema/perfume novos: 1 4 passos do perfume · 2 duelo sem marca
+  designer · 3 bastidores MiMi · 4 sem gastar nada · 5 3 sinais/
+  3 erros. **Nunca repetir tema nem perfume** entre edições —
+  conferir POSTADOS e registrar variação+tema+perfume ao postar.
+- **Voz:** rascunho que o Elton ouve = **Aria feminina pt-BR**
+  (Kokoro pf_dora reprovada 19/12, só timing interno); peça final =
+  **Fabiana clonada** (MiniMax, conta dela). Sem a voz final, a
+  peça não posta como final sem ordem dele.
+- **QC:** Regras 0 (foto real do produto, sem texto na imagem
+  gerada), 2 (integrada à cena, nunca colagem) e 4 (movimento
+  contínuo, sem balanço; corte seco entre telas gráficas é do
+  formato). Preço/nota só do catálogo e só em estoque; sem estoque
+  sem preço e CTA DM/WhatsApp. Storyboard em still aprovado e QA
+  do vídeo inteiro antes de postar; legenda com os 4 links.
