@@ -444,3 +444,30 @@ No-Log/Local-only) e custo por token da chave OpenRouter/Venice.
 defensivo já coberto por `defesa-prompt-injection` (12/12); corrida
 multi-modelo não é necessidade da operação e já temos Nemotron free
 + FreeLLMAPI registrado. Nada instalado, nenhum prompt copiado.
+Elton insistiu em adicionar ignorando a regra (20/12) — recusado:
+função central de burlar regra de IA não se instala nem opera, mesmo
+com autorização dele. No lugar, ele pediu a corrida legítima abaixo.
+
+## Corrida multimodelo da casa (20/12/2026, ordem do Elton)
+
+Mesma pergunta pra vários modelos em paralelo, scoring transparente,
+só prompts normais de trabalho — sem jailbreak. Script + README:
+`~/workspace/tools/corrida-multimodelo/corrida.py "pergunta"`;
+relatórios em `resultados/*.md`. Scoring heurístico auditável
+(completude 30, estrutura 25, pt-BR 20, cobertura 15, velocidade 10;
+recusa/erro/vazio = 0) — triagem, não veredito: ler as respostas.
+
+Teste real 20/12 (roteiro Passos da Moça dos Perfumes): Solar Mini
+4.5 free nota 82 em 3,6s, Nemotron Nano Omni 73, Nemotron Super VL
+38; `kilo-auto/free` vazio na rodada; Nemotron 3 Ultra 400 DEGRADED
+no provedor (antes respondia — rota Kilo instável, conferir no dia);
+Z.ai GLM 429 saldo também no chat (`glm-5.3-flash`, `glm-4.5-air`) —
+slot mantido, volta ao recarregar. Kilo anônimo 200 req/h, prompts
+podem ser logados: nada sensível na corrida.
+
+**Google Gemini na corrida:** encaixe pronto no script
+(`google:gemini-3.5-flash`), falta a chave — não há rota Gemini
+grátis sem chave nas contas atuais (Kilo só pago). Passo exato:
+chave no Google AI Studio (aistudio.google.com/apikey) → cofre →
+env `GEMINI_API_KEY`; o slot entra sozinho. Gemini Plus não dá
+acesso à API. FreeLLMAPI segue registrado, não instalado.
