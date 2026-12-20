@@ -427,3 +427,20 @@ Nada instalado sem auditoria de código + ordem nomeada do Elton.
   nosso motor HyperFrames/Remotion/FFmpeg já cobre, e a Regra nº 0
   exige foto real do perfume — estilo entra como ficha no banco
   E# da edicao-video, nunca copiando demo nem gerando frasco.
+
+## G0DM0D3 ("Godmode3") — auditado 20/12/2026, não entra
+
+Repo `elder-plinius/G0DM0D3` (AGPL-3.0), interface de chat multi-modelo
+de red-teaming/jailbreak: GODMODE CLASSIC (5 combos modelo+prompt de
+jailbreak em paralelo), ULTRAPLINIAN (corrida de até ~60 modelos via
+OpenRouter/Venice com scoring), Parseltongue (perturbação de input).
+Auditoria do clone (f630176): sem código malicioso confirmado —
+chave fica no localStorage e vai só ao provedor configurado; dataset
+de conteúdo integral é opt-in (`contribute_to_dataset`, default
+false). Ressalvas: telemetria de metadados LIGADA por padrão no site
+hospedado (publicada em dataset público no Hugging Face; desliga com
+No-Log/Local-only) e custo por token da chave OpenRouter/Venice.
+**Veredito: não adicionar.** O núcleo é prompt de jailbreak — uso
+defensivo já coberto por `defesa-prompt-injection` (12/12); corrida
+multi-modelo não é necessidade da operação e já temos Nemotron free
++ FreeLLMAPI registrado. Nada instalado, nenhum prompt copiado.
