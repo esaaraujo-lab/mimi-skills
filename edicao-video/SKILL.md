@@ -381,7 +381,7 @@ nova instalada.
   integral; números e nomes de ferramenta em destaque; mockups simples
   de pasta/UI ilustram cada passo. Ritmo rápido, sem respiro longo.
 
-### Formato MiMi reutilizável — "Passos da Fabiana" (variações)
+### Formato MiMi reutilizável — "Passos da Moça dos Perfumes" (variações)
 
 Mesma espinha, identidade e regras da casa; um formato por peça,
 anti-repetição de gancho/paleta/CTA entre peças:
@@ -434,7 +434,7 @@ cena própria tela cheia (zoom lento contínuo), texto só nas faixas
 vazias, nunca sobre o frasco; telas gráficas sem foto. Narração
 Aria feminina pt-BR aprovada pelo Elton ("muito boa").
 
-### Passos da Fabiana na grade — tipo 47, semanal (Elton, 20/12/2026)
+### Passos da Moça dos Perfumes na grade — tipo 47, semanal (Elton, 20/12/2026)
 
 Elton aprovou o teste v3 ("Ficou muito bom") e ordenou: **entra na
 grade como formato semanal**. Registro: tipo **47** no roll
@@ -453,6 +453,13 @@ grade como formato semanal**. Registro: tipo **47** no roll
   (Kokoro pf_dora reprovada 19/12, só timing interno); peça final =
   **Fabiana clonada** (MiniMax, conta dela). Sem a voz final, a
   peça não posta como final sem ordem dele.
+- **Apresentação (Elton, 20/12/2026):** o formato se chama
+  **"Passos da Moça dos Perfumes"** (não "Passos da Fabiana"). Se a
+  peça tiver apresentação/apresentadora, incluir **foto do storymodel
+  da Fabiana** (boards em `~/workspace/qc/storymodel/`, identidade
+  dela travada pela skill `storymodel`), integrada à cena e com
+  **texto nunca sobre o rosto**. Sem apresentação, segue o tutorial
+  animado sem apresentador do teste v3 aprovado.
 - **QC:** Regras 0 (foto real do produto, sem texto na imagem
   gerada), 2 (integrada à cena, nunca colagem) e 4 (movimento
   contínuo, sem balanço; corte seco entre telas gráficas é do
