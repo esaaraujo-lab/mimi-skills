@@ -18,6 +18,12 @@
 
 - Answer the follow-up the short answer would provoke before it is asked. When the user probes a claim with a short question, expand the whole picture around it instead of replying with another single line that invites the next probe.
 
+## Make long work visibly move
+
+- Report progress at each real milestone of a long front, not only at the end. Say what finished, what is running now, and what remains, in one short message, so silence never reads as a stall the user has to chase with a done yet or why is this taking so long.
+
+- Explain a delay with its mechanism the first time it is asked about. Name the step that is slow, why it takes that long, what is being iterated or measured, and what will prove it finished, instead of a still working line that invites a better explanation request.
+
 ## Deliver the complete package in the same message
 
 - Attach the downloadable file in the same message that says it is ready. A preview the user can only listen to or look at is not a delivery, and a promise to send the file makes the user chase it.

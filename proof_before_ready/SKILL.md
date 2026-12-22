@@ -32,6 +32,10 @@
 
 - Compare against a reference the user sent before claiming the result matches it. Put the reference video, track or image beside the result and check the traits that carry its style, such as framing, type scale, cut rhythm, voice, structure and energy, then name what still differs instead of delivering an approximation the user has to reject.
 
+- Prove published content is discoverable where the user looks for it. Pushing kits, mods, demos or songs to a repository or index is not delivery until the app itself lists and finds them by search, so open the shipped app, clear or refresh its cached index the way a fresh install would, search the exact name the user would type, and confirm the item appears and loads. A stale index, a deploy that never retriggered, or metadata such as a blank title that search cannot match all publish successfully and still leave the user finding nothing.
+
+- Prove the proof itself uses the same chain as the product. A render, preview or measurement made with an older engine, a different renderer, or a tool that ignores a processing chunk the app applies is not evidence about what the user will hear or see, so name the engine and every processing stage the proof included, and discard a proof that skipped a stage instead of approving from it.
+
 - Prove export equals playback. Set up the differing state the user actually uses, such as two different kits on two machines plus the chosen mastering, export, then open or listen to the exported file and confirm each part kept its own selection and processing, the progress showed per-step, the name came from the content, and the file visibly exists where the user can find it. A success message is not a saved file.
 
 - Prove the customer route in the browser the customer actually uses. Walk the whole flow inside the in-app browser of the social or messaging app the link opens in, from product to cart to payment handoff, and confirm the cart holds the product and the value at each step, since feedback that looks right can sit over an empty cart only in that browser.

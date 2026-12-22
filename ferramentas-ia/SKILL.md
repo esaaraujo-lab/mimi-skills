@@ -471,3 +471,28 @@ grátis sem chave nas contas atuais (Kilo só pago). Passo exato:
 chave no Google AI Studio (aistudio.google.com/apikey) → cofre →
 env `GEMINI_API_KEY`; o slot entra sozinho. Gemini Plus não dá
 acesso à API. FreeLLMAPI segue registrado, não instalado.
+
+## Qwen3-TTS 0.6B — clone de voz local testado (21/12/2026, ordem do Elton)
+
+Reel @vinn_ai auditado: Qwen3-TTS (Alibaba) Apache 2.0, 10 idiomas
+com português, clone de ~3s, voz por descrição (1.7B). Funil
+"comenta VOZ" descartado. Instalado isolado em
+`~/workspace/tools/qwen3-tts/` (venv próprio, torch CPU, sem gradio;
+modelo `Qwen/Qwen3-TTS-12Hz-0.6B-Base` 2,4 GB em
+`modelo-0.6b-base/`; script `gerar_prova.py`).
+
+Medido na VM (CPU, bf16): import 19s, load 48s, geração de frase
+MiMi de 6,3s em **101s** (~16x tempo real), RAM máxima 2,6 GB.
+Roda sem GPU e sem OOM mesmo com ~1,5 GB livre, mas é lento:
+serve para narração em lote/offline, não fluxo rápido. Aria segue
+rascunho; clone final da Fabiana segue MiniMax até o ouvido do
+Elton aprovar prova com amostra real dela (amostra original dela
+não está no workspace — pedir áudio limpo 10–20s). Prova de teste
+21/12 com amostra enviada pelo Elton (sem identidade afirmada):
+`~/workspace/your_files/prova-qwen3-tts-clone-teste.wav`,
+x_vector_only_mode, language='Portuguese'.
+
+Armadilha: quota de disco da VM estoura fácil (src/ com 161 GB de
+targets); instalação só andou após limpar target regenerável de
+frente limpa/pushada (auditoria-fase1, 28 GB, regra de limpeza
+20/12). torch/test+include removidos do venv para caber.

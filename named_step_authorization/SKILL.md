@@ -1,8 +1,3 @@
----
-name: named_step_authorization
-description: Use when delegated or repository work stops at a security verification or authorization check (verificação de risco, autorização, confirmação) so the first request names the exact verb, the acknowledgment, every path and the full operation chain of that front, verbatim in the reply option, and no front asks a third time for the same step.
----
-
 # Named-Step Authorization After a Security Block
 
 ## Recognize the block
@@ -12,6 +7,8 @@ description: Use when delegated or repository work stops at a security verificat
 - Read the block report for exactly what stopped, which worktree or path it touched, and whether anything changed before the stop. State that clean or partial state plainly when you report it.
 
 - Check whether the user already approved this exact step by name. A general approval to continue does not cover a step the verification has now singled out.
+
+- Check standing authorizations before asking at all. When the user has granted a permanent scope, such as always committing and pushing new skills, music data or sample updates, or cleaning regenerable material already on the remote, work inside that scope proceeds unasked and is reported after, and only a step outside the named scope gets a confirmation sentence. Asking again inside a granted scope recreates the stall the grant was meant to end.
 
 ## Ask once, with the exact step named
 
