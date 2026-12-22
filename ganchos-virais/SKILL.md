@@ -1,6 +1,6 @@
 ---
 name: ganchos-virais
-description: Banco de ganchos virais da MAISON de MiMi — 73 ganchos (G1–G10 na skill carrossel-verdade-mentira + G11–G73 aqui, incl. os 8 tipos da Aline Venditti adaptados) e a matriz de adaptação de cada gancho aos 9 formatos do roll.
+description: Banco de ganchos virais da MAISON de MiMi — 113 ganchos (G1–G10 na skill carrossel-verdade-mentira + G11–G113 aqui, incl. os 8 tipos da Aline Venditti e o bloco psicológico G74–G113 adaptados) e a matriz de adaptação de cada gancho aos 9 formatos do roll.
 ---
 
 # Ganchos Virais — MAISON de MiMi
@@ -16,7 +16,8 @@ O banco único de ganchos da MiMi. **Um gancho por post, frase principal máx. 8
 - **G1–G10** vivem na skill `carrossel-verdade-mentira` (sementes do Elton: "Vou te contar um segredo", "Coisas que ninguém te conta", "Vou trazer um babado" + 7 pesquisados) — aqui só o ponteiro, não a cópia.
 - **G11–G33** são os 23 novos desta skill (ordem do Elton, 05/12/2026 21:57: "expandir os maiores e adaptar em outros formatos").
 - **G34–G73** são os 40 novos por tipo (emoção, curiosidade, do contra, identidade, história, desejo/solução, autoridade/venda, quebra de padrão), adaptados do carrossel da @alinevenditti de 13/12/2026 por ordem do Elton — estrutura de tipos dela, ganchos reescritos na voz da Fabiana (§7).
-- **Total do banco: 73 ganchos** (10 + 23 + 40). As 8 variações de reserva segredo/revelação continuam no §4 de `carrossel-verdade-mentira` — não entram aqui para não duplicar.
+- **G74–G113** são os 40 do bloco psicológico por emoção (curiosidade, medo de errar, desejo de ser notada, prova social, perda/escassez honesta, identidade, alívio, pertencimento), método do carrossel do @bruno.wambier de 21/12/2026 adaptado por ordem do Elton 22/12 — ganchos próprios da casa, nada copiado (§8).
+- **Total do banco: 113 ganchos** (10 + 23 + 40 + 40). As 8 variações de reserva segredo/revelação continuam no §4 de `carrossel-verdade-mentira` — não entram aqui para não duplicar.
 
 > **Honestidade sobre os números:** o @maison.demimi tem 133 seguidores e o engajamento próprio é mínimo — o post mais curtido do período (reel 27/11/2026) tem **4 curtidas, 0 comentários**. Os ganchos abaixo são os padrões que estão viralizando fora (com prova e fonte) adaptados à MiMi com tópico de fonte confirmada. Nada aqui é "provado pelos números da MiMi".
 
@@ -69,6 +70,7 @@ Critério por objetivo — o gancho só entra se o corpo da peça consegue cumpr
 | Emoção / curiosidade / quebra de padrão (§7) | G34–G43, G69–G73 | A/B | Sentimento ou lacuna antes da informação | Bom dia, boa noite, v5, reel |
 | Do contra / identidade / história (§7) | G44–G58 | B | Posição respondível na voz da Fabiana | Duelo, Tweet Tipo 2, boa noite |
 | Desejo-solução / autoridade-venda (§7) | G59–G68 | C | Problema nomeado + saída ancorada no catálogo | v5, guia, conselho/escolha |
+| Psicológico por emoção (§8) | G74–G113 | A/B/C conforme a emoção | Primeira frase dispara a emoção; corpo cumpre sem promessa falsa | Todos; escassez/prova social só com fato real |
 
 ## 4. Matriz de adaptação — o mesmo gancho em 9 formatos
 
@@ -123,7 +125,7 @@ Regra geral: o gancho não muda de ideia ao trocar de formato — muda **onde el
 
 1. **1 gancho por post, 1 ideia por slide, frase principal máx. 8 palavras.** Dois ganchos num post brigam entre si e o post perde os dois (followcap).
 2. **Gancho usado não volta** — nem no mesmo formato, nem em outro: antes de montar, conferir `~/workspace/qc/POSTADOS.md` / `.json` e `~/workspace/posts-mimi-30-captions.txt`. O gancho, o título, a explicação e o CTA não podem repetir nada do já postado (regra anti-repetição, Elton 05/12/2026).
-3. **Ordem de uso:** G1–G10 pertencem ao carrossel verdade+mentira (não puxar de lá para outros formatos sem a ordem do Elton — as sementes G1–G3 são dele). G11–G73 rodam livres nos 9 formatos, 1 por post, até esgotar; quando esgotar, pedir banco novo ao Elton (não inventar variação na hora).
+3. **Ordem de uso:** G1–G10 pertencem ao carrossel verdade+mentira (não puxar de lá para outros formatos sem a ordem do Elton — as sementes G1–G3 são dele). G11–G113 rodam livres nos 9 formatos, 1 por post, até esgotar; quando esgotar, pedir banco novo ao Elton (não inventar variação na hora).
 4. **Registrar o gancho usado** no POSTADOS junto com a peça (campos gancho + objetivo A/B/C), para o controle das próximas edições.
 5. **Gancho e post precisam combinar:** o gancho promete erro, o post mostra o erro; promete segredo, revela o segredo. Gancho que não se cumpre queima a confiança do próximo post.
 6. **Equilíbrio de objetivos na semana:** conferir os objetivos registrados antes de montar a grade — semana só de (C) vira vitrine que ninguém novo descobre, só de (A) atrai sem vender, só de (B) conversa sem produto. Rodar os três ao longo da semana (sem cota fixa inventada: o sinal é a grade da semana anterior e o estoque), e nunca dois posts seguidos do mesmo formato com o mesmo objetivo e a mesma família.
@@ -146,7 +148,7 @@ Ver também: `carrossel-verdade-mentira` (G1–G10 + reservas), `curiosidades-pe
 ### Escolher o gancho do slot (procedimento — objetivo primeiro)
 1. **Objetivo do slot (A/B/C, §3)** a partir da grade da semana e do estoque: atrair, conversar ou despertar desejo. Sem objetivo declarado, não se escolhe gancho.
 2. Família/tipo que serve ao objetivo (§3) respeitando o sinal do slot: bom dia pergunta/identidade/história (erro/desafio de manhã quebra o ritual); boa noite história/prova/segredo; v5 erro/pergunta/lista/prova; reel nos 3 primeiros segundos; duelo pergunta/desafio/identidade; guia lista/prova/identidade (§4).
-3. Conferir POSTADOS: gancho usado não volta em nenhum formato, nem trocando 1 palavra; conferir também o equilíbrio A/B/C da semana (§5.6). G1–G10 são do verdade+mentira; G11–G73 rodam 1 por post até esgotar — esgotou, pedir banco novo ao Elton em vez de inventar variação na hora.
+3. Conferir POSTADOS: gancho usado não volta em nenhum formato, nem trocando 1 palavra; conferir também o equilíbrio A/B/C da semana (§5.6). G1–G10 são do verdade+mentira; G11–G113 rodam 1 por post até esgotar — esgotou, pedir banco novo ao Elton em vez de inventar variação na hora.
 4. Amarrar ao dado conforme o objetivo: (A)/(B) C-code ou situação real; (C) perfume em estoque com nota/fixação/preço reconferidos no catálogo antes de reusar exemplo. Gancho do momento: data/estação/tema atual por cima da família escolhida.
 5. Cumprir a promessa no corpo e o critério do objetivo (§3): promete erro, mostra o erro e o certo; promete segredo, revela; pergunta de conversa fica aberta e respondível; desejo mostra o frasco real (Regra nº 0, sem colagem). Frase principal ≤8 palavras, 1 gancho por post, CTA permitido no fechamento.
 6. Registrar gancho + objetivo no POSTADOS junto da peça — sem registro, a rotação e o equilíbrio furam.
@@ -241,3 +243,89 @@ Fonte: carrossel "40 ganchos psicológicos" da @alinevenditti (Aline Gonçalves 
 | G73 | "Última borrifada do dia, gente" | Boa noite; perfume do catálogo, CTA salvar |
 
 Famílias novas no resumo do §3: emoção = bom dia/boa noite/Tweet; curiosidade = v5/curiosidade; do contra = duelo/Tweet; identidade = bom dia/guia; história = Tweet/boa noite; desejo = v5/guia; autoridade = conselho/escolha; quebra de padrão = reel/boa noite. Rotação e proibições do §5–§6 valem iguais.
+
+## 8. Bloco psicológico — G74–G113 (Bruno Wambier, método adaptado 22/12/2026)
+
+Fonte: carrossel "40 ganchos psicológicos que geram engajamento instantâneo" do @bruno.wambier (Bruno Wambier), 21/12/2026, https://www.instagram.com/p/DhNaDZYE8_Y/ — tese: se a primeira frase não desperta uma emoção, a pessoa rola e o resto não importa. **Limitação registrada:** slides internos sem texto extraível pela API (só capa e legenda) — nada dele foi copiado; os 40 abaixo são ganchos próprios da casa organizados pela emoção que a primeira frase dispara, não pelo formato. Descartado: funil "comenta GANCHO que eu mando no direct" (proibido aqui, sem exceção) e o produto dele (Professor Mentor). Diferença para o §7: lá o eixo é o tipo de gancho; aqui é a emoção psicológica acionada — ao escolher, declarar emoção + objetivo A/B/C (§3). Mesmas regras: frase ≤8 palavras, 1 por post, usado não volta, dado só do catálogo/C-code conferido na hora, sem marca designer, sem promessa falsa, CTA salvar/marcar/DM/WhatsApp. Escassez só com estoque real conferido no catálogo no dia; prova social só com fato real da loja, nunca depoimento ou número inventado.
+
+### Curiosidade — lacuna aberta que só fecha no corpo (objetivo A)
+Mecanismo: o cérebro não tolera pergunta sem resposta visível e fica para fechar o loop.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G74 | "O que esse frasco esconde?" | v5 capa; notas do catálogo reveladas slide a slide |
+| G75 | "Tem uma nota aqui escondida" | Carrossel notas; nota real do catálogo, revelada no fim |
+| G76 | "Por que dura tanto em mim?" | Curiosidade concentração/fundo, C-code; resposta no corpo |
+| G77 | "O cheiro muda depois, viu?" | Evolução topo→fundo do catálogo; reel/story em 2 tempos |
+| G78 | "Ninguém te contou esse detalhe" | Verdade/mentira ou curiosidade; detalhe real com fonte |
+
+### Medo de errar — aversão a escolher/passar errado (objetivo A/B)
+Mecanismo: medo de estar errando prende mais rápido que vontade de acertar; o post entrega o critério, não o susto.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G79 | "Medo de errar no presente?" | Guia de presente; perfil + perfume em estoque |
+| G80 | "E se o cheiro não combinar?" | Conselho escolha; pele/ocasião, C-code, CTA DM |
+| G81 | "Você pode estar exagerando na dose" | Aplicação C5.8; dose certa no corpo |
+| G82 | "Antes de comprar, confere isso" | Escolha do perfume árabe; 3 conferências reais |
+| G83 | "Errar o perfume tem conserto" | Acolhimento + troca de ocasião/família olfativa |
+
+### Desejo de ser notada — ser percebida pelo cheiro (objetivo C)
+Mecanismo: a pessoa se imagina no resultado social, não no frasco; ancorar em projeção/fixação do catálogo.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G84 | "Chegar e ser notada, sim" | Reel/story projeção marcante conferida; em estoque |
+| G85 | "Seu cheiro entra antes, amiga" | v5/reel; notas de topo do catálogo |
+| G86 | "Deixar rastro por onde passa" | Fixação/projeção do catálogo, sem garantir horas fora dele |
+| G87 | "Pra ele lembrar de você" | Boa noite/date; perfume noturno em estoque, sem promessa romântica |
+| G88 | "Presença que não passa despercebida" | Tweet Tipo 1 em estoque; preço só no slide do perfume |
+
+### Prova social — outras já confiaram (objetivo B/C)
+Mecanismo: decisão alheia real reduz o risco percebido; só fato da loja, sem número nem depoimento inventado.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G89 | "Quem provou, voltou pra buscar" | Só com caso real da loja; sem inventar cliente |
+| G90 | "O queridinho aqui da loja" | Só se o giro real sustentar; conferir antes de afirmar |
+| G91 | "Minhas clientes pedem esse" | Só pedido real registrado; perfume em estoque |
+| G92 | "Eu uso esse todo dia" | Uso real da Fabiana; bastidor com foto real |
+| G93 | "Testado na minha pele, viu?" | Processo real; fixação observada, sem virar garantia |
+
+### Perda e escassez honesta — pode acabar de verdade (objetivo C)
+Mecanismo: perder dói mais que ganhar agrada; só entra com qtd real do catálogo conferida no dia, nunca urgência fabricada.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G94 | "Só restou um desse, gente" | Só qtd 1 conferida no catálogo no dia; CTA WhatsApp |
+| G95 | "Quando acabar, eu te aviso" | Sem estoque, sem preço; CTA DM/WhatsApp "te aviso quando voltar" |
+| G96 | "Últimas unidades, sem exagero" | Só estoque baixo real conferido; número só se o catálogo der |
+| G97 | "Não deixa pra depois, viu?" | Em estoque com qtd baixa real; sem contagem regressiva inventada |
+| G98 | "Acabou uma vez, lembra?" | Só se já zerou de verdade no histórico da loja |
+
+### Identidade — "isso é a minha cara" (objetivo A/B)
+Mecanismo: a pessoa se reconhece na frase e para porque o post parece feito para ela.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G99 | "Doce, mas não enjoativa, tá?" | Baunilhudo em estoque; notas do catálogo |
+| G100 | "Clássica sem ser sem graça" | Floral clássico em estoque; bom dia/Tweet |
+| G101 | "Intensa do seu jeitinho, sim" | Âmbar/especiado em estoque; boa noite |
+| G102 | "Leve, fresca, do seu jeito" | Cítrico/floral leve; calor/ocasião dia |
+| G103 | "Você é do time marcante?" | Duelo marcante × suave; pergunta respondível |
+
+### Alívio — tirar um peso da decisão (objetivo B/C)
+Mecanismo: nomear a dúvida cansa menos quando o post promete simplificar; entregar a simplificação no corpo.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G104 | "Calma, eu escolho com você" | Conselho/escolha; CTA DM/WhatsApp, sem automação |
+| G105 | "Sem complicar: começa por aqui" | Guia iniciante; 1 perfume em estoque por perfil |
+| G106 | "Dúvida resolvida em três perguntas" | Escolha do perfume árabe; perguntas reais no corpo |
+| G107 | "Não precisa entender de nota" | Educativo leve; traduzir nota em sensação, C-code |
+| G108 | "Respira, tem cheiro pra você" | Acolhimento Tweet/boa noite; fecho com caminho, não venda dura |
+
+### Pertencimento — fazer parte do círculo (objetivo B)
+Mecanismo: pertencer a um grupo que entende do assunto vale mais que o produto; conversa real, sem comentário-código.
+| # | Gancho | Uso na MiMi |
+|---|---|---|
+| G109 | "Aqui a gente entende, amiga" | Tweet Tipo 2; pergunta aberta respondível |
+| G110 | "Time do cheiro doce, vem" | Duelo/comunidade; marcar amiga, sem "comenta X" |
+| G111 | "Quem ama árabe, levanta a mão" | Story pergunta real; resposta na DM/enquete do story |
+| G112 | "Nosso ritual de boa noite" | Boa noite ritual; continuidade da série, CTA salvar |
+| G113 | "Moça dos Perfumes te espera" | Apresentação da Fabiana; Passos/conselho, foto real dela |
+
+Uso: escolher pela emoção que o slot precisa disparar e cruzar com o objetivo A/B/C (§3) e o formato (§4); narração/legenda do gancho escolhido seguem `copywriting` e `legendas-instagram`, e em reel o gancho falado nos 3 primeiros segundos segue `edicao-video` — aqui fica só o banco e o mecanismo, sem duplicar aquelas skills. Rotação e proibições do §5–§6 valem iguais; registrar G + emoção + objetivo no POSTADOS.
