@@ -516,3 +516,59 @@ estilo E#, paleta, ritmo, tema, perfume e hook — é esse registro
 que a próxima edição consulta pra girar. Estilo novo que o Elton
 trouxer de fora entra neste banco como ficha E# (estrutura, técnica,
 ritmo, quando usar), filtrado pelas regras acima, sem copiar a peça.
+
+## Qualidade anti-genérico (23/12/2026, ordem do Elton)
+
+Diagnóstico do reel skate v2 reprovado como genérico: cenário
+desenhado chapado sem profundidade, luz sem direção nem reflexo
+no vidro, cor sem grade (tudo no mesmo tom bege), câmera só
+dolly lento igual em todo plano, tiles com texto parado,
+nenhum elemento vivo (partícula, brilho, sombra mexendo),
+produto sem contato convincente com o chão. Ferramenta forte
+não salva direção fraca: o que falta é camada visual.
+
+### Fontes GH auditadas 23/12/2026
+- bangtutorial/bang-motion, MIT, 3.917★, ativo: skill de motion
+  browser, tipografia cinética, aberturas que movem como vídeo.
+  INSTALADO isolado em ~/workspace/tools/video-qualidade/bang-motion.
+- iart-ai/motion-skills, MIT, 3.597★: 56 skills, inclui
+  motion-art-direction, animation-principles, remotion-video,
+  lower-thirds. INSTALADO em ~/workspace/tools/video-qualidade/motion-skills.
+- BrokenSource/DepthFlow, AGPL-3.0, 1.614★: parallax 2.5D por
+  depth map. Não instalado: AGPL contamina redistribuição e
+  pede GPU para render confortável; método adaptado abaixo com
+  depth leve em CPU quando o Elton ordenar.
+- remotion-dev/remotion, licença própria (não MIT): já temos
+  skill video-remotion e rota na casa; usar para template
+  programático, não como motor padrão.
+- xinntao/Real-ESRGAN, BSD-3, 38.356★: upscale/restauração,
+  pesado em CPU e modelo grande; registrado, não instalado.
+- creatify-ai/video-ad-generator, MIT, 81★: framework de anúncio
+  bom, automação é API paga; só método, sem API.
+- notivn/AIEV, MIT, 170★: HyperFrames+Remotion, confirma nossa
+  rota; referência, não instalar por cima do que já roda.
+
+### Pipeline de qualidade novo (aplicar já nos reels skate)
+1. Profundidade: 3 camadas mínimo (fundo desfocado leve,
+   produto nítido, primeiro plano desfocado: folha, tecido,
+   brilho). Parallax entre camadas no dolly, nunca plano único.
+2. Luz com direção: fonte única declarada no storyboard, brilho
+   especular no vidro, sombra de contato macia e sombra projetada
+   coerente, reflexo do frasco no pedestal espelhado leve.
+3. Elemento vivo por plano: partícula dourada subindo, vapor,
+   luz varrendo, tecido ao vento. Um por plano, suave, sem balanço.
+4. Grade cinematográfico sempre: LUT quente da casa
+   (~/workspace/tools/video-qualidade/grade-mimi.py, provado
+   23/12), vinheta PI/5, grão noise=6, saturação 1.06,
+   unsharp 0.6, CRF 17. Vídeo sem grade não entrega.
+5. Tipografia cinética: palavra por palavra ou máscara revelando,
+   preset 0,5s cubic-bezier(0.22,1,0.36,1), stagger 100ms;
+   texto parado em tile é proibido.
+6. Câmera com intenção por plano: push-in no detalhe, órbita
+   curta de 3-5 graus no hero, tilt revelando preço; nunca o
+   mesmo dolly em todos os planos. Regra nº 4 intacta.
+7. Som da pasta sons-mimi ou silêncio; corte no ritmo do som
+   quando houver.
+8. Checklist anti-genérico antes de entregar: tem profundidade?
+   luz tem direção? algo vivo se mexe? grade aplicado? texto se
+   move? câmera muda por plano? Se algum não, não entrega.

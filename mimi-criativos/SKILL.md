@@ -224,3 +224,5 @@ antes do vídeo; vídeo nasce do storyboard, não o contrário.
   tipografia fraca nos tiles.
 - Instalar skill/repo externo direto da busca, copiar prompt de
   repo sem licença, ou mandar peça para serviço pago sem ordem.
+
+> Qualidade de vídeo anti-genérico (23/12/2026): pipeline completo em `edicao-video`, seção "Qualidade anti-genérico". Storymodel/storyboard aqui, execução e grade lá.
