@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (112 skills)
+## Índice por ramo (115 skills)
 
 ### Regras e fundação
 
@@ -123,6 +123,8 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 - **[INDICE-SISTEMA](INDICE-SISTEMA/)**
 - **[approval_gated_work_proof](approval_gated_work_proof/)**
+- **[character-sheet-mimi](character-sheet-mimi/)** — Folha de personagem e produto com identidade travada para a MAISON de MiMi — grade de ângulos/expressões da Fabiana e do frasco a partir de foto real, sem ComfyUI nem modelo pesado. Reescrita clean-room nossa, licença MIT, 23/12/2026.
+- **[cinema-dna-mimi](cinema-dna-mimi/)** — Ficha de linguagem cinematográfica da MAISON de MiMi — luz, cor, lente, composição e ritmo declarados antes de gerar imagem/vídeo, adaptada ao 9:16 vertical. Reescrita clean-room nossa, licença MIT, 23/12/2026.
 - **[complete_answer_first_time](complete_answer_first_time/)**
 - **[gerador-cpu-sem-gpu](gerador-cpu-sem-gpu/)** — Gerar imagens e vídeos procedurais 100% CPU com Python (numpy+Pillow+ffmpeg), sem GPU/rede/chave/modelo. Use para fundos, posters, loops, capas e motion determinístico; foto real de produto continua na imagem-python/QC.
 - **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
@@ -147,6 +149,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[producao-techno-vertentes](producao-techno-vertentes/)** — "Ramo B Techno e vertentes (separado do hard): detroit, berlin, dub, minimal, acid, industrial, hardgroove — produtores/DJs adaptados ao Reborn, corpus .rbs medido, stems MIDI por máquina e conexão kits/MIDI/patterns."
 - **[producao-tecnicas](producao-tecnicas/)** — "Técnicas de produção do Reborn 338 (20/12/2026): sub-ramo transversal da mega árvore — sound design 303, layering/sub, sidechain/ducking no que o Reborn permite (limites reais declarados), EQ/filtro por máquina, distorção/PCF, delay/reverb, automação, arranjo/tensão/clímax, masterização por voz/bus e psicologia de pista. Cada técnica: quando usar, máquina/knob/FX, ramos/produtores, link kit/MIDI stem/pattern."
 - **[proof_before_ready](proof_before_ready/)**
+- **[storyboard-video-ia-mimi](storyboard-video-ia-mimi/)** — Storyboard para vídeo gerado por IA na MAISON de MiMi — do roteiro à prancha de painéis com tempo, câmera, ação, texto em tela e transição, aprovada em still antes de gerar. Reescrita clean-room nossa, licença MIT, 23/12/2026.
 - **[storymodel](storymodel/)** — Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do Elton, com método externo auditado.
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.

@@ -226,3 +226,10 @@ antes do vídeo; vídeo nasce do storyboard, não o contrário.
   repo sem licença, ou mandar peça para serviço pago sem ordem.
 
 > Qualidade de vídeo anti-genérico (23/12/2026): pipeline completo em `edicao-video`, seção "Qualidade anti-genérico". Storymodel/storyboard aqui, execução e grade lá.
+
+### Reescritas clean-room MIT (23/12/2026)
+As 3 funções sem licença auditadas foram reescritas do zero com
+nossas palavras/código e publicadas sob MIT nosso:
+`storyboard-video-ia-mimi`, `cinema-dna-mimi` e
+`character-sheet-mimi`. Originais seguem uso local apenas, sem
+cópia de texto/prompt/código.
