@@ -28,7 +28,7 @@
 
 - Name the fallback install route in the same sentence when it is already foreseeable, such as an isolated prefix or local tarball beside the official route. A route change discovered mid front reads as new scope and blocks again.
 
-- Check the sentence slot by slot before sending it: the exact verb, the acknowledgment, every path, every operation in the chain, running the installed artifact, and any foreseeable fallback route. If any slot is empty, fill it from the block report before asking. Put explanation in the message body and keep the label complete.
+- Check the sentence slot by slot before sending it, as a literal scan of each reply option label: the exact verb, the acknowledgment phrase itself, such as mesmo com a verificação de risco, every path, every operation in the chain, running the installed artifact, and any foreseeable fallback route. If any slot is empty, fill it from the block report before asking, put explanation in the message body and keep the label complete. When one message carries options for several fronts, scan each label independently, because a complete label beside an incomplete one does not cover it, and terse status wording around the options is where the phrase keeps being dropped. Do not send an option whose label fails the scan, even when the same front cleared without it before.
 
 - Say what happens right after approval, including which front relaunches and what it will verify first. Say what stays untouched until then.
 

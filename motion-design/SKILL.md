@@ -85,6 +85,39 @@ Distância escala a duração: 100 px = base; 200 px = 1,3x; 400 px = 1,6x. **En
 
 **Material do que se move** (o frasco é vidro/rígido): rígido (metal, pedra) 1,2x de duração, 0% overshoot; fluido 1,5x, 5%; papel 1,0x, 3–5%; gás (fumaça, névoa) 2,0x, 0%.
 
+### Preset de entrada nomeado + motion blur seletivo (reel @gabeberaldo DhQ-qocAktS, 23/12/2026, ordem do Elton)
+
+Método do Gabriel Beraldo (diretor criativo): o vídeo dele foi animado
+pelo Claude seguindo regras salvas como estilo permanente — o mesmo
+princípio da casa (estilo como regra, sem copiar a peça). Incorporado
+como preset nomeado, sem substituir a curva assinatura:
+
+- **Preset "entrada 0,5s":** entradas de elemento (texto, card, lista,
+  gráfico de apoio) com `cubic-bezier(0.22, 1, 0.36, 1)` em **0,5 s
+  fixos**, desacelerando até pousar. É a variante de entrada rápida da
+  família ease-out; a curva assinatura (0.4, 0, 0.2, 1) continua
+  mandando no movimento ambiente e no herói. Em HyperFrames/GSAP:
+  `ease: "cubic-bezier(0.22, 1, 0.36, 1)"` ou equivalente
+  `power3.out` com duração 0.5; em Remotion, `Easing.bezier(0.22, 1,
+  0.36, 1)`.
+- **Stagger do preset: 100 ms** entre um elemento e o próximo (o topo
+  da faixa padrão do §6), total sempre abaixo de 500 ms.
+- **Motion blur seletivo:** blur de movimento **só no que passa
+  rápido** (elemento que atravessa a tela, corte com deslocamento,
+  lista que entra em cascata). Nunca no frasco, nunca no rosto da
+  Fabiana, nunca em movimento lento — blur em peça Premium parada
+  lê como erro de render e fere a Regra nº 4. Em FFmpeg, o efeito é
+  do elemento animado (ex.: `tmix`/blur direcional na camada), não
+  da cena inteira.
+- **Som só da nossa pasta:** efeito sonoro entra só se existir na
+  pasta de sons da MiMi e for o certo para a cena; se não tiver,
+  fica sem som. Nunca baixar efeito genérico para preencher —
+  silêncio limpo é melhor que som errado (combina com o Passos da
+  Moça dos Perfumes, narração manda).
+- Fontes citadas no reel (Bebas Neue, Inter, Space Grotesk,
+  Playfair Display, Montserrat, livres no Google Fonts) são
+  referência; a MiMi usa as fontes da marca, sem trocar por reel.
+
 ### Regra de ouro
 **Nunca linear para movimento espacial** — sempre curva de easing nomeada pela intenção (frear ao pousar = ease-out; sair ganhando velocidade = ease-in; quicar/overshoot = só micro-feedback de UI da loja, **nunca** em vídeo, frasco ou peça Premium — reel @igao.ia Dg8dUYwPPe9, 15/12/2026: o "quica" das skills oficiais do GSAP, MIT, fica no site via `animacao-gsap`; em reel manda a Regra nº 4, overshoot 0%). **Nunca só opacidade** numa mudança importante — combinar com posição ou escala. Teste anti-robô antes de entregar: se o elemento começa e para na mesma velocidade, ou pousa sem desacelerar, o easing está errado — corrigir a curva, não a duração.
 
