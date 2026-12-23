@@ -366,3 +366,24 @@ mecanismo que a estrutura já tem (não inventar número nem detalhe
 para caber na frase); registrar G + slot no POSTADOS, rotação do
 §5 vale igual. Execução em vídeo segue `edicao-video` e o preset
 de entrada da `motion-design`; aqui fica o banco e o mecanismo.
+
+## 10. Gancho de 4 peças (23/12/2026, reel @heliocosta.jr DhGpGFMIVbv)
+
+Método auditado e adaptado, funil "comenta ARSENAL" descartado.
+Toda abertura forte tem 4 peças: **sujeito** (quem), **ação** (o
+que fez), **objetivo** (onde chegou) e **contraste** (de onde
+saiu). A quarta peça acende a curiosidade e é a mais esquecida:
+sem ela ninguém sabe se o número é muito ou pouco. Número
+quebrado real passa mais confiança que redondo (estudo citado no
+reel). Na MiMi: número só real do catálogo/loja/POSTADOS, nunca
+inventado; contraste é preço, ml, fixação ou estoque verdadeiros.
+
+- **G128** "Eu saí do perfume de R$380 para o de 25ml que fixa igual" (contraste de preço real, conferir catálogo).
+- **G129** "Eu parei de reaplicar no meio do dia, e era um perfume só" (contraste de rotina, sem prometer fixação fora do catálogo).
+- **G130** "Eu vendia só o importado, hoje o árabe de 100ml sai primeiro" (só se for verdade da loja).
+- **G131** "Eu tinha 44 perfumes em estoque e escolhi um para o Natal" (número quebrado real do catálogo do dia).
+- **G132** "Eu troquei o frasco grande pelo de bolsa e não perdi presença" (ml real na peça).
+- **G133** "Eu errava a borrifada, hoje duas bastam" (contraste de técnica, Passos).
+Uso: abertura de Passos/reel narrado/carrossel; montar as 4
+peças antes de escrever, se faltar contraste o gancho não sai.
+Registrar G+slot no POSTADOS.
