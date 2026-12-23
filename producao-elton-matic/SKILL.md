@@ -125,3 +125,17 @@ app passar a exibir); ouvido do produtor e o QC final de kit novo.
 1. Kits/samples: `reborn-338-samples/drum-kits/index.json` (802 kits; 14 Especiais `listed:true`; comunidade sob demanda) + `ia-hard-kits`/`ia-dnb-kits`.
 2. MIDI stems: `reborn-338-samples/Midi/midi/` + `Midi/index.json`, `Midi/produtores-midi.json`, `Midi/stems-midi.json` (581 .mid).
 3. Patterns: `ia-patterns` + receitas `producao-*` do corpus.
+
+## Lote 1 Drive (23/12/2026) — kits e faixas da biblioteca
+
+Regra nova: cada RBS novo vira kit 808+909 próprio publicado antes
+da faixa. Lote 1 (EDMWorkFiles, 27 analisados): kits **Especial
+Subterraneo Drive 808/909** (hard) e **Especial Arp de Vidro Drive
+808/909** (techno), índice 812 kits, commit 239e5de
+(reborn-338-samples). Faixas DJ ~7min em your_files: *Subterraneo*
+152 BPM/266 compassos e *Arp de Vidro* 140 BPM/245, Sol menor,
+regra de ouro medida (gaps mult-8 = 0, clímax único escalonado),
+chunks MBUS/MSTR/VSTR por canal/voz, RKIT/GLOB gate PASS, provas
+MP3 −11,1/−10,2 LUFS TP −0,69/−0,78. Detalhe de papéis/agrupamento:
+`ia-estilos` § Lote 1 executado; drums: `producao-drums-808-909`.
+Não subiu para rb-songs (ordem do lote).

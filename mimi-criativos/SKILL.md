@@ -103,3 +103,118 @@ J'adore (Brand Collection No. 007, 25ml, R$70 — conferir catálogo antes de re
 
 ### Aceite
 Storyboard aprovado no papel, foto-modelo real, dados do catálogo, POSTADOS limpo para aquele gancho, QC 0 falhas, legenda voz Fabiana 1ª pessoa + 4 links. Comando pronto para pedir a peça: `comandos-muse-mimi` Bloco 2 (26–50), ex. 30 (v5), 31/32 (Tweet), 44 (reel de perfume).
+
+## Storymodel e storyboard profissional (23/12/2026)
+
+Ordem do Elton 23/12: buscar no GitHub skills/repos de storymodel de
+pessoas, produtos e objetos e adicionar à skill de criativos, depois
+de reprovar o storyboard dos reels skate como "horroroso". Fluxo
+obrigatório dele: storymodel primeiro, roteiro, storyboard seguindo o
+roteiro, vídeo com base nos dois. Skill dona da prancha da Fabiana:
+`storymodel` (tipo 46); esta seção é o método geral pessoa/produto/
+objeto + storyboard de produção.
+
+### Fontes GH auditadas (23/12/2026, método adaptado, nada copiado)
+- `OYYH-Apple/video-storyboard-generator` (MIT, 82★, ativo): skill
+  Claude de storyboard profissional — tipos de vídeo com duração/
+  ritmo, gramática de câmera (6 movimentos base, 20+ cinematográficos
+  com emoção), composição (terços, moldura, escala de planos),
+  regra de teto de duração por plano e checagem lógica entre planos
+  antes de gerar. **Entra o método:** plano com câmera+composição+
+  emoção declarados e checagem de continuidade antes do render.
+- `beatra-ai/ai-storyboard-generator-skill` (MIT-0, 19★, ativo):
+  brief/roteiro → shot list prática + 1–4 keyframes, mesmo personagem
+  e produto em todos os quadros. Render exige conta/créditos Beatra:
+  **não entra a ferramenta**, entra o método shot list + keyframe
+  com identidade travada entre quadros.
+- `talvanes/character-turnaround-sheets` (MIT, 7★, ativo, com testes):
+  folha de modelo por perfil travado único — hero, turnaround
+  frente/3-4/perfil/costas + grade de rostos, troca de figurino sem
+  trocar identidade, lista "Avoid" automática contra deriva (rosto
+  muda, acessório migra, tom de pele desloca). **Entra o método:**
+  perfil travado + referência da imagem anterior a cada passo +
+  lista de proibidos por prancha.
+- `liangdabiao/Seedance2-Storyboard-Generator` (3.124★, sem licença)
+  e `dacnay816y62-hub/cinema-dna-21x9x3` (1.782★, sem licença):
+  populares, mas sem licença = só leitura de método geral, sem
+  cópia de texto/código/prompt; dependem de gerador externo.
+  Referência, não fonte.
+- `muse-collective-26/muse-character-sheet` (12★, sem licença):
+  nó ComfyUI de folha 5 poses com confirmar/refazer. Sem licença e
+  fora da nossa rota Python-first: referência do gesto
+  confirmar/refazer painel a painel, nada instalado.
+- Busca "product storyboard" no GH não achou repo sério (0★, parado):
+  storymodel de produto é método nosso, abaixo, a partir da foto
+  real — nenhum repo externo substitui a Regra nº 0.
+Nada foi instalado (find-skills é descoberta; instalação só com
+ordem nomeada). Nenhum código malicioso confirmado nos auditados;
+o bloqueio foi licença/custo, não segurança.
+
+### Storymodel de pessoa (Fabiana)
+- Fonte real primeiro: fotos de ensaio dela; identidade inventada
+  não é a Fabiana. Prancha 12–20 painéis numerados, figurino e luz
+  únicos, fundo neutro (padrão: Model Study 20 cenas, 13/12).
+- Perfil travado escrito uma vez (rosto, cabelo, corpo, figurino,
+  acessórios) e repetido em todo prompt/painel; cada geração nova
+  recebe a imagem anterior aprovada como referência.
+- Lista "Avoid" da prancha: rosto diferente, acessório que migra,
+  tom de pele deslocado, mão deformada, texto na imagem.
+- Troca de figurino/cenário muda só isso; identidade não muda.
+  Painel reprovado refaz só ele (confirmar/refazer), nunca a prancha
+  inteira sem necessidade.
+
+### Storymodel de produto (perfume)
+- Foto real do frasco é a identidade: exatamente igual, rótulo
+  legível, cor e forma intactos (QC nº 0). Sem foto real: parar e
+  avisar, nunca gerar frasco parecido (rejeitado 4x no J'adore 3D).
+- Prancha do produto: frasco inteiro frente, 3/4, detalhe do
+  rótulo, detalhe da tampa, frasco com caixa, escala na mão/mesa,
+  recorte limpo para integração. Foto quadrada em cena vertical:
+  compor cenário em volta, nunca cortar caixa/frasco na lateral
+  (erro da v1 skate, 23/12).
+- Perfil travado do produto: nome, ml, preço, notas e estoque só do
+  `catalogo-perfumes`; sem nome de marca designer na peça.
+
+### Storymodel de objeto/cena
+- Objetos de cena (pedra, flor, fruta, mesa, fundo) têm prancha
+  própria quando repetem entre peças: mesmo objeto, mesma luz,
+  ângulos úteis. Objeto nunca rouba o protagonismo do frasco nem
+  entra aleatório: cada objeto justifica nota, estação ou ocasião
+  do catálogo.
+
+### Storyboard profissional (o padrão que substitui o reprovado)
+Cada cena é um painel 9:16 com composição real desenhada/montada
+(frasco/pessoa integrados no cenário, não retângulo com texto) e,
+ao lado ou abaixo, a ficha da cena:
+1. Número da cena e tempo (início–fim, duração do plano).
+2. Plano e câmera: escala (geral/médio/close/detalhe), movimento
+   com seta no painel (dolly, zoom suave, parado), emoção do plano.
+3. Ação em uma frase e texto exato que aparece na tela (≤8 palavras
+   na frase principal, nunca sobre frasco/rosto).
+4. Áudio: narração exata ou silêncio/música da pasta da MiMi.
+5. Transição para a próxima cena (corte seco, dissolve 0,5s).
+Antes de renderizar: checagem lógica entre cenas — continuidade de
+luz/figurino/geografia, teto de duração por plano, gancho nos
+primeiros 3s, produto visível cedo sem mostrar preço fora do slide
+dele, CTA só no fecho. Storyboard aprovado em still pelo Elton
+antes do vídeo; vídeo nasce do storyboard, não o contrário.
+
+### Checklist QC visual (storymodel/storyboard/vídeo)
+- [ ] Identidade travada: pessoa/frasco iguais em todos os painéis.
+- [ ] Frasco inteiro, rótulo legível, nada cortado na lateral.
+- [ ] Cena integrada, sem colagem e sem fundo borrado de si mesmo.
+- [ ] Texto fora do frasco/rosto, legível, preço/ml/notas do catálogo.
+- [ ] Câmera declarada por cena, movimento suave contínuo 0,75x,
+      sem balanço/tremor (Regra nº 4).
+- [ ] Tempos somam a duração alvo; gancho 0–3s; CTA só no fecho.
+- [ ] Metadados MiMi, sem metadado de IA (Regra nº 3).
+
+### O que NÃO fazer (erro registrado 23/12)
+- Grade de caixas com texto chamando de storyboard: painel sem
+  composição real reprova no olho do Elton, mesmo com tempos certos.
+- Vídeo antes do storyboard aprovado, ou storyboard feito depois
+  para justificar o vídeo.
+- Recorte vertical que corta caixa/frasco, colagem evidente,
+  tipografia fraca nos tiles.
+- Instalar skill/repo externo direto da busca, copiar prompt de
+  repo sem licença, ou mandar peça para serviço pago sem ordem.

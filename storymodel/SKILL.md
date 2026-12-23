@@ -121,4 +121,6 @@ texto copiado:
 `prompts-mimi` (dialetos por modelo e folha de referência), `boa-noite`
 (Formato A nasceu de storymodel), `imagem-ia` e `master-criacao-imagem`
 (rotas de geração), `edicao-video` (planos e movimento), `qc` (Regras
-0–4), `catalogo-perfumes` (dado do perfume, sempre).
+0–4), `catalogo-perfumes` (dado do perfume, sempre),
+`mimi-criativos` § Storymodel e storyboard profissional (23/12/2026:
+fontes GH auditadas, método pessoa/produto/objeto e checklist QC).
