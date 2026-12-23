@@ -146,9 +146,15 @@ objeto + storyboard de produção.
 - Busca "product storyboard" no GH não achou repo sério (0★, parado):
   storymodel de produto é método nosso, abaixo, a partir da foto
   real — nenhum repo externo substitui a Regra nº 0.
-Nada foi instalado (find-skills é descoberta; instalação só com
-ordem nomeada). Nenhum código malicioso confirmado nos auditados;
-o bloqueio foi licença/custo, não segurança.
+Instalação (ordem do Elton 23/12 18:59, "pode instalar todas, as
+sem licença também"): os 6 repos estão isolados em
+`~/workspace/tools/storymodel-skills/` (README lá com estado de
+cada um). MIT/MIT-0 livres; Beatra inerte sem conta/chave (render
+pago, nada gasto); muse-character-sheet é nó ComfyUI sem modelo
+baixado. SEM LICENÇA (Seedance2, cinema-dna, muse-character-sheet):
+uso local pessoal apenas, NUNCA copiar código/texto/prompt deles
+para skill nossa, repo público, Drive ou backup. Auditoria
+estática: nenhum código malicioso/obfuscado confirmado.
 
 ### Storymodel de pessoa (Fabiana)
 - Fonte real primeiro: fotos de ensaio dela; identidade inventada
