@@ -534,3 +534,14 @@ MIT, sem código malicioso/ofuscado confirmado, rede zero na geração,
 upload Gemini opcional desligado. Veredito técnico era instalar
 isolado com condições, mas o Elton decidiu: **"Não instala, fica só
 a análise"**. Não instalar sem nova ordem nomeada dele.
+
+## Virality Predictor (Higgsfield) — teste encerrado 23/12/2026
+
+Reel @blackdarketing DgUiBQEiwyK dizia grátis; na página
+(higgsfield.ai/apps/virality-predictor) a FAQ diz que é só para
+planos pagos. Teste tentado com reel já postado da MiMi (Euphoria
+20/12, 15s; real: 11 views, média 5s, skip 80% nos 3s, 0
+interações) travou no login, sem conta salva. Elton: "Não tenho,
+encerra o teste sem criar conta". Não criar conta nem assinar por
+isso; nota de viralidade é previsão, QC + POSTADOS + insights
+reais seguem sendo a verdade da casa.
