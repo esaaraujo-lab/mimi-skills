@@ -496,3 +496,34 @@ Armadilha: quota de disco da VM estoura fácil (src/ com 161 GB de
 targets); instalação só andou após limpar target regenerável de
 frente limpa/pushada (auditoria-fase1, 28 GB, regra de limpeza
 20/12). torch/test+include removidos do venv para caber.
+
+## Earshot + mg-styles-15 — auditoria 23/12/2026 (reels @falandonerd DhRIn99BjbH e @dongeeexplicapt Dgdrvf2oNzG)
+
+Funis "comenta ESTÚDIO/ANIMAR" descartados. Nada instalado sem
+auditoria de código + ordem nomeada do Elton.
+
+- **Earshot (Leonxlnx/earshot, MIT): candidato real a fonte da
+  pasta de sons da MiMi.** Python CPU, sem modelo de áudio: catálogo
+  de 922 designs em 384 famílias (UI, foley, ambientes, filme/motion,
+  drums), realistas aprendidos de gravações em domínio público e
+  reconstruídos em código; só números no repo, som renderizado na
+  hora. Tudo que renderiza é livre para uso comercial, sem crédito.
+  Instalação só pelo GitHub (`pip install "earshot @
+  git+https://github.com/Leonxlnx/earshot"`; o nome no PyPI é outro
+  projeto). Ressalvas: muitos sons novos medidos mas ainda não
+  julgados por ouvido humano — ouvido do Elton é o QC; função de
+  "ouvir" com upload (`earshot llm --yes-upload`) NÃO usar com
+  áudio da operação. Encaixe: alimenta a regra "som só da nossa
+  pasta ou silêncio" da `motion-design` (preset 23/12) — gerar,
+  aprovar no ouvido, guardar na pasta; nunca som genérico direto
+  na peça.
+- **mg-styles-15 (Vincentwei1021/mg-styles-15, MIT): banco de
+  referência de estilo, não instalação.** 15 filmes de 10s em
+  código (SVG/Canvas/WebGL/Three.js, Blender só no 3D), prompt
+  completo + fonte + renderer headless Chrome/ffmpeg + rubric de
+  crítica por estilo. Fontes tipográficas fora do repo (licenças
+  próprias) e site de ~560 MB — não clonar inteiro na VM. Estilos
+  que conversam com a MiMi Premium: line art, liquid motion,
+  aurora glass, variety captions 9:16; os demais (pixel, bauhaus,
+  cel boil) são referência distante. Uso: ficha no banco E# da
+  `edicao-video`, método adaptado, nunca copiar filme/prompt.
