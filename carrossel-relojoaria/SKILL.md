@@ -5,9 +5,9 @@ description: Post de perfume na página Relojoaria Store Shop (Facebook) — car
 
 # Carrossel Relojoaria — MAISON de MiMi na Relojoaria Store Shop
 
-> **CONGELADO (Elton, 15/12/2026; pausado desde 13/12/2026):** sem postagens nem crons na Relojoaria até ordem expressa de retomada. Skill mantida como registro/procedimento.
+> **CONGELADO (o dono, 15/12/2026; pausado desde 13/12/2026):** sem postagens nem crons na Relojoaria até ordem expressa de retomada. Skill mantida como registro/procedimento.
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 >
 > Tipo 16 do índice `mimi-criativos/TIPOS-POSTAGEM.md`. Criada em 02/12/2026 (P5) a partir do script `~/workspace/qc/gerados/relojoaria-ads/daily_relojoaria.py` e do plano semanal `~/workspace/goals/postagens-di-rias-na-relojoaria/files/PLANO-SEMANA-03-06-12.md`.
 
@@ -60,7 +60,7 @@ Para criar um gancho novo: 2 linhas curtas, paralelismo relógio → perfume (te
 ### Rotação — o que entra na fila
 
 
-Decisão do Elton (02/12/2026): **2 peças por dia nos slots fixos de 12h e 19h, mais 2 intermediárias às 15h e 17h** (um feminino e um masculino por dia nas intermediárias). A rotação (no `daily_relojoaria.py`, função `choose_next`) é:
+Decisão do dono (02/12/2026): **2 peças por dia nos slots fixos de 12h e 19h, mais 2 intermediárias às 15h e 17h** (um feminino e um masculino por dia nas intermediárias). A rotação (no `daily_relojoaria.py`, função `choose_next`) é:
 
 1. **Em estoque** (qty > 0) — sem estoque não entra.
 2. **R$250+ primeiro** (preço decrescente); depois o resto em estoque.
@@ -82,7 +82,7 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 
 - **Plano semanal:** ver `~/workspace/goals/postagens-di-rias-na-relojoaria/files/PLANO-SEMANA-03-06-12.md` (canônico da semana 03–06/12/2026, com os buracos por falta de foto real).
 - **Preparação semanal:** aos domingos 18:00 (cron `semana-relojoaria`) — plano semanal + peças da semana seguinte. Os crons diários por slot só publicam a peça já preparada do dia; **sem peça, o slot fica em silêncio**.
-- **Atenção:** os crons da Relojoaria **não consultam os marcadores de aprovação** em `~/workspace/qc/aprovacoes/` (ponto cego B5 do INDICE-SISTEMA) — a trava é a peça preparada + a aprovação do Elton no momento da publicação.
+- **Atenção:** os crons da Relojoaria **não consultam os marcadores de aprovação** em `~/workspace/qc/aprovacoes/` (ponto cego B5 do INDICE-SISTEMA) — a trava é a peça preparada + a aprovação do dono no momento da publicação.
 
 ### Publicação — via Business Suite
 
@@ -91,7 +91,7 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 2. Publicar pelo **Business Suite**, trocando o contexto para **Relojoaria StoreShop** (portfólio relogiosimportados011).
 3. No seletor "Postar em": **só a página Relojoaria StoreShop**. **Desmarcar o Instagram @relogiosimportados011** — ele não é o @maison.demimi e não deve receber o post.
 4. Post de **várias fotos** (4 imagens), só no Facebook — não é carrossel do Instagram.
-5. **Nunca publicar sem a aprovação do Elton no momento.**
+5. **Nunca publicar sem a aprovação do dono no momento.**
 
 ### Peças publicadas em 02/12/2026 (referência)
 
@@ -113,10 +113,10 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 ### Como criar uma peça nova
 
 
-1. Pedir ao Elton: foto real do produto (sem ela, parar — Regra nº 0) e confirmar preço/ml/estoque no catálogo.
+1. Pedir ao dono: foto real do produto (sem ela, parar — Regra nº 0) e confirmar preço/ml/estoque no catálogo.
 2. Adicionar o perfume nos mapas `PHOTO` (foto real verificada no disco + recorte do detalhe) e `COPY` (nome, superlativo e frase curta tirados da descrição do catálogo, causa em 2 linhas) do `daily_relojoaria.py` — nunca inventar nota, preço, ml ou fixação.
 3. Rodar o script (`python3 ~/workspace/qc/gerados/relojoaria-ads/daily_relojoaria.py [--data AAAA-MM-DD] [--slot 1200|1900]`), que monta os 4 slides, escreve a legenda, verifica o EXIF MiMi e registra no POSTADOS como "pronto sem data".
-4. Enviar ao Elton para aprovação. Nada é publicado sem ele aprovar — a publicação é via Business Suite, só na página Relojoaria, com @relogiosimportados011 desmarcado.
+4. Enviar ao dono para aprovação. Nada é publicado sem ele aprovar — a publicação é via Business Suite, só na página Relojoaria, com @relogiosimportados011 desmarcado.
 
 ### Arquivos de referência
 
@@ -129,7 +129,7 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 
 
 - **Regras nº 0–3 do QC:** imagem modelo, padrão J'adore, nunca colagem, metadados da MiMi — ler o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` antes de criar.
-- Nunca inventar frasco, notas, ml, preço ou frase. Nunca publicar sem aprovação do Elton.
+- Nunca inventar frasco, notas, ml, preço ou frase. Nunca publicar sem aprovação do dono.
 - **Regra 6:** nunca nome de grife designer (só o nome do perfume; marca, só as árabes — Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf) e nunca o CTA "comenta X que eu te mando o link".
 - **Regra 12 — os 4 links, nesta ordem, em TODA legenda:** Instagram https://www.instagram.com/maison.demimi, loja https://fabiana.eu.org, Marketplace da loja https://www.facebook.com/marketplace/profile/100008582951979/, loja no Facebook https://www.facebook.com/mimi.mimostore — mais o WhatsApp (11) 95854-6078.
 
@@ -146,10 +146,10 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 ## Enriquecimento operacional (13/12/2026)
 
 ### Pausa vigente e retomada — ganho desta seção é não postar por engano
-1. **Pausada por ordem do Elton em 13/12/2026** ("Pausa as postagens da Relojoaria por enquanto"): crons dos slots e da preparação semanal desativados. Nada nesta skill autoriza retomar, preparar fila ou publicar — retomada só com ordem expressa dele.
-2. Antes de qualquer retomada, conferir nesta ordem: login da página funcionando (o bloqueio era login rejeitado; só o Elton tem acesso), Marlon alinhado para responder comentários, fila reconferida no POSTADOS (perfume já usado lá não volta) e estoque/preço pelo slug no catálogo do dia.
+1. **Pausada por ordem do dono em 13/12/2026** ("Pausa as postagens da Relojoaria por enquanto"): crons dos slots e da preparação semanal desativados. Nada nesta skill autoriza retomar, preparar fila ou publicar — retomada só com ordem expressa dele.
+2. Antes de qualquer retomada, conferir nesta ordem: login da página funcionando (o bloqueio era login rejeitado; só o dono tem acesso), Marlon alinhado para responder comentários, fila reconferida no POSTADOS (perfume já usado lá não volta) e estoque/preço pelo slug no catálogo do dia.
 3. Regra mais estrita que a MiMi continua: só em estoque entra; esgotado nunca posta aqui, nem sem preço. Gancho de relógio inédito, sem preço nos slides, preço só na legenda.
-4. Publicação continua manual via Business Suite, só na página Relojoaria, Instagram @relogiosimportados011 desmarcado, aprovação do Elton no momento — crons não consultam marcadores, então peça preparada não é autorização.
+4. Publicação continua manual via Business Suite, só na página Relojoaria, Instagram @relogiosimportados011 desmarcado, aprovação do dono no momento — crons não consultam marcadores, então peça preparada não é autorização.
 
 ### Exemplo da casa (referência histórica, não fila)
 Royal Blend Nero (100ml, R$380 — conferir catálogo) e Lattafa Asad Bourbon (100ml, R$375 — conferir catálogo) foram as peças de 02/12; servem de padrão de gancho/legenda, não voltam para a fila.

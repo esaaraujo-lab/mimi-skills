@@ -5,11 +5,11 @@ description: Carrossel de bom dia da MAISON de MiMi — feed 1080x1350, 3 slides
 
 # Carrossel Bom Dia — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 
 ## 1. O que é
 
@@ -24,7 +24,7 @@ Carrossel de feed do slot diário de bom dia (**07:30**), 3 slides em 1080x1350:
 
 ### Formato
 
-- **Carrossel feed 1080x1350, 3 slides.** Modelo aprovado pelo Elton em 01/12/2026 01:00: `~/workspace/qc/gerados/bom-dia-01-12-jadore/` (J'adore).
+- **Carrossel feed 1080x1350, 3 slides.** Modelo aprovado pelo dono em 01/12/2026 01:00: `~/workspace/qc/gerados/bom-dia-01-12-jadore/` (J'adore).
 
 ### Referências em ~/workspace/qc/
 
@@ -47,7 +47,7 @@ Carrossel de feed do slot diário de bom dia (**07:30**), 3 slides em 1080x1350:
 3. Slide 1: foto padrão J'adore + "Bom dia!" + nome do perfume + a frase-canônica DELE (a do v5/causa dele — nunca a frase de outro perfume; cada perfume tem a sua; se não tem frase própria, criar uma nova na voz da Fabiana e registrar no POSTADOS).
 4. Slide 2: as 3 notas principais do catálogo (uma por linha olfativa: saída/coração/fundo) + preço/ml no rodapé — **só se estiver em estoque**.
 5. Slide 3: frase nova de bom dia (nunca repetir a do modelo nem a de outro dia — conferir POSTADOS) + subfrase + CTA WhatsApp + site.
-6. Metadados da MiMi (Regra nº 3), QC (`qc_check.py --tipo carrossel`), enviar ao Elton para aprovação. Nada é publicado nem agendado sem ele aprovar.
+6. Metadados da MiMi (Regra nº 3), QC (`qc_check.py --tipo carrossel`), enviar ao dono para aprovação. Nada é publicado nem agendado sem ele aprovar.
 
 ### Legenda
 

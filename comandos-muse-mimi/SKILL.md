@@ -1,6 +1,6 @@
 ---
 name: comandos-muse-mimi
-description: 125 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), Muse estrategista (115–120), Pré-postagem em 5 pedidos (121–125), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o Elton quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
+description: 125 comandos prontos para colar no Muse (Meta AI) e alavancar o Instagram da MAISON de MiMi — Posicionamento (01–25), Conteúdo (26–50), Alcance (51–75), Vender no Insta (76–100), Recomendação para quem não segue (101–107), Atalhos de crescimento (108–114), Muse estrategista (115–120), Pré-postagem em 5 pedidos (121–125), todos reescritos para loja de perfumes com a voz da Fabiana. Use quando o dono quiser ideias, roteiros, legendas, respostas de DM ou plano semanal gerados pelo Muse, sem sair das regras da MiMi.
 ---
 
 # Comandos do Muse — MAISON de MiMi
@@ -15,7 +15,7 @@ description: 125 comandos prontos para colar no Muse (Meta AI) e alavancar o Ins
 >
 > As regras de lá valem por cima de qualquer comando desta skill.
 > Esta skill só escreve comandos. Ela **não publica** nada e **não gera** imagens:
-> todo texto gerado pelo Muse espera a aprovação do Elton e a conferência no
+> todo texto gerado pelo Muse espera a aprovação do dono e a conferência no
 > catálogo antes de ir ao ar.
 
 ## 1. O que é
@@ -92,7 +92,7 @@ Cloudflare/bloqueio). Por isso os 100 comandos desta skill são
 **reconstruções fiéis**: cada um cobre um tópico verificado do mapa dos dois
 carrosséis, com o texto completo vindo do artigo Forbia quando o tópico
 coincide, e o resto escrito do zero no padrão MiMi. Não é transcrição
-literal do infográfico — se o Elton conseguir o material original no DM do
+literal do infográfico — se o dono conseguir o material original no DM do
 @aceleraia.ia, os comandos podem ser confrontados e ajustados um a um.
 
 ## 3. Como usar
@@ -127,7 +127,7 @@ literal do infográfico — se o Elton conseguir o material original no DM do
   `https://fabiana.eu.org` ·
   `https://www.facebook.com/marketplace/profile/100008582951979/` ·
   `https://www.facebook.com/mimi.mimostore`
-- **Nada sai sem o OK do Elton.** Publicar, agendar, responder DM e mandar
+- **Nada sai sem o OK do dono.** Publicar, agendar, responder DM e mandar
   mensagem só depois da aprovação dele, peça por peça.
 - **Sem depoimento inventado:** depoimento só com autorização escrita da
   cliente. Sem foto real do produto, não há peça (Regra nº 0).
@@ -335,7 +335,7 @@ literal do infográfico — se o Elton conseguir o material original no DM do
 
 **86 — Follow-up pós-compra.** "Escreva uma mensagem curta de pós-compra para quem comprou [perfume] há [nº] dias na MAISON de MiMi, perguntando como está sendo a experiência. Para quem já elogiou antes, escreva também um pedido de depoimento com 2 perguntas simples. Eu aprovo antes de enviar."
 
-**87 — Respostas padrão do atendimento.** "Guarde as informações oficiais da MAISON de MiMi: preço, prazo, formas de pagamento, horário de atendimento e links. Escreva as 10 perguntas mais prováveis das clientes e a resposta de cada uma, usando só essas informações. Se a pergunta não tiver resposta, escreva 'não sei, confirmar com o Elton'."
+**87 — Respostas padrão do atendimento.** "Guarde as informações oficiais da MAISON de MiMi: preço, prazo, formas de pagamento, horário de atendimento e links. Escreva as 10 perguntas mais prováveis das clientes e a resposta de cada uma, usando só essas informações. Se a pergunta não tiver resposta, escreva 'não sei, confirmar com o dono'."
 
 **88 — Anúncio Meta.** "Escreva 3 variações de anúncio para o Instagram da MAISON de MiMi sobre [perfume em estoque]: texto principal de até 125 caracteres, título de até 27 caracteres e chamada para o WhatsApp. Sugira a segmentação (quem ver) e me diga o que não prometer. Nada vai ao ar sem a minha aprovação."
 
@@ -476,7 +476,7 @@ literal do infográfico — se o Elton conseguir o material original no DM do
 | Domingo | Vender + revisar | 82 (lançamento/lote) + 93 (resumo de vendas) + 100 (revisão, 1×/mês) |
 
 Rotina diária sugerida (comandos que viram rotina no Muse): segunda 08h → 26;
-todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton.
+todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do dono.
 
 ## 11. O que foi descartado e por quê
 
@@ -487,9 +487,9 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
 | Prompts de "cresça 10 mil seguidores em 7 dias" / promessa de resultado | Promessa sem prova. Nenhum comando promete número de seguidor, venda ou alcance. |
 | Depoimento e prova social prontos ("copie este depoimento") | **Depoimento inventado é proibido.** Comandos 13, 83 e 94 só usam relato real com autorização escrita. |
 | Ofertas com preço de perfume sem estoque | **Sem estoque = sem preço.** Comandos 80, 82, 84, 88–90 e 92 só usam perfume com quantidade maior que zero no catálogo. |
-| Segmentação de anúncio paga sem aprovação | Anúncio (88) é só rascunho: nada vai ao ar sem o OK do Elton e sem ele definir verba. |
+| Segmentação de anúncio paga sem aprovação | Anúncio (88) é só rascunho: nada vai ao ar sem o OK do dono e sem ele definir verba. |
 | Sorteio com "comente e marque 3 amigos" | CTA proibido + mecânica que o Instagram pode limitar. Sorteio (56) usa seguir + salvar + marcar 1 amiga. |
-| Comandos que pedem para o Muse publicar sozinho | **Nada sai sem o OK do Elton.** Todos os comandos de publicação pedem aprovação peça por peça. |
+| Comandos que pedem para o Muse publicar sozinho | **Nada sai sem o OK do dono.** Todos os comandos de publicação pedem aprovação peça por peça. |
 | Prompts genéricos de "empresa" sem adaptação | Reescritos com loja, perfumes, Fabiana, WhatsApp e grade da MiMi; o genérico não serve. |
 | Promessa "mostrar o perfil pra 100 mil pessoas" e resultados de alunos (124 mil contas, 516 mil seguidores) | Promessa de alcance e depoimento de terceiros sem prova. O Bloco 5 usa o método (sinais, intenção, QMN), nunca o número. |
 | CTA "comenta 3210 que eu te mando" (slides 6, 8 e 11 do carrossel da Camila) | **Regra 6 — proibido sem exceção.** Trocado por salvar, marcar amiga, DM ou WhatsApp em todos os comandos. |
@@ -533,6 +533,6 @@ todo dia 18h → 77; sexta 10h → 78. Toda rotina só entrega com o OK do Elton
   (`https://conteudos.forbia.com.br/6060`, convertido em
   `~/workspace/tools/pdf-to-md/converted/6060.md`): texto integral das áreas
   Instagram e conteúdo (11–20) e Vendas e atendimento (21–30).
-- Criada 08/12/2026 a pedido do Elton ("Faça a skill", após ele mandar o link
+- Criada 08/12/2026 a pedido do dono ("Faça a skill", após ele mandar o link
   do @aceleraia.ia). Backup no Drive/GitHub **pendente** — disco com problema
   de cota na criação; rodar o sync depois.

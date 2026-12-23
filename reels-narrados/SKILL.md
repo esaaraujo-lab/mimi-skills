@@ -5,12 +5,12 @@ description: Reels narrados da MAISON de MiMi — vídeos verticais 9:16 com nar
 
 # Reels Narrados — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens/vídeos enviados pelo Elton para `~/workspace/qc/` são APROVADOS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens/vídeos enviados pelo dono para `~/workspace/qc/` são APROVADOS e são o padrão de referência.
 
 ## 1. O que é
 
@@ -48,26 +48,26 @@ Reels verticais 9:16 com narração em português (voz da Fabiana), rotina e his
 - Abertura com a imagem hero (foto real do produto, padrão J'adore — bege só no padrão J'adore; peças novas abrem na base azul #1A2E5A, 60-30-10) como primeiro frame.
 - Narração em português, vendendo o que o perfume CAUSA, não o frasco (Regra do BRAND-CONTEXT).
 - Narração com a voz clonada da Fabiana (MiniMax, conta pessoal — autorizado por ela em 02/12/2026): o áudio é fundido com o vídeo narrador e o vídeo final leva os metadados da MiMi (título/artista/copyright "Maison de MiMi").
-- **Voz cruzada Aria/Helio (nov #14, aplicada por ordem do Elton 13/12/2026):** nos Reels narrados em POV do desejo, perfume masculino → voz feminina sensual (Aria, voz da MiMi); perfume feminino → voz masculina sensual e provocante (Helio); unissex → Aria (padrão da marca). A voz é a pessoa que sente o perfume no outro ("quando ele passa, eu sinto...") e o texto da narração acompanha esse POV. Tom sensual e elegante, nunca vulgar (regras do Instagram). Convive com a voz clonada da Fabiana: dicas/verdades/conselhos seguem na voz dela; a cruzada é o formato POV. Não altera a voz de conversa da Muse.
+- **Voz cruzada Aria/Helio (nov #14, aplicada por ordem do dono 13/12/2026):** nos Reels narrados em POV do desejo, perfume masculino → voz feminina sensual (Aria, voz da MiMi); perfume feminino → voz masculina sensual e provocante (Helio); unissex → Aria (padrão da marca). A voz é a pessoa que sente o perfume no outro ("quando ele passa, eu sinto...") e o texto da narração acompanha esse POV. Tom sensual e elegante, nunca vulgar (regras do Instagram). Convive com a voz clonada da Fabiana: dicas/verdades/conselhos seguem na voz dela; a cruzada é o formato POV. Não altera a voz de conversa da Muse.
 - Morning Routine: progressão em % ao longo do vídeo (0% → 100%), com os slides de progresso como apoio visual.
 - **Variante "Virada" (sazonal) do Morning Routine** — os % marcam a transformação do cenário, não a rotina: 0% cena neutra ("Um dia comum. Nada de especial.") → ~60% a virada ("É hora de virar." — o cenário sazonal entra: árvore de Natal, neve) → 100% cena transformada ("Pronta para a festa."). O frasco fica fixo no mesmo lugar o vídeo todo; só o cenário muda. Referência: Coco — Virada de Natal (`reels/virada-natal-coco/`, 24,3s, sem estoque, sem preço). Para uma virada nova: outro perfume + outra data/estação (nunca repetir Coco/Natal — conferir POSTADOS), 3 beats com as mesmas marcas de %.
 - Legenda padrão criada para o vídeo do corredor (arquivo `reels/video-legenda-pedido/legenda.txt`): "Tem lugar que a gente entra e já sabe: aqui tem um cheiro que é a sua cara. ✨ / Na MAISON de MiMi, cada prateleira é uma história — Brand Collection 25ml e os perfumes árabes mais marcantes, do doce ao intenso, do dia a dia à festa. / Vem encontrar o seu: fabiana.eu.org — link na bio. / #maisondemimi #perfumesarabes #brandcollection #perfumeimportado" + os 4 links da regra 12 no fim. **Atenção: a legenda original criada trazia a frase "Comenta PERFUME que eu te mando o link por DM" — essa frase foi REMOVIDA aqui porque a regra 6 do BRAND-CONTEXT proíbe pedir "comenta X que eu te mando o link". Não reutilizar a versão original. PENDENTE (fora desta skill): o arquivo `legenda.txt` no QC ainda contém a frase original e precisa da mesma correção.**
 
 ### 3.4 Como criar um novo Reel narrado
 
-1. Pedir ao Elton: foto real do produto, roteiro/narração (ou o tema), notas, ml, preço e a duração pretendida. Sem a foto modelo, parar e avisar.
+1. Pedir ao dono: foto real do produto, roteiro/narração (ou o tema), notas, ml, preço e a duração pretendida. Sem a foto modelo, parar e avisar.
 2. Storyboard em 5 beats antes de gerar qualquer imagem (BRAND-CONTEXT, regra 3).
 3. Gerar a hero e as variações a partir da foto modelo, sem texto na imagem; o vídeo usa a hero como primeiro frame.
 4. Narrar em português (voz clonada da Fabiana via MiniMax, conta pessoal), vender a causa/sensação, conferir preço/ml/notas; fundir o áudio com o vídeo narrador.
-5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
+5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, e enviar ao dono para aprovação. Nada é publicado sem ele aprovar.
 
 ## 4. Regras do QC que se aplicam
 
-- **Regras nº 0–4 do QC** — ver o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` (`~/workspace/qc/REGRAS.md`): nº 0 imagem modelo (todo Reel deriva da foto real; sem foto modelo, parar e avisar; nunca escrever texto na imagem gerada); nº 1 padrão J'adore (bege só no padrão J'adore — a base das peças novas é o azul #1A2E5A, 60-30-10); nº 2 nunca colagem; nº 3 metadados da MiMi (para vídeo, título/artista/copyright "Maison de MiMi" — nunca marca de gerador de IA); nº 4 movimento em vídeo (a imagem não se movimenta — nada de zoom, pan, slide-in, rotação, jitter, passo marcado ou balanço; **exceção: o Ken Burns com easing — zoom suave + deriva — aprovado pelo Elton em 03/12/2026 no reel v2, ver skill `reels-transicoes`**; o proibido é o pan lateral, o vai-e-vem e o tremor).
+- **Regras nº 0–4 do QC** — ver o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` (`~/workspace/qc/REGRAS.md`): nº 0 imagem modelo (todo Reel deriva da foto real; sem foto modelo, parar e avisar; nunca escrever texto na imagem gerada); nº 1 padrão J'adore (bege só no padrão J'adore — a base das peças novas é o azul #1A2E5A, 60-30-10); nº 2 nunca colagem; nº 3 metadados da MiMi (para vídeo, título/artista/copyright "Maison de MiMi" — nunca marca de gerador de IA); nº 4 movimento em vídeo (a imagem não se movimenta — nada de zoom, pan, slide-in, rotação, jitter, passo marcado ou balanço; **exceção: o Ken Burns com easing — zoom suave + deriva — aprovado pelo dono em 03/12/2026 no reel v2, ver skill `reels-transicoes`**; o proibido é o pan lateral, o vai-e-vem e o tremor).
 - **Regra 6 do BRAND-CONTEXT:** nunca pedir "comenta X que eu te mando o link" — CTAs permitidos: salvar, marcar uma amiga, chamar no DM ou no WhatsApp (11) 95854-6078, ver no site fabiana.eu.org.
 - **Regra 11:** perfume sem estoque vai sem preço em lugar nenhum; CTA "chama no DM ou no WhatsApp (11) 95854-6078".
 - **Regra 12:** toda postagem termina com os 4 links (Instagram, loja, Marketplace, Facebook), nesta ordem.
-- Nunca inventar frasco, notas, ml ou preço. Nunca publicar sem aprovação do Elton.
+- Nunca inventar frasco, notas, ml ou preço. Nunca publicar sem aprovação do dono.
 
 ## 5. O que NÃO fazer
 
@@ -81,7 +81,7 @@ Reels verticais 9:16 com narração em português (voz da Fabiana), rotina e his
 
 ## O que viralizou esta semana (24–30/11/2026)
 
-Ver a nota única datada em `~/workspace/custom-skills/viral-mundial/SKILL.md` — seção "Nota — O que viralizou esta semana (24–30/11/2026)" (fonte única; esta seção foi centralizada lá em 02/12/2026, P10 — incluindo o conflito "comenta PERFUME × regra 6" — RESOLVIDO: PROIBIDO (regra 6, sem exceção, Elton 03/12/2026)).
+Ver a nota única datada em `~/workspace/custom-skills/viral-mundial/SKILL.md` — seção "Nota — O que viralizou esta semana (24–30/11/2026)" (fonte única; esta seção foi centralizada lá em 02/12/2026, P10 — incluindo o conflito "comenta PERFUME × regra 6" — RESOLVIDO: PROIBIDO (regra 6, sem exceção, o dono 03/12/2026)).
 
 ## Enriquecimento operacional (13/12/2026)
 
@@ -105,7 +105,7 @@ Roteiro conferido contra catálogo, hero real no frame 1, voz certa para o forma
 
 ## Voz: Chatterbox e Handy avaliados (reel DguiD4wBC13, 13/12/2026)
 
-> **Chatterbox APOSENTADO (Elton, 15/12/2026)** — não cabe na RAM da VM e o projeto está sem manutenção; registro abaixo é histórico.
+> **Chatterbox APOSENTADO (o dono, 15/12/2026)** — não cabe na RAM da VM e o projeto está sem manutenção; registro abaixo é histórico.
 
 - **Chatterbox** (resemble-ai/chatterbox, MIT): clona voz de 5–10s e tem
   modelo pt-BR, mas os pesos somam ≈3,2GB + torch — não cabe nos
@@ -114,16 +114,16 @@ Roteiro conferido contra catálogo, hero real no frame 1, voz certa para o forma
   segue voz clonada da Fabiana; rascunho segue Kokoro
   (`tools/voz-cortes/`). Revisitar só se a VM ganhar RAM/GPU.
 - **Handy** (cjpais/Handy, MIT): ditado desktop offline tipo Wispr Flow
-  — útil no computador do Elton, inútil na VM headless; transcrição da
+  — útil no computador do dono, inútil na VM headless; transcrição da
   casa segue faster-whisper local. Detalhe: skill `ferramentas-ia`.
 
 ## Gate de aprovação e QA (kurbaitaev/ghost-editor, MIT, auditado 14/12/2026)
 
 Nome na imagem vinha errado (`kurbaiteev` 404). Só método; não instalar (Mac, ~4GB, frames p/ Gemini).
-- Folha de aprovação (frame por beat + legendas + timeline) → Elton aprova → preview 720×1280 → master; máx. 3 rodadas de correção.
+- Folha de aprovação (frame por beat + legendas + timeline) → o dono aprova → preview 720×1280 → master; máx. 3 rodadas de correção.
 - Corte em tempo de palavra (−0,10/−0,15s início, +0,20/0,30s fim, respiro ~0,2s); re-transcrever o áudio cortado p/ auditar repetições escondidas.
 - QA: −14 LUFS/−1,5 dBTP, legenda ≥48px contraste ≥3:1, nada sobre o rosto, últimos 0,4s sem flash, silêncio >0,8s na fala é defeito.
-- Correção do Elton vira regra registrada reutilizável. Detalhe completo em `edicao-video`.
+- Correção do dono vira regra registrada reutilizável. Detalhe completo em `edicao-video`.
 
 ## Overlay sincronizado à fala (reel @descomplicandosites, 14/12/2026)
 Nome citado na narração (perfume, nota, preço em estoque) aparece na

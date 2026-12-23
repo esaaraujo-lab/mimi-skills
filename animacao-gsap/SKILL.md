@@ -1,7 +1,7 @@
 ---
 name: animacao-gsap
 display_name: GSAP MiMi
-description: Animações GSAP para as páginas e a landing da loja MAISON de MiMi (fabiana.eu.org) — tweens, timelines, ScrollTrigger, plugins e performance, em vanilla JS, React, Vue ou Svelte. Foco web (site da loja), não vídeo de post — para reels use video-remotion, stop-motion ou reels-transicoes. Use quando o Elton pedir animação no site, entrada de seções ao rolar, carrossel de produtos animado ou micro-interação na loja.
+description: Animações GSAP para as páginas e a landing da loja MAISON de MiMi (fabiana.eu.org) — tweens, timelines, ScrollTrigger, plugins e performance, em vanilla JS, React, Vue ou Svelte. Foco web (site da loja), não vídeo de post — para reels use video-remotion, stop-motion ou reels-transicoes. Use quando o dono pedir animação no site, entrada de seções ao rolar, carrossel de produtos animado ou micro-interação na loja.
 ---
 
 # Animação GSAP — MAISON de MiMi (site fabiana.eu.org)
@@ -119,7 +119,7 @@ Quando `reduceMotion` for verdadeiro: duração 0 ou pular a animação. `mm.rev
 
 - `gsap.utils`: `clamp()`, `mapRange()`, `interpolate()`, `random()`, `snap()`, `toArray()`, `wrap()`, `pipe()` — ex.: `gsap.utils.toArray(".card")` para animar listas.
 - Performance: animar SÓ `transform` e `opacity` (nunca layout); `will-change` só no elemento animado e só durante a animação; agrupar leituras/escritas; stagger em vez de dezenas de tweens simultâneos; reduzir trabalho simultâneo em mobile.
-- Regra de ouro: se a animação trava no celular do Elton, reduzir duração/quantidade antes de trocar de técnica.
+- Regra de ouro: se a animação trava no celular do dono, reduzir duração/quantidade antes de trocar de técnica.
 
 ## 9. Checklist antes de entregar
 

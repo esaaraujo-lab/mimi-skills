@@ -1,11 +1,11 @@
 ---
 name: imagem-flux
-description: Geração e edição de imagens com a API BFL FLUX (FLUX.2 pro/max/klein, FLUX.1 Kontext) para a MAISON de MiMi — endpoints, polling assíncrono, preços, edição a partir da foto real do produto. Use quando o Elton pedir geração por IA com FLUX, sempre a partir da foto real do produto.
+description: Geração e edição de imagens com a API BFL FLUX (FLUX.2 pro/max/klein, FLUX.1 Kontext) para a MAISON de MiMi — endpoints, polling assíncrono, preços, edição a partir da foto real do produto. Use quando o dono pedir geração por IA com FLUX, sempre a partir da foto real do produto.
 ---
 
 # Imagem FLUX (BFL API) — MAISON de MiMi
 
-> **Prompt negativo APOSENTADO para FLUX/Wan (Elton, 15/12/2026):** FLUX não aceita prompt negativo — proibição vira descrição positiva (ver `prompts-mimi` §3.10). Não montar bloco negativo para esta rota.
+> **Prompt negativo APOSENTADO para FLUX/Wan (o dono, 15/12/2026):** FLUX não aceita prompt negativo — proibição vira descrição positiva (ver `prompts-mimi` §3.10). Não montar bloco negativo para esta rota.
 
 > **Adaptação MiMi das regras da casa (valem por cima de tudo):** `mimi-criativos/BRAND-CONTEXT.md` + `qc` (Regras 0–4).
 > - **Regra nº 0 (IMAGEM MODELO):** a FLUX edita a foto real do produto; nunca cria do zero. Sem foto-modelo, parar e avisar. **Nunca gerar imagem aleatória.**
@@ -15,9 +15,9 @@ description: Geração e edição de imagens com a API BFL FLUX (FLUX.2 pro/max/
 > - Metadados MiMi (Regra nº 3) em toda imagem entregue; **nunca metadado de IA**.
 > - Regra anti-repetição: conferir `postados` antes de criar — gancho, texto ou visual já usado não volta.
 > - Cores: fundo azul forte escuro #1A2E5A + 60-30-10 (`sistema-cores-60-30-10`); voz da Fabiana em 1ª pessoa em qualquer copy.
-> - **Chave só via env/cofre, nunca no repo:** `BFL_API_KEY` vem de variável de ambiente ou do cofre; nunca em arquivo, chat, memória ou commit. Pedir a chave ao Elton pela entrada segura. Sem chave válida, a rota está travada — não prometer geração.
+> - **Chave só via env/cofre, nunca no repo:** `BFL_API_KEY` vem de variável de ambiente ou do cofre; nunca em arquivo, chat, memória ou commit. Pedir a chave ao dono pela entrada segura. Sem chave válida, a rota está travada — não prometer geração.
 >
-> **Fonte e licença:** adaptado de `bfl-api` (Black Forest Labs, `bfl-skills/skills/bfl-api/SKILL.md`) — MIT License, Copyright (c) 2026 Black Forest Labs Inc. Preços e endpoints conforme a fonte; confirmar em https://bfl.ai/pricing antes de cotar ao Elton.
+> **Fonte e licença:** adaptado de `bfl-api` (Black Forest Labs, `bfl-skills/skills/bfl-api/SKILL.md`) — MIT License, Copyright (c) 2026 Black Forest Labs Inc. Preços e endpoints conforme a fonte; confirmar em https://bfl.ai/pricing antes de cotar ao dono.
 
 ## 1. Antes de gerar — verificar a chave
 
@@ -25,7 +25,7 @@ description: Geração e edição de imagens com a API BFL FLUX (FLUX.2 pro/max/
 echo $BFL_API_KEY
 ```
 
-Vazio ou erro "Not authenticated" → parar e pedir a chave ao Elton pela entrada segura. **Nunca** colar a chave no chat nem salvá-la em arquivo.
+Vazio ou erro "Not authenticated" → parar e pedir a chave ao dono pela entrada segura. **Nunca** colar a chave no chat nem salvá-la em arquivo.
 
 ## 2. Endpoints base
 
@@ -89,12 +89,12 @@ Limite de concorrência: 24 requisições simultâneas (tier padrão). Começar 
 
 ## 5. Como usar na MiMi — o fluxo
 
-1. **Confirmar a chave e o custo antes de prometer** (§1 e §3) e o "sim" do Elton ao custo.
+1. **Confirmar a chave e o custo antes de prometer** (§1 e §3) e o "sim" do dono ao custo.
 2. **Foto-modelo obrigatória** (Regra nº 0): a FLUX edita a foto real, nunca cria do zero.
 3. **Prompt:** escrever em `prompts-mimi` (prompt-base + dados do catálogo + gancho do momento). Para edição por referência: descrever só o que muda, não re-descrever o que já está travado na foto. **Sem texto na imagem** — o prompt nunca pede letras, palavras ou rótulo novo.
 4. **Gerar, conferir o rótulo:** frasco, rótulo, cor e forma intactos — qualquer distorção descarta a peça e só ela é regenerada.
 5. **QC:** `qc_check.py` até 0 falhas + metadados MiMi (`--fix`). **Nunca metadado de IA.**
-6. **Custo:** informar o custo real por imagem ao Elton; nunca pagar API sem ordem expressa dele.
+6. **Custo:** informar o custo real por imagem ao dono; nunca pagar API sem ordem expressa dele.
 
 ## 6. O que NÃO fazer
 
@@ -102,14 +102,14 @@ Limite de concorrência: 24 requisições simultâneas (tier padrão). Começar 
 - Inventar frasco/rótulo; pedir texto, preço ou marca de designer na imagem.
 - Salvar a chave em `.env` versionado, arquivo, chat ou memória — `.env` sempre no `.gitignore`.
 - Guardar URLs de resultado (expiram em 10 min) em vez do arquivo baixado.
-- Pagar qualquer API sem ordem expressa do Elton.
+- Pagar qualquer API sem ordem expressa do dono.
 
 Ver também: `imagem-python` (rota padrão), `imagem-ia` (outras rotas de IA e status das chaves), `foto-produto`, `prompts-mimi`, `qc`, `master-criacao-imagem`.
 
 ## Enriquecimento operacional (13/12/2026)
 
 **Procedimento (rota paga — trava antes do gasto):**
-1. Confirmar as 3 travas antes de prometer qualquer coisa: ordem do Elton, chave válida no cofre/env (sem exibir valor) e custo estimado aprovado. Rota travada se declara travada.
+1. Confirmar as 3 travas antes de prometer qualquer coisa: ordem do dono, chave válida no cofre/env (sem exibir valor) e custo estimado aprovado. Rota travada se declara travada.
 2. Foto-modelo real como `input_image`; prompt em `prompts-mimi` (bloco fixo + dialeto FLUX §3.10 — FLUX não tem prompt negativo: proibição vira descrição positiva), descrevendo só o que muda — cenário/luz/notas sutis — e nunca texto, preço ou rótulo novo.
 3. Modelo pela tarefa: edição a partir da foto real (FLUX.2 [pro] padrão da casa; Kontext especialista em edição); resolução do formato final, sem pagar megapixel à toa.
 4. POST → polling até `Ready` → baixar o arquivo na hora (URL expira em 10 min); guardar arquivo, nunca a URL.

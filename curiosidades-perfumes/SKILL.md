@@ -5,12 +5,12 @@ description: Curiosidades, mitos e verdades sobre perfumes da MAISON de MiMi —
 
 # Curiosidades sobre Perfumes — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-> Fundação — ler primeiro, nesta ordem: `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md`, `~/workspace/qc/REGRAS.md`, `~/workspace/custom-skills/catalogo-perfumes/SKILL.md` (e consultar `CATALOGO.json` sempre que citar um perfume da loja) e `~/workspace/custom-skills/mitos-verdades/SKILL.md`. As regras de lá valem por cima desta skill. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação — ler primeiro, nesta ordem: `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md`, `~/workspace/qc/REGRAS.md`, `~/workspace/custom-skills/catalogo-perfumes/SKILL.md` (e consultar `CATALOGO.json` sempre que citar um perfume da loja) e `~/workspace/custom-skills/mitos-verdades/SKILL.md`. As regras de lá valem por cima desta skill. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 >
 > **Esta skill NÃO gera imagens nem vídeos.** Ela escreve o conteúdo (títulos, explicações, roteiros). Imagem e vídeo seguem a Regra nº 0: só a partir da foto real do produto anexada.
 
@@ -44,15 +44,15 @@ Ver "Como criar uma nova curiosidade (passo a passo)" no fim desta skill.
 - **Regras nº 0–4 do QC:** imagem modelo, padrão J'adore, nunca colagem, metadados da MiMi, imagem NÃO se movimenta em vídeo — ler o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e em `~/workspace/qc/REGRAS.md` antes de criar.
 - **Nunca inventar frasco, notas, ml, preço ou estoque.** Quando citar um perfume da loja, usar SÓ os dados do catálogo (`CATALOGO.json`, coleta de 08/12/2026 10:13 UTC — 105 produtos). O que não estiver no catálogo é "não informado".
 - **Nunca prometer fixação absoluta** (ex.: "dura 48 horas garantido"). Falar da experiência sensorial real e da família olfativa. A fixação que o catálogo informa ("até 8h", "até 12h") é o teto a citar — nunca além disso.
-- **Nunca publicar sem aprovação do Elton.** Todo rascunho espera a aprovação dele antes de ir ao ar.
+- **Nunca publicar sem aprovação do dono.** Todo rascunho espera a aprovação dele antes de ir ao ar.
 
 ## ⚠️ CONFLITO A REGISTRAR, NÃO RESOLVER SOZINHO — regra 6 vs. tema 1
 
 A **regra 6 do BRAND-CONTEXT proíbe usar nome de marca designer em post de Brand Collection** (e proíbe pedir "comenta X que eu te mando o link"). O **Tema 1 desta skill ("grife vs. árabes") vive de comparar com o original de grife** — e os formatos virais desse tema ("barato que imita luxo", comparações lado a lado) nomeiam a marca designer.
 
-**DECISÃO DO ELTON (30/11/2026, registrada): sem nome de grife designer — só o nome do perfume. Nome de marca, só as árabes por enquanto** (ex.: Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf). Ou seja: em qualquer post, pode-se dizer o nome do perfume (ex.: "La Vie Est Belle", "Royal Blend Nero"), mas nunca o nome da grife designer de inspiração (nunca "Dior", "Chanel", "Lancôme" etc. no card, na legenda ou na narração). As marcas árabes podem ser nomeadas. O nome da inspiração existe no catálogo (`campo inspiracao`) apenas para consulta interna.
+**DECISÃO do dono (30/11/2026, registrada): sem nome de grife designer — só o nome do perfume. Nome de marca, só as árabes por enquanto** (ex.: Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf). Ou seja: em qualquer post, pode-se dizer o nome do perfume (ex.: "La Vie Est Belle", "Royal Blend Nero"), mas nunca o nome da grife designer de inspiração (nunca "Dior", "Chanel", "Lancôme" etc. no card, na legenda ou na narração). As marcas árabes podem ser nomeadas. O nome da inspiração existe no catálogo (`campo inspiracao`) apenas para consulta interna.
 
-Conflito vizinho, já registrado nas skills `mitos-verdades` e `reels-narrados`: o CTA viral "comenta PERFUME" é **PROIBIDO pela regra 6** (decisão do Elton) — não usar. Adaptação vigente: fechar com **"salva este post / marca uma amiga / chama no WhatsApp (11) 95854-6078"**.
+Conflito vizinho, já registrado nas skills `mitos-verdades` e `reels-narrados`: o CTA viral "comenta PERFUME" é **PROIBIDO pela regra 6** (decisão do dono) — não usar. Adaptação vigente: fechar com **"salva este post / marca uma amiga / chama no WhatsApp (11) 95854-6078"**.
 
 ## Regra geral — consultar o banco de já-postados antes de criar algo novo
 
@@ -72,7 +72,7 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 | **Fonte** | Origem da afirmação, com data. URL completa só quando a busca a retornou verbatim; nunca inventar URL |
 | **Confiança** | **confirmado** (várias fontes independentes concordam) / **tendência** (fonte única, fonte comercial ou fonte fraca) / **opinião** (juízo de valor, não verificável como fato) |
 
-**Regra anti-invenção:** NUNCA inventar afirmação nem fonte. O que não tiver fonte confiável fica marcado como **"não verificado — confirmar com o Elton"** e NÃO vai para post sem a confirmação dele. Não há afirmações sem fonte nesta skill — as 5 que estavam sem fonte foram removidas a pedido do Elton em 30/11/2026.
+**Regra anti-invenção:** NUNCA inventar afirmação nem fonte. O que não tiver fonte confiável fica marcado como **"não verificado — confirmar com o dono"** e NÃO vai para post sem a confirmação dele. Não há afirmações sem fonte nesta skill — as 5 que estavam sem fonte foram removidas a pedido do dono em 30/11/2026.
 
 **Sobre as datas das fontes:** quando a busca retornou "última atualização desconhecida", a fonte é citada como "sem data de publicação informada; acesso em 30/11/2026". Quando a busca retornou "atualizado há X dias", a data é aproximada a partir de 30/11/2026 e marcada com "~". Nada aqui tem data inventada.
 
@@ -122,7 +122,7 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 - **Explicação:** falsificação copia nome, logo, frasco e embalagem e se passa pelo original — isso é crime em quase todo lugar. Um inspirado copia só o cheiro, vende com nome próprio, frasco próprio e sem se passar pelo original. O cheiro em si, na maioria dos países, não é protegido por direito autoral como uma marca é.
 - **Contraponto:** a linha é o marketing: usar o nome da grife para vender a cópia pode configurar infração de marca em alguns países (e é exatamente o que a regra 6 da MiMi proíbe nos posts). E há um caso destoante: a Suprema Corte holandesa (Lancôme v. Kecofa, 2006) protegeu um cheiro por direito autoral — exceção rara, não regra.
 - **Fonte:** thebeautyradar.com, "What Is A Fragrance Dupe?" (atualizado ~ago/2026), https://thebeautyradar.com/what-is-a-fragrance-dupe/ ; intepat.com, "Are Perfume Dupes Legal?" (atualizado ~mar/2026), https://www.intepat.com/blog/copy-paste-perfumes-the-legal-battle-over-fragrance-dupes ; whatscent.app, "What Is a Perfume Dupe?" (atualizado ~set/2026), https://whatscent.app/magazine/what-dupe-means-in-fragrance-ethics-effectiveness
-- **Confiança:** confirmado (para o princípio geral; a legislação varia por país — não afirmar detalhe jurídico brasileiro sem confirmar com o Elton)
+- **Confiança:** confirmado (para o princípio geral; a legislação varia por país — não afirmar detalhe jurídico brasileiro sem confirmar com o dono)
 
 ### C1.5 — "O original de grife é sempre superior em qualidade ao inspirado/árabe" — OPINIÃO
 - **Explicação:** qualidade em perfumaria é composição, matérias-primas e execução — não o logo no frasco. Muitas grifes e marcas nacionais compram suas fragrâncias das mesmas casas de fragrância (Givaudan, IFF, Firmenich, Symrise).
@@ -470,17 +470,17 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 ## 3. Como usar — criar uma nova curiosidade (passo a passo)
 
 1. **Consultar o POSTADOS.md** (`~/workspace/qc/POSTADOS.md`) e as séries já aprovadas (`mitos-verdades`: Mentiras 1–5, Verdades 1–5 (séries completas, aprovadas 02/12/2026)) — não repetir nem contradizer o que já foi ao ar. Se o POSTADOS.md ainda não existir, ver a nota na seção "Regra geral" acima.
-2. **Escolher o tema e a(s) afirmação(ões)** desta skill. Não inventar afirmação nova sem fonte: se a ideia não está aqui, pesquisar (web + redes, com fonte e data) e só incluir com os 5 campos completos. Afirmação sem fonte confiável entra como ⚠️ "não verificado — confirmar com o Elton" e não vai para post.
+2. **Escolher o tema e a(s) afirmação(ões)** desta skill. Não inventar afirmação nova sem fonte: se a ideia não está aqui, pesquisar (web + redes, com fonte e data) e só incluir com os 5 campos completos. Afirmação sem fonte confiável entra como ⚠️ "não verificado — confirmar com o dono" e não vai para post.
 3. **Se citar um perfume, conferir no `CATALOGO.json`** (nome, preço da página, ml, estoque, família, concentração, fixação, notas). Produto esgotado → post sem preço, padrão `carrossel-sem-estoque`. Catálogo com coleta antiga → re-coletar antes de afirmar preço/estoque (ver skill `catalogo-perfumes`).
-4. **Aplicar o conflito da regra 6:** no Tema 1, usar termos genéricos para a inspiração até o Elton decidir. Nunca "comenta X que eu te mando o link".
+4. **Aplicar o conflito da regra 6:** no Tema 1, usar termos genéricos para a inspiração até o dono decidir. Nunca "comenta X que eu te mando o link".
 5. **Montar as 3 versões** (carrossel + stories + reels) com as estruturas de cada tema, no sistema visual indicado. Texto composto no builder — nunca texto na imagem gerada (Regra nº 0). Se a versão usar foto de produto, ela tem que estar integrada ao fundo (Regra nº 2), nunca colada.
 6. **Aplicar os metadados da MiMi** (Regra nº 3) e conferir contra as referências em `~/workspace/qc/`.
-7. **Enviar ao Elton para aprovação.** Nada é publicado sem ele aprovar. Depois de aprovado/publicado, registrar no POSTADOS.md.
+7. **Enviar ao dono para aprovação.** Nada é publicado sem ele aprovar. Depois de aprovado/publicado, registrar no POSTADOS.md.
 
 ## 5. O que NÃO fazer — o que reprova no QC para este tipo
 
 - Afirmação sem fonte, com fonte inventada ou com data inventada; afirmação ⚠️ não verificada publicada como fato.
-- Nome de marca designer em post de Brand Collection (regra 6) sem decisão registrada do Elton.
+- Nome de marca designer em post de Brand Collection (regra 6) sem decisão registrada do dono.
 - Preço, ml, notas, fixação ou estoque de um perfume fora do catálogo — ou catálogo desatualizado usado como se fosse atual.
 - Promessa de fixação absoluta ("dura 24h garantido", "2 sprays bastam para todo mundo").
 - Formato trocado (carrossel em 9:16, stories em 4:5), capa fora do sistema azul-marinho/dourado/bege, slides fora da alternância.
@@ -499,7 +499,7 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 - **Com fonte: 48** — confiança **confirmado: 26** (C1.1, C1.3, C1.4, C1.7, C2.2, C2.3, C2.6, C3.1, C3.2, C3.3, C3.7, C4.1, C4.2, C4.5, C5.1, C5.2, C5.3, C6.1, C6.2, C7.1, C7.2, C7.4, C7.6, C8.1, C8.2, C8.3) · **tendência: 19** (C1.2, C1.6, C1.8, C2.1, C2.4, C3.4, C3.5, C3.8, C4.3, C4.4, C5.4, C5.6, C5.7, C5.8, C6.3, C6.4, C6.6, C7.3, C8.4) · **opinião: 3** (C1.5, C4.6, C8.5)
 - **Temas cobertos: 8** — (1) grife vs. árabes, (2) pele e pH, (3) fixação, (4) projeção e sillage, (5) aplicação, (6) armazenamento e validade, (7) decantes e Brand Collection 25ml, (8) perfume no dia a dia brasileiro (calor, suor, viagem, sono)
 - **3 versões de postagem definidas para todos os 8 temas** (carrossel 1080x1350, stories 9:16, reels 9:16 narrado)
-- **Expansão de 01/12/2026:** +16 afirmações (C1.7, C1.8, C2.6, C3.7, C3.8, C4.6, C5.6, C5.7, C5.8, C6.6, C7.6, C8.1–C8.5) e Tema 8 novo. Os IDs removidos C2.5, C3.6, C5.5, C6.5 e C7.5 **não foram reutilizados**. As mentiras 4–5 e verdades 4–5 foram aprovadas 02/12/2026 (séries de 5 completas). Restam candidatas V5 suor, V7 dormir, layering e validade — ver skill `mitos-verdades`; aguardam aprovação do Elton, não são imagens aprovadas.
+- **Expansão de 01/12/2026:** +16 afirmações (C1.7, C1.8, C2.6, C3.7, C3.8, C4.6, C5.6, C5.7, C5.8, C6.6, C7.6, C8.1–C8.5) e Tema 8 novo. Os IDs removidos C2.5, C3.6, C5.5, C6.5 e C7.5 **não foram reutilizados**. As mentiras 4–5 e verdades 4–5 foram aprovadas 02/12/2026 (séries de 5 completas). Restam candidatas V5 suor, V7 dormir, layering e validade — ver skill `mitos-verdades`; aguardam aprovação do dono, não são imagens aprovadas.
 Ver também: `diagramas-isometricos` (os fatos C1–C8 ilustrados como figura que funciona).
 
 ## Enriquecimento operacional (13/12/2026)
@@ -509,7 +509,7 @@ Ver também: `diagramas-isometricos` (os fatos C1–C8 ilustrados como figura qu
 2. POSTADOS + séries aprovadas: afirmação já postada (ex.: C1.1, C3.3, C4.5, C5.1 nas séries de 5) só volta como aprofundamento com gancho, textos, cores e CTA novos.
 3. Âncora de produto opcional e conferida pelo slug: nota/preço/ml/estoque do catálogo; esgotado vira padrão `carrossel-sem-estoque`, sem preço. Fixação citada nunca além do campo do catálogo.
 4. Formato pelo tema (3 versões já definidas): carrossel, stories ou reel narrado na voz da Fabiana; visual do sistema dono (`mitos-verdades`, `tweet`, v5 ou `reels-narrados`), sem inventar visual novo.
-5. Afirmação nova fora do banco: pesquisar com fonte e data, preencher os 5 campos, e só postar com confirmação do Elton; sem fonte confiável, fica "não verificado" e fora do post.
+5. Afirmação nova fora do banco: pesquisar com fonte e data, preencher os 5 campos, e só postar com confirmação do dono; sem fonte confiável, fica "não verificado" e fora do post.
 
 ### Exemplo da casa
 C3.2 (fundo pesado dura mais que cítrico, confirmado) com Bareeq Al Dhahab (100ml, R$257, em estoque — conferir catálogo): topo laranja/bergamota/limão some primeiro, fundo incenso/âmbar/almíscar/madeiras segura — a pirâmide dele prova a afirmação sem promessa de horas.

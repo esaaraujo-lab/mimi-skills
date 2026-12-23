@@ -7,7 +7,7 @@ description: Sub-master do ramo Instagram da MAISON de MiMi — mapa ramificado 
 
 **Mapa ramificado do ramo Instagram. Leia este arquivo primeiro quando for trabalhar no @maison.demimi; depois, só a sub-skill do que vai fazer. Ninguém lê o arquivo inteiro.**
 
-- Criado em 05/12/2026, a pedido do Elton (ramificação do master).
+- Criado em 05/12/2026, a pedido do dono (ramificação do master).
 - Regra de manutenção: quando uma sub-skill nova nascer ou um tipo novo entrar no roll, acrescente 1 linha aqui.
 - Fonte única das regras: `mimi-criativos/BRAND-CONTEXT.md` + `qc` — este sub-master só aponta.
 
@@ -24,7 +24,7 @@ description: Sub-master do ramo Instagram da MAISON de MiMi — mapa ramificado 
 - **instagram-claude** — `custom-skills/instagram-claude/SKILL.md` — **hub do pacote do Claude adaptado**: operação via API oficial (`instagram-cli`), com as 13 sub-skills abaixo. Usar: para qualquer trabalho no Instagram.
 - **Conector Instagram** — `/opt/hatch/connectors/instagram/CONNECTOR.md` — `instagram-cli`: post-feed, post-story, post-reel, `--publish-at` (só feed; stories dão 400 "Meta One Required"). Conta @maison.demimi, account_id 17841443026980435.
 - **postar_story.py / agendar_feed.py** — `~/workspace/tools/instagram-oficial/` — story (plano por padrão, `--publicar` publica) e agendamento de feed.
-- **Limites:** ~100 posts API/24h; 429 = esperar ou ir pelo navegador (ordem do Elton, 02/12). `post-feed` usa `--file` repetido por slide; vídeos precisam de `--cover`; **nunca `--retries`**.
+- **Limites:** ~100 posts API/24h; 429 = esperar ou ir pelo navegador (ordem do dono, 02/12). `post-feed` usa `--file` repetido por slide; vídeos precisam de `--cover`; **nunca `--retries`**.
 - **Trava:** marcador de aprovação em `~/workspace/qc/aprovacoes/`; sem ele, o cron só prepara rascunho.
 
 ### 1 — Escrever (o método do Claude, adaptado)

@@ -5,14 +5,14 @@ description: Carrossel 5 Formatos da MAISON de MiMi — 5 formatos que fazem a p
 
 # Carrossel 5 Formatos — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
 Adaptação do carrossel de Pedro Augusto (@gut1n, verificado), 28/11/2026, "5 formatos que fazem a pessoa deslizar até o final", https://www.instagram.com/p/DgS8WoIoSDC/ — 7 slides (capa de introdução, os 5 formatos, encerramento com CTA). O post dele é a referência da mecânica; o texto aqui é reescrito com as palavras da MiMi. Objetivo dele: segurar o deslize até o último slide. Objetivo aqui: o mesmo, sem quebrar nenhuma regra da MiMi.
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 
 ## 1. O que é
 
@@ -38,7 +38,7 @@ Quando um carrossel novo precisa segurar o deslize até o final (lançamento, pe
 - **Slide 1 — Capa:** capa no padrão v5 (nome em serifada grande no topo, frasco no padrão J'adore, frase em itálico embaixo, "MAISON de MiMi" no rodapé) + uma linha que promete o final, sem entregar: "Desliza até o final — tem um segredo no último slide."
 - **Último slide — Fechamento:** a resolução do formato + CTA permitido (ver "Legenda e fechamento" abaixo). O último slide tem que parecer do mesmo carrossel (mesma paleta, mesma tipografia).
 - **Sistema visual:** fundo azul forte escuro #1A2E5A (base 60-30-10 — ver `sistema-cores-60-30-10/SKILL.md`; bege só como secundária ou no padrão J'adore explícito), luz suave, frasco integrado à cena (Regra nº 2), tipografia serifada MiMi, "MAISON de MiMi" sempre no rodapé.
-- **Construção:** tudo com Pillow a partir da foto real do produto (foto do site em `~/workspace/qc/fotos-site/` ou foto aprovada do QC). Nunca escrever texto na imagem gerada — o texto é composto depois, no builder. Metadados da MiMi (Regra nº 3) em todos os slides. Conferir com `qc_check.py` antes de enviar ao Elton.
+- **Construção:** tudo com Pillow a partir da foto real do produto (foto do site em `~/workspace/qc/fotos-site/` ou foto aprovada do QC). Nunca escrever texto na imagem gerada — o texto é composto depois, no builder. Metadados da MiMi (Regra nº 3) em todos os slides. Conferir com `qc_check.py` antes de enviar ao dono.
 - **Dados:** só os do catálogo (`CATALOGO.json`: 105 produtos, 44 em estoque, 61 esgotados, coleta 08/12/2026 10:13 UTC). Sem estoque = sem preço em lugar nenhum. Nunca inventar nota, família, preço, ml ou estoque.
 
 ### Formato 1 — O que caminha
@@ -145,7 +145,7 @@ Quando um carrossel novo precisa segurar o deslize até o final (lançamento, pe
 ## Fonte
 
 - Pedro Augusto (@gut1n, verificado), "5 formatos que fazem a pessoa deslizar até o final", carrossel de 7 slides, 28/11/2026, https://www.instagram.com/p/DgS8WoIoSDC/ — slides lidos no navegador em 03/12/2026 (as imagens do CDN expiraram e não baixaram; a descrição acima é fiel ao que foi visto).
-- Adaptação criada em 03/12/2026 por ordem do Elton ("Adicionar a skill de carrossel").
+- Adaptação criada em 03/12/2026 por ordem do dono ("Adicionar a skill de carrossel").
 
 ## Enriquecimento operacional (13/12/2026)
 

@@ -21,19 +21,19 @@ postado como story no @maison.demimi, pronto para reutilizar **sem repetir**
   crop central / extensão do fundo da própria foto — nunca colagem, Regra nº 2).
 - **Contagem:** postadas 27 · agendadas 06/12: 15 · agendado sem confirmação
   no ar 2 (V08 Flower, V35 Polo Blue) · prontas sem data 17 ·
-  QC aprovado aguardando o Elton 5 (conselhos).
+  QC aprovado aguardando o dono 5 (conselhos).
 
-## 2. Regra de reutilização (anti-repetição, Elton 05/12/2026)
+## 2. Regra de reutilização (anti-repetição, o dono 05/12/2026)
 
 1. **Antes de reutilizar qualquer story: conferir `~/workspace/qc/POSTADOS.md` / `.json`.** Story com status `postado` **não volta** igual — só volta com texto, gancho, cor ou CTA novos (e aí é peça nova, não reutilização).
 2. Story `agendado` (06/12) **não pode ser usada antes do slot** — ela já tem data.
-3. Story `pronto sem data` pode ir ao ar no próximo slot livre do mesmo tipo (bom dia, tweet, boa noite), com aprovação do Elton no marcador do dia.
+3. Story `pronto sem data` pode ir ao ar no próximo slot livre do mesmo tipo (bom dia, tweet, boa noite), com aprovação do dono no marcador do dia.
 4. **Nunca reutilizar:** 5-verdades antigas (substituídas), enquete (piloto não aprovado), La Nuit boa noite (cancelada), reprovadas — ver §6.
 5. Ao reutilizar, **registrar em POSTADOS** a nova data/uso (mesmo ID da imagem, novo uso).
 
 ## 3. As 66 validadas (resumo por grupo — tabela completa no índice)
 
-### 3.1 Tweet Tipo 1 — lote Elton 01/12 (V01–V07, 720x1280)
+### 3.1 Tweet Tipo 1 — lote o dono 01/12 (V01–V07, 720x1280)
 Foto do perfume em círculo dourado + frase + notas + preço. Postadas: Yara Rosa (V01, 02/12 19:20), Good Girl (V02, 01/12 13:20), Khamrah Dukhan (V06, 02/12 09:20), 212 VIP Rosé (V07, 01/12 09:20). Prontas sem data: Bad Man Elixir (V03), Royal Blend Nero (V04), Libre Intense (V05).
 
 ### 3.2 Tweet stories 29/11 (V08–V11, 720x1280)
@@ -49,7 +49,7 @@ Verdade La Nuit (V14), Curiosidade C1.7 capa+explicação (V18–V19), lançamen
 5 Verdades reescritas 05/12: stories 1080x1920→720x1280 (V39–V44) + tweet compacto (V45–V50) — agendadas 06/12 13:20. Bruna Burberry Her partes 1, 2 e 4 (V51–V53) — **parte 3 FALTA** (sendo refeita); série incompleta, não vai ao ar sem a 3.
 
 ### 3.6 Conselhos novos (V54–V58, 720x1280)
-5 stories (C1–C5 reescritos 05/12), QC 0 falhas — **aguardar decisão do Elton antes de postar** (o carrossel está bloqueado por 2 fotos; os stories estão completos).
+5 stories (C1–C5 reescritos 05/12), QC 0 falhas — **aguardar decisão do dono antes de postar** (o carrossel está bloqueado por 2 fotos; os stories estão completos).
 
 ### 3.7 Invictus Victory (V59–V61, 720x1280, orig. 1080x1920)
 Integrado (V59), simples (V60) e padrão J'adore (V61) — prontos sem data, nunca postados na MiMi.
@@ -79,8 +79,8 @@ Integrado (V59), simples (V60) e padrão J'adore (V61) — prontos sem data, nun
 ## 6. NÃO usar (catalogado para não se perder)
 
 - 5-verdades antigas (`stories/5-verdades/`, capa + 1–3): **substituídas** pela reescrita 05/12 (V39–V44).
-- Enquete (`gerados/novos-criativos/enquete/story-01-enquete.jpg`): QC ok, mas piloto **NÃO APROVADO pelo Elton (05/12 20:54)**.
-- Boa noite La Nuit (`gerados/boa-noite-la-nuit/boa-noite-60-30-10.jpg`): **cancelada** 01/12 pelo Elton; nem é story (1080x1350).
+- Enquete (`gerados/novos-criativos/enquete/story-01-enquete.jpg`): QC ok, mas piloto **NÃO APROVADO pelo dono (05/12 20:54)**.
+- Boa noite La Nuit (`gerados/boa-noite-la-nuit/boa-noite-60-30-10.jpg`): **cancelada** 01/12 pelo dono; nem é story (1080x1350).
 - Capas de reel (Euphoria, Morning Routine J'adore, Coco Natal): não são stories.
 - `reprovadas/` (La Nuit, 3 tentativas): rótulo garbled / fundo dia — nunca usar.
 

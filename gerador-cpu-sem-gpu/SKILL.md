@@ -5,7 +5,7 @@ description: Gerar imagens e vídeos procedurais 100% CPU com Python (numpy+Pill
 
 # Gerador CPU sem GPU — imagem e vídeo procedural
 
-Ordem do Elton 14/12/2026 23:35, após post de demos geradas por código.
+Ordem do dono 14/12/2026 23:35, após post de demos geradas por código.
 Ferramenta: `~/workspace/tools/gerador-cpu/gerar_cpu.py` (código próprio).
 
 ## Auditoria de skills Claude no GitHub (14/12/2026)

@@ -143,7 +143,7 @@ description: Método de pesquisa em 3 frentes — outliers da conta, mineração
 - Não chame algo de tendência a partir de um post só, salvo se pediram só exemplos.
 - Não ignore a região — tendência de TikTok/Instagram pode ser muito específica de país.
 - Não recomende entrar numa tendência que não cabe na marca ou na audiência da MiMi.
-- **Gancho do momento, não genérico** (ordem do Elton, 05/12): Natal, verão, fim de ano — o gancho tem que ser o do momento, e gancho repetido reprova.
+- **Gancho do momento, não genérico** (ordem do dono, 05/12): Natal, verão, fim de ano — o gancho tem que ser o do momento, e gancho repetido reprova.
 
 ## 4. Como as 3 frentes se encadeiam
 
@@ -155,7 +155,7 @@ pesquisa-reels-virais  →  o molde frame a frame + a versão MiMi
 ganchos-virais  →  o gancho entra no banco da casa (nunca copiado tal qual)
 ```
 
-**Cadência:** Frente A + B junto com a pesquisa mensal de `instagram-claude/viral` (1x/mês); Frente C semanal, no planejamento da semana (`instagram-claude/plano`). Nada disso posta nada — tudo vira rascunho para o `qc` e aprovação do Elton.
+**Cadência:** Frente A + B junto com a pesquisa mensal de `instagram-claude/viral` (1x/mês); Frente C semanal, no planejamento da semana (`instagram-claude/plano`). Nada disso posta nada — tudo vira rascunho para o `qc` e aprovação do dono.
 
 ## 5. Regras da MiMi (valem por cima do método)
 
@@ -163,7 +163,7 @@ ganchos-virais  →  o gancho entra no banco da casa (nunca copiado tal qual)
 - CTA "comenta X que eu te mando" **PROIBIDO** (regra 6) — CTA é salvar / marcar uma amiga / WhatsApp (11) 95854-6078.
 - Anti-repetição: conferir `~/workspace/qc/POSTADOS.md` + `POSTADOS.json` antes de propor qualquer ideia — gancho, texto, cor ou CTA já usados não voltam.
 - Só dado público; só leitura; nada de baixar MP4 de terceiros sem necessidade; nunca seguir/curtir/comentar/postar na conta de ninguém.
-- Não prometer o que a evidência não prova: com 133 seguidores, "provado pelos números da MiMi" não existe — a prova é o múltiplo de outlier externo + a aprovação do Elton.
+- Não prometer o que a evidência não prova: com 133 seguidores, "provado pelos números da MiMi" não existe — a prova é o múltiplo de outlier externo + a aprovação do dono.
 
 ---
 

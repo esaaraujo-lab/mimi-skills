@@ -1,18 +1,18 @@
 ---
 name: carrossel-edits-tecnicas
-description: Técnicas do tutorial Edits (Olga Lehner) adaptadas aos carrosséis da MAISON de MiMi — regra aprovada pelo Elton em 02/12/2026.
+description: Técnicas do tutorial Edits (Olga Lehner) adaptadas aos carrosséis da MAISON de MiMi — regra aprovada pelo dono em 02/12/2026.
 ---
 
 # Carrossel Edits — Técnicas do Tutorial Olga Lehner — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
 Fonte: tutorial de @olga_lehnerg, 19/11/2026, https://www.instagram.com/p/Df7hdeNkZdd/
 ("ESSE CARROSSEL ESTÁ VIRALIZANDO!" — como fazer carrossel viral no app Edits).
-Aprovado pelo Elton em 02/12/2026 ("Aprovo a técnica") — vira REGRA para os
+Aprovado pelo dono em 02/12/2026 ("Aprovo a técnica") — vira REGRA para os
 carrosséis da MiMi, adaptada abaixo. Teste de referência (J'adore, 4 slides,
 1080x1350, EXIF MiMi): `~/workspace/qc/gerados/edits-tecnicas-jadore/`.
 

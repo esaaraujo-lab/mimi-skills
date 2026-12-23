@@ -16,7 +16,7 @@ description: Direção de arte para o front-end da loja MAISON de MiMi (fabiana.
 Direção de arte para o site da loja — landing, página de perfume, catálogo,
 banners do site. Postura da fonte: diretor de arte de estúdio, não template —
 escolhas deliberadas e opinativas de paleta, tipografia e layout, específicas
-para este briefing. O cliente (Elton) já rejeitou propostas genéricas.
+para este briefing. O cliente (o dono) já rejeitou propostas genéricas.
 
 **Antes de desenhar:** fixar o assunto concreto — que produto/página, para quem,
 qual o trabalho principal da página (vender um perfume? apresentar a loja?
@@ -119,7 +119,7 @@ briefing fixar uma direção, ela vence — inclusive se for um desses looks.
 - Só direção de arte e front-end da loja. Não cobre Instagram (ver
   `design-canvas`, `mimi-criativos`), nem foto de produto (`foto-produto`),
   nem geração de imagem (`imagem-python`, `imagem-ia`).
-- Não publica nada sozinho: todo rascunho espera aprovação do Elton.
+- Não publica nada sozinho: todo rascunho espera aprovação do dono.
 - Não inventa copy de produto: notas, ml, preço e estoque vêm do catálogo.
 - A fonte original é agnóstica de stack; a loja usa o que já existe em
   fabiana.eu.org — não trocar stack por causa desta skill.
@@ -133,7 +133,7 @@ briefing fixar uma direção, ela vence — inclusive se for um desses looks.
   assunto é sempre um perfume do catálogo ou a loja — a confirmação é qual
   perfume/página, não qual negócio.
 - **Ênfase em "cliente pagando por ponto de vista distinto":** cortada — o
-  critério aqui é o olho do Elton + QC, não retórica de estúdio.
+  critério aqui é o olho do dono + QC, não retórica de estúdio.
 
 ## Skills relacionadas
 
@@ -161,7 +161,7 @@ briefing fixar uma direção, ela vence — inclusive se for um desses looks.
 2. Plano curto com tokens MiMi nomeados, papéis tipográficos e conceito de layout em uma frase; revisar o plano contra os anti-defaults — se serve para qualquer loja, refazer.
 3. Construir com os dados do `catalogo-perfumes` (preço só em estoque, notas só do catálogo) e foto real no herói; um momento de movimento orquestrado, com `prefers-reduced-motion`.
 4. Criticar com screenshot (desktop + celular): contraste, foco de teclado, alvo de toque, um só lugar memorável e o resto quieto.
-5. Conferir os 4 links na ordem da regra 12 e testar a página (`teste-webapp`) antes de declarar pronta; nada publica sem aprovação do Elton.
+5. Conferir os 4 links na ordem da regra 12 e testar a página (`teste-webapp`) antes de declarar pronta; nada publica sem aprovação do dono.
 
 **Exemplo da casa:** página de perfume em P02 (padrão de foto com perfume) com frasco inteiro e legível e pirâmide TOPO/CORAÇÃO/FUNDO do catálogo; esgotado troca preço por CTA de aviso, como o Coco sem estoque (laranja/jasmim/baunilha) — a página vende a sensação sem inventar dado nem preço.
 

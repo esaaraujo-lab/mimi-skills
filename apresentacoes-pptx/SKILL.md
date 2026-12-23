@@ -1,7 +1,7 @@
 ---
 name: apresentacoes-pptx
 display_name: Apresentações MiMi
-description: Criar, ler ou editar apresentações .pptx da MAISON de MiMi — catálogo para lojistas, pitch da loja, relatórios e propostas — com a identidade visual da marca. Use quando o Elton pedir deck, slides, apresentação ou .pptx.
+description: Criar, ler ou editar apresentações .pptx da MAISON de MiMi — catálogo para lojistas, pitch da loja, relatórios e propostas — com a identidade visual da marca. Use quando o dono pedir deck, slides, apresentação ou .pptx.
 ---
 
 # Apresentações PPTX — MAISON de MiMi
@@ -100,10 +100,10 @@ python scripts/office/validate.py out.pptx --original deck.pptx
 
 ## Limitações
 
-- Os scripts dependem de `pptxgenjs`, `python-pptx`, `Pillow`, `defusedxml`, `lxml`, LibreOffice e `pdftoppm` instalados nesta máquina — se algum faltar, avisar o Elton em vez de improvisar outro caminho.
+- Os scripts dependem de `pptxgenjs`, `python-pptx`, `Pillow`, `defusedxml`, `lxml`, LibreOffice e `pdftoppm` instalados nesta máquina — se algum faltar, avisar o dono em vez de improvisar outro caminho.
 - Fontes fora da lista segura (Arial, Calibri, Cambria, Times New Roman, Courier New, Bookman Old Style, Century Schoolbook) renderizam com substituto no QA — o ajuste de texto na prévia é aproximado; deixar ~10% de folga.
 - A validação não pega tudo que o PowerPoint recusa — o teste final é abrir no PowerPoint real.
-- Não há integração com o Instagram: o deck é material de apoio/venda, não posta nada sozinho. Todo deck espera aprovação do Elton antes de ir p/ lojista ou cliente.
+- Não há integração com o Instagram: o deck é material de apoio/venda, não posta nada sozinho. Todo deck espera aprovação do dono antes de ir p/ lojista ou cliente.
 
 ## Ver também / Combina com
 
@@ -125,6 +125,6 @@ python scripts/office/validate.py out.pptx --original deck.pptx
 
 **Exemplo da casa:** pitch com catálogo em números tirado do JSON vigente (105 perfumes na coleta registrada — conferir antes de citar) e destaque de perfume com foto real + notas, preço só se em estoque; esgotado entra sem preço e com CTA de aviso, igual ao post. Slide final com os 4 links na ordem da regra 12.
 
-**Erros registrados a evitar:** hex com `#`/alfa corrompendo o arquivo; placeholder com nome errado falhando em silêncio; texto estourando caixa resolvido encolhendo fonte abaixo do mínimo; linha de acento decorativa sob título (marca de slide de IA); depoimento/promessa inventados; deck enviado a lojista sem aprovação do Elton.
+**Erros registrados a evitar:** hex com `#`/alfa corrompendo o arquivo; placeholder com nome errado falhando em silêncio; texto estourando caixa resolvido encolhendo fonte abaixo do mínimo; linha de acento decorativa sob título (marca de slide de IA); depoimento/promessa inventados; deck enviado a lojista sem aprovação do dono.
 
 **Critério de aceite/QC:** validate limpo, todos os slides inspecionados visualmente, dados batendo com o catálogo e folga de ~10% para substituição de fonte. O teste final continua sendo abrir no PowerPoint real — declarar isso na entrega.

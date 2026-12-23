@@ -5,7 +5,7 @@ description: Copy 'Cheiro que fica' da MAISON de MiMi — fórmula validada de l
 
 # Copy "Cheiro que fica" — MAISON de MiMi
 
-Fórmula de legenda de produto validada pelo Elton (3 textos enviados por ele em `~/workspace/user/files/upload*.txt`). Legenda de feed/post, não de carrossel v5 — o carrossel leva a estrutura dele; esta legenda acompanha.
+Fórmula de legenda de produto validada pelo dono (3 textos enviados por ele em `~/workspace/user/files/upload*.txt`). Legenda de feed/post, não de carrossel v5 — o carrossel leva a estrutura dele; esta legenda acompanha.
 
 ## Fórmula (sempre nesta ordem)
 1. **Gancho de contraste:** "Tem perfume [família] que some quando você sai da sala — e tem o perfume [família] que fica no ar, na roupa e na memória." (Variante curta, Nero: "Tem cheiro que chega antes de você.")
@@ -44,7 +44,7 @@ Fórmula de legenda de produto validada pelo Elton (3 textos enviados por ele em
 1. Ficha do perfume no `CATALOGO.json` (notas, família, preço, ml, estoque atuais) — os txts validados são estrutura, não fonte de dado.
 2. Conferir em `postados` se abertura/fecho/pergunta já saíram; manter a ordem da fórmula trocando a redação, o verbo das notas e a ocasião.
 3. Escrever: contraste some × fica → passeio saída/coração/fundo em 1–2 frases → ocasião concreta → fecho com a família → CTA pelo estoque → pergunta final quando couber → rodapé/hashtags da família.
-4. Notas ausentes no catálogo (7 produtos) → sem passeio de notas inventado: sensação/ocasião apenas, ou pergunta ao Elton. Esgotado → sem preço em lugar nenhum.
+4. Notas ausentes no catálogo (7 produtos) → sem passeio de notas inventado: sensação/ocasião apenas, ou pergunta ao dono. Esgotado → sem preço em lugar nenhum.
 5. Revisar contra as proibições: sem grife designer, sem CTA "comenta X", sem promessa de fixação além do catálogo.
 
 **Exemplo da casa:** Royal Blend Nero (R$380, 100ml Extrait, em estoque na validação — conferir catálogo) usa a variante curta "Tem cheiro que chega antes de você."; Allure e La Vie Est Belle, sem estoque nos exemplos, fecham com aviso de volta em vez de preço. A mesma estrutura, três redações — é isso que se reutiliza.

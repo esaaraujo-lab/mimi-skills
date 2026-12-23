@@ -1,11 +1,11 @@
 ---
 name: storymodel
-description: Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do Elton, com método externo auditado.
+description: Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do dono, com método externo auditado.
 ---
 
 # Storymodel — MAISON de MiMi (tipo 46)
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo —
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo —
 reutilizar exige textos, ganchos, cores e CTAs novos; conferir POSTADOS
 antes de criar. Prancha é referência de identidade, nunca peça postável
 como está (painéis numerados não vão pro feed).
@@ -19,7 +19,7 @@ Dois usos, um nome:
    mesma luz. Serve de referência de identidade pra geração de imagem/vídeo:
    o modelo gerador lê a prancha e mantém rosto, cabelo, corpo e figurino
    consistentes entre cenas — em vez de inventar uma mulher parecida a cada
-   geração (o erro "parecido" já rejeitado pelo Elton no J'adore 3D).
+   geração (o erro "parecido" já rejeitado pelo dono no J'adore 3D).
 2. **Storyboard de cenas:** prancha numerada da sequência de um reel/filme
    (plano, ação, perfume em cena) aprovada em still antes de renderizar
    vídeo — o portão still-first da casa aplicado à narrativa inteira.
@@ -31,7 +31,7 @@ Não substitui foto real do produto: frasco continua vindo da foto real
 ## 2. Nossas pranchas (exemplos da casa)
 
 Inventário completo em `~/workspace/qc/storymodel/INVENTARIO.md` — referência
-aprovada do Elton, nunca apagar:
+aprovada do dono, nunca apagar:
 
 - **Storyboard Model Study, 20 cenas** (13/12/2026): Fabiana de vestido
   verde-azulado com rosa — frente, 3/4, perfil, sorrindo, rindo, olhos
@@ -45,7 +45,7 @@ aprovada do Elton, nunca apagar:
 - **Storymodel La Nuit Trésor** (30/11/2026): peça única que virou o
   Formato A da skill `boa-noite`; a prancha original nunca chegou.
 
-Storymodel do Elton: não existe no acervo nem no Drive (busca 13/12). Se
+Storymodel do dono: não existe no acervo nem no Drive (busca 13/12). Se
 ele enviar, entra no inventário e nesta skill.
 
 ## 3. Como montar uma prancha nova
@@ -69,7 +69,7 @@ ele enviar, entra no inventário e nesta skill.
 4. **Inventário visual antes de gerar:** extrair das fotos-fonte os
    traços que identificam (corte e mechas do cabelo, sobrancelha, sorriso,
    acessórios, tatuagem visível) e conferir painel a painel contra eles.
-5. **Aprovação em still:** prancha pronta vai ao Elton antes de virar
+5. **Aprovação em still:** prancha pronta vai ao dono antes de virar
    cena/vídeo. Painel com rosto errado descarta só aquele painel e
    regenera só ele (Regra nº 0).
 
@@ -91,12 +91,12 @@ ele enviar, entra no inventário e nesta skill.
 
 ## 5. QC da prancha
 
-- Rosto é a Fabiana em todos os painéis (olho do Elton decide).
+- Rosto é a Fabiana em todos os painéis (olho do dono decide).
 - Figurino, cabelo, luz e cor constantes; sem painel com outra pessoa.
 - Frasco, quando aparece, é o da foto real: rótulo, forma e cor intactos.
 - Numeração completa e legível; painel faltante registrado (ex.: 8–11
   da prancha dourada), nunca inventado em silêncio.
-- Metadados MiMi na cópia de trabalho (Regra nº 3), original do Elton
+- Metadados MiMi na cópia de trabalho (Regra nº 3), original do dono
   intacto. Foto pessoal não vai pro repo público de skills.
 
 ## 6. Fontes externas incorporadas (método, auditado 13/12/2026)

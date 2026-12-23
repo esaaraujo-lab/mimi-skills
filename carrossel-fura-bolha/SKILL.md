@@ -5,7 +5,7 @@ description: Carrossel Fura-Bolha da MAISON de MiMi — 7 passos adaptados de Fi
 
 # Carrossel Fura-Bolha — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
@@ -27,7 +27,7 @@ Quando um carrossel novo precisa furar a bolha (alcançar quem não segue o perf
 
 ### Passo 1 — Formato: MiMi mantém 4:5
 
-Filipe recomenda 3:4 (1080x1440) em vez de 1:1 ou 4:5, porque o formato mais alto ocupa mais tela. **Divergência registrada (decisão do Elton, 01/12/2026): a MiMi mantém 4:5 (1080x1350).** Motivo: é o padrão do grid, do QC e de todos os carrosséis aprovados (v5, bom dia, conselhos, mitos/verdades, tweet T2). Trocar o formato quebraria a identidade visual e o QC. O ganho de tela do 3:4 não compensa. Se o Instagram mudar o padrão de exibição, reavaliar com o Elton — nunca trocar sozinho.
+Filipe recomenda 3:4 (1080x1440) em vez de 1:1 ou 4:5, porque o formato mais alto ocupa mais tela. **Divergência registrada (decisão do dono, 01/12/2026): a MiMi mantém 4:5 (1080x1350).** Motivo: é o padrão do grid, do QC e de todos os carrosséis aprovados (v5, bom dia, conselhos, mitos/verdades, tweet T2). Trocar o formato quebraria a identidade visual e o QC. O ganho de tela do 3:4 não compensa. Se o Instagram mudar o padrão de exibição, reavaliar com o dono — nunca trocar sozinho.
 
 ### Passo 2 — Capa: gancho forte, design limpo
 
@@ -106,7 +106,7 @@ Outras regras que este método toca: nunca nome de grife designer (só o nome do
 ## 5. O que NÃO fazer
 
 
-- **Formato 3:4** — MiMi mantém 4:5 (divergência decidida com o Elton).
+- **Formato 3:4** — MiMi mantém 4:5 (divergência decidida com o dono).
 - **CTA "comenta LISTA"** — proibido pela regra 6.
 - **O número "87,5% de não-seguidores"** — é um painel ilustrativo do post dele, não um dado verificado. Nunca citar como fato da MiMi nem como promessa ("seu carrossel vai chegar em 87,5% de não-seguidores").
 - **Os 200 ganchos por DM** — prêmio que a MiMi não oferece; nunca prometer material que não existe.
@@ -115,7 +115,7 @@ Outras regras que este método toca: nunca nome de grife designer (só o nome do
 
 
 - Filipe Viana (@filipe.viana), "É assim que se faz carrossel que fura a bolha", carrossel "7 passos pra seu carrossel chegar em quem não te segue", 01/12/2026, https://www.instagram.com/p/DgazV0XGbQ5/ — lido via instagram-cli (legenda + entendimento semântico dos 11 slides) em 01/12/2026.
-- Adaptação aprovada pelo Elton em 01/12/2026 ("Adapta agora").
+- Adaptação aprovada pelo dono em 01/12/2026 ("Adapta agora").
 
 ## Relacionadas
 
@@ -138,4 +138,4 @@ Yara Rosa (25ml, R$85, em estoque — conferir catálogo; frutas tropicais, orqu
 - CTA "comenta LISTA/X" da referência, prêmio que a MiMi não oferece, foto de banco fingindo ser o produto.
 
 ### Aceite
-Capa/slide 2/fechamento revisados e registrados com o sinal buscado, formato dono intacto, QC ok, aprovação do Elton.
+Capa/slide 2/fechamento revisados e registrados com o sinal buscado, formato dono intacto, QC ok, aprovação do dono.

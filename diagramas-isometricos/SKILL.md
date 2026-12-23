@@ -64,18 +64,18 @@ Dois jeitos de falhar, já vistos na prática (fonte): **abstrato demais** (plac
 - **Paletas MiMi, sistema 60-30-10** (ver seção 5): base azul forte `#1A2E5A` (P01 é a padrão), rotação P01–P12, nunca a mesma paleta em dois posts seguidos do mesmo formato. Registrar a paleta usada junto com a peça em `POSTADOS.md`/`.json`.
 - **REGRA ANTI-REPETIÇÃO:** conferir `POSTADOS.json` antes de criar; formato já postado não é novo — textos, ganchos, cores e CTAs novos; cada peça precisa de padrão visual próprio, nunca repetir o J'adore.
 - **Toda postagem leva os 4 links** da loja, nesta ordem: Instagram, fabiana.eu.org, Marketplace, Facebook da loja (BRAND-CONTEXT §12).
-- **Nenhuma peça vai ao ar sem aprovação do Elton.** Rascunho primeiro, QC depois, postagem só com o ok dele.
+- **Nenhuma peça vai ao ar sem aprovação do dono.** Rascunho primeiro, QC depois, postagem só com o ok dele.
 
 ## 4. Fluxo de trabalho
 
 Trabalhar nesta ordem. Escrever o conceito e a lista de peças antes de qualquer geometria — a maior parte da qualidade é decidida aí.
 
 1. **Dimensionar antes de começar.** Nomear o tamanho antes de qualquer outro trabalho.
-   - **Figure:** um mecanismo, 40–80 peças, SVG com no máximo uma camada WebGL. Nomear o tamanho e construir sem perguntar. Não citar tempo ao Elton — uma Figure costuma terminar em bem menos de uma hora.
+   - **Figure:** um mecanismo, 40–80 peças, SVG com no máximo uma camada WebGL. Nomear o tamanho e construir sem perguntar. Não citar tempo ao dono — uma Figure costuma terminar em bem menos de uma hora.
    - **Hero:** um objeto denso, várias camadas WebGL ou um sujeito 3D, 80–150 peças. Cerca de 2–4 horas. Dizer o prazo, depois construir, salvo se ele pediu algo rápido.
-   - **Epic:** um veículo, prédio ou planta inteira, com muitos sistemas em movimento, ou o modo 3D em mais de um sujeito. 6 horas ou mais. **Não começar.** Dar a estimativa, propor uma versão Hero que mantém o núcleo da ideia e listar o que a versão completa acrescentaria. Construir o Epic só quando o Elton escolher.
+   - **Epic:** um veículo, prédio ou planta inteira, com muitos sistemas em movimento, ou o modo 3D em mais de um sujeito. 6 horas ou mais. **Não começar.** Dar a estimativa, propor uma versão Hero que mantém o núcleo da ideia e listar o que a versão completa acrescentaria. Construir o Epic só quando o dono escolher.
    - Qualquer que seja o tamanho, ter uma página que abre no navegador dentro da primeira hora e aprofundar a partir daí.
-2. **Verdade primeiro.** Levantar os números e o comportamento reais do que está sendo explicado: tamanhos, contagens, limiares, curvas. O readout, o movimento e a legenda têm que ser verdadeiros. Quando der, escrever o modelo como um pequeno módulo puro (como o `rig.ts` do test-rig) e comandar tudo a partir dele. **Fonte dos números de perfume: `CATALOGO.json`. Fonte dos fatos: `curiosidades-perfumes` (código C + confiança). Sem fonte confiável, marcar "não verificado — confirmar com o Elton" e não publicar.**
+2. **Verdade primeiro.** Levantar os números e o comportamento reais do que está sendo explicado: tamanhos, contagens, limiares, curvas. O readout, o movimento e a legenda têm que ser verdadeiros. Quando der, escrever o modelo como um pequeno módulo puro (como o `rig.ts` do test-rig) e comandar tudo a partir dele. **Fonte dos números de perfume: `CATALOGO.json`. Fonte dos fatos: `curiosidades-perfumes` (código C + confiança). Sem fonte confiável, marcar "não verificado — confirmar com o dono" e não publicar.**
 3. **Inventar o objeto.** Escolher uma máquina, ferramenta, instrumento ou móvel cujo mecanismo mapeie um-para-um o conceito. Dizer numa frase o que se move e o que esse movimento significa. Nunca copiar uma imagem de referência: pegar o acabamento dela, não o objeto.
 4. **Lista de peças.** Escrever no mínimo 40 peças (40–80 numa Figure, 80–150 numa Hero), agrupadas: base (placa, pés, ranhura, parafusos de canto, placa de rótulo, régua), estrutura (postes, trilhos, barras, batentes), mecanismo (carro, buchas, molas, êmbolo, agulha), controles (botão serrilhado, parafuso de polegar, coroa) e o sujeito em si — a única peça iluminada. Cada peça assenta sobre outra peça. `references/craft.md` da fonte tem o vocabulário de peças com receitas.
 5. **Planejar o mundo.** Unidades de mundo de cerca de 1 px da coisa real: x e y no chão, z para cima. Azimute 45° por padrão (35–60° para mostrar o lado longo), elevação 30° (mais alta, como os 44° do ripple tank, para olhar dentro de algo aberto). Ajustar com `fitProjection`.
@@ -141,27 +141,27 @@ Usar shader só para o que linhas não desenham: fogo e exaustão, água e cáus
 - **Sem cortes duros.** Cada termo chega a zero antes de qualquer `if`, limite ou borda do canvas.
 - **Tema claro é desenhado para papel:** alfa pré-multiplicado normal, nunca screen; escrever a cor que o papel deve mostrar. Um brilho é um corpo saturado com núcleo pálido, borda colorida e piso de alfa.
 - **Contenção.** Limitar o device ratio a 1,5 e renderizar só enquanto o efeito estiver ativo e na tela. Movimento reduzido recebe um quadro parado, e o SVG tem que continuar legível sem WebGL.
-- **Na MiMi, shader é exceção, não padrão:** a maioria das figuras é SVG puro. Shader só quando o Elton pedir o efeito (ex.: vapor/nuvem do spray, luz sobre o frasco esquemático) — e nunca para simular foto de produto.
+- **Na MiMi, shader é exceção, não padrão:** a maioria das figuras é SVG puro. Shader só quando o dono pedir o efeito (ex.: vapor/nuvem do spray, luz sobre o frasco esquemático) — e nunca para simular foto de produto.
 
 ## 8. O que ficou de fora da fonte original (e por quê)
 
-- **Modo 3D (`turn.mjs`, `references/3d.md`) — fora da v1.** Está em beta na fonte (provado num exemplo e numa figura de teste, não numa figura de produção) e custa 15–20 minutos de verificação por figura. Só entra se o Elton pedir um sujeito que gira de verdade; até lá, o movimento é o do §4 passo 9 (tour, molas, desmontagem).
+- **Modo 3D (`turn.mjs`, `references/3d.md`) — fora da v1.** Está em beta na fonte (provado num exemplo e numa figura de teste, não numa figura de produção) e custa 15–20 minutos de verificação por figura. Só entra se o dono pedir um sujeito que gira de verdade; até lá, o movimento é o do §4 passo 9 (tour, molas, desmontagem).
 - **Publicação na galeria da comunidade (`scripts/publish.mjs`, `references/publish.md`) — bloqueada por padrão.** Ver "Ressalvas da auditoria".
-- **Impressão A4 (`scripts/print.mjs`, `references/print.md`) — opcional, não padrão.** Pôster/desenho/detalhada só quando o Elton pedir material impresso para a loja (ex.: folheto explicativo no balcão). Não faz parte do fluxo de Instagram.
+- **Impressão A4 (`scripts/print.mjs`, `references/print.md`) — opcional, não padrão.** Pôster/desenho/detalhada só quando o dono pedir material impresso para a loja (ex.: folheto explicativo no balcão). Não faz parte do fluxo de Instagram.
 - **Exemplos de engenharia da fonte** (raptor-engine, arcade-cabinet, desk-computer) — ficam como referência de técnica, não de assunto: nenhum conceito de foguete, fliperama ou computador vira peça da MiMi.
 - **React/Next.js como caminho principal — fora.** O destino MiMi é HTML standalone / captura estática; React só se o site da loja exigir.
 
 ## 9. Ressalvas da auditoria (09/12/2026 — SEGURA COM RESSALVAS)
 
-1. **`scripts/publish.mjs` publica a figura na galeria pública da comunidade Anatomy — SÓ quando o usuário pedir explicitamente.** Nunca publicar sem ordem expressa do Elton. Nada é enviado para a galeria por conta própria, em nenhum fluxo, nem como "bônus" ao fim de uma figura.
+1. **`scripts/publish.mjs` publica a figura na galeria pública da comunidade Anatomy — SÓ quando o usuário pedir explicitamente.** Nunca publicar sem ordem expressa do dono. Nada é enviado para a galeria por conta própria, em nenhum fluxo, nem como "bônus" ao fim de uma figura.
 2. **`scripts/session.mjs` lê o log local da sessão para estatísticas — só local, nada enviado.** Não há exfiltração; mesmo assim, não rodar fora do fluxo de construção da figura.
 3. **Requisitos de ambiente:** precisa de Node.js 20.10+ e Chrome/Chromium para as verificações (capturas e auditoria geométrica). Sem eles, a figura não pode ser verificada — e figura sem verificação não vai ao ar.
 
 ## 10. Entrega e QC
 
 - **Entregáveis por figura:** (a) página HTML standalone interativa; (b) capturas PNG desktop + telefone 390 px (+ hover e momentos do movimento, quando houver); (c) legenda em pt-BR na voz da Fabiana + os 4 links da loja; (d) registro em `POSTADOS.md`/`.json` (tema, paleta usada, perfume-âncora se houver, formato).
-- **Antes de mostrar ao Elton:** auditoria a zero, linhas a zero, zoom 4× lido em PNG, legível a 390 px, dados conferidos no `CATALOGO.json`, paleta registrada, anti-repetição conferida em `POSTADOS.json`.
-- **Depois da aprovação:** a figura interativa pode ir para o site/blog; as capturas viram carrossel/stories seguindo `mimi-criativos` e `legendas-instagram`. Nada é publicado pela skill — o Elton aprova e posta.
+- **Antes de mostrar ao dono:** auditoria a zero, linhas a zero, zoom 4× lido em PNG, legível a 390 px, dados conferidos no `CATALOGO.json`, paleta registrada, anti-repetição conferida em `POSTADOS.json`.
+- **Depois da aprovação:** a figura interativa pode ir para o site/blog; as capturas viram carrossel/stories seguindo `mimi-criativos` e `legendas-instagram`. Nada é publicado pela skill — o dono aprova e posta.
 
 ## Referências da fonte (ler conforme a necessidade)
 
@@ -171,8 +171,8 @@ Usar shader só para o que linhas não desenham: fogo e exaustão, água e cáus
 - `references/verify.md` — comandos de captura e drive, checklist de revisão (incluindo shaders) e falhas comuns.
 - `references/webgl.md` — shaders dentro do desenho. **Ler antes de escrever qualquer shader.**
 - `references/walkthrough.md` — como o test-rig foi desenhado, passo a passo.
-- `references/print.md` — folhas A4/Letter (só se o Elton pedir impresso).
-- `references/publish.md` — galeria da comunidade (**só com ordem expressa do Elton**).
+- `references/print.md` — folhas A4/Letter (só se o dono pedir impresso).
+- `references/publish.md` — galeria da comunidade (**só com ordem expressa do dono**).
 - `references/react.md` — divisão servidor/cliente em React (só se o destino exigir).
 - `references/3d.md` — modo 3D beta (fora da v1 — ver seção 8).
 
@@ -181,7 +181,7 @@ Usar shader só para o que linhas não desenham: fogo e exaustão, água e cáus
 - [curiosidades-perfumes](../curiosidades-perfumes/SKILL.md) — os fatos C1–C8 com fonte e confiança são a matéria-prima das figuras; a figura é a linguagem visual deles, não um segundo banco de afirmações.
 - [catalogo-perfumes](../catalogo-perfumes/SKILL.md) — todo dado de perfume citado na figura (notas, ml, preço, fixação) vem do CATALOGO.json; ausente = "não informado".
 - [sistema-cores-60-30-10](../sistema-cores-60-30-10/SKILL.md) — a cor de papel da figura é a paleta 60-30-10 da peça (P01 padrão, rotação P01–P12), registrada junto com a peça.
-- [mimi-criativos](../mimi-criativos/SKILL.md) — o BRAND-CONTEXT (regras 0–12) vale por cima desta skill: voz da Fabiana, anti-repetição, 4 links e aprovação do Elton.
+- [mimi-criativos](../mimi-criativos/SKILL.md) — o BRAND-CONTEXT (regras 0–12) vale por cima desta skill: voz da Fabiana, anti-repetição, 4 links e aprovação do dono.
 - [foto-produto](../foto-produto/SKILL.md) — quando um perfume ancora a figura, a foto real dele entra no post ao lado da figura, nunca um frasco desenhado dentro do SVG.
 - [mitos-verdades](../mitos-verdades/SKILL.md) — as séries 5 verdades/5 mentiras usam os mesmos fatos C de curiosidades-perfumes; uma figura pode ilustrar um item aprovado da série.
 - [copywriting](../copywriting/SKILL.md) — título, dica de interação e legenda da figura são escritos na voz da Fabiana; o copywriting rege essa escrita.
@@ -189,11 +189,11 @@ Usar shader só para o que linhas não desenham: fogo e exaustão, água e cáus
 ## Enriquecimento operacional (13/12/2026)
 
 **Procedimento (conceito virando máquina):**
-1. Escolher o fato em `curiosidades-perfumes` (código C, fonte, confiança) e dimensionar: Figure por padrão; Hero com prazo dito; Epic só com escolha do Elton, propondo a versão Hero antes.
+1. Escolher o fato em `curiosidades-perfumes` (código C, fonte, confiança) e dimensionar: Figure por padrão; Hero com prazo dito; Epic só com escolha do dono, propondo a versão Hero antes.
 2. Verdade primeiro: números do modelo vêm do fato e, se citar perfume, do `CATALOGO.json`; sem fonte confiável, marcar não verificado e não publicar.
 3. Inventar o objeto cujo mecanismo é o conceito e escrever a lista de peças (40–80 numa Figure) antes de qualquer geometria.
 4. Construir com o kit da fonte no lugar (nada copiado para cá), pintar de trás para frente, texto no cartão/legenda — nunca flutuando no desenho.
-5. Verificar como crítico: zoom 4x, capturas desktop + 390px, auditoria geométrica a zero e linhas a zero; só então mostrar ao Elton.
+5. Verificar como crítico: zoom 4x, capturas desktop + 390px, auditoria geométrica a zero e linhas a zero; só então mostrar ao dono.
 
 **Exemplo da casa:** fixação por concentração (C3.1) como reservatório graduado de 4 câmaras (EDC/EDT/EDP/Extrait) gotejando na velocidade de cada concentração; pirâmide olfativa como torre de 3 andares com elevador. Se um perfume ancora a peça (ex.: J'adore, fixação até 8h no catálogo), a foto real entra ao lado da figura, nunca um frasco desenhado dentro do SVG.
 

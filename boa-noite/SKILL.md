@@ -5,15 +5,15 @@ description: Boa noite diária da MAISON de MiMi — slot 22:00, story/feed a pa
 
 # Boa Noite — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 
 ## 1. O que é
 
-A peça diária do slot **22:00**: a Moça dos Perfumes (Fabiana) desejando boa noite com o perfume da noite — sempre a partir de uma foto real do ensaio dela segurando o frasco, nunca de imagem gerada. Três formatos próprios (abaixo) + o story Tweet Tipo 1 como fallback quando não há foto de ensaio nova. Não confundir com: o carrossel La Nuit Trésor (`~/workspace/qc/carrossel/la-nuit-tresor-boa-noite/`) — **CANCELADO pelo Elton em 01/12/2026, nunca postar**; e o carrossel ritual de 7 slides com horários — esse é a skill `boa-noite-ritual`, formato ocasional, não o slot diário.
+A peça diária do slot **22:00**: a Moça dos Perfumes (Fabiana) desejando boa noite com o perfume da noite — sempre a partir de uma foto real do ensaio dela segurando o frasco, nunca de imagem gerada. Três formatos próprios (abaixo) + o story Tweet Tipo 1 como fallback quando não há foto de ensaio nova. Não confundir com: o carrossel La Nuit Trésor (`~/workspace/qc/carrossel/la-nuit-tresor-boa-noite/`) — **CANCELADO pelo dono em 01/12/2026, nunca postar**; e o carrossel ritual de 7 slides com horários — esse é a skill `boa-noite-ritual`, formato ocasional, não o slot diário.
 
 ## 2. Quando usar
 
@@ -57,7 +57,7 @@ A peça diária do slot **22:00**: a Moça dos Perfumes (Fabiana) desejando boa 
 1. Escolher o perfume da noite na grade + conferir `catalogo-perfumes/CATALOGO.json` (notas, fixação, estoque) e `~/workspace/qc/POSTADOS.json` (a frase já foi usada? o perfume já teve boa noite?).
 2. Foto modelo: foto do ensaio da Fabiana com o perfume (`~/workspace/qc/ensaio-fotos/`). Sem foto de ensaio nova, usar o fallback Tweet Tipo 1 — nunca gerar imagem por IA para a boa noite (as 3 tentativas do Horde reprovaram: rótulo garbled, fundo não virou noite — ver `QC-BOA-NOITE.md`).
 3. Escolher o formato (A, B ou C — alternar entre as noites, nunca o mesmo em duas noites seguidas) + frase nova na voz da Fabiana.
-4. Metadados da MiMi (Regra nº 3), QC (`qc_check.py --tipo story` ou `--tipo carrossel`), enviar ao Elton para aprovação. Nada é publicado nem agendado sem ele aprovar.
+4. Metadados da MiMi (Regra nº 3), QC (`qc_check.py --tipo story` ou `--tipo carrossel`), enviar ao dono para aprovação. Nada é publicado nem agendado sem ele aprovar.
 
 ### Legenda
 
@@ -97,4 +97,4 @@ Ver também: `boa-noite-ritual` (carrossel 7 slides, formato ocasional), `tweet`
 Formato/frase/foto inéditos na sequência, QC 0 falhas, aprovação registrada, POSTADOS atualizado.
 
 ### Storymodel — inventário (busca 13/12/2026)
-A prancha original do storymodel (lote La Nuit 30/11) nunca chegou ao workspace nem ao Drive; o modelo vive nos slides de `qc/carrossel/la-nuit-tresor-boa-noite/` e na peça recriada `qc/gerados/boa-noite-la-nuit/boa-noite-hoje-30-11-storymodel.jpg` (Formato A). Não existe storymodel do Elton. Em 13/12/2026 o Elton enviou duas pranchas da Fabiana, catalogadas em `qc/storymodel/` como referência aprovada (nunca apagar): ensaio vestido dourado/jardim com Tharwah Gold (painéis 1–7, 12–20; faltam 8–11; perfume fora do catálogo — referência visual, não peça de venda) e storyboard "Model Study" 20 cenas de vestido verde-azulado com rosa. Inventário completo: `qc/storymodel/INVENTARIO.md`.
+A prancha original do storymodel (lote La Nuit 30/11) nunca chegou ao workspace nem ao Drive; o modelo vive nos slides de `qc/carrossel/la-nuit-tresor-boa-noite/` e na peça recriada `qc/gerados/boa-noite-la-nuit/boa-noite-hoje-30-11-storymodel.jpg` (Formato A). Não existe storymodel do dono. Em 13/12/2026 o dono enviou duas pranchas da Fabiana, catalogadas em `qc/storymodel/` como referência aprovada (nunca apagar): ensaio vestido dourado/jardim com Tharwah Gold (painéis 1–7, 12–20; faltam 8–11; perfume fora do catálogo — referência visual, não peça de venda) e storyboard "Model Study" 20 cenas de vestido verde-azulado com rosa. Inventário completo: `qc/storymodel/INVENTARIO.md`.

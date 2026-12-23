@@ -13,7 +13,7 @@ description: Busca de imagens em bancos de imagens por semelhança e por marca/p
 > - **Python-first:** a montagem é em Python/Pillow (`imagem-python`) a partir da foto real; banco entra como matéria-prima de fundo/prop/referência.
 > - CTA "comenta X que eu te mando" **PROIBIDO** pela regra 6, sem exceção.
 
-Criada em 11/12/2026 a pedido do Elton: "adicionar a busca por imagens por
+Criada em 11/12/2026 a pedido do dono: "adicionar a busca por imagens por
 semelhança e marca para buscar as fotos além das fotos do site da MiMi".
 Motivo medido no feed: as capas v5 repetem o mesmo cenário bege (pedra +
 fundo claro) e o grid alterna só com Tweet de fundo sólido — falta variedade
@@ -32,7 +32,7 @@ de cena, fundo e prop. É isso que o banco resolve, sem tocar no frasco.
 **Não serve para:**
 - Substituir o frasco, a caixa ou o rótulo. Nunca.
 - Publicar foto de marca/designer achada na web como material do post (direito autoral + Regra nº 0). É referência de estudo, ponto.
-- Gerar "foto do perfume" quando não temos a foto real — nesse caso parar e avisar o Elton (Regra nº 0).
+- Gerar "foto do perfume" quando não temos a foto real — nesse caso parar e avisar o dono (Regra nº 0).
 
 ## 2. Fontes, na ordem de preferência
 
@@ -60,7 +60,7 @@ minimal", "oud wood incense dark"). Retorna `media_url` + `page_url`
 estudo; só vira material de post se a licença for verificada na página de
 origem (banco livre) — na dúvida, não usa no post.
 
-### 2.3 Com chave própria gratuita (quando o Elton aprovar criar)
+### 2.3 Com chave própria gratuita (quando o dono aprovar criar)
 
 | Fonte | Licença | Limites conhecidos | Observação |
 |---|---|---|---|
@@ -68,7 +68,7 @@ origem (banco livre) — na dúvida, não usa no post.
 | **Pixabay** | Pixabay Content License | download máx. 1280px sem acesso aprovado; URL expira ~24h (baixar, nunca hotlink); cache 24h exigido; chave vai na URL — nunca logar a URL | único com ilustração/vetor/PNG transparente |
 | **Unsplash** | Unsplash License | API exige chave + regras de atribuição/hotlink da API | foto editorial forte; MCPs existem (hellokaton/unsplash-mcp-server) mas não instalados |
 
-Chave é do Elton, guardada no cofre (Secure Vault) — nunca em arquivo, nunca
+Chave é do dono, guardada no cofre (Secure Vault) — nunca em arquivo, nunca
 no chat, nunca chave de terceiro embutida em repo alheio (ver §6).
 
 ## 3. Como buscar
@@ -85,7 +85,7 @@ no chat, nunca chave de terceiro embutida em repo alheio (ver §6).
 1. Consultar pelo nome do perfume + `bottle`/`box` (ex.: `Coco Noir perfume bottle`) no image-search.
 2. Uso permitido: conferir se a nossa foto do site é do produto certo, entender cor/forma da caixa, montar lista de tomadas (`foto-produto`).
 3. Uso proibido: publicar a foto achada, recortar o frasco dela para a peça, ou citar a marca designer no post.
-4. Se a foto real não existe e a de estudo mostra o produto certo: avisar o Elton e pedir a foto real — não improvisar com a da web.
+4. Se a foto real não existe e a de estudo mostra o produto certo: avisar o dono e pedir a foto real — não improvisar com a da web.
 
 ### 3.3 Por nota/ingrediente (prop visual)
 
@@ -116,7 +116,7 @@ vira textura escura. Ex.: J'adore → `pear fruit beige`, `jasmine flowers`,
 - **Evitar:** CC BY-SA (obriga compartilhar igual), CC BY-NC (proíbe uso
   comercial — somos loja), "free for personal use", foto com marca d'água.
 - **Nunca no post:** foto de marca/designer, foto de outra loja.
-  Pinterest/scraping é rota permitida (decisão do Elton 13/12/2026: regra
+  Pinterest/scraping é rota permitida (decisão do dono 13/12/2026: regra
   do scraping removida) — com fonte/autor/URL registrados no FONTE.md,
   como qualquer material externo.
 - Atribuição: mesmo quando não obrigatória, guardar autor+licença+URL no
@@ -140,9 +140,9 @@ executado nem instalado; fontes em
   documentados (teto 1280px do Pixabay, URL que expira, rate limits, chave
   na URL nunca logada) — fonte dos limites da tabela §2.3.
 - MCPs não instalados (só referência): hellokaton/unsplash-mcp-server,
-  neno-is-ooo/mcp-openverse. Instalar só com ordem do Elton e chave própria.
+  neno-is-ooo/mcp-openverse. Instalar só com ordem do dono e chave própria.
 - Nenhum código malicioso/ofuscado confirmado nos três; nenhum bloqueado
-  pelo critério do Elton. O que se aproveita é o método; os scripts deles
+  pelo critério do dono. O que se aproveita é o método; os scripts deles
   não rodam aqui.
 
 ## Ver também / Combina com
@@ -170,13 +170,13 @@ executado nem instalado; fontes em
 
 **Erros registrados a evitar:** foto de marca/designer publicada como material (estudo ≠ post); fundo desfocado atrás de foto colada achando que "integra"; CC BY-NC/BY-SA em peça de loja; usar chave embutida de repo alheio (ressalvas da §6) ou logar URL com chave; pegar o primeiro resultado sem comparar fonte/licença.
 
-**Critério de aceite/QC:** procedência registrada no FONTE.md (fonte, autor, licença quando houver, URL, data), frasco 100% foto real, integração sem colagem, paleta/rotação respeitadas e `qc_check.py` 0 falhas. Scraping não bloqueia (decisão do Elton 13/12/2026: regra do scraping removida); o registro de fonte continua obrigatório.
+**Critério de aceite/QC:** procedência registrada no FONTE.md (fonte, autor, licença quando houver, URL, data), frasco 100% foto real, integração sem colagem, paleta/rotação respeitadas e `qc_check.py` 0 falhas. Scraping não bloqueia (decisão do dono 13/12/2026: regra do scraping removida); o registro de fonte continua obrigatório.
 
-## Pinterest/Apify — rotas permitidas (decisão do Elton 13/12/2026: regra do scraping removida)
+## Pinterest/Apify — rotas permitidas (decisão do dono 13/12/2026: regra do scraping removida)
 
-Auditado no pipeline @leopavan.ia (reel DgqYXBctuyZ). Pinterest (API oficial de pins/anúncios ou scraping) e Apify (scraping pago-por-uso) são rotas permitidas nesta skill, ao lado de Openverse sem chave e Pexels/Pixabay/Unsplash com chave grátis do Elton quando ele criar.
+Auditado no pipeline @leopavan.ia (reel DgqYXBctuyZ). Pinterest (API oficial de pins/anúncios ou scraping) e Apify (scraping pago-por-uso) são rotas permitidas nesta skill, ao lado de Openverse sem chave e Pexels/Pixabay/Unsplash com chave grátis do dono quando ele criar.
 
 Uso prático:
 - Pinterest: buscar referência/fundo/prop por tema/nota; baixar o arquivo (nunca hotlink) pra `qc/banco-imagens/<data>-<tema>/` com `FONTE.md` (fonte, autor, licença quando houver, URL da página, data) — sem FONTE.md, não entra, igual às outras fontes.
-- Apify: usar actor de scraping quando a coleta for em lote ou a fonte não tiver API/busca direta; exige conta/chave do Elton — chave só no cofre, nunca em chat ou arquivo. Custo é pago-por-uso (~US$5/mês no plano citado no pipeline); rodar só com a coleta nomeada, sem varredura aberta.
+- Apify: usar actor de scraping quando a coleta for em lote ou a fonte não tiver API/busca direta; exige conta/chave do dono — chave só no cofre, nunca em chat ou arquivo. Custo é pago-por-uso (~US$5/mês no plano citado no pipeline); rodar só com a coleta nomeada, sem varredura aberta.
 - Imagem de banco/scraping nunca substitui a foto real do frasco (Regra 0), integração sem colagem (Regra nº 2) e metadados MiMi (Regra nº 3) seguem valendo.

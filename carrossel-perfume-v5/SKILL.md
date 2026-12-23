@@ -5,12 +5,12 @@ description: Carrossel v5 por perfume da MAISON de MiMi — 4 slides (capa, nota
 
 # Carrossel v5 por Perfume — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 
 ## 1. O que é
 
@@ -77,18 +77,18 @@ Dados vigentes: `CATALOGO.json` — 105 produtos (44 em estoque, 61 esgotados), 
 ### Como criar um novo carrossel v5
 
 
-1. Pedir ao Elton: foto real do produto (imagem modelo), nome, número da Brand Collection, notas (topo/coração/fundo), gênero, ml, fixação, preço e a frase da capa. Sem a foto modelo, parar e avisar.
+1. Pedir ao dono: foto real do produto (imagem modelo), nome, número da Brand Collection, notas (topo/coração/fundo), gênero, ml, fixação, preço e a frase da capa. Sem a foto modelo, parar e avisar.
 2. Storyboard em 4 beats (capa, notas, detalhe, causa) antes de gerar qualquer imagem.
 3. Gerar as 4 fotos a partir da foto modelo, no padrão J'adore, sem texto na imagem gerada.
 4. Compor o texto no builder da equipe, conferir ortografia, preço, ml e número.
-5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra o J'adore, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
-6. Se faltar algum dado (notas, preço, frase), perguntar ao Elton — nunca inventar.
+5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra o J'adore, e enviar ao dono para aprovação. Nada é publicado sem ele aprovar.
+6. Se faltar algum dado (notas, preço, frase), perguntar ao dono — nunca inventar.
 
 ## 4. Regras do QC que se aplicam
 
 
 - **Regras nº 0–4 do QC:** imagem modelo, padrão J'adore, nunca colagem, metadados da MiMi, imagem não se movimenta em vídeo — ler o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` antes de criar. Ver o exemplo completo abaixo.
-- Nunca inventar frasco, notas, ml ou preço. Nunca publicar sem aprovação do Elton.
+- Nunca inventar frasco, notas, ml ou preço. Nunca publicar sem aprovação do dono.
 
 ## 5. O que NÃO fazer
 
@@ -98,7 +98,7 @@ Dados vigentes: `CATALOGO.json` — 105 produtos (44 em estoque, 61 esgotados), 
 - Elementos das notas errados ou ausentes; tipografia fora do padrão; erro de ortografia, preço, ml ou fixação diferentes do aprovado.
 - Metadado de IA ou metadados da MiMi ausentes (Regra nº 3).
 - Slides 5–7 ou vídeo "completados" por invenção — se não chegaram, o carrossel tem 4 slides e isso é registrado, não preenchido.
-- 9PM v5 — recusado pelo Elton no cartão de 01/12/2026: não agendar, não postar, não usar como referência.
+- 9PM v5 — recusado pelo dono no cartão de 01/12/2026: não agendar, não postar, não usar como referência.
 
 
 Ver também: nota única do viral da semana em `~/workspace/custom-skills/viral-mundial/SKILL.md` (seção "Nota — O que viralizou esta semana (24–30/11/2026)").
@@ -107,14 +107,14 @@ Ver também: `video-remotion` (a espinha v5 — capa → notas → causa → CTA
 ## Enriquecimento operacional (13/12/2026)
 
 ### Montar um v5 novo sem perguntar o óbvio
-1. Ficha pelo slug no catálogo: notas topo/coração/fundo, gênero, ml, fixação, preço e estoque. Sem notas no catálogo (7 produtos): slide 2 não inventa nota — sensação/ocasião ou perguntar ao Elton. Esgotado: nenhum preço em slide, legenda ou narração; CTA DM/WhatsApp.
+1. Ficha pelo slug no catálogo: notas topo/coração/fundo, gênero, ml, fixação, preço e estoque. Sem notas no catálogo (7 produtos): slide 2 não inventa nota — sensação/ocasião ou perguntar ao dono. Esgotado: nenhum preço em slide, legenda ou narração; CTA DM/WhatsApp.
 2. POSTADOS: perfume já teve v5? Gancho/frase/cor já usados? Reusar formato exige gancho, textos, cores e CTA novos; visual J'adore é régua, não molde — padrão visual novo por peça, gancho do momento.
 3. Storyboard 4 beats: capa (nome serifada, frasco inteiro integrado, frase-causa dele ≤8 palavras), notas (3 blocos do catálogo, rodapé gênero/ml/fixação), detalhe (close sem texto, rótulo legível), causa ("O QUE ELA CAUSA" + sensação, CTA único aqui). Preço só no slide do perfume, em estoque.
-4. Rota Python da foto real (`imagem-python`); cena nova por IA só com ordem do Elton, hero conferida antes do lote (`foto-produto`). Elementos de nota sutis e só os das notas reais dele (J'adore: pêra e jasmim; outro perfume, os dele).
+4. Rota Python da foto real (`imagem-python`); cena nova por IA só com ordem do dono, hero conferida antes do lote (`foto-produto`). Elementos de nota sutis e só os das notas reais dele (J'adore: pêra e jasmim; outro perfume, os dele).
 5. Builder reproduzível, texto composto fora da geração, metadados MiMi, `qc_check.py --tipo carrossel` 0 falhas, olhar os 4 slides no celular, aprovação/semana aprovada, POSTADOS com gancho e paleta.
 
 ### Lacunas nomeadas, nunca preenchidas
-Bareeq tem 3 slides no QC (falta causa): entregar 3 sinalizando ou produzir a causa da foto real com aprovação — não inventar slide 5–7 nem vídeo que não chegou. 9PM v5 recusado pelo Elton: não agendar nem usar de referência.
+Bareeq tem 3 slides no QC (falta causa): entregar 3 sinalizando ou produzir a causa da foto real com aprovação — não inventar slide 5–7 nem vídeo que não chegou. 9PM v5 recusado pelo dono: não agendar nem usar de referência.
 
 ### Erros a evitar
 - Frasco cortado/distorcido, número Brand Collection errado, elemento de nota errado, ortografia/preço/ml divergentes do catálogo.

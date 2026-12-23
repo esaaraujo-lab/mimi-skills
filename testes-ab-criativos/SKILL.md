@@ -1,7 +1,7 @@
 ---
 name: testes-ab-criativos
 display_name: Testes A/B MiMi
-description: Planejar, rodar e ler testes A/B de criativos da MiMi — capa, gancho, CTA e formato de carrossel/reel — com rigor estatístico adaptado ao volume real da loja. Use quando o Elton quiser saber qual versão funciona melhor, se um resultado é real ou se vale testar algo.
+description: Planejar, rodar e ler testes A/B de criativos da MiMi — capa, gancho, CTA e formato de carrossel/reel — com rigor estatístico adaptado ao volume real da loja. Use quando o dono quiser saber qual versão funciona melhor, se um resultado é real ou se vale testar algo.
 ---
 
 # Testes A/B de Criativos — MAISON de MiMi
@@ -19,7 +19,7 @@ Adaptado da skill `ab-testing` (marketingskills, auditada e liberada). Testes A/
 
 - Sem nome de marca designer em criativo de Brand Collection; sem promessa de seguidor/venda; sem depoimento inventado; proibido "comenta X que eu te mando".
 - As duas variantes seguem as regras do QC (foto real do produto, sem texto na imagem gerada, sem colagem). O teste varia **uma** coisa por vez — nunca o frasco, nunca a foto modelo.
-- **Nenhum teste publica sozinho:** as variantes são rascunhos; o Elton aprova antes de qualquer postagem.
+- **Nenhum teste publica sozinho:** as variantes são rascunhos; o dono aprova antes de qualquer postagem.
 
 ## Antes de desenhar o teste
 
@@ -151,4 +151,4 @@ Aprendizado: [...]
 
 **Erros registrados a evitar:** testar troca de uma palavra; duas variáveis juntas; parar no primeiro "vencedor" parcial; chamar comparação de teste A/B; variante com preço de esgotado ou CTA "comenta X".
 
-**Aceite/QC:** hipótese/amostra/métrica registradas antes de postar, aprovação do Elton nas duas variantes, log completo com decisão — inclusive quando inconclusivo.
+**Aceite/QC:** hipótese/amostra/métrica registradas antes de postar, aprovação do dono nas duas variantes, log completo com decisão — inclusive quando inconclusivo.

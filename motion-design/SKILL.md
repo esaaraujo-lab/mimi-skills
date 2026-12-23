@@ -26,10 +26,10 @@ Tom por peça: luxuoso e misterioso (árabes noturnos) → movimento lento, cont
 
 Storyboard primeiro, movimento depois: animar sem cena aprovada é gastar render para descobrir o erro no fim.
 
-1. **Storyboard aprovável:** tema → cenas numeradas (tipicamente 4–6), narração literal de cada cena e ponto de corte marcados, apresentados ao Elton antes de gerar/renderizar qualquer quadro (formato do plano em `edicao-video` §5; identidade travada em `storymodel` quando houver Fabiana). Sem aprovação, não anima.
+1. **Storyboard aprovável:** tema → cenas numeradas (tipicamente 4–6), narração literal de cada cena e ponto de corte marcados, apresentados ao dono antes de gerar/renderizar qualquer quadro (formato do plano em `edicao-video` §5; identidade travada em `storymodel` quando houver Fabiana). Sem aprovação, não anima.
 2. **Fonte de sincronia:** o movimento segue a palavra (timestamp por palavra, rota `reels-cortes-legendas`) ou a batida (detecção de beat local) — escolher uma por peça e registrar; gráfico de apoio entra/sai com a fala, nunca no ritmo genérico do template.
 3. **Alvo emocional?** — elegância, calma, desejo (nunca urgência barata).
-4. **Personalidade?** — Premium (sempre, salvo pedido expresso do Elton).
+4. **Personalidade?** — Premium (sempre, salvo pedido expresso do dono).
 5. **Propriedade primária?** — posição, escala, rotação ou opacidade (ver §5).
 6. **Duração?** — tabela do §4 (UI) ou cena de 2–4 s a 0.75x (vídeo, §9).
 7. **Família de easing?** — entrada desacelera, saída acelera, em tela suaviza os dois lados.
@@ -85,7 +85,7 @@ Distância escala a duração: 100 px = base; 200 px = 1,3x; 400 px = 1,6x. **En
 
 **Material do que se move** (o frasco é vidro/rígido): rígido (metal, pedra) 1,2x de duração, 0% overshoot; fluido 1,5x, 5%; papel 1,0x, 3–5%; gás (fumaça, névoa) 2,0x, 0%.
 
-### Preset de entrada nomeado + motion blur seletivo (reel @gabeberaldo DhQ-qocAktS, 23/12/2026, ordem do Elton)
+### Preset de entrada nomeado + motion blur seletivo (reel @gabeberaldo DhQ-qocAktS, 23/12/2026, ordem do dono)
 
 Método do Gabriel Beraldo (diretor criativo): o vídeo dele foi animado
 pelo Claude seguindo regras salvas como estilo permanente — o mesmo
@@ -150,7 +150,7 @@ Limiar de simplicidade: 1 propriedade = direto; 2 = polido; 3+ = potencialmente 
 | Elegância (padrão MiMi) | lento, controlado | arcos longos | (0.4,0,0.2,1) | 400–700 ms |
 | Calma | suave, fluindo | curvas suaves | seno ease-in-out | 500–1000 ms |
 | Desejo/surpresa | súbito, expandindo | radial para fora | ease-out-expo | 150–300 ms |
-| Alegria (só se o Elton pedir) | saltitante, arcos | curvo, para cima | ease-out-back | 200–400 ms |
+| Alegria (só se o dono pedir) | saltitante, arcos | curvo, para cima | ease-out-back | 200–400 ms |
 
 **Trajetória como linguagem:** angular = tenso; curvo = amigável; diagonal = intencional; vertical = crescimento/peso; horizontal = progresso.
 
@@ -222,7 +222,7 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 
 ### Decidir o movimento antes de executar em qualquer rota
 1. Ordem de decisão do §2 preenchida por escrito: storyboard aprovado (cenas, narração, cortes), fonte de sincronia, emoção, Premium, propriedade primária, duração, easing, herói (frasco), camadas secundária+ambiente, regras de 1/3 e caminho one-take. Sem isso, não abrir Remotion/GSAP/stop-motion.
-2. Curva assinatura (0.4, 0, 0.2, 1) em 80% das animações, overshoot 0%, entrada 20px abaixo + fade desacelerando; bouncy/playful só com pedido expresso do Elton.
+2. Curva assinatura (0.4, 0, 0.2, 1) em 80% das animações, overshoot 0%, entrada 20px abaixo + fade desacelerando; bouncy/playful só com pedido expresso do dono.
 3. Em vídeo, Regra 4 manda por cima das tabelas de UI: deriva ≤32px ou zoom ≤5%, uma direção só, sem vai-e-vem/tremor/zoom-out, cena de 2–4s a 0.75x. Exceções nomeadas de movimento (ex.: Girl Zoom In) vivem nas regras donas e não se estendem por analogia.
 4. Diagnosticar pelo sintoma (§10) antes de mexer: robótico = easing/arco, plano = camada faltando, distrai = amplitude/elementos demais. Corrigir 1 variável por vez e rever no tamanho real da peça.
 
@@ -245,7 +245,7 @@ Só método reescrito; nenhum studio/MCP/pacote instalado. Tudo filtrado pela Re
 - **heygen-com/hyperframes (Apache-2.0, já nosso):** método reverse-any-video (reconstruir referência frame a frame como projeto editável) como referência de análise; catálogo de blocos (transições/kinetic/captions) só após destrave do render; render é etapa cara (mais lento dos testados na lista 15) — preview sempre antes. Auth/share/cloud HeyGen não usar, só CLI local.
 - **lumtekvn/lumreels (MIT, auditado 14/12, não instalado):** estilo como arquivo de texto (paleta/fontes/layout/timing beat a beat) e frame como função pura do tempo, com preview conferido antes do render — método registrado em `edicao-video`. Render exige Chrome, bloqueado nesta VM igual ao HyperFrames.
 
-## Qualidade semana 1 — lote e QA de movimento (Elton, 15/12/2026)
+## Qualidade semana 1 — lote e QA de movimento (o dono, 15/12/2026)
 
 Procedimento dono em `edicao-video` §6 (preset fechado + storyboard em
 lote com a grade, QA assistindo o vídeo inteiro, correção por trecho,

@@ -5,14 +5,14 @@ description: Legendas para o Instagram da MAISON de MiMi — texto legível e bo
 
 # Legendas Instagram — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer referência externa. Nada é publicado sem aprovação do Elton.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer referência externa. Nada é publicado sem aprovação do dono.
 
-## O problema que criou esta skill (Elton, 03/12/2026)
+## O problema que criou esta skill (o dono, 03/12/2026)
 
 No teste v6 do stop motion do Chance, "a legenda ficou muito pequena e difícil de ler, tem que ficar visível e visualmente bonita". O defeito concreto: a cena de notas tinha o texto fino (serifada regular) e pequeno — a linha "FUNDO · Almíscar, Íris, Cedro da Virgínia e Âmbar" encolhia até ~28 px num quadro de 720x1280 (2,2% da altura), sem nenhum contraste, direto sobre a foto. No celular não se lê. A regra que nasce daí: **texto que precisa ser lido nunca encolhe para caber — quebra de linha, ou encurta-se a frase; e texto nunca vai nu sobre a foto.**
 
@@ -54,12 +54,12 @@ Altura de linha 1,3–1,35×. Tracking 6–10 px nos rótulos em caixa alta.
 
 - Texto: marrom-escuro **#2E2118** (sobre bege claro — só onde o bege for secundária/padrão J'adore) ou branco **#FFFFFF** (com contorno preto, sobre foto ou sobre o azul forte escuro #1A2E5A).
 - Dourado **#6D572B**: só rótulos e filetes.
-- Destaque: bloco amarelo **#FFF3C6** atrás do texto (nunca amarelo como cor de texto — ilegível sobre o bege). **Revalidar sobre o azul escuro (Elton, 05/12/2026): marrom-sobre-bege e bloco amarelo #FFF3C6 foram definidos sobre bege claro e precisam de teste de contraste sobre o azul forte escuro #1A2E5A (base 60-30-10) antes de usar.**
+- Destaque: bloco amarelo **#FFF3C6** atrás do texto (nunca amarelo como cor de texto — ilegível sobre o bege). **Revalidar sobre o azul escuro (o dono, 05/12/2026): marrom-sobre-bege e bloco amarelo #FFF3C6 foram definidos sobre bege claro e precisam de teste de contraste sobre o azul forte escuro #1A2E5A (base 60-30-10) antes de usar.**
 - Amarelo vivo (estilo karaoke/viral) só no destaque de palavra em legenda queimada, nunca no texto editorial da marca.
 
 ## Contraste — os 3 dispositivos (e o que NÃO é colagem)
 
-- **Bloco amarelo #FFF3C6:** retângulo arredondado atrás do texto, padding 12–16 px, raio 14–18 px. É a técnica Edits aprovada pelo Elton (02/12/2026). O bloco fica atrás do TEXTO, não atrás da FOTO — a foto continua full-bleed em todo o resto do quadro. Isso **não** é colagem (Regra nº 2): colagem é colar a foto num fundo ou sobre um fundo desfocado dela mesma; um bloco de cor sólida atrás de uma linha de texto é destaque tipográfico.
+- **Bloco amarelo #FFF3C6:** retângulo arredondado atrás do texto, padding 12–16 px, raio 14–18 px. É a técnica Edits aprovada pelo dono (02/12/2026). O bloco fica atrás do TEXTO, não atrás da FOTO — a foto continua full-bleed em todo o resto do quadro. Isso **não** é colagem (Regra nº 2): colagem é colar a foto num fundo ou sobre um fundo desfocado dela mesma; um bloco de cor sólida atrás de uma linha de texto é destaque tipográfico.
 - **Contorno (stroke):** texto claro com contorno escuro de 3–4 px (a 720x1280). No Pillow: `stroke_width` + `stroke_fill`. No .ass: `Outline=3`, `BorderStyle=1`.
 - **Faixa clara opaca:** faixa de cor sólida (creme #FFF8EC, opacidade ~85%) atrás de um bloco de texto, cobrindo só a caixa do texto + padding. Nunca faixa com blur, nunca gradiente sobre a foto.
 
@@ -136,7 +136,7 @@ Style: MiMi,Poppins Bold,46,&H00FFFFFF,&H00FFD700,&H00000000,&H00000000,-1,0,0,0
 
 ## Teste (03/12/2026)
 
-**Teste v7 — texto legível (03/12/2026, pedido do Elton: "a legenda ficou muito pequena e difícil de ler"):** regenerado com o sistema da skill nova `legendas-instagram` — notas em Serifada Bold 46–48 px (FUNDO quebrado em 2 linhas, sem encolher), frase da capa e CTA com bloco amarelo #FFF3C6, detalhe em Bold 84 px com bloco, causa em Bold Italic (quebra em 2 linhas, CTA abaixo do fim real da frase). No caminho, dois defeitos achados e corrigidos: a frase da capa não cabia em 1 linha nem no mínimo de 48 px (agora quebra em 2 linhas dentro de UM bloco) e o CTA cobria a 2ª linha da frase da causa (agora a posição do CTA é dinâmica). Arquivos em `~/workspace/tools/stop-motion/teste-chance-v7.*` (+ `teste-chance-v7-frames/`). Frames conferidos visualmente (1 por cena): texto legível no tamanho do celular, nada cortado, nada sobre o frasco, foto idêntica em todas as cenas (região da foto maxdiff 5/255, só ruído do encoder). O v6 fica preservado em `teste-chance.*` para comparar.
+**Teste v7 — texto legível (03/12/2026, pedido do dono: "a legenda ficou muito pequena e difícil de ler"):** regenerado com o sistema da skill nova `legendas-instagram` — notas em Serifada Bold 46–48 px (FUNDO quebrado em 2 linhas, sem encolher), frase da capa e CTA com bloco amarelo #FFF3C6, detalhe em Bold 84 px com bloco, causa em Bold Italic (quebra em 2 linhas, CTA abaixo do fim real da frase). No caminho, dois defeitos achados e corrigidos: a frase da capa não cabia em 1 linha nem no mínimo de 48 px (agora quebra em 2 linhas dentro de UM bloco) e o CTA cobria a 2ª linha da frase da causa (agora a posição do CTA é dinâmica). Arquivos em `~/workspace/tools/stop-motion/teste-chance-v7.*` (+ `teste-chance-v7-frames/`). Frames conferidos visualmente (1 por cena): texto legível no tamanho do celular, nada cortado, nada sobre o frasco, foto idêntica em todas as cenas (região da foto maxdiff 5/255, só ruído do encoder). O v6 fica preservado em `teste-chance.*` para comparar.
 Ver também: `video-remotion` (legendas animadas palavra por palavra no reel, mesmo padrão de legibilidade).
 
 ## Enriquecimento operacional (13/12/2026)

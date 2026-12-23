@@ -227,7 +227,7 @@ Qaed Al Fursan (R$260, 90ml — conferir catálogo): gancho de resultado/prova p
 
 ### Erros a evitar
 - Atributo pessoal ("você sofre com..."), antes/depois lado a lado, saúde/terapêutico, urgência sem data/estoque real, marca designer, "comenta X", preço riscado que nunca foi cobrado.
-- Prometer segmentação/resultado sem dado; veicular sem aprovação do Elton.
+- Prometer segmentação/resultado sem dado; veicular sem aprovação do dono.
 
 ### Aceite
 Variações entregues com ângulo nomeado, compliance rodado com nota, destino e preço conferidos no catálogo. Comando 88 gera as 3 variações; esta skill é o critério.

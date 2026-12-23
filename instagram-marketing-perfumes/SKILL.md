@@ -5,7 +5,7 @@ description: Equipe completa de marketing para Instagram focada em perfumaria á
 
 # Instagram Marketing Perfumes
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
@@ -53,7 +53,7 @@ Estruture qualquer legenda ou roteiro com clareza e ritmo escaneável:
 Para vídeos, Reels ou criativos visuais:
 
 - Entregue um **storyboard segundo a segundo** indicando: Tempo, Cena/Enquadramento, Texto na Tela (curto e legível) e Áudio/Narração.
-- Quando o usuário pedir prompts para ferramentas de vídeo ou imagem por IA (Runway Gen-3, Kling AI, Luma, geradores de imagem), escreva os prompts em **inglês** — modelo padrão da casa: Veo Fast; outro gerador só por pedido do Elton; status das rotas em `prompts-mimi`, §5.1 com iluminação cinematográfica, textura do vidro, notas flutuando (flores, especiarias, baunilha, âmbar) e proporção 9:16.
+- Quando o usuário pedir prompts para ferramentas de vídeo ou imagem por IA (Runway Gen-3, Kling AI, Luma, geradores de imagem), escreva os prompts em **inglês** — modelo padrão da casa: Veo Fast; outro gerador só por pedido do dono; status das rotas em `prompts-mimi`, §5.1 com iluminação cinematográfica, textura do vidro, notas flutuando (flores, especiarias, baunilha, âmbar) e proporção 9:16.
 - Sempre instrua a manter o rótulo original do frasco intacto e posicionar @maison.demimi e fabiana.eu.org de forma limpa, sem poluir o visual.
 
 ### 3.4 Especialista em Stories e Vendas
@@ -71,7 +71,7 @@ Quando o foco for Stories que vendem:
 - **Regra 11:** perfume sem estoque vai sem preço em lugar nenhum; CTA "chama no DM ou no WhatsApp (11) 95854-6078".
 - **Regra 12:** toda postagem termina com os 4 links (Instagram, loja, Marketplace, Facebook), nesta ordem.
 - **Dados do catálogo:** `~/workspace/custom-skills/catalogo-perfumes/CATALOGO.json` — nunca inventar nota, família, ml, preço ou estoque; ausente = "não informado". Consultar `POSTADOS.json` (autoritativo, 217 itens) antes de criar.
-- Nunca publicar sem aprovação do Elton.
+- Nunca publicar sem aprovação do dono.
 
 ### 4.1 Identidade oficial da loja (resumo — canônico em BRAND-CONTEXT)
 
@@ -100,10 +100,10 @@ Sempre que o usuário não informar outros dados de marca, aplique automaticamen
 2. Equilibrar pilares na semana sem repetir formato/texto/cor/CTA; cada peça declara o sinal que busca (101) e passa no QMN (desconhecida entende em segundos).
 3. Storyboard/copy com gancho ≤8 palavras, 1 ideia por slide/tela, preço só em estoque e só no slide/tela da oferta, CTA permitido único.
 4. Prova social só real (avaliação/depoimento com origem e autorização — comando 83); bastidor com foto/vídeo real, sem expor dado pessoal (comando 91).
-5. Entregar pronto p/ QC/aprovação do Elton; nada publica direto.
+5. Entregar pronto p/ QC/aprovação do dono; nada publica direto.
 
 **Exemplo da casa:** sequência de stories de conversão (3–5 telas) p/ Invictus Victory Victorioso R$70/25ml, qtd 3, grapefruit/laranja/pimenta rosa → lavanda → âmbar/almíscar/cedro (conferir catálogo): enquete presente×uso próprio, curiosidade de nota, benefício/ocasião, oferta com preço + WhatsApp. Sem "comenta X", sem nome designer, sem prometer fixação além da do catálogo.
 
 **Erros registrados a evitar:** legenda genérica de "equipe de marketing" sem dado do catálogo; prompt de IA inventando frasco/texto na imagem (Regras 0–4); repetir o mesmo texto de Tweet (saturação medida no 101); hashtag/pilar como substituto de gancho.
 
-**Aceite/QC:** papel e skill dona nomeados na entrega, dados conferidos, CTA permitido, 4 links na legenda, aprovação do Elton.
+**Aceite/QC:** papel e skill dona nomeados na entrega, dados conferidos, CTA permitido, 4 links na legenda, aprovação do dono.

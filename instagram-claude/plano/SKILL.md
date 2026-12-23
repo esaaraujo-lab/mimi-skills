@@ -38,7 +38,7 @@ A grade mensal já fixa os horários (bom dia 07:20, stories 09:20–19:20, boa 
 
 ## 4. Regras da MiMi
 
-- **A grade é o plano, não a aprovação** — cada post da MiMi espera o marcador do Elton; a Relojoaria usa o plano semanal como superfície de aprovação.
+- **A grade é o plano, não a aprovação** — cada post da MiMi espera o marcador do dono; a Relojoaria usa o plano semanal como superfície de aprovação.
 - **Sem preço se esgotado; sem marca de designer;** foto real; metadados MiMi; fundo azul #1A2E5A + 60-30-10.
 - **Anti-repetição:** nada do já postado volta (gancho, texto, cor, CTA).
 - **1 gancho por post**, do banco `ganchos-virais` (G1–G33), sem repetir até o banco esgotar.

@@ -1,21 +1,21 @@
 ---
 name: formatos-pesquisados
-description: Índice dos 8 formatos pesquisados em 05/12/2026 para a MAISON de MiMi — nenhum vira peça sem escolha do Elton; detalhe na pesquisa canônica.
+description: Índice dos 8 formatos pesquisados em 05/12/2026 para a MAISON de MiMi — nenhum vira peça sem escolha do dono; detalhe na pesquisa canônica.
 ---
 
 # Formatos Pesquisados — MAISON de MiMi
 
-> Decisão do Elton (13/12/2026): skill MANTIDA como índice histórico (4 dos 8 formatos são de Natal e expiram em janeiro; os atemporais seguem úteis o ano todo). Não arquivar após a temporada.
-> **CONGELADO em janeiro (Elton, 15/12/2026):** os formatos de Natal (3, 5, 7 e o Wrapped 4) não entram em grade de janeiro em diante; só voltam na próxima temporada, com escolha do Elton. Atemporais (1, 2, 6, 8) seguem.
+> Decisão do dono (13/12/2026): skill MANTIDA como índice histórico (4 dos 8 formatos são de Natal e expiram em janeiro; os atemporais seguem úteis o ano todo). Não arquivar após a temporada.
+> **CONGELADO em janeiro (o dono, 15/12/2026):** os formatos de Natal (3, 5, 7 e o Wrapped 4) não entram em grade de janeiro em diante; só voltam na próxima temporada, com escolha do dono. Atemporais (1, 2, 6, 8) seguem.
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
 Índice dos 8 formatos novos pesquisados em 05/12/2026 (posts de 01–05/12/2026 + New Engen, TIME Marketing, Chatfuel, SocialPilot, Volume). Detalhe completo: `~/workspace/qc/gerados/novos-criativos/pesquisa-formatos-2026-12-05.md` (fonte canônica — esta skill é o índice).
 
-Regra do Elton (05/12/2026): **remover o padrão usado** — nenhum formato novo repete o visual J'adore; cada peça nova precisa de padrão visual próprio. Regras MiMi valem para todos: foto real (Regra nº 0), nunca colar (Regra nº 2), metadados MiMi (Regra nº 3), sem marca designer, sem preço em sem-estoque, CTA "comenta X" proibido, texto curto (1 ideia por slide, frase máx. 8 palavras).
+Regra do dono (05/12/2026): **remover o padrão usado** — nenhum formato novo repete o visual J'adore; cada peça nova precisa de padrão visual próprio. Regras MiMi valem para todos: foto real (Regra nº 0), nunca colar (Regra nº 2), metadados MiMi (Regra nº 3), sem marca designer, sem preço em sem-estoque, CTA "comenta X" proibido, texto curto (1 ideia por slide, frase máx. 8 palavras).
 
 | # | Formato | Tipo | Estrutura | Exemplo |
 |---|---|---|---|---|
@@ -29,14 +29,14 @@ Regra do Elton (05/12/2026): **remover o padrão usado** — nenhum formato novo
 | 8 | 5 estágios de... | Reel 9:16, 15–25s | 5 clipes do confiante ao caos escolhendo o perfume | chatfuel.com/blog/instagram-reels-trends |
 
 ## Regra de entrada
-Nenhum formato vira peça sem a escolha do Elton. Quando ele escolher, a peça-piloto é montada com padrão visual próprio e entra em `novos-criativos` (tipos 28–35). Formato 4 (Wrapped) precisa dos números reais da loja — pedir ao Elton, nunca inventar.
+Nenhum formato vira peça sem a escolha do dono. Quando ele escolher, a peça-piloto é montada com padrão visual próprio e entra em `novos-criativos` (tipos 28–35). Formato 4 (Wrapped) precisa dos números reais da loja — pedir ao dono, nunca inventar.
 
 ## Procedimento de uso deste índice
 
-1. Apresentar o formato ao Elton a partir da tabela (estrutura + exemplo) — nenhum vira peça sem a escolha dele.
+1. Apresentar o formato ao dono a partir da tabela (estrutura + exemplo) — nenhum vira peça sem a escolha dele.
 2. Escolhido o formato, ler o detalhe na pesquisa canônica citada acima antes de montar a peça-piloto.
 3. Montar a piloto com padrão visual próprio (nunca repetir o visual J'adore), foto real, metadados MiMi e conferência em `postados`.
-4. Formato 4 (Wrapped): só com números reais da loja pedidos ao Elton — sem número, não montar.
+4. Formato 4 (Wrapped): só com números reais da loja pedidos ao dono — sem número, não montar.
 5. Piloto aprovada entra no roll em `novos-criativos` (tipos 28–35) e este índice passa a apontar para lá.
 
 ## Relacionadas
@@ -46,14 +46,14 @@ Nenhum formato vira peça sem a escolha do Elton. Quando ele escolher, a peça-p
 ## Enriquecimento operacional (13/12/2026)
 
 ### Usar o índice sem transformar pesquisa em peça por conta própria
-1. Apresentar ao Elton a partir da tabela: estrutura, exemplo, sinal buscado (comando 101) e o que a MiMi precisa ter de real para montar (foto, número, lote). Nenhum formato vira peça sem a escolha dele.
+1. Apresentar ao dono a partir da tabela: estrutura, exemplo, sinal buscado (comando 101) e o que a MiMi precisa ter de real para montar (foto, número, lote). Nenhum formato vira peça sem a escolha dele.
 2. Escolhido, ler o detalhe na pesquisa canônica antes do piloto; adaptar estrutura, nunca copiar texto/imagem/marca da referência (comando 114).
 3. Piloto com padrão visual próprio (remover o padrão usado — nada de visual J'adore repetido), foto real, regras de texto de `novos-criativos`, POSTADOS conferido.
-4. Formato 4 (Wrapped) só com números reais da loja pedidos ao Elton; multiplicadores da fonte (81x, 11x) são da referência, nunca promessa da MiMi.
+4. Formato 4 (Wrapped) só com números reais da loja pedidos ao dono; multiplicadores da fonte (81x, 11x) são da referência, nunca promessa da MiMi.
 5. Piloto aprovado entra em `novos-criativos` (tipos 28–35) e este índice passa a apontar para lá; reprovado fica registrado como piloto não aprovado, sem entrar na grade.
 
 ### Exemplo da casa
-Formato 1 (persona "Quero cheirar como...") só como proposta: 1 persona por slide com perfume em estoque do catálogo — ex. noite marcante com Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo). Sem escolha do Elton, não monta.
+Formato 1 (persona "Quero cheirar como...") só como proposta: 1 persona por slide com perfume em estoque do catálogo — ex. noite marcante com Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo). Sem escolha do dono, não monta.
 
 ### Erros a evitar
 - Montar os 8 de uma vez, citar view da fonte como resultado esperado, inventar número do Wrapped.

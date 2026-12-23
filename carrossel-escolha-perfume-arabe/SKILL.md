@@ -5,13 +5,13 @@ description: Carrossel educativo de 7 slides "antes de comprar perfume árabe" n
 
 # Carrossel Escolha do Perfume Árabe — MAISON de MiMi (tipo 45)
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 Adaptação do carrossel de Roberta Gobbi (@_roperfumaria, post de 11/12/2026,
 https://www.instagram.com/p/Dg0xlKqHfv6/ — "antes de comprar um perfume árabe,
-preste atenção nisto", 7 slides) para a MiMi, ordem do Elton 13/12/2026.
+preste atenção nisto", 7 slides) para a MiMi, ordem do dono 13/12/2026.
 Estrutura aproveitada; nenhum texto dela copiado. Voz: Fabiana, Moça dos
 Perfumes, primeira pessoa.
 
@@ -75,7 +75,7 @@ integrada à cena (Regras nº 0 e nº 2) e dados do catálogo.
   linguagem da Fabiana, CTA salvar/marcar/DM/WhatsApp, e os 4 links oficiais
   no fim, nesta ordem: instagram.com/maison.demimi, fabiana.eu.org,
   marketplace/profile/100008582951979, facebook.com/mimi.mimostore.
-- Nada posta sem aprovação do Elton da peça pronta.
+- Nada posta sem aprovação do dono da peça pronta.
 
 ## 5. Fonte e descartes
 

@@ -17,8 +17,8 @@ description: Transformar uma peça que a MiMi já tem em uma semana de reels e c
 - **Metadados MiMi (Regra nº 3):** toda imagem/vídeo novo leva os metadados da MiMi.
 - **Regra anti-repetição:** reaproveitar NÃO é republicar igual — conferir `~/workspace/qc/POSTADOS.md` / `POSTADOS.json` antes: novo gancho, novo ângulo, nova cor/CTA; o que já foi postado naquele formato não volta igual.
 - **Visual:** fundo azul forte escuro #1A2E5A + sistema 60-30-10.
-- **Nunca inventar os detalhes:** as regras abaixo pedem número, data e nome concretos porque é isso que separa um post real de um gerado. Tire do que o Elton disse ou da peça original. **Não invente cifra, data, nome ou resultado, nem suavize uma afirmação vaga num número plausível.** Sem dado concreto, pergunte uma vez; se continuar sem, corte a afirmação em vez de enfeitar. Um número inventado publicado é uma retratação; um número ausente é só um post mais fraco.
-- **Nada publica sozinho:** a peça reaproveitada passa no `qc` e espera a aprovação do Elton (marcador em `~/workspace/qc/aprovacoes/`). Publicação é pelo `instagram-cli`, nunca por Publora ou API paga.
+- **Nunca inventar os detalhes:** as regras abaixo pedem número, data e nome concretos porque é isso que separa um post real de um gerado. Tire do que o dono disse ou da peça original. **Não invente cifra, data, nome ou resultado, nem suavize uma afirmação vaga num número plausível.** Sem dado concreto, pergunte uma vez; se continuar sem, corte a afirmação em vez de enfeitar. Um número inventado publicado é uma retratação; um número ausente é só um post mais fraco.
+- **Nada publica sozinho:** a peça reaproveitada passa no `qc` e espera a aprovação do dono (marcador em `~/workspace/qc/aprovacoes/`). Publicação é pelo `instagram-cli`, nunca por Publora ou API paga.
 
 ## Quando usar
 
@@ -46,7 +46,7 @@ dela, não um genérico).
 6. **Tire os artefatos de outra plataforma.** Remova "link na bio" trazido de outro lugar, "se inscreve", "leia mais abaixo", @s que só existem lá, numeração de thread e qualquer "como eu escrevi no LinkedIn". Um post reaproveitado não admite que foi reaproveitado.
 7. **Lembrete de mídia.** O Instagram rejeita post só de texto. Confirme a imagem, o vídeo ou o conjunto de slides (foto real do produto, Regra nº 0). Legenda sem mídia não é publicável.
 8. **Hashtags no fim.** Passe o tema para `hashtags` ou aplique um conjunto dimensionado de 3–5 (ver `instagram-claude/hashtags/SKILL.md`). Um bloco só no FIM da legenda ou no primeiro comentário, nunca muralha no meio do texto.
-9. **Cartão de aprovação.** Mostre: fonte → mapeamento para o Instagram (o que virou o quê), o recipiente (legenda única ou carrossel de N slides), a fórmula usada, o gancho (sinalize se passar de 125 caracteres), o conjunto de hashtags, a mídia a anexar, a meta principal. Sem aprovação do Elton, nada vai ao ar.
+9. **Cartão de aprovação.** Mostre: fonte → mapeamento para o Instagram (o que virou o quê), o recipiente (legenda única ou carrossel de N slides), a fórmula usada, o gancho (sinalize se passar de 125 caracteres), o conjunto de hashtags, a mídia a anexar, a meta principal. Sem aprovação do dono, nada vai ao ar.
 10. **Na aprovação.** A peça vai para o `qc` e, aprovada, é publicada/agendada pelo `instagram-cli` (ver hub). Registre em `POSTADOS.json` + `.md`.
 
 ## A semana a partir de 1 peça (o padrão da MiMi)

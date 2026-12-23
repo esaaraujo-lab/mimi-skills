@@ -14,7 +14,7 @@ fórmulas em `formulas-ganchos.md`. Adaptado de
 | Vídeo vertical com áudio | Reel (olhar IG9–IG10) |
 
 A URL ajuda: `/reel/` é Reel; `/p/` é imagem única ou carrossel (o app
-distingue pelos pontos — pergunte ao Elton).
+distingue pelos pontos — pergunte ao dono).
 
 ## Passo 2: extrair as features do gancho
 
@@ -76,7 +76,7 @@ com dado real do catálogo.
 
 ## Passo 6: auditar a fonte
 
-Sinalize, para o Elton não copiar:
+Sinalize, para o dono não copiar:
 
 - travessões acima de cerca de um por 100 palavras; travessões entre orações
 - aglomerado de vocabulário de IA (3+ marcadores num parágrafo)

@@ -1,19 +1,19 @@
 ---
 name: blender-mockup-perfume
 display_name: Mockup 3D MiMi
-description: Sub-skill do blender-3d — mockup 3D do perfume da MAISON de MiMi no padrão J'adore (pedra bege, fundo bege claro, luz suave da manhã, elementos das notas) para estudo de cena e renders de apoio a reels. O mockup 3D é cenário/apoio e NUNCA substitui a foto real do produto (Regra 0): o frasco da peça final é sempre a foto real, e toda peça passa pelo QC. Use quando o Elton pedir um mockup 3D de um perfume ou um cenário J'adore em Blender.
+description: Sub-skill do blender-3d — mockup 3D do perfume da MAISON de MiMi no padrão J'adore (pedra bege, fundo bege claro, luz suave da manhã, elementos das notas) para estudo de cena e renders de apoio a reels. O mockup 3D é cenário/apoio e NUNCA substitui a foto real do produto (Regra 0): o frasco da peça final é sempre a foto real, e toda peça passa pelo QC. Use quando o dono pedir um mockup 3D de um perfume ou um cenário J'adore em Blender.
 ---
 
 # Mockup 3D do Perfume — MAISON de MiMi
 
-> **Frasco 3D como produto APOSENTADO (Elton, 15/12/2026):** frasco modelado nunca é a peça final (rejeitado 4× como apenas "parecido"). Esta skill fica só para cenário/estudo de cena; o frasco da peça é sempre a foto real (Regra 0).
+> **Frasco 3D como produto APOSENTADO (o dono, 15/12/2026):** frasco modelado nunca é a peça final (rejeitado 4× como apenas "parecido"). Esta skill fica só para cenário/estudo de cena; o frasco da peça é sempre a foto real (Regra 0).
 
 > Sub-skill de `blender-3d` (ler aquela skill antes). **Leia também:** `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e `~/workspace/qc/REGRAS.md`.
 > **Limite inegociável (Regra 0): o mockup 3D NÃO substitui a foto real do produto.** O frasco 3D serve para estudar a cena (luz, sombra, posição) e para renders de apoio do cenário. Na peça final que vai ao Instagram, o frasco é SEMPRE a foto real anexada — integrada ao cenário com sombra de contato e reflexo coerentes. Um frasco modelado nunca é apresentado como se fosse o produto.
 
 ## 1. Quando usar
 
-- O Elton pede "um mockup 3D" de um perfume para ver a cena antes de fotografar.
+- o dono pede "um mockup 3D" de um perfume para ver a cena antes de fotografar.
 - Precisa de um cenário J'adore em 3D (pedra, fundo, luz) para compor com a foto real num reel.
 - Estudo de luz/sombra/posição para o ensaio fotográfico.
 
@@ -44,7 +44,7 @@ Base: `blender-3d` §7 (luz de produto 3-point) + `blender-workflow-recipes` §8
 4. **Render de apoio:** Cycles `product` (1024 spp, fundo transparente quando for compor com a foto real) ou `final` (512 spp); frames PNG primeiro, depois ffmpeg.
 5. **Integração com a foto real:** compor o cenário renderizado com a foto real do produto (sombra de contato, reflexo, luz coerente) — nunca colar a foto por cima (Regra 2); se a integração não ficar coerente, o cenário 3D é descartado e usa-se a foto no próprio cenário.
 6. **QA Blender:** `blender-asset-qa` (números + contact sheet) — ver `blender-3d` §10.
-7. **QC MiMi:** a peça final passa pelo QC (`qc`) antes de ir ao Elton; metadados MiMi com `qc_check.py --fix`.
+7. **QC MiMi:** a peça final passa pelo QC (`qc`) antes de ir ao dono; metadados MiMi com `qc_check.py --fix`.
 
 ## 4. O que reprova
 
@@ -70,7 +70,7 @@ Base: `blender-3d` §7 (luz de produto 3-point) + `blender-workflow-recipes` §8
 2. Montar pedra/fundo/luz/câmera pela receita e pela skill-mãe; frasco de estudo só nas proporções reais, para luz/sombra/posição.
 3. Notas ao lado são as do catálogo, sutis e desfocadas; nota ausente no catálogo não vira prop inventado.
 4. Look-dev em turntable curto e render de apoio (fundo transparente quando for compor); frames antes de vídeo.
-5. Integrar a foto real ao cenário com sombra de contato e reflexo coerentes; não integrou, descarta o cenário. QA Blender → QC MiMi → aprovação do Elton.
+5. Integrar a foto real ao cenário com sombra de contato e reflexo coerentes; não integrou, descarta o cenário. QA Blender → QC MiMi → aprovação do dono.
 
 **Exemplo da casa:** cena J'adore de referência — pedra bege, fundo bege claro, pêra e jasmim (notas do No.007 no catálogo), câmera 85mm — serve para estudar a capa do v5 antes de fotografar. O entregável que vai ao Instagram continua sendo a foto real; o mockup que "parece" o frasco já foi rejeitado 4x nessa função.
 

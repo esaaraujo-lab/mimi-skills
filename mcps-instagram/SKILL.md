@@ -5,15 +5,15 @@ description: Mapa dos MCPs de Instagram mais avaliados — o que cada um faz, o 
 
 # MCPs de Instagram — MAISON de MiMi
 
-> **CONGELADO (Elton, 15/12/2026):** nenhum MCP de Instagram instalado nem a instalar sem ordem expressa; a MiMi publica pelo conector oficial. Mapa abaixo é só referência histórica.
+> **CONGELADO (o dono, 15/12/2026):** nenhum MCP de Instagram instalado nem a instalar sem ordem expressa; a MiMi publica pelo conector oficial. Mapa abaixo é só referência histórica.
 
-> Documento de referência, não de instalação. **Nenhum MCP desta lista está instalado.** Criado 05/12/2026 a pedido do Elton. Verificado por busca na web em 05/12/2026 (estrelas e versões conferidas em registros públicos — Glama, Serverdex, bestmcp.it).
+> Documento de referência, não de instalação. **Nenhum MCP desta lista está instalado.** Criado 05/12/2026 a pedido do dono. Verificado por busca na web em 05/12/2026 (estrelas e versões conferidas em registros públicos — Glama, Serverdex, bestmcp.it).
 
-## Decisão registrada (Elton, 05/12/2026)
+## Decisão registrada (o dono, 05/12/2026)
 
 - **A MiMi publica pelo `instagram-cli` oficial** (conector Instagram, conta @maison.demimi, account_id 17841443026980435). Nenhum MCP substitui isso.
-- **Nenhum MCP foi instalado e nenhuma credencial foi salva.** Os três MCPs que exigem token Meta não foram configurados — instalar qualquer um deles exige ordem expressa do Elton + token pela entrada segura (nunca em chat, nunca em arquivo).
-- **Único candidato a uso futuro: `jindratilk/reels-research-mcp`** — é o único keyless (sem credencial), só leitura, e serve à pesquisa de reels (`pesquisa-reels-virais`). Mesmo ele, só depois de ordem do Elton e de teste isolado.
+- **Nenhum MCP foi instalado e nenhuma credencial foi salva.** Os três MCPs que exigem token Meta não foram configurados — instalar qualquer um deles exige ordem expressa do dono + token pela entrada segura (nunca em chat, nunca em arquivo).
+- **Único candidato a uso futuro: `jindratilk/reels-research-mcp`** — é o único keyless (sem credencial), só leitura, e serve à pesquisa de reels (`pesquisa-reels-virais`). Mesmo ele, só depois de ordem do dono e de teste isolado.
 - Por que não os outros: todos os demais exigem token de acesso Meta de longa duração e/ou app próprio na Meta — duplicam o que o `instagram-cli` já faz, com mais superfície de credencial e mais risco de conta.
 
 ## Os 4 MCPs
@@ -107,7 +107,7 @@ claude mcp add instagram-mcp --env INSTAGRAM_MCP_ACCESS_TOKEN='<token>' --transp
 
 ## Regras se um dia instalarem um deles
 
-1. Ordem expressa do Elton, antes de qualquer comando.
+1. Ordem expressa do dono, antes de qualquer comando.
 2. Token/chave **só pela entrada segura** (cofre) — nunca em chat, nunca em `.env`, nunca em arquivo de config versionado.
 3. Nunca publicar por MCP sem a trava de aprovação (`~/workspace/qc/aprovacoes/`) — a mesma que vale para o `instagram-cli`.
 4. CTA "comenta X" continua proibido (regra 6); nada de resposta automática de DM/comentário — a MiMi responde manual.
@@ -119,7 +119,7 @@ Ver também: conector Instagram (`/opt/hatch/connectors/instagram/CONNECTOR.md`)
 
 **Procedimento de avaliação (antes de propor qualquer MCP):**
 1. Perguntar o que falta que o `instagram-cli` oficial não faz. Se a resposta é "nada", a avaliação termina aqui: MCP não se instala por novidade.
-2. Classificar o candidato: keyless/só leitura × exige token Meta/app próprio. Token novo = superfície de credencial nova — precisa de ganho concreto e ordem expressa do Elton.
+2. Classificar o candidato: keyless/só leitura × exige token Meta/app próprio. Token novo = superfície de credencial nova — precisa de ganho concreto e ordem expressa do dono.
 3. Auditar antes de rodar qualquer comando: licença, manutenção, o que a tool lê/escreve, onde o token fica, se há chave embutida ou envio a terceiro.
 4. Se um dia instalar: teste isolado primeiro, token só pela entrada segura/cofre, mesma trava de aprovação dos crons e atualização deste arquivo com data e o que mudou.
 5. Pesquisa de reels é o único caso de uso candidato hoje (keyless); publicar/DM/comentário automático continua fora.
@@ -128,4 +128,4 @@ Ver também: conector Instagram (`/opt/hatch/connectors/instagram/CONNECTOR.md`)
 
 **Erros registrados a evitar:** colar token em config versionada, chat ou `.env`; instalar para "testar rapidinho" sem ordem; publicar por MCP furando o marcador de aprovação; prometer DM automática (App Review + decisão da casa de responder manual); tratar estrela no GitHub como prova de segurança.
 
-**Critério de aceite/QC:** proposta só avança com lacuna nomeada, auditoria registrada, ordem do Elton e plano de credencial no cofre. Sem isso, o estado correto é o atual: documentado e não instalado.
+**Critério de aceite/QC:** proposta só avança com lacuna nomeada, auditoria registrada, ordem do dono e plano de credencial no cofre. Sem isso, o estado correto é o atual: documentado e não instalado.

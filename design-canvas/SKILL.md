@@ -88,7 +88,7 @@ Exemplos da fonte, traduzidos para a MiMi:
 - **Fontes:** usar as fontes OFL locais da fonte original (`canvas-fonts/`
   no pacote externo) ou as já aprovadas no perfil; nunca baixar fonte de origem
   duvidosa nem usar fonte que imite marca designer.
-- **Execução preferencial em Python** (regra do Elton: Python/Pillow antes de
+- **Execução preferencial em Python** (regra do dono: Python/Pillow antes de
   qualquer outra rota) — ver `imagem-python` e seus scripts reais. A filosofia
   desta skill orienta; o Pillow executa.
 - **Segunda passada (da fonte):** refinar, não adicionar — apertar composição,

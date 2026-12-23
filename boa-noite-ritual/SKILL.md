@@ -5,12 +5,12 @@ description: Carrossel Boa Noite Ritual da MAISON de MiMi — 7 slides 1080x1350
 
 # Boa Noite Ritual — 7 slides — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-Carrossel 1080x1350, 7 slides, que guia um ritual noturno com horários — o perfume como parte de desligar o dia. Extraído do perfil @maison.demimi, post de 29/11/2026. Não é a La Nuit boa noite (cancelada pelo Elton em 01/12/2026 — não postar, não completar). Segue as Regras 0–4 do QC (ver `qc/SKILL.md` e `mimi-criativos/BRAND-CONTEXT.md` — não repetidas aqui), checar `POSTADOS.md` antes de criar. Sem nome de marca designer, sem preço em perfume sem estoque, CTA "comenta X" PROIBIDO.
+Carrossel 1080x1350, 7 slides, que guia um ritual noturno com horários — o perfume como parte de desligar o dia. Extraído do perfil @maison.demimi, post de 29/11/2026. Não é a La Nuit boa noite (cancelada pelo dono em 01/12/2026 — não postar, não completar). Segue as Regras 0–4 do QC (ver `qc/SKILL.md` e `mimi-criativos/BRAND-CONTEXT.md` — não repetidas aqui), checar `POSTADOS.md` antes de criar. Sem nome de marca designer, sem preço em perfume sem estoque, CTA "comenta X" PROIBIDO.
 
 ## Estrutura (7 slides)
 
@@ -38,7 +38,7 @@ Slot de boa noite (22:00) quando o ritual for o tema — alterna com o story de 
 2. Escolher 6 passos do ritual, cada um com hora e 1 nota olfativa real do catálogo; frase principal de no máximo 8 palavras por slide.
 3. Montar os 7 slides 1080x1350: cena de abertura com hora + "Boa noite.", depois 1 passo por card sobre o fundo azul forte escuro com borda dourada.
 4. Legenda de 1 frase poética + hora + nota; preço só na legenda e só se em estoque conferido no catálogo.
-5. Passar pelo QC (Regras 0–4) e enviar ao Elton para aprovação antes de agendar.
+5. Passar pelo QC (Regras 0–4) e enviar ao dono para aprovação antes de agendar.
 
 ## Relacionadas
 

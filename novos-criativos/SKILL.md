@@ -5,14 +5,14 @@ description: Novos criativos da MAISON de MiMi — 8 formatos para diversificar 
 
 # Novos Criativos — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
 8 formatos novos para diversificar o feed e os stories. Todos seguem as Regras 0–4 do QC (foto real do produto, nunca colar, metadados MiMi, sem balanço/tremor em vídeo), sem nome de marca designer (só o nome do perfume), sem preço em perfume sem estoque, CTA proibido "comenta X" (usar salvar / marcar uma amiga / WhatsApp (11) 95854-6078). Dados (preço, ml, notas, estoque) SEMPRE do `catalogo-perfumes/CATALOGO.json`. Checar `POSTADOS.md` antes de criar.
 
-## REGRAS DE TEXTO — valem para todos os formatos (Elton, 05/12/2026)
+## REGRAS DE TEXTO — valem para todos os formatos (o dono, 05/12/2026)
 
 O texto confuso reprova a peça, mesmo com a foto certa. Regras duras:
 
@@ -46,12 +46,12 @@ Reel 9:16, 720x1280, até 30s, ou story em 3 quadros. Abrir a caixa do lote, mos
 Story 720x1280 ou carrossel 1080x1350, 3 slides. Slide 1: print da conversa da cliente (com autorização, sem expor número/nome completo). Slide 2: o perfume que ela levou + 1 frase do porquê funcionou. Slide 3: Fabiana em 1ª pessoa agradecendo + CTA WhatsApp. Prova social real — nunca inventar depoimento.
 
 ## Formato 8 — Enquete do dia: você escolhe o próximo
-Story 720x1280 com enquete nativa. Dois perfumes, a audiência vota; o vencedor vira o post do dia seguinte (carrossel v5 ou story). Registra o resultado no POSTADOS para não repetir o perdedor na mesma semana. Não usa API (enquete só no app) — montar o card e o Elton posta pelo celular, ou vai pelo navegador.
+Story 720x1280 com enquete nativa. Dois perfumes, a audiência vota; o vencedor vira o post do dia seguinte (carrossel v5 ou story). Registra o resultado no POSTADOS para não repetir o perdedor na mesma semana. Não usa API (enquete só no app) — montar o card e o dono posta pelo celular, ou vai pelo navegador.
 
 ## Regra de entrada na grade
 Cada formato novo entra na grade mensal como tipo 20–27 (ver `TIPOS-POSTAGEM.md`). Peça-piloto de cada formato passa pelo QC antes de entrar na grade. Não repetir perfume no mesmo dia nem o mesmo formato 2 dias seguidos.
 
-**Peças-piloto v2 NÃO aprovadas (Elton, 05/12/2026):** as 6 peças-piloto reescritas (v2) não foram aprovadas — ficam guardadas em `~/workspace/qc/gerados/novos-criativos/`, sem entrar na grade e sem postar. Ordem do Elton (05/12/2026 20:56): remover o padrão usado — cada peça nova precisa de padrão visual novo, não repetir o J'adore.
+**Peças-piloto v2 NÃO aprovadas (o dono, 05/12/2026):** as 6 peças-piloto reescritas (v2) não foram aprovadas — ficam guardadas em `~/workspace/qc/gerados/novos-criativos/`, sem entrar na grade e sem postar. Ordem do dono (05/12/2026 20:56): remover o padrão usado — cada peça nova precisa de padrão visual novo, não repetir o J'adore.
 
 ## Relacionadas
 
@@ -77,7 +77,7 @@ Piloto com padrão próprio aprovado, regras de texto conferidas slide a slide, 
 
 ## Remix em 5 lentes — ângulos novos de um material-fonte
 
-> Fundido de `generate-fresh-ideas` por decisão do Elton (13/12/2026); a skill genérica em inglês foi apagada e o útil ficou aqui, traduzido e adaptado. Fronteira: gancho novo sem fonte é `ganchos-virais`; mecanismo viral é `viral-mundial`; ideia de grade é comando 101/119 + `plano-postagem`. Aqui é só com fonte nomeada (post, artigo, citação, nota que o Elton mandou).
+> Fundido de `generate-fresh-ideas` por decisão do dono (13/12/2026); a skill genérica em inglês foi apagada e o útil ficou aqui, traduzido e adaptado. Fronteira: gancho novo sem fonte é `ganchos-virais`; mecanismo viral é `viral-mundial`; ideia de grade é comando 101/119 + `plano-postagem`. Aqui é só com fonte nomeada (post, artigo, citação, nota que o dono mandou).
 
 Transformar a fonte em 5 conceitos derivados distintos — não resumo nem reescrita, ângulos genuinamente novos sobre o tema central. Entregar os 5 na primeira resposta, sem questionário prévio (perguntar plataforma/público/tom trava o impulso); fonte fina demais pra uma lente: pular a lente com 1 linha de motivo, sem enchimento. Sem fonte nenhuma: pedir o material em 1 pergunta focada em vez de inventar ângulo.
 
@@ -94,7 +94,7 @@ Transformar a fonte em 5 conceitos derivados distintos — não resumo nem reesc
 1. Ingerir a fonte e declarar a tese em 1 frase; listar fontes usadas no cabeçalho.
 2. Gerar as 5 lentes, cada uma com perfume real do catálogo (conferir slug/preço/estoque/notas), formato MiMi e sinal buscado (comando 101).
 3. Conferir POSTADOS: ângulo/perfume/tema repetido é refeito ou descartado; texto saturado não volta como "ideia nova".
-4. Fechar oferecendo expandir 1 ângulo (1–5) pela skill do formato escolhido; rascunho espera aprovação do Elton. Resumo/tradução pedidos direto não viram remix forçado.
+4. Fechar oferecendo expandir 1 ângulo (1–5) pela skill do formato escolhido; rascunho espera aprovação do dono. Resumo/tradução pedidos direto não viram remix forçado.
 
 **Erros a evitar:** resumir a fonte chamando de remix; história pessoal inventada; CTA "comenta X" herdado da fonte; contrarianismo inflamatório ou falso só pelo clique.
 

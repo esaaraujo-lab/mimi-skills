@@ -31,7 +31,7 @@ O conteúdo desta skill vive em `~/workspace/custom-skills/prompts-mimi/ANALISE-
 
 - Tratar os prompts reconstruídos como os prompts originais dos vídeos.
 - Usar como opção para vídeos novos os movimentos descritos nas medições (zoom/pan/órbita dos vídeos recebidos) — para vídeos novos vale a Regra nº 4, salvo o Ken Burns com easing aprovado no reel v2.
-- Reutilizar o card final do Morning Routine J'adore com "R$75" sem confirmar com o Elton — o catálogo e a Regra nº 1 dizem R$70 (ver `ANALISE-VIDEOS.md`, Divergência 1).
+- Reutilizar o card final do Morning Routine J'adore com "R$75" sem confirmar com o dono — o catálogo e a Regra nº 1 dizem R$70 (ver `ANALISE-VIDEOS.md`, Divergência 1).
 - Completar por invenção as cenas/batidas que não chegaram (C05–C08, batidas 5–17).
 - Usar como narração confirmada os 2 segmentos transcritos com ressalva (Bareeq "E o dia todo seu." e Coco "Qual é o seu toque final?") sem rever o trecho do vídeo.
 

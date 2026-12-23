@@ -1,11 +1,11 @@
 ---
 name: vendas-alto-valor
-description: Técnicas de venda de alto valor, psicologia aplicada a negócios e fechamento — adaptadas para a MAISON de MiMi. Use quando o Elton pedir venda, fechamento, objeção, preço, DM/WhatsApp de venda, indicação, ou quando for criar post, carrossel, story ou roteiro para vender um perfume caro (árabe, 100ml, R$250+). Leia BRAND-CONTEXT.md primeiro.
+description: Técnicas de venda de alto valor, psicologia aplicada a negócios e fechamento — adaptadas para a MAISON de MiMi. Use quando o dono pedir venda, fechamento, objeção, preço, DM/WhatsApp de venda, indicação, ou quando for criar post, carrossel, story ou roteiro para vender um perfume caro (árabe, 100ml, R$250+). Leia BRAND-CONTEXT.md primeiro.
 ---
 
 # Vendas de Alto Valor — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
@@ -16,7 +16,7 @@ conferir POSTADOS.json antes de criar.
 
 ## 1. O que é — e o que ela NÃO é
 
-Esta skill junta 4 posts que o Elton mandou + a ciência por trás deles, adaptados para vender perfume caro no Instagram/WhatsApp da MiMi.
+Esta skill junta 4 posts que o dono mandou + a ciência por trás deles, adaptados para vender perfume caro no Instagram/WhatsApp da MiMi.
 
 **Honestidade sobre as fontes (importante):**
 - Os 4 posts são **conselho de practitioner, não estudo científico**. Nenhum deles cita dados, amostra ou experimento. O que eles afirmam é um modelo mental útil — não uma lei comprovada.
@@ -25,7 +25,7 @@ Esta skill junta 4 posts que o Elton mandou + a ciência por trás deles, adapta
 
 ## 2. Quando usar
 
-- Quando o Elton pedir venda, fechamento, objeção, preço, DM/WhatsApp de venda ou indicação.
+- Quando o dono pedir venda, fechamento, objeção, preço, DM/WhatsApp de venda ou indicação.
 - Quando for criar post, carrossel, story ou roteiro para vender um perfume caro (árabe, 100ml, R$250+).
 - Quando for revisar um post de alto valor antes de publicar (checklist da §4.1 + prompt de revisão da §3.3.2).
 
@@ -164,7 +164,7 @@ Não vender no primeiro "oi". Roteiro de DM (copiar e adaptar):
 | "Vou falar com meu marido / minha mãe." | "Faz sentido. Quer que eu te mande um resuminho com foto e preço para você mostrar para ele(a)?" |
 | "Já tenho perfume." | "E ele te representa? Ou é só o que você tinha em casa? Me conta o que falta nele." (Voltar ao SPIN — Problema.) |
 | "Não conheço perfume árabe." | "É justamente por isso que a Fabiana testa cada um antes de colocar na loja. Quer que eu te indique um para começar — leve ou marcante?" |
-| "E se eu não gostar?" | Ser honesta sobre a política real da loja (consultar o Elton / a política vigente — nunca inventar troca/devolução). |
+| "E se eu não gostar?" | Ser honesta sobre a política real da loja (consultar o dono / a política vigente — nunca inventar troca/devolução). |
 
 **Regra de objeção:** a objeção é informação, não ataque. Responder com pergunta, nunca com argumento em cima de argumento. Se a cliente disser "não" duas vezes, **parar** — deixar a porta aberta ("fica aqui, qualquer coisa chama") e registrar no POSTADOS/CRM o motivo, para não repetir a abordagem.
 
@@ -266,7 +266,7 @@ O post é B2B (para vendedores). A adaptação é B2C, na voz da Fabiana, em pri
 - **Regra 11:** perfume sem estoque vai sem preço em lugar nenhum; CTA "chama no DM ou no WhatsApp (11) 95854-6078".
 - **Regra 12:** toda postagem termina com os 4 links (Instagram, loja, Marketplace, Facebook), nesta ordem.
 - **Dados do catálogo:** `~/workspace/custom-skills/catalogo-perfumes/CATALOGO.json` — nunca inventar nota, família, ml, preço ou estoque; ausente = "não informado". Consultar `POSTADOS.json` (autoritativo, 217 itens) antes de criar, para não repetir.
-- Nunca publicar sem aprovação do Elton.
+- Nunca publicar sem aprovação do dono.
 
 ### 4.1 Checklist antes de publicar ou fechar
 - [ ] Preço, ml, notas e estoque conferidos no catálogo (não de memória)?
@@ -319,4 +319,4 @@ O post é B2B (para vendedores). A adaptação é B2C, na voz da Fabiana, em pri
 
 **Erros registrados a evitar:** citar número sem fonte como fato (25%/90% do post-fonte, §3.7.4); CTA "comenta BLACK/PERFUME" copiado da fonte; apresentar marca fora do catálogo como produto da loja; fórmula de gancho repetida "o cheiro X que abraça e fica" em 5 perfumes (diagnóstico 101: 4 abaixo da média; o fora do molde, 9PM, foi o nº 1).
 
-**Aceite/QC:** checklist §4.1 inteiro + preço/ml/estoque conferidos no dia, escassez = qtd real, nenhum depoimento sem origem, aprovação do Elton antes de publicar/fechar.
+**Aceite/QC:** checklist §4.1 inteiro + preço/ml/estoque conferidos no dia, escassez = qtd real, nenhum depoimento sem origem, aprovação do dono antes de publicar/fechar.

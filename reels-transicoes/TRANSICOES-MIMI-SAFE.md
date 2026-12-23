@@ -132,7 +132,7 @@ Total na lista: **71 transições** (12 com port pronto no xfade-easing, usávei
 
 ## Vetar sempre (não entram na rotação)
 
-Tudo que treme, balança, gira ou dá glitch — todos os 24 nomes abaixo existem no clone e estão proibidos por decisão do Elton (03/12/2026: sem balanço nem tremor em vídeo):
+Tudo que treme, balança, gira ou dá glitch — todos os 24 nomes abaixo existem no clone e estão proibidos por decisão do dono (03/12/2026: sem balanço nem tremor em vídeo):
 
 | Transição | Por que veta |
 |---|---|
@@ -159,11 +159,11 @@ Tudo que treme, balança, gira ou dá glitch — todos os 24 nomes abaixo existe
 | DreamyZoom | gira (zoom com rotação) |
 | PopIn | elastic/bounce |
 | Vortex | gira/redemoinho |
-| Swirl | gira — já usado no passado; só volta se o Elton aprovar de novo |
+| Swirl | gira — já usado no passado; só volta se o dono aprovar de novo |
 
 ## Já usadas e aprovadas
 
-- `CrossWarp` (GL_CROSSWARP) — reel v2 do Chance, aprovado pelo Elton em 03/12/2026 ("Esse sim ficou bom").
+- `CrossWarp` (GL_CROSSWARP) — reel v2 do Chance, aprovado pelo dono em 03/12/2026 ("Esse sim ficou bom").
 - `Cube` (GL_CUBE) e `Ripple` (GL_RIPPLE) — usadas em testes anteriores da MiMi.
 
 ## Testadas em 03/12 (reels v5–v13 do Chance, 14,2s, 0.75x)

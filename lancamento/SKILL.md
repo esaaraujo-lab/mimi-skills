@@ -15,7 +15,7 @@ description: "Planejar o lançamento de um perfume ou produto novo da MAISON de 
 - **CTA "comenta X" PROIBIDO (regra 6).** Lista de espera vai para o WhatsApp (11) 95854-6078.
 - **Anti-repetição:** conferir POSTADOS.json — gancho, formato e CTA do lançamento não podem repetir um lançamento anterior.
 - **Voz da Fabiana, 1ª pessoa**, nos teasers e vídeos. Gancho do momento (estação, data, tema atual).
-- **Nada é publicado sem aprovação do Elton** (trava de aprovação: marcador do dia em `~/workspace/qc/aprovacoes/`). A grade é o plano, não a aprovação.
+- **Nada é publicado sem aprovação do dono** (trava de aprovação: marcador do dia em `~/workspace/qc/aprovacoes/`). A grade é o plano, não a aprovação.
 
 ## Filosofia
 
@@ -123,7 +123,7 @@ Passou na trava, rodar as fases.
 - [ ] Oferta desenhada (brinde/pré-venda — ver ofertas-promocoes)
 - [ ] Copy pronta: teaser, post de lançamento, stories, mensagem de WhatsApp (ver copywriting)
 - [ ] Anúncio pago preparado, se houver (ver copy-anuncios)
-- [ ] Marcador de aprovação do Elton para o dia
+- [ ] Marcador de aprovação do dono para o dia
 
 ### Dia do lançamento
 - [ ] Post + carrossel publicados

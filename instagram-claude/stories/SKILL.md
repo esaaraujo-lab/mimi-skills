@@ -5,7 +5,7 @@ description: Escrever os stories do dia da MiMi — sequência de 3 a 7 frames, 
 
 # Stories — instagram-claude/stories
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-story` do pacote do Claude, adaptada. **Limites da MiMi:** stories vão pelos crons diários com marcador de aprovação — não agendam (`--publish-at` dá 400 "Meta One Required"). Figurinhas (enquete, pergunta, link, contagem) **não existem na API** — só no app, pelo Elton.
+> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-story` do pacote do Claude, adaptada. **Limites da MiMi:** stories vão pelos crons diários com marcador de aprovação — não agendam (`--publish-at` dá 400 "Meta One Required"). Figurinhas (enquete, pergunta, link, contagem) **não existem na API** — só no app, pelo dono.
 
 ## 1. Stories não são um feed menor
 

@@ -188,7 +188,7 @@ sangria 3–5mm. Estilos da fonte filtrados pela tabela de correspondência
 (minimalista, tipografia ousada, gradiente, foto — só foto real —, geométrico,
 editorial; nunca neon/cyberpunk, nunca colagem).
 Fluxo: requisitos → direção de arte (2–3 opções) → HTML/CSS no tamanho exato →
-exportar PNG no tamanho exato → apresentar lado a lado → iterar com o Elton.
+exportar PNG no tamanho exato → apresentar lado a lado → iterar com o dono.
 Saída: `assets/banners/{campanha}/{estilo}-{largura}x{altura}.png`.
 
 ## Consulta ao banco local (somente leitura)
@@ -215,7 +215,7 @@ recomendação veio dos padrões desta skill, não do banco — nunca apresentar
   `foto-produto`.
 - Não gera logo, CIP, mockup nem ícone por IA (vetado — APIs de terceiros).
 - Não instala nada (`uipro init` vetado); não persiste design system sem
-  autorização expressa do Elton.
+  autorização expressa do dono.
 - O banco local (CSV) é catálogo de referência — as paletas e fontes que valem
   são as da MiMi; divergência resolve-se a favor da MiMi.
 
@@ -233,7 +233,7 @@ recomendação veio dos padrões desta skill, não do banco — nunca apresentar
 - **GSAP presets (20) e motion complexa:** reduzidos a um momento orquestrado
   — o resto é decoração que a MiMi não usa.
 - **"Perguntar ao usuário via AskUserQuestion"** como passo obrigatório: na
-  MiMi, o Elton aprova o rascunho final; perguntas intermediárias só quando
+  MiMi, o dono aprova o rascunho final; perguntas intermediárias só quando
   bloqueiam a peça.
 
 ## Skills relacionadas

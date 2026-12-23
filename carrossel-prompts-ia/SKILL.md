@@ -5,11 +5,11 @@ description: Carrossel de prompts prontos da MAISON de MiMi — 7 slides com 5 p
 
 # Carrossel de Prompts Prontos — 5 prompts para colar na IA — MAISON de MiMi
 
-Carrossel 1080x1350, 7 slides: 1 capa com promessa + 5 prompts prontos para copiar e colar na IA + 1 fechamento. Extraído do post @maestroprompts (Manoel Junior | IA para Negócios), https://www.instagram.com/p/DgkeEvAkw95/ — 05/12/2026, 556 curtidas, 480 comentários. Segue as Regras 0–4 do QC (ver `qc/SKILL.md` e `mimi-criativos/BRAND-CONTEXT.md` — não repetidas aqui), dados (preço, ml, notas, estoque) SEMPRE do `catalogo-perfumes/CATALOGO.json`, checar `POSTADOS.md` antes de criar. Sem nome de marca designer (só o nome do perfume), sem preço em perfume sem estoque, CTA "comenta X" PROIBIDO (usar salvar / marcar uma amiga / WhatsApp (11) 95854-6078). Regra anti-repetição (Elton, 05/12/2026): cada edição traz prompts, ganchos e CTAs novos — nada do que já foi postado volta; são 105 perfumes, nada se repete.
+Carrossel 1080x1350, 7 slides: 1 capa com promessa + 5 prompts prontos para copiar e colar na IA + 1 fechamento. Extraído do post @maestroprompts (Manoel Junior | IA para Negócios), https://www.instagram.com/p/DgkeEvAkw95/ — 05/12/2026, 556 curtidas, 480 comentários. Segue as Regras 0–4 do QC (ver `qc/SKILL.md` e `mimi-criativos/BRAND-CONTEXT.md` — não repetidas aqui), dados (preço, ml, notas, estoque) SEMPRE do `catalogo-perfumes/CATALOGO.json`, checar `POSTADOS.md` antes de criar. Sem nome de marca designer (só o nome do perfume), sem preço em perfume sem estoque, CTA "comenta X" PROIBIDO (usar salvar / marcar uma amiga / WhatsApp (11) 95854-6078). Regra anti-repetição (o dono, 05/12/2026): cada edição traz prompts, ganchos e CTAs novos — nada do que já foi postado volta; são 105 perfumes, nada se repete.
 
 ## O post original (o que é, por que funciona)
 
-- **Formato:** carrossel de 7 slides, "5 PROMPTS PARA COLAR NA IA DA META". Capa com mascote fofo no laptop rodeado de notas de R$100 e a promessa com prova: "mais de 49 mil pessoas alcançadas em 7 dias". Slides 1–5, um prompt por slide, cada um com instruções de preencher os brancos (nicho, público, produto): (1) Raio-X do perfil, (2) Posicionamento e público ideal, (3) Calendário semanal de conteúdo, (4) Carrossel pronto para postar, (5) Estratégia para alcançar não-seguidores e vender (o slide que o Elton mandou, `img_index=5`). Último slide repete o mascote e pede para comentar "PROMPT" para receber tudo no direct + seguir o perfil.
+- **Formato:** carrossel de 7 slides, "5 PROMPTS PARA COLAR NA IA DA META". Capa com mascote fofo no laptop rodeado de notas de R$100 e a promessa com prova: "mais de 49 mil pessoas alcançadas em 7 dias". Slides 1–5, um prompt por slide, cada um com instruções de preencher os brancos (nicho, público, produto): (1) Raio-X do perfil, (2) Posicionamento e público ideal, (3) Calendário semanal de conteúdo, (4) Carrossel pronto para postar, (5) Estratégia para alcançar não-seguidores e vender (o slide que o dono mandou, `img_index=5`). Último slide repete o mascote e pede para comentar "PROMPT" para receber tudo no direct + seguir o perfil.
 - **Por que funciona:** utilidade imediata (copiar e colar, zero esforço), promessa com número e prova, um prompt por slide (1 ideia por slide, fácil de salvar), e o conteúdo em si é o prêmio — quem salva volta para usar.
 - **O que NÃO copiar:** o CTA original ("Comenta PROMPT que eu te envio no direct") é PROIBIDO pela regra 6 — na MiMi os prompts vão DENTRO do carrossel, não no direct. E os comentários do post original viraram feira de códigos de indicação de tokens — não copiar essa dinâmica.
 
@@ -45,7 +45,7 @@ Conteúdo de utilidade, no máximo 1x por semana, rodando com os outros tipos �
 2. Escolher 1 perfume (ou 1 par, no prompt de comparação) e conferir notas/preço/estoque no catálogo — os brancos dos prompts se preenchem com dado real, nunca inventado.
 3. Escrever os 5 prompts na versão MiMi, 1 por slide, frase principal de no máximo 8 palavras; prompts dentro do carrossel, nunca via direct.
 4. Montar os 7 slides no fundo azul forte escuro 60-30-10, foto real na capa e no fechamento, bloco de prompt sobre card bege.
-5. Fechamento com CTA único (salvar/marcar amiga/WhatsApp); QC (Regras 0–4) e aprovação do Elton antes de agendar.
+5. Fechamento com CTA único (salvar/marcar amiga/WhatsApp); QC (Regras 0–4) e aprovação do dono antes de agendar.
 
 ## Relacionadas
 

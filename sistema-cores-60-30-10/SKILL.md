@@ -5,7 +5,7 @@ description: Sistema de cores 60-30-10 da MAISON de MiMi — fundo azul forte es
 
 # Sistema de Cores 60-30-10 — MAISON de MiMi
 
-> Regra do Elton (05/12/2026): o fundo passa a ser **AZUL FORTE ESCURO** (não mais
+> Regra do dono (05/12/2026): o fundo passa a ser **AZUL FORTE ESCURO** (não mais
 > bege como base). As cores seguem o modelo 60-30-10 da reforma/pintura de
 > casas: **60% cor dominante, 30% secundária, 10% destaque**. Cada formato
 > tem sua paleta dentro do sistema — o fundo azul é o que une tudo, e a
@@ -56,9 +56,9 @@ Muda o formato e a secundária; a base azul e o gancho próprio de cada post
 não mudam. Formato já postado não é novo (ver regra anti-repetição em
 `mitos-verdades` e `carrossel-conselhos`).
 
-## Banco de paletas — rotação 60-30-10 (Elton, 05/12/2026 22:02)
+## Banco de paletas — rotação 60-30-10 (o dono, 05/12/2026 22:02)
 
-Ordem do Elton: alternar o 60-30-10 entre VÁRIAS paletas — não uma só.
+Ordem do dono: alternar o 60-30-10 entre VÁRIAS paletas — não uma só.
 **P01 é a paleta-padrão** (a base azul que une o feed). As demais rodam por
 edição/formato. **Regras de rotação:**
 
@@ -72,15 +72,15 @@ edição/formato. **Regras de rotação:**
 
 > Honestidade sobre validação: o engajamento próprio da MiMi é mínimo
 > (post mais curtido do período: 4 curtidas) — "validado na MiMi" aqui
-> significa **aprovado pelo olho do Elton**, não provado por números.
+> significa **aprovado pelo olho do dono**, não provado por números.
 > As demais provas são as fontes citadas em cada paleta.
 
 | # | Paleta | 60% dominante | 30% secundária | 10% destaque | Onde funciona | Prova de validação |
 |---|---|---|---|---|---|---|
-| P01 | Azul Forte MiMi | Azul forte `#1A2E5A` | Creme `#F5EFE3` | Dourado `#CBAD51` | Carrossel, stories, tweet, bom dia, boa noite | Sistema da MiMi, ordem do Elton 05/12/2026 |
+| P01 | Azul Forte MiMi | Azul forte `#1A2E5A` | Creme `#F5EFE3` | Dourado `#CBAD51` | Carrossel, stories, tweet, bom dia, boa noite | Sistema da MiMi, ordem do dono 05/12/2026 |
 | P02 | Bege J'adore | Creme `#F5EFE3` | Azul forte `#1A2E5A` | Dourado `#CBAD51` | Carrossel v5, bom dia, capa J'adore | Padrão J'adore do perfil @maison.demimi |
 | P03 | Verde Pinheiro | Verde floresta `#2F4A3A` | Creme `#EEE4CC` | Latão `#B08D57` | Guia de presente, Natal, carrossel | floorplanmaker.net/60-30-10-rule ("Forest green, cream and brass") + Guia de Natal v3 da MiMi (verde pinheiro + dourado) |
-| P04 | Vermelho Sangue | Vermelho sangue `#8B0000` | Branco `#F4F4F0` | Dourado `#C9A24B` | Mentiras, verdade+mentira, lançamentos, urgência | thedecorholic.com ("High Contrast": branco + carvão + oxblood) + graphicdesigneye.com (#08 Red + White, maior CTR em promoção) + Elton 05/12 aprovou alternar vermelho sangue |
+| P04 | Vermelho Sangue | Vermelho sangue `#8B0000` | Branco `#F4F4F0` | Dourado `#C9A24B` | Mentiras, verdade+mentira, lançamentos, urgência | thedecorholic.com ("High Contrast": branco + carvão + oxblood) + graphicdesigneye.com (#08 Red + White, maior CTR em promoção) + o dono 05/12 aprovou alternar vermelho sangue |
 | P05 | Rosa Blush | Rosa blush `#E8C9C0` | Cinza suave `#9EA2A6` | Dourado `#C9A24B` | Bom dia, stories tweet, público feminino | floorplanmaker.net ("Blush, gray and gold") |
 | P06 | Marrom Café | Carvão `#3F4145` | Conhaque `#8A5A3B` | Creme `#EEE4CC` | Boa noite, reels, Khamrah, inverno | floorplanmaker.net ("Charcoal, cognac and cream") + Pantone 2026 "Coffee Bean" (tendência inverno 2026) |
 | P07 | Sálvia | Verde sálvia `#B2B9A0` | Creme `#EEE4CC` | Terracota `#C0704F` | Curiosidades, conselhos claros, dia | floorplanmaker.net ("Sage, cream and terracotta") |

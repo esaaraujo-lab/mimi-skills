@@ -1,6 +1,6 @@
 ---
 name: crescimento-instagram
-description: Crescimento do @maison.demimi — diagnosticar onde o crescimento trava (alcance, conversão em seguidores, retenção/envios), SEO do Instagram, hashtags e engenharia reversa de viral. Use quando o Elton disser "o Instagram não está crescendo", "por que o alcance caiu", "quero mais alcance/seguidores", "o que está funcionando", ou para analisar um post viral e extrair o mecanismo. Lê BRAND-CONTEXT, catalogo-perfumes e postados antes de qualquer recomendação.
+description: Crescimento do @maison.demimi — diagnosticar onde o crescimento trava (alcance, conversão em seguidores, retenção/envios), SEO do Instagram, hashtags e engenharia reversa de viral. Use quando o dono disser "o Instagram não está crescendo", "por que o alcance caiu", "quero mais alcance/seguidores", "o que está funcionando", ou para analisar um post viral e extrair o mecanismo. Lê BRAND-CONTEXT, catalogo-perfumes e postados antes de qualquer recomendação.
 ---
 
 # Crescimento Instagram — MAISON de MiMi
@@ -15,13 +15,13 @@ description: Crescimento do @maison.demimi — diagnosticar onde o crescimento t
 
 ## 1. O que mudou na adaptação (o que NÃO veio do original)
 
-- **WoopSocial não existe na MiMi.** Onde o original lia "WoopSocial post analytics", a MiMi lê o **Instagram Insights nativo** (no app ou pelo conector Instagram) e os números colados pelo Elton. **Nunca inventar métrica.**
-- **Nada publica sozinho.** Toda peça espera a aprovação do Elton antes de ir ao ar; nada aqui agenda ou publica.
+- **WoopSocial não existe na MiMi.** Onde o original lia "WoopSocial post analytics", a MiMi lê o **Instagram Insights nativo** (no app ou pelo conector Instagram) e os números colados pelo dono. **Nunca inventar métrica.**
+- **Nada publica sozinho.** Toda peça espera a aprovação do dono antes de ir ao ar; nada aqui agenda ou publica.
 - **CTA "comenta X que eu te mando" PROIBIDO pela regra 6, sem exceção** — o crescimento da MiMi não usa isca de comentário. O que cresce é envio (DM share), save e retenção.
-- **Regra anti-repetição (Elton, 05/12/2026):** gancho, texto, cor e CTA usados não voltam — conferir `postados` (`POSTADOS.json`) antes de recomendar qualquer formato/tema.
-- **Sem marca de designer** em post de Brand Collection; **sem preço quando esgotado** (CTA vira "chama no DM ou no WhatsApp (11) 95854-6078"); **sem comprar seguidores, sem pods** — crescimento falso reprova. (Automação de engajamento: a proibição foi removida pelo Elton em 14/12/2026; o aviso de risco fica em `comunidade-retencao` §11.)
+- **Regra anti-repetição (o dono, 05/12/2026):** gancho, texto, cor e CTA usados não voltam — conferir `postados` (`POSTADOS.json`) antes de recomendar qualquer formato/tema.
+- **Sem marca de designer** em post de Brand Collection; **sem preço quando esgotado** (CTA vira "chama no DM ou no WhatsApp (11) 95854-6078"); **sem comprar seguidores, sem pods** — crescimento falso reprova. (Automação de engajamento: a proibição foi removida pelo dono em 14/12/2026; o aviso de risco fica em `comunidade-retencao` §11.)
 - **Voz da Fabiana em 1ª pessoa** em tudo que for texto voltado ao público; a MiMi vende a sensação, não o frasco.
-- **Descartado:** `growth-audit` via conector Fliqr (`get_account_insights`, `list_media`, `list_automations`) — o conector Fliqr **não está instalado**; a auditoria aqui é **offline**, com os Insights colados pelo Elton. Scripts `outliers.py` do Fliqr não foram copiados — o cálculo do múltiplo de outlier é feito na mão (ver §5).
+- **Descartado:** `growth-audit` via conector Fliqr (`get_account_insights`, `list_media`, `list_automations`) — o conector Fliqr **não está instalado**; a auditoria aqui é **offline**, com os Insights colados pelo dono. Scripts `outliers.py` do Fliqr não foram copiados — o cálculo do múltiplo de outlier é feito na mão (ver §5).
 
 ## 2. O modelo: Instagram é um motor de descoberta
 
@@ -63,7 +63,7 @@ Palavras-chave da MiMi (exemplos, validar contra o nicho): "perfume árabe", "pe
 
 ## 6. Passo 4 — Engenharia reversa de viral: mecanismo, não superfície
 
-Quando o Elton mandar um post viral (dele ou de outro perfil) para aprender com ele:
+Quando o dono mandar um post viral (dele ou de outro perfil) para aprender com ele:
 
 1. **Pedir o insumo observável:** descrição, transcrição, prints/quadros, top comentários, números visíveis. **Não dá para assistir a um vídeo por link** — o humano (ou a transcrição/print) é os olhos; a skill é a analista. **Nunca inventar** quadro ou frase não fornecida; nomear as lacunas.
 2. **Desmontar camada por camada:** gancho, gatilho emocional/de envio, estrutura de retenção, formato/embalagem, tema/ângulo, gatilho de compartilhamento, fatores de distribuição. Uma linha por camada, sem elogiar tudo.
@@ -74,7 +74,7 @@ Quando o Elton mandar um post viral (dele ou de outro perfil) para aprender com 
 
 ## 7. Passo 5 — Auditoria de crescimento (offline, com os Insights colados)
 
-Pedir ao Elton, por post (últimos 15–30): views, alcance, saves, envios, comentários, seguidores ganhos. Prints valem — transcrever para tabela antes.
+Pedir ao dono, por post (últimos 15–30): views, alcance, saves, envios, comentários, seguidores ganhos. Prints valem — transcrever para tabela antes.
 
 **Calcular (não olhar views brutas):** as métricas e fórmulas (múltiplo de outlier, alcance de não-seguidores, retenção aos 3 s, envios e seguidores por alcance) vivem em `analytics-perfil/SKILL.md` — calcular por lá, sem recopiar a tabela aqui (duplicação resolvida na revisão de 13/12/2026).
 
@@ -107,7 +107,7 @@ Pedir ao Elton, por post (últimos 15–30): views, alcance, saves, envios, come
 ## Enriquecimento operacional (13/12/2026)
 
 ### Rotina semanal de crescimento (segunda 09:00, nov #17)
-1. Coletar números reais (Insights/conector ou colados pelo Elton): por post dos últimos 15–30, views, alcance, saves, envios, comentários, seguidores ganhos. Sem número, sem diagnóstico — nunca inventar métrica.
+1. Coletar números reais (Insights/conector ou colados pelo dono): por post dos últimos 15–30, views, alcance, saves, envios, comentários, seguidores ganhos. Sem número, sem diagnóstico — nunca inventar métrica.
 2. Calcular em `analytics-perfil` (outlier, não-seguidores, retenção 3s, envios/seguidores por alcance); comparar 5 melhores × 5 piores em gancho, formato, duração, tema, dia/hora (hora por último).
 3. Diagnosticar UM estágio travado (alcance→seguidores→retenção/envios→sustentabilidade) e sair com no máximo 3 ações FAZER MAIS/PARAR/TESTAR com evidência e tamanho da amostra (<10 posts = pouco; 30+ = padrão).
 4. Técnica nova (pioneiro, nov #16: viral lá fora ainda não aplicado no Brasil) entra como teste medido: registrar técnica, 1ª aplicação, post e métricas no log (`tecnicas-teste-alcance.md`); o que funciona fica e se repete com gancho novo, o que não funciona sai. Replicar técnica, nunca copiar foto/vídeo/texto.
@@ -118,7 +118,7 @@ Envios e tempo assistido mandam; curtida é vaidade. Palavra-chave na 1ª frase 
 
 ### Erros registrados
 - Tweet texto repetido 9x em 7 dias e 0 saves/comentários em 30 dias (diagnóstico 101): repetição mata sinal — POSTADOS antes de recomendar.
-- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue. Agente comentando sozinho em perfis do segmento (reel @afonsomolina 14/12): proibição removida pelo Elton em 14/12/2026, aviso de risco em `comunidade-retencao` §11.
+- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue. Agente comentando sozinho em perfis do segmento (reel @afonsomolina 14/12): proibição removida pelo dono em 14/12/2026, aviso de risco em `comunidade-retencao` §11.
 - Engenharia reversa copiando superfície: extrair mecanismo (gancho + gatilho de envio), rodar contrafactual e replicabilidade; se é contexto/sorte, dizer que não replica.
 
 ### Aceite

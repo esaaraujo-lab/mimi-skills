@@ -7,14 +7,14 @@ description: Sub-master do ramo criação de imagem da MAISON de MiMi — mapa r
 
 **Mapa ramificado do ramo de criação de imagem. Leia este arquivo primeiro quando for criar qualquer imagem; depois, só a sub-skill do que vai fazer. Ninguém lê o arquivo inteiro.**
 
-- Criado em 05/12/2026, a pedido do Elton (ramificação do master).
+- Criado em 05/12/2026, a pedido do dono (ramificação do master).
 - Regra de manutenção: quando uma técnica/rota nova nascer, acrescente 1 linha aqui.
 - Fonte única das regras: `mimi-criativos/BRAND-CONTEXT.md` + `qc` — este sub-master só aponta.
 
 ## Como usar
 
 1. **Qual é a foto-modelo?** Sem foto real aprovada no QC, parar e avisar (Regra nº 0).
-2. **Qual é a rota?** Python primeiro (`imagem-python`); IA só por pedido do Elton (`imagem-ia`).
+2. **Qual é a rota?** Python primeiro (`imagem-python`); IA só por pedido do dono (`imagem-ia`).
 3. **Qual é a peça?** Achar o tipo abaixo e ler só a skill dele.
 4. **Antes de entregar:** `qc` (0 falhas) + `postados` (não repetir) + `sistema-cores-60-30-10` (paleta).
 
@@ -34,10 +34,10 @@ description: Sub-master do ramo criação de imagem da MAISON de MiMi — mapa r
 - **imagem-python** — `custom-skills/imagem-python/SKILL.md` — **rota padrão**: Python/Pillow a partir da foto real (montagem, fundo estendido, texto composto, recorte de camadas). Usar: para montar qualquer peça.
 - **foto-produto** — `custom-skills/foto-produto/SKILL.md` — fotos de produto a partir da foto real: lista de tomadas por slot, curadoria de referências, checagem de fidelidade, veredito manter/talvez/rejeitar; sem GooseWorks/Fal. Usar: foto de produto nova sem ensaio.
 - **busca-imagens-banco** — `custom-skills/busca-imagens-banco/SKILL.md` — busca em bancos de imagens por semelhança e por marca/perfume (Openverse/Wikimedia sem chave, Pexels/Pixabay/Unsplash com chave própria, image-search p/ referência): fundo, prop, textura, ingrediente da nota, foto de estudo. Usar: cena/fundo novo além das fotos do site; foto de banco nunca substitui o frasco (Regra nº 0).
-- **imagem-ia** — `custom-skills/imagem-ia/SKILL.md` — rotas de IA (MegaGen, Qwen/SiliconFlow, Z.ai, Horde) com o status real de cada chave. Usar: só por pedido do Elton; travada sem chave (ver a tabela de status).
-- **imagem-flux** — `custom-skills/imagem-flux/SKILL.md` — API BFL FLUX (FLUX.2 pro/max/klein, Kontext) a partir da foto real; chave só via env/cofre. Usar: só por pedido do Elton, com chave válida.
+- **imagem-ia** — `custom-skills/imagem-ia/SKILL.md` — rotas de IA (MegaGen, Qwen/SiliconFlow, Z.ai, Horde) com o status real de cada chave. Usar: só por pedido do dono; travada sem chave (ver a tabela de status).
+- **imagem-flux** — `custom-skills/imagem-flux/SKILL.md` — API BFL FLUX (FLUX.2 pro/max/klein, Kontext) a partir da foto real; chave só via env/cofre. Usar: só por pedido do dono, com chave válida.
 - **ferramentas-ia** — `custom-skills/ferramentas-ia/SKILL.md` — mapa das ferramentas de IA gratuitas com status real. Usar: antes de escolher ferramenta.
-- **restyle-3d-cg** — `custom-skills/restyle-3d-cg/SKILL.md` — foto de pessoa reestilizada como animação 3D CG infantil. Usar: só quando o Elton mandar foto + prompt.
+- **restyle-3d-cg** — `custom-skills/restyle-3d-cg/SKILL.md` — foto de pessoa reestilizada como animação 3D CG infantil. Usar: só quando o dono mandar foto + prompt.
 
 ### 2 — Tipos de peça (o que a imagem vira)
 
@@ -68,7 +68,7 @@ description: Sub-master do ramo criação de imagem da MAISON de MiMi — mapa r
 
 Ver também: `skill-master/SKILL.md` (master geral), `master-instagram/SKILL.md` (sub-master do ramo Instagram), `regras-de-ouro/SKILL.md` (índice de regras).
 
-## Beleza recuperada de novembro/2026 (Elton, 13/12)
+## Beleza recuperada de novembro/2026 (o dono, 13/12)
 
 Das regras de ouro de novembro (pasta Muse.ai, acervo em `qc/arquivo-novembro-2026/`): vender a sensação, não o frasco; photo dump atmosférico (ingredientes/notas de banco gratuito + foto real, pouco texto, 4:5); Aesthetic Carousel (sequência visual intencional, paleta/luz conversando entre slides, nada supereditado). Índice em `regras-de-ouro/SKILL.md` §7. Regras 0–4 seguem por cima.
 
@@ -80,7 +80,7 @@ Das regras de ouro de novembro (pasta Muse.ai, acervo em `qc/arquivo-novembro-20
 
 ### Decisão de rota em 4 perguntas (antes de abrir qualquer sub-skill)
 1. **Tem foto real aprovada?** Não → parar e avisar (Regra nº 0). Foto de banco (`busca-imagens-banco`) serve para fundo/prop/ingrediente atmosférico, nunca substitui o frasco.
-2. **A cena existe na foto ou precisa nascer?** Existe/compor texto/fundo estendido/recorte → `imagem-python` (padrão). Precisa de cena nova integrada → IA só com ordem do Elton (`imagem-ia` status de chave primeiro; prompt em `prompts-mimi` com bloco fixo + dialeto do modelo (§3.10; FLUX sem negativo); hero primeiro, conferir rótulo antes do resto — `foto-produto` passos 6–7).
+2. **A cena existe na foto ou precisa nascer?** Existe/compor texto/fundo estendido/recorte → `imagem-python` (padrão). Precisa de cena nova integrada → IA só com ordem do dono (`imagem-ia` status de chave primeiro; prompt em `prompts-mimi` com bloco fixo + dialeto do modelo (§3.10; FLUX sem negativo); hero primeiro, conferir rótulo antes do resto — `foto-produto` passos 6–7).
 3. **É foto de produto para loja/anúncio ou peça de feed?** Loja/anúncio → `foto-produto` (slots hero/ângulo/escala/detalhe/lifestyle, veredito manter/talvez/rejeitar). Feed/story → skill do tipo (§2 da árvore).
 4. **Vai virar vídeo?** Nascer já 9:16 nativo quando possível — crop de cobertura de slide 4:5 corta pontas de frase (limitação registrada em `reels-transicoes`); fundo desfocado da própria foto é colagem e reprova.
 
@@ -91,12 +91,12 @@ Foto-modelo → catálogo + POSTADOS + paleta → storyboard/beat → gerar/mont
 - Prometer IA sem chave/saldo (conferir tabela de `imagem-ia` §1/§5 antes de prometer prazo).
 - Gerar lote inteiro antes de validar a hero: rótulo distorcido em lote = lote perdido (Horde distorce rótulo — Invictus BC 116 reprovado 3x; boa noite por IA reprovada 3x, ver `boa-noite`).
 - Photo dump/Aesthetic Carousel (§7 novembro) virando slides aleatórios: paleta e luz conversam entre slides; atmosférica só de banco gratuito ou gerada da foto do produto, com metadados MiMi.
-- Texto na imagem gerada; metadado de IA; apagar foto enviada pelo Elton (aprovada sempre).
+- Texto na imagem gerada; metadado de IA; apagar foto enviada pelo dono (aprovada sempre).
 
 ### Aceite
 Rota declarada, foto-modelo nomeada, hero conferida a olho (rótulo legível, frasco inteiro), QC 0 falhas. Este sub-master só mapeia: detalhe mora na sub-skill dona.
 
-## Qualidade semana 1 — lote de imagem (Elton, 15/12/2026)
+## Qualidade semana 1 — lote de imagem (o dono, 15/12/2026)
 
 Procedimento dono em `edicao-video` §6 (preset fechado + storyboard em
 lote com a grade, QA inteiro, correção por trecho, registro em

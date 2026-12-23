@@ -5,7 +5,7 @@ description: Carrossel longo narrativo da MAISON de MiMi — 10 slides 1080x1350
 
 # Carrossel Longo Narrativo — 10 slides — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
@@ -41,7 +41,7 @@ Lançamento de perfume novo, perfume com história para contar (rotina do dia, f
 2. Conferir dados no `catalogo-perfumes/CATALOGO.json` (notas, preço, ml, fixação, estoque) e o histórico em `postados`.
 3. Escrever a narrativa em fases ou pirâmide olfativa, 1 ideia por slide, frase principal de no máximo 8 palavras.
 4. Montar os 10 slides alternando foto (close do frasco/tampa/rótulo, sempre da foto real) e card de texto na cor do tema; slide 8 comercial, slide 9 fechamento com CTA único.
-5. Legenda com gancho, narrativa curta, preço/estoque, 4 links e hashtags; QC (Regras 0–4) e aprovação do Elton antes de agendar.
+5. Legenda com gancho, narrativa curta, preço/estoque, 4 links e hashtags; QC (Regras 0–4) e aprovação do dono antes de agendar.
 
 ## Relacionadas
 
@@ -64,4 +64,4 @@ Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo) em pir�
 - Reusar fases/paleta de L'Eau d'Issey ou Nero sem trocar textos, cores e CTA.
 
 ### Aceite
-10 slides com arco fechado, slide 8 conferido no dia, legenda gancho+narrativa+4 links, QC 0 falhas, aprovação do Elton.
+10 slides com arco fechado, slide 8 conferido no dia, legenda gancho+narrativa+4 links, QC 0 falhas, aprovação do dono.

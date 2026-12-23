@@ -1,7 +1,7 @@
 ---
 name: blender-3d
 display_name: Blender 3D MiMi
-description: Blender 5.2+/5.3 para a MAISON de MiMi — cenas 3D de apoio, cenários, iluminação de produto e renders para reels e mockups, consolidados das 28 skills Blender auditadas e liberadas em 09/12/2026. O 3D é cenário/apoio: o frasco real é sempre a base (Regra 0) e toda peça passa pelo QC. Use quando o Elton pedir um cenário 3D, uma cena de produto em Blender, um turntable ou um render de apoio para reel. Para o mockup do perfume no padrão J'adore, use a sub-skill blender-mockup-perfume.
+description: Blender 5.2+/5.3 para a MAISON de MiMi — cenas 3D de apoio, cenários, iluminação de produto e renders para reels e mockups, consolidados das 28 skills Blender auditadas e liberadas em 09/12/2026. O 3D é cenário/apoio: o frasco real é sempre a base (Regra 0) e toda peça passa pelo QC. Use quando o dono pedir um cenário 3D, uma cena de produto em Blender, um turntable ou um render de apoio para reel. Para o mockup do perfume no padrão J'adore, use a sub-skill blender-mockup-perfume.
 ---
 
 # Blender 3D — MAISON de MiMi
@@ -11,7 +11,7 @@ description: Blender 5.2+/5.3 para a MAISON de MiMi — cenas 3D de apoio, cená
 
 ## 1. O que é (e o que NÃO é)
 
-Blender aqui serve para **cenário e apoio de vídeo**: a pedra bege, a luz da manhã, a névoa, o turntable do cenário — tudo o que rodeia o produto. **O 3D NÃO substitui a foto real do produto (Regra 0):** o frasco que aparece na peça final é sempre a foto real (ou camadas recortadas dela); um modelo 3D de frasco nunca vai para a peça final como se fosse o produto. Se o Elton pedir "o frasco em 3D", propor: cenário 3D + foto real integrada — e registrar a decisão dele.
+Blender aqui serve para **cenário e apoio de vídeo**: a pedra bege, a luz da manhã, a névoa, o turntable do cenário — tudo o que rodeia o produto. **O 3D NÃO substitui a foto real do produto (Regra 0):** o frasco que aparece na peça final é sempre a foto real (ou camadas recortadas dela); um modelo 3D de frasco nunca vai para a peça final como se fosse o produto. Se o dono pedir "o frasco em 3D", propor: cenário 3D + foto real integrada — e registrar a decisão dele.
 
 **Use quando:** cenário 3D para reel (pedra, fundo, luz); turntable do cenário; estudo de luz/sombra antes de fotografar; render de apoio (fundo estendido, névoa, partículas) para compor com a foto real no ffmpeg/Remotion.
 
@@ -26,7 +26,7 @@ Blender aqui serve para **cenário e apoio de vídeo**: a pedra bege, a luz da m
 - **Cores:** base azul forte escuro #1A2E5A (60-30-10); bege só como secundária e no padrão J'adore explícito. Conferir `postados` antes de criar — padrão visual novo por peça.
 - **Dados do perfume:** só do catálogo (`~/workspace/custom-skills/catalogo-perfumes/CATALOGO.json`); sem preço se sem estoque; sem marca designer; sem "comenta X que eu te mando".
 - **Metadados (Regra 3):** renders finais que vão para o Instagram passam por `qc_check.py --fix` (metadados MiMi, nunca de IA).
-- **QC:** toda peça passa pelo QC antes de ir ao Elton; rascunho espera aprovação dele.
+- **QC:** toda peça passa pelo QC antes de ir ao dono; rascunho espera aprovação dele.
 
 ## 3. Como executar (modelo de execução)
 

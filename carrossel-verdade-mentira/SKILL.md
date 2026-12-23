@@ -9,12 +9,12 @@ description: Carrossel quinzenal (semana sim, semana não) mesclando verdades e 
 
 ## 1. O que é
 
-Um só carrossel por quinzena — **semana sim, semana não** — mesclando **verdades e mentiras** sobre perfume. Ordem do Elton, 05/12/2026 21:54: "Pode os semana sim semana não mesclar num só carrossel verdade e mentiras sem repetir o que já se fez. Também adicionar os ganchos mais viralizados."
+Um só carrossel por quinzena — **semana sim, semana não** — mesclando **verdades e mentiras** sobre perfume. Ordem do dono, 05/12/2026 21:54: "Pode os semana sim semana não mesclar num só carrossel verdade e mentiras sem repetir o que já se fez. Também adicionar os ganchos mais viralizados."
 
 - Formato: carrossel feed **1080x1350 (4:5), 8 slides**.
 - Estrutura fixa: **1 capa + 3 verdades + 3 mentiras + 1 fechamento** (verdade e mentira alternadas: V1, M1, V2, M2, V3, M3).
 - Não roda na mesma semana que a série 5 mentiras nem que a série 5 verdades — é o terceiro formato educativo, quinzenal.
-- Cada edição usa **7 ganchos do banco** (1 de capa + 3 de verdade + 3 de mentira). Nenhum gancho se repete entre edições até o banco esgotar; quando esgotar, a edição seguinte usa as reservas (§4) e depois pede banco novo ao Elton.
+- Cada edição usa **7 ganchos do banco** (1 de capa + 3 de verdade + 3 de mentira). Nenhum gancho se repete entre edições até o banco esgotar; quando esgotar, a edição seguinte usa as reservas (§4) e depois pede banco novo ao dono.
 
 ## 2. Sistema visual (60-30-10, fundo azul forte escuro)
 
@@ -33,9 +33,9 @@ Frase principal máx. 8 palavras; 1 ideia por slide; preço só no slide do perf
 
 | # | Gancho (título do slide) | Entra como | Por que viralizou (prova) | Tópico que introduz (fonte) |
 |---|---|---|---|---|
-| G1 | "Vou te contar um segredo" | CAPA | **Semente do Elton.** Áudio-meme "vou te contar um segredo": 10K curtidas / 260 comentários, @soeletronicaboa (350K seguidores); vídeo da Karla Karolla: 6,7K curtidas / 1,6K comentários (8,1M seguidores); @fernabuco "vou te contar um segredinho": 25,6K curtidas / 1,1K comentários (647,8K seguidores) | Capa da edição |
-| G2 | "Coisas que ninguém te conta" | CAPA | **Semente do Elton.** Gancho #16 da lista Pollo.ai: Short com esse padrão passou de **2,5 milhões de visualizações**; listado em taggbox (100+ ganchos para viralizar em 2026) | Capa da edição |
-| G3 | "Vou trazer um babado" | CAPA | **Semente do Elton.** Família segredo/revelação/fofoca = lacuna de curiosidade — o tipo mais comum em reels virais de perfume, **21% dos 600+ reels virais** (Aubrium, out/2026); "babado" é a palavra-gatilho de fofoca no Brasil | Capa da edição |
+| G1 | "Vou te contar um segredo" | CAPA | **Semente do dono.** Áudio-meme "vou te contar um segredo": 10K curtidas / 260 comentários, @soeletronicaboa (350K seguidores); vídeo da Karla Karolla: 6,7K curtidas / 1,6K comentários (8,1M seguidores); @fernabuco "vou te contar um segredinho": 25,6K curtidas / 1,1K comentários (647,8K seguidores) | Capa da edição |
+| G2 | "Coisas que ninguém te conta" | CAPA | **Semente do dono.** Gancho #16 da lista Pollo.ai: Short com esse padrão passou de **2,5 milhões de visualizações**; listado em taggbox (100+ ganchos para viralizar em 2026) | Capa da edição |
+| G3 | "Vou trazer um babado" | CAPA | **Semente do dono.** Família segredo/revelação/fofoca = lacuna de curiosidade — o tipo mais comum em reels virais de perfume, **21% dos 600+ reels virais** (Aubrium, out/2026); "babado" é a palavra-gatilho de fofoca no Brasil | Capa da edição |
 | G4 | "O segredo que ninguém comenta" | VERDADE | "O segredo que ninguém comenta…" — lista taggbox 2026; "Vou te contar um segredo sobre…" — lista de ideias para perfil de beleza (destravaideias.com.br) | V — C3.2: notas de fundo pesadas duram mais que as cítricas. Explicação: "O fundo é o que segura o cheiro — o cítrico some em 15 a 30 minutos." |
 | G5 | "Eis o que ninguém te conta" | VERDADE | "Eis o que ninguém te conta…" — lista taggbox 2026; "3 coisas que ninguém te conta sobre…" — fórmula de gancho do guia 2026 (ontechdicas.com.br) | V — C2.3: pele seca faz o perfume evaporar mais rápido. Explicação: "Pele seca evapora o perfume mais rápido — hidrata antes, sem cheiro." |
 | G6 | "Vou te revelar algo que poucos sabem" | VERDADE | "Vou te revelar algo que poucos sabem…" — lista "111 títulos gancho para vídeos virais" (cincocantos.com) | V — C4.2: a projeção é mais forte no começo e vai caindo. Explicação: "A projeção é mais forte no começo e vai caindo — não é o perfume que sumiu." |
@@ -50,11 +50,11 @@ Frase principal máx. 8 palavras; 1 ideia por slide; preço só no slide do perf
 - Verdades: G4, G5, G6 entram na 1ª edição; **G7 fica de reserva** para a 2ª edição.
 - Mentiras: G8, G9, G10 entram na 1ª edição.
 - Gancho usado numa edição **não volta** em nenhuma outra série (nem em 5 mentiras, 5 verdades, conselhos ou tweets) — conferir em `~/workspace/qc/POSTADOS.md` / `.json` e nas legendas publicadas antes de montar.
-- Os 3 ganchos-semente (G1–G3) são do Elton — não trocar sem a ordem dele.
+- Os 3 ganchos-semente (G1–G3) são do dono — não trocar sem a ordem dele.
 
 ## 4. Reserva de ganchos — variações segredo/revelação encontradas na pesquisa
 
-Para as próximas edições (não entram no banco principal até o Elton aprovar o uso):
+Para as próximas edições (não entram no banco principal até o dono aprovar o uso):
 
 - "O que nunca ninguém te contou sobre…" (destravaideias.com.br — ideias para perfil de beleza)
 - "Aqui estão 8 dicas que ninguém compartilha…" (taggbox, 2026)
@@ -65,9 +65,9 @@ Para as próximas edições (não entram no banco principal até o Elton aprovar
 - "E se eu te dissesse…" (taggbox, 2026)
 - "Este é o primeiro passo para… que ninguém te conta…" (cincocantos.com)
 
-## 5. Edição 1 (PROPOSTA — aguardando aprovação do Elton)
+## 5. Edição 1 (PROPOSTA — aguardando aprovação do dono)
 
-Nenhum slide é montado antes de o Elton aprovar os 6 itens. Tópicos com fonte confirmada na skill `curiosidades-perfumes`, nenhum deles postado antes:
+Nenhum slide é montado antes de o dono aprovar os 6 itens. Tópicos com fonte confirmada na skill `curiosidades-perfumes`, nenhum deles postado antes:
 
 | Slide | Tipo | Gancho | Tópico (fonte) |
 |---|---|---|---|
@@ -80,16 +80,16 @@ Nenhum slide é montado antes de o Elton aprovar os 6 itens. Tópicos com fonte 
 | 7 | Mentira 3 | G10 — "Oud não pode no calor?" | C1.8 — oud não pode no calor |
 | 8 | Fechamento | CTA WhatsApp + fabiana.eu.org | "Salva para testar no seu próximo frasco." |
 
-## 6. Regra anti-repetição (Elton, 05/12/2026)
+## 6. Regra anti-repetição (o dono, 05/12/2026)
 
 Série/formato já postado NÃO é novo — ao reutilizar, alterar textos, ganchos, cores e CTAs. Cada post tem um gancho próprio; são 105 perfumes e NADA pode se repetir (gancho, texto ou CTA já usado não volta). Antes de montar qualquer edição: verificar `~/workspace/qc/POSTADOS.md` / `.json`, as legendas publicadas (`~/workspace/posts-mimi-30-captions.txt`) e as séries 5 mentiras / 5 verdades / conselhos — gancho, título, explicação, cor e CTA não podem repetir nada do já postado.
 
 ## 7. Como criar uma edição
 
-1. Pedir ao Elton: aprovação dos 6 itens (3 verdades + 3 mentiras) e do gancho de capa da edição.
+1. Pedir ao dono: aprovação dos 6 itens (3 verdades + 3 mentiras) e do gancho de capa da edição.
 2. Montar capa + 6 slides + fechamento no sistema visual (§2), texto composto no builder (não na imagem gerada), 1080x1350.
 3. Conferir ortografia e veracidade de cada afirmação contra a skill `curiosidades-perfumes` — uma mentira/verdade errada é pior que uma série incompleta. Não inventar afirmação.
-4. Aplicar os metadados da MiMi (Regra nº 3), rodar `qc_check.py` até 0 falhas, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
+4. Aplicar os metadados da MiMi (Regra nº 3), rodar `qc_check.py` até 0 falhas, e enviar ao dono para aprovação. Nada é publicado sem ele aprovar.
 5. Registrar a edição em `~/workspace/qc/POSTADOS.md` / `.json` com os ganchos usados (para o controle de repetição das próximas edições).
 
 ## 8. O que NÃO fazer
@@ -111,15 +111,15 @@ Ver também: `mitos-verdades` (séries separadas 5+5), `curiosidades-perfumes` (
 1. Calendário primeiro: semana sim/semana não, nunca na mesma semana de 5 mentiras ou 5 verdades. POSTADOS + legendas conferem ganchos G1–G10 e tópicos já usados em qualquer série.
 2. Escolher 1 gancho de capa (G1/G2/G3) + 3 verdades + 3 mentiras do banco de `curiosidades-perfumes`, cada afirmação com veredito e confiança; tendência/opinião não vira fato no slide.
 3. Cor codifica o tipo sem exceção: verdade fundo creme, mentira azul #1A2E5A, capa/fechamento azul. Alternar V-M-V-M-V-M, frase ≤8 palavras, sem preço (não há slide de perfume), CTA só no fechamento.
-4. Aprovação dos 6 itens + gancho de capa pelo Elton antes de montar slide; depois QC, `qc_check.py` 0 falhas e registro dos ganchos usados no POSTADOS.
+4. Aprovação dos 6 itens + gancho de capa pelo dono antes de montar slide; depois QC, `qc_check.py` 0 falhas e registro dos ganchos usados no POSTADOS.
 
 ### Exemplo da casa
 Mentira C1.6 ("árabe só para noite/inverno") ancorada em conversa, não em preço: Bareeq Al Dhahab tem topo cítrico (laranja/bergamota/limão — conferir catálogo) e serve de contraexemplo falado na legenda, sem slide de produto nem preço.
 
 ### Erros a evitar
-- Repetir gancho entre edições/séries, usar reserva §4 sem aprovação, trocar gancho-semente do Elton.
+- Repetir gancho entre edições/séries, usar reserva §4 sem aprovação, trocar gancho-semente do dono.
 - Verdade em fundo escuro ou mentira em claro, afirmação sem fonte, prometer viralização pelos números da conta.
 - CTA "comenta X"; postar fora da quinzena por sobra de grade.
 
 ### Aceite
-8 slides na ordem e nas cores certas, 7 ganchos inéditos registrados, fontes conferidas, aprovação do Elton.
+8 slides na ordem e nas cores certas, 7 ganchos inéditos registrados, fontes conferidas, aprovação do dono.

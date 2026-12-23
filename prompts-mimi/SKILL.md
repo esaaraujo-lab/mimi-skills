@@ -15,11 +15,11 @@ description: Prompts de geração de imagem e vídeo da MAISON de MiMi — promp
 >
 > As regras de lá valem por cima de qualquer skill externa citada aqui.
 > Esta skill só escreve prompts. Ela **não gera** imagens nem vídeos e **não publica** nada:
-> todo prompt e todo rascunho esperam a aprovação do Elton antes de ir ao ar.
+> todo prompt e todo rascunho esperam a aprovação do dono antes de ir ao ar.
 
 ## 1. O que é
 
-Prompts de geração de imagem e vídeo da MAISON de MiMi — prompt-base + perfume do catálogo + gancho viral, sempre a partir da foto real do produto. Esta skill só escreve prompts. Ela **não gera** imagens nem vídeos e **não publica** nada: todo prompt e todo rascunho esperam a aprovação do Elton antes de ir ao ar.
+Prompts de geração de imagem e vídeo da MAISON de MiMi — prompt-base + perfume do catálogo + gancho viral, sempre a partir da foto real do produto. Esta skill só escreve prompts. Ela **não gera** imagens nem vídeos e **não publica** nada: todo prompt e todo rascunho esperam a aprovação do dono antes de ir ao ar.
 
 ## 2. Quando usar
 
@@ -31,7 +31,7 @@ Prompts de geração de imagem e vídeo da MAISON de MiMi — prompt-base + perf
 
 ### 3.1 Passo a passo
 
-1. Receber do Elton: foto real do produto + o que ele quer (hero, detalhe, causa, Reel, Morning Routine, GTA) + o gancho, se houver.
+1. Receber do dono: foto real do produto + o que ele quer (hero, detalhe, causa, Reel, Morning Routine, GTA) + o gancho, se houver.
 2. Consultar o produto no catálogo; confirmar o gancho pela tabela da §3.4.
 3. Escrever o prompt-base (§3.2 p/ imagem, §3.3 p/ vídeo), completar com os dados do catálogo e o gancho, e entregar prompt + negativo + checklist (§3.7).
 4. Se a imagem/vídeo sair errado: descartar SÓ a peça errada e corrigir SÓ o prompt dela (uma variável por vez: luz, composição, beat ou gancho).
@@ -57,7 +57,7 @@ com as Regras nº 0–4 foi descartado ou invertido (ver "O que foi descartado")
 | `ArnavPuri/designskills` — `image-generation` (MIT) | Skill de geração com Gemini Image: texto-p/ imagem, edição, refinamento, lote | **Passo 0: carregar o contexto de marca antes de escrever o prompt** (cores, arquétipo, tipografia — aqui: BRAND-CONTEXT + padrão J'adore); hierarquia `[FORMATO] + [ASSUNTO] + [ESTILO] + [COMPOSIÇÃO] + [COR] + [TIPOGRAFIA] + [HUMOR] + [NEGATIVO]`; **modo edição de imagem** (product shots, mockups) como o modo padrão da MiMi — nunca texto-p/ imagem do zero |
 | `YouMind-OpenLab/nano-banana-pro-prompts-recommend-skill` | Biblioteca de 10.000+ prompts p/ Nano Banana Pro / Gemini, busca semântica e modo Remix | Ideia de **biblioteca de prompts por categoria + busca semântica + Remix** (adaptar um prompt que já funcionou para um novo perfume, trocando só assunto/notas/gancho). A biblioteca em si NÃO foi copiada: os prompts da MiMi nascem das fotos aprovadas do QC, não de prompts virais alheios |
 | `jiaxiaojunQAQ/SkillCamo` — `ai-video-prompt` | Construtor de prompts de vídeo longo por keyframes + segmentos de 5s | **Fluxo keyframe p/ vídeo longo**: vídeo de N segmentos de 5s precisa de **N+1 keyframes**; segmentos vizinhos compartilham o mesmo keyframe (o fim de um é o início do outro); cada keyframe descreve o mesmo assunto com o mesmo vocabulário — base do Morning Routine e do filme GTA em batidas |
-| `olivenet-iot/olivenet-social-bot` — `video-generation` | Skill de vídeo com Sora, Veo e Kling; seleção de modelo por complexidade | **Fórmula `[CINEMATOGRAFIA] + [ASSUNTO] + [AÇÃO] + [CONTEXTO] + [ESTILO]`**; seleção por complexidade (cena simples/produto → Veo; transformação/cinema → Sora) — adaptado: na MiMi o padrão é **Veo Fast**; outro modelo só por pedido do Elton |
+| `olivenet-iot/olivenet-social-bot` — `video-generation` | Skill de vídeo com Sora, Veo e Kling; seleção de modelo por complexidade | **Fórmula `[CINEMATOGRAFIA] + [ASSUNTO] + [AÇÃO] + [CONTEXTO] + [ESTILO]`**; seleção por complexidade (cena simples/produto → Veo; transformação/cinema → Sora) — adaptado: na MiMi o padrão é **Veo Fast**; outro modelo só por pedido do dono |
 | `michaelboeding` — `video-generation` (via SkillMD) | Skill de vídeo Veo 3.1 / Sora: texto-p/ vídeo, imagem-p/ vídeo, áudio | **Imagem-p/ vídeo com a imagem como primeiro frame**; pistas de áudio (diálogo entre aspas, SFX, ambiente) p/ modelos com áudio nativo; Veo Fast p/ iteração rápida — coerente com o padrão MiMi |
 | `calesthio/generative-media-skills` — `midjourney-image` (MIT) | Produção de stills no Midjourney: brief, plano de prompts, matriz de parâmetros, manifesto de referências, checklist de QA | **Brief de produção antes do prompt** (restrições testáveis, não estética vaga); **matriz de parâmetros** por peça; **manifesto de referências** (qual foto é o quê); **checklist de QA** antes da entrega — adaptados na §6. Não automatiza o Midjourney (envio manual pela interface oficial) |
 
@@ -65,7 +65,7 @@ com as Regras nº 0–4 foi descartado ou invertido (ver "O que foi descartado")
 
 | Repositório | Situação |
 |---|---|
-| `imooooc/video-to-prompt` | Ferramenta (não skill): quebra um vídeo em planos e escreve o prompt p/ Veo/Sora/Seedance/Kling. Encontrado via artigo (techaiinsight, 13/11/2026). **Não acessado** — conteúdo não lido nem adaptado; fica como ferramenta candidata p/ engenharia reversa de referências, a avaliar com o Elton. |
+| `imooooc/video-to-prompt` | Ferramenta (não skill): quebra um vídeo em planos e escreve o prompt p/ Veo/Sora/Seedance/Kling. Encontrado via artigo (techaiinsight, 13/11/2026). **Não acessado** — conteúdo não lido nem adaptado; fica como ferramenta candidata p/ engenharia reversa de referências, a avaliar com o dono. |
 | `michaelboeding/video-generation` — repositório GitHub | O SKILL.md foi lido via página do agregador SkillMD; **a URL do repositório GitHub não foi retornada pela busca**, então o arquivo no GitHub não foi aberto. Conteúdo adaptado a partir do resumo publicado, não do arquivo original. |
 | `calesthio/generative-media-skills` — `midjourney-image/SKILL.md` | Repositório aberto e README lido; o **arquivo SKILL.md da skill não foi aberto diretamente** (só os resumos publicados nos agregadores). O que foi adaptado veio desses resumos. |
 
@@ -211,14 +211,14 @@ fixação, estação/ocasião, notas topo/coração/fundo). Produto esgotado →
 |---|---|---|
 | **Gourmand 2.0** — baunilha mais rica, pistache, caramelo, mel, fava tonka "a próxima baunilha" | Só se o perfume tiver baunilha, caramelo, mel, fava tonka ou nota gourmand nas notas do catálogo | Notas gourmand do catálogo entram como elementos bem sutis e desfocados ao redor do frasco (ex.: fava tonka + baunilha ao lado do Royal Blend Nero) |
 | **Mais pêra** (tendência) | Só se pêra estiver nas notas | Pêra fresca ao lado do frasco na hero (J'adore: topo com pêra; Delina: topo com pêra) |
-| **Choco Musk em alta** (+142 menções) | **Não existe Choco Musk no catálogo** — não criar prompt de produto | Só sinal de demanda p/ o Elton avaliar o produto; nunca vender |
+| **Choco Musk em alta** (+142 menções) | **Não existe Choco Musk no catálogo** — não criar prompt de produto | Só sinal de demanda p/ o dono avaliar o produto; nunca vender |
 | **Delina — 110 mil buscas/mês** | Delina está no catálogo (#006, 25ml, **esgotado** na coleta — sem preço) | Prompt possível, mas como **sem estoque** (sem preço) |
 | **Bois Imperial +371%** | **Não está** no catálogo — não criar prompt | Só sinal de demanda |
 | **Collection tours (15x — o que mais viajou)** | Com os produtos reais do catálogo, em estoque | Tour com 3–5 perfumes em estoque, preços reais; no GTA, o filme já é um collection tour cinematográfico — manter a ordem das batidas e os 5 perfumes com preços verificados |
 | **"Barato que imita luxo" (até 32x)** | Só com **preço real do catálogo**, em reais, e sem nome de marca designer no post de Brand Collection (regra 6) | "R$70 que entrega o luxo de…" — sem citar a grife no card; nunca inventar o "luxo" nem o preço dele. Não cabe no universo GTA (a noite é luxo, não comparação de preço) |
-| **Transição de flash** | Só como efeito de flash (corte + clarão no editor), sem fogo/isqueiro de verdade | Cabe no Reel narrado e no GTA (virada de cena p/ o terno preto / a cena seguinte). Se o Elton não aprovar nem o efeito, não usar |
+| **Transição de flash** | Só como efeito de flash (corte + clarão no editor), sem fogo/isqueiro de verdade | Cabe no Reel narrado e no GTA (virada de cena p/ o terno preto / a cena seguinte). Se o dono não aprovar nem o efeito, não usar |
 | **Storytelling emocional / coleção** | Com perfume em estoque, usando família/ocasião do catálogo | J'adore (ocasião: uso diário) → "o cheiro que abraça" |
-| **CTA "comenta PERFUME"** | **RESOLVIDO: PROIBIDO (regra 6, sem exceção, Elton 03/12/2026):** viraliza, mas a regra 6 proíbe "comenta X que eu te mando o link" | Adaptação registrada: "salva o Reel / marca uma amiga / chama no WhatsApp (11) 95854-6078". Decisão do Elton (03/12/2026). Nunca escrever o CTA no prompt de imagem/vídeo — CTA é texto de legenda, não de arte |
+| **CTA "comenta PERFUME"** | **RESOLVIDO: PROIBIDO (regra 6, sem exceção, o dono 03/12/2026):** viraliza, mas a regra 6 proíbe "comenta X que eu te mando o link" | Adaptação registrada: "salva o Reel / marca uma amiga / chama no WhatsApp (11) 95854-6078". Decisão do dono (03/12/2026). Nunca escrever o CTA no prompt de imagem/vídeo — CTA é texto de legenda, não de arte |
 
 ### 3.6 Exemplos prontos (dados reais do catálogo — coleta 30/11/2026)
 
@@ -293,7 +293,7 @@ Dados: 027 Hypnotic Poison Apple, R$75 (um dos "5 da noite").
 
 ### 3.7 Engenharia reversa — do QC p/ o prompt
 
-Quando o Elton mandar uma foto aprovada do QC como referência de visual
+Quando o dono mandar uma foto aprovada do QC como referência de visual
 (`get-prompt-from-image`, adaptado):
 
 1. Inspecionar a foto na maior qualidade disponível.
@@ -325,11 +325,11 @@ Quando o Elton mandar uma foto aprovada do QC como referência de visual
   nada de nome de marca designer em Brand Collection?
 - [ ] Metadados da MiMi previstos na entrega (Regra nº 3)? Sem metadado de IA?
 - [ ] Prompt registrado com: perfume (slug do catálogo), gancho, modelo (Fast /
-  Pro / Veo Fast) e fonte externa adaptada, p/ o Elton aprovar?
+  Pro / Veo Fast) e fonte externa adaptada, p/ o dono aprovar?
 
 ### 3.9 Prompts dos padrões validados de 05/12/2026 (Baunilhudos, Escolha um lado, Gossip Man, 5 Mentiras)
 
-Prompts extraídos por engenharia reversa das 20 imagens validadas pelo Elton
+Prompts extraídos por engenharia reversa das 20 imagens validadas pelo dono
 em 05/12/2026 (skill `series-tematicas`). Nada inventado: cada elemento do
 prompt está visível nas imagens de referência. O bloco fixo MiMi (§3.3) e o
 prompt negativo MiMi valem para todos — copiar junto. Regra nº 0: o gerador
@@ -412,7 +412,7 @@ O azul-marinho #2B2D4A é tom próprio deste formato (exceção), distinto do #1
 
 ### 3.10 Dialetos por modelo — FLUX, Qwen-Image-Edit, Veo, Wan (13/12/2026)
 
-Pesquisa externa de 13/12/2026 (ordem do Elton): fontes oficiais primeiro,
+Pesquisa externa de 13/12/2026 (ordem do dono): fontes oficiais primeiro,
 método/texto só, nada instalado/executado. O prompt-base (§3.3/§3.4) continua
 o mesmo; o que muda é a **tradução para o dialeto do modelo**. Regras 0–4 por
 cima de tudo: foto real sempre, sem colagem, sem texto na imagem gerada,
@@ -428,7 +428,7 @@ metadados MiMi, vídeo sem balanço/tremor (exceção nomeada Girl Zoom In).
 
 #### FLUX.2 — guia oficial BFL + skill oficial `black-forest-labs/skills` (MIT)
 
-- **Sem prompt negativo — APOSENTADO para FLUX/Wan (Elton, 15/12/2026)** (BFL, literal): o bloco negativo MiMi (§3.3) NÃO vai
+- **Sem prompt negativo — APOSENTADO para FLUX/Wan (o dono, 15/12/2026)** (BFL, literal): o bloco negativo MiMi (§3.3) NÃO vai
   para a FLUX — converter cada proibição em descrição positiva do resultado:
   "no text" → "clean, blank lower third, plain unmarked surfaces";
   "distorted bottle" → "the exact bottle from the reference photo, sharp
@@ -466,7 +466,7 @@ metadados MiMi, vídeo sem balanço/tremor (exceção nomeada Girl Zoom In).
   (não só pelo nome) e no fim do prompt.
 - **Rewriter**: o oficial recomenda reescrita p/ estabilidade da edição; se a
   rota não reescreve, escrever já reescrito (direto, específico, keep-list).
-  Não mandar foto do produto p/ rewriter externo sem ordem do Elton.
+  Não mandar foto do produto p/ rewriter externo sem ordem do dono.
 - A força do Qwen em **editar texto na imagem não se usa** na MiMi (imagem
   gerada é limpa; texto é do builder). Detalhe pequeno (rótulo longe) se
   resolve com recorte da foto real, não com prompt mais longo.
@@ -480,12 +480,12 @@ metadados MiMi, vídeo sem balanço/tremor (exceção nomeada Girl Zoom In).
   Isso NÃO revoga a lei PERSONAGEM PRIMEIRO (§3.4) no nosso padrão I2V:
   com a hero como primeiro frame, o prompt é movimento (3 beats) + 1 frase de
   câmera + áudio — não re-descrever a cena. Câmera-primeiro só se um dia houver
-  T2V autorizado pelo Elton.
+  T2V autorizado pelo dono.
 - **Um movimento de câmera por clipe**, vocabulário exato (§3.4), sempre suave
   e contínuo (Regra nº 4). "Handheld float/breath-like" de biblioteca externa
   é balanço disfarçado — proibido, salvo exceção nomeada Girl Zoom In.
 - Diálogo: guias recentes do Veo divergem (aspas × dois-pontos sem aspas).
-  Não trocar o padrão da casa (§3.4, aspas) sem teste aprovado pelo Elton;
+  Não trocar o padrão da casa (§3.4, aspas) sem teste aprovado pelo dono;
   registrar no prompt qual sintaxe foi usada.
 - Exclusão no Veo é específica e em prosa ("empty stone surface, plain
   background"), não lista negativa genérica.
@@ -504,7 +504,7 @@ metadados MiMi, vídeo sem balanço/tremor (exceção nomeada Girl Zoom In).
 - Negativo Wan (local/API, conforme a versão): lista curta só com o modo de
   falha já visto ("blurred label, extra bottle, shaky camera"), nunca a lista
   genérica inteira. Versões sem campo negativo: converter p/ positivo, como na FLUX.
-- Wan não é rota ativa da MiMi (§5.1): dialeto guardado p/ quando o Elton ordenar.
+- Wan não é rota ativa da MiMi (§5.1): dialeto guardado p/ quando o dono ordenar.
 
 #### Folha de referência do produto (adaptado de character sheet)
 
@@ -514,7 +514,7 @@ frente, detalhe do rótulo, tampa — e referenciar cada uma com papel nomeado
 nos prompts seguintes. Consistência vem da foto, nunca de descrição inventada
 do frasco (Regra nº 0).
 
-**Folha de referência da Fabiana (pranchas do Elton, 13/12/2026):** em
+**Folha de referência da Fabiana (pranchas do dono, 13/12/2026):** em
 `qc/storymodel/` — storyboard "Model Study" 20 cenas (vestido verde-azulado
 com rosa: frente/perfil/expressões) e prancha ensaio vestido dourado em
 jardim (painéis 1–7, 12–20; faltam 8–11). Usar como referência de
@@ -545,8 +545,8 @@ referência aprovada, nunca apagar. Inventário: `qc/storymodel/INVENTARIO.md`.
 - **Nunca inventar** frasco, notas, ml, preço, família, fixação ou estoque. Os dados
   vêm da skill `catalogo-perfumes` (`CATALOGO.json` / `CATALOGO.md`); o que não está
   lá é **"não informado"**. Nunca usar nome de marca designer em post de Brand
-  Collection (regra 6). Nunca publicar sem aprovação do Elton.
-- **Regra nº 4 do QC (movimento em vídeo):** a imagem não se movimenta — nada de zoom, pan, slide-in, rotação, jitter, passo marcado ou balanço; **exceção: o Ken Burns com easing — zoom suave + deriva — aprovado pelo Elton em 03/12/2026 no reel v2** (ver skill `reels-transicoes`). O proibido é o pan lateral, o vai-e-vem e o tremor. Nunca escrever `pan left/right` nem `whip pan` num prompt novo.
+  Collection (regra 6). Nunca publicar sem aprovação do dono.
+- **Regra nº 4 do QC (movimento em vídeo):** a imagem não se movimenta — nada de zoom, pan, slide-in, rotação, jitter, passo marcado ou balanço; **exceção: o Ken Burns com easing — zoom suave + deriva — aprovado pelo dono em 03/12/2026 no reel v2** (ver skill `reels-transicoes`). O proibido é o pan lateral, o vai-e-vem e o tremor. Nunca escrever `pan left/right` nem `whip pan` num prompt novo.
 - **Regra 6 do BRAND-CONTEXT:** nunca pedir "comenta X que eu te mando o link" — e nunca escrever o CTA no prompt de imagem/vídeo (CTA é texto de legenda, não de arte).
 - **Regra 11:** perfume sem estoque vai sem preço em lugar nenhum; CTA "chama no DM ou no WhatsApp (11) 95854-6078".
 - **Regra 12:** toda postagem termina com os 4 links (Instagram, loja, Marketplace, Facebook), nesta ordem.
@@ -571,7 +571,7 @@ O que foi descartado das fontes externas (não adaptar):
   ranking inventado:** nunca entram no prompt.
 - **Execução automática via API/CLI com chave** (gpt-image, video-prompt
   `--execute`): fora do escopo desta skill — aqui só se escreve o prompt; a
-  geração e o custo são decididos com o Elton.
+  geração e o custo são decididos com o dono.
 
 ### 5.1 Rotas de geração e MCPs/LLMs — status (02–03/12/2026)
 
@@ -582,7 +582,7 @@ As rotas abaixo NÃO são citadas nesta skill como rotas de geração funcionand
 - **SiliconFlow .cn: chave bloqueada** por verificação de identidade chinesa; a conta internacional com Google está em criação — conclusão **não confirmada** ("a confirmar").
 - **DeepSeek: só texto** — não gera imagem nem vídeo.
 - **Pollinations, OpenRouter, Agnes, Kling, NVIDIA NIM, Kimi, Wan:** status **a confirmar** — não citar como rota funcionando sem verificação. (Kling e Wan aparecem na §3.2 só como geradores cobertos pela fonte `video-prompt` do Mikefluff, não como rota ativa.)
-- **Padrão da casa:** Fast para geração de rotina (Pro só por pedido expresso), vídeo Veo Fast por padrão (BRAND-CONTEXT, §8); outro modelo só por pedido do Elton.
+- **Padrão da casa:** Fast para geração de rotina (Pro só por pedido expresso), vídeo Veo Fast por padrão (BRAND-CONTEXT, §8); outro modelo só por pedido do dono.
 
 ## 6. Fontes consultadas (para auditoria)
 
@@ -602,4 +602,4 @@ Nota (revisão 13/12/2026): os caminhos `*/SKILL.md` desta lista são das **font
 - `michaelboeding/video-generation` — resumo publicado no SkillMD (repositório GitHub não localizado na busca — não acessado)
 - `calesthio/generative-media-skills` — README lido integralmente; `midjourney-image/SKILL.md` não aberto diretamente (resumos publicados)
 - `imooooc/video-to-prompt` — **não acessado** (só o artigo que o descreve)
-- Pesquisa 13/12/2026 (§3.10, ordem do Elton — método/texto só, nada instalado/executado; páginas lidas via conversor `pdf-to-md`): guia oficial de prompting FLUX.2 da Black Forest Labs (docs.bfl.ai) + `black-forest-labs/skills` — `flux-image-best-practices` (MIT; GitHub deu 429 ao conversor, conteúdo confirmado pelo guia oficial e resumos de registro); `QwenLM/Qwen-Image` README oficial (Apache-2.0, rewriter `polish_edit_prompt`); fórmula oficial Veo do Google (via guias que a citam); `Square-Zero-Labs/video-prompting-skill` — referência Wan 2.2 (Apache-2.0, lida via conversor). Descartadas com motivo na §3.10: `awesome-image-video-prompts`, `cclank/lanshu-awesome-ai-video-kit`, `ninglee47/ai-shortfilm-prompts-antigravity`, `rockbenben/img-prompt`, `alindevx00x/promptimage`, `jr-mccoy/prompt-agent-engineering`.
+- Pesquisa 13/12/2026 (§3.10, ordem do dono — método/texto só, nada instalado/executado; páginas lidas via conversor `pdf-to-md`): guia oficial de prompting FLUX.2 da Black Forest Labs (docs.bfl.ai) + `black-forest-labs/skills` — `flux-image-best-practices` (MIT; GitHub deu 429 ao conversor, conteúdo confirmado pelo guia oficial e resumos de registro); `QwenLM/Qwen-Image` README oficial (Apache-2.0, rewriter `polish_edit_prompt`); fórmula oficial Veo do Google (via guias que a citam); `Square-Zero-Labs/video-prompting-skill` — referência Wan 2.2 (Apache-2.0, lida via conversor). Descartadas com motivo na §3.10: `awesome-image-video-prompts`, `cclank/lanshu-awesome-ai-video-kit`, `ninglee47/ai-shortfilm-prompts-antigravity`, `rockbenben/img-prompt`, `alindevx00x/promptimage`, `jr-mccoy/prompt-agent-engineering`.

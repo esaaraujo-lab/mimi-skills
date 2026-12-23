@@ -17,7 +17,7 @@ description: "Vender por WhatsApp e DM da MAISON de MiMi — da primeira respost
 - **Voz da Fabiana, 1ª pessoa**, como Moça dos Perfumes. Mensagens curtas, 1–3 linhas, uma pergunta por vez.
 - **Nada de pressão falsa:** sem "só hoje" sem data real, sem "últimas unidades" sem estoque real, sem avaliação inventada.
 - **Não pedir pagamento fora dos canais normais da loja** (Pix / loja fabiana.eu.org). Nunca pedir dado de cartão no chat.
-- **Reembolso, reclamação, cotação personalizada e tudo fora do FAQ → passar para humano (Fabiana/Elton).** O roteiro não inventa política.
+- **Reembolso, reclamação, cotação personalizada e tudo fora do FAQ → passar para humano (Fabiana/o dono).** O roteiro não inventa política.
 
 ## Antes de responder
 
@@ -163,12 +163,12 @@ Manter 1 resposta curta por pergunta (1–3 frases) + versão curta para o chat.
 
 **Procedimento (cada conversa):**
 1. Antes de responder: abrir o slug no `CATALOGO.json` e anotar preço/ml/notas/estoque — responder de memória é o erro nº 1. Esgotado = sem preço + lista de espera.
-2. Triagem pelos comandos 76–78: separar dúvida/preço/parceria; parceria nunca leva resposta pronta (avisar Elton); retomada no máximo 1/semana por pessoa, com aprovação.
+2. Triagem pelos comandos 76–78: separar dúvida/preço/parceria; parceria nunca leva resposta pronta (avisar o dono); retomada no máximo 1/semana por pessoa, com aprovação.
 3. Qualificar (2–3 perguntas, 1 por mensagem) → recomendar UMA opção → link da loja → pergunta de fechamento. Pontuar 0–10 para priorizar (§ Qualificação).
 4. Objeção: usar a tabela + comando 79 (3 respostas: pergunta/valor/próximo passo) e escolher 1; "tá caro" nunca vira desconto avulso — Bónus Social é a mecânica (dona: `ofertas-promocoes`, comando 81).
 5. Follow-up 24–48h e último em 4–5 dias; depois parar. Registrar nome/perfume/origem/estágio/próximo passo no mesmo dia; dúvida repetida vira FAQ, objeção repetida vira ângulo (`copy-anuncios`).
 
-**Exemplo da casa:** cliente pede "um marcante pra noite": perguntar ocasião/gosto, recomendar Qaed Al Fursan R$260/90ml (açafrão, abacaxi, oud; fixação 6–8h — conferir catálogo) com link do slug; se ela preferir testar antes, alternativa de entrada J'adore R$70/25ml (conferir catálogo) — duas opções, nunca cinco. Pós-compra e pedido de avaliação: comandos 86/94, só com lista real do Elton.
+**Exemplo da casa:** cliente pede "um marcante pra noite": perguntar ocasião/gosto, recomendar Qaed Al Fursan R$260/90ml (açafrão, abacaxi, oud; fixação 6–8h — conferir catálogo) com link do slug; se ela preferir testar antes, alternativa de entrada J'adore R$70/25ml (conferir catálogo) — duas opções, nunca cinco. Pós-compra e pedido de avaliação: comandos 86/94, só com lista real do dono.
 
 **Erros registrados a evitar:** inventar prazo/frete/política de troca; prometer saldo de Bónus sem conferir (`coupon_balance`); depoimento sem origem na etapa de prova; insistir após o segundo "não"; pedir dado de cartão no chat.
 

@@ -5,7 +5,7 @@ description: Criar imagens da MAISON de MiMi com Python/Pillow a partir da foto 
 
 # Criação de imagem com Python — MAISON de MiMi
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` (Regras 0–4) + `legendas-instagram` (texto legível) + `sistema-cores-60-30-10` (paleta). **Regra do Python (Elton, 03/12/2026): "A regra é sempre dar preferência para a geração com o python."** Esta é a rota padrão — IA só quando o Elton pedir frame a frame (ver `imagem-ia`).
+> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` (Regras 0–4) + `legendas-instagram` (texto legível) + `sistema-cores-60-30-10` (paleta). **Regra do Python (o dono, 03/12/2026): "A regra é sempre dar preferência para a geração com o python."** Esta é a rota padrão — IA só quando o dono pedir frame a frame (ver `imagem-ia`).
 
 ## 1. O que é
 
@@ -21,10 +21,10 @@ Geração de imagens com Python (Pillow + ffmpeg) **a partir da foto real do pro
 
 ## 3. Como usar — o fluxo
 
-1. **Foto-modelo:** a foto real do produto, enviada pelo Elton e aprovada no QC. Sem foto-modelo, parar e avisar — nunca gerar sem ela (Regra nº 0).
+1. **Foto-modelo:** a foto real do produto, enviada pelo dono e aprovada no QC. Sem foto-modelo, parar e avisar — nunca gerar sem ela (Regra nº 0).
 2. **Consultar:** `catalogo-perfumes` (dados reais — notas, preço, ml, estoque) + `postados` (não repetir) + `sistema-cores-60-30-10` (paleta da peça).
 3. **Montar com Pillow:** abrir a foto, compor (fundo estendido, quadro, faixa, bloco de texto), desenhar o texto com as fontes certas (Serifada Bold corpo, Poppins Bold gancho/preço/CTA), exportar no formato do tipo (carrossel 1080x1350, story 720x1280 ou 1080x1920, tweet 1080x1350).
-4. **QC:** rodar `qc_check.py` até 0 falhas (com `--fix` só para metadados). **O olho do Elton é o QC final** — verificação por quadro nunca prova sucesso sozinha.
+4. **QC:** rodar `qc_check.py` até 0 falhas (com `--fix` só para metadados). **O olho do dono é o QC final** — verificação por quadro nunca prova sucesso sozinha.
 5. **Registrar** em `POSTADOS.json` + `.md` depois de postar/agendar.
 
 ## 4. Scripts reais (não reinventar)
@@ -57,7 +57,7 @@ Ver também: `imagem-ia` (rotas de IA, quando o Python não basta), `prompts-mim
 1. Entradas nomeadas no topo do script: foto-modelo, slug do catálogo, textos já conferidos (notas/preço/ml do JSON, não digitados de memória), paleta 60-30-10, formato de saída (1080x1350 feed, 720x1280 ou 1080x1920 story/reel).
 2. Compor sem colar: foto full-bleed com crop de cobertura ou fundo estendido da própria cena integrada; nunca foto menor sobre fundo liso nem sobre blur dela mesma (Regra nº 2). Bolinha/recorte circular só onde o formato manda (Tweet Tipo 1, slide de notas do bom dia) com borda dourada.
 3. Texto por último, no builder: Serifada Bold corpo, Poppins Bold gancho/preço/CTA; corpo ≥40px a 720x1280 (escalar ×1,5 a 1080x1920); linha longa quebra, fonte não encolhe; contraste por bloco #FFF3C6, contorno 3–4px ou faixa opaca (`legendas-instagram`); meio do quadro livre para o produto; preço só no slide do perfume e só em estoque; CTA só no último slide.
-4. Exportar JPEG no tamanho do formato, aplicar metadados MiMi sem reencodar (`qc_check.py --fix`), rodar `qc_check.py` até 0 falhas e olhar cada slide no tamanho do celular antes de declarar pronto — frame check não substitui o olho do Elton.
+4. Exportar JPEG no tamanho do formato, aplicar metadados MiMi sem reencodar (`qc_check.py --fix`), rodar `qc_check.py` até 0 falhas e olhar cada slide no tamanho do celular antes de declarar pronto — frame check não substitui o olho do dono.
 5. Intermediários ao lado da saída no disco, nunca em /tmp (tmpfs 512MB já estourou render). Script fica junto da peça para refazer 1 slide sem remontar o lote.
 
 ### Exemplo
@@ -70,4 +70,4 @@ Bom dia J'adore (`qc/gerados/bom-dia-01-12-jadore/`): capa foto real + "Bom dia!
 - Corrigir 3 coisas de uma vez: uma variável por vez, descartar só a peça errada.
 
 ### Aceite
-Script reproduz a peça do zero, QC 0 falhas, texto legível no celular, metadados MiMi, registro no POSTADOS após postar. IA só quando Python não basta e o Elton pede (`imagem-ia`).
+Script reproduz a peça do zero, QC 0 falhas, texto legível no celular, metadados MiMi, registro no POSTADOS após postar. IA só quando Python não basta e o dono pede (`imagem-ia`).

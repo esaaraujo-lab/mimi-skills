@@ -5,9 +5,9 @@ description: Posts estilo Tweet da MAISON de MiMi — carrossel e story com fund
 
 # Tweet Fundo Fixo — MAISON de MiMi
 
-**Casa única do layout dos posts estilo Tweet** (ordem do Elton, 08/12/2026): carrossel e story com **fundo fixo** — uma cor sólida por post, sem foto de perfume no fundo, sem textura e sem gradiente — e com as **medidas do formato** registradas aqui. A skill `tweet` guarda o arquivo de conteúdo (13 cards Tipo 1 e 29 slides Tipo 2 transcritos + correções); o **como montar** (medidas, fundo, cor, texto) vive aqui. Em caso de divergência, vale esta skill para layout e cor.
+**Casa única do layout dos posts estilo Tweet** (ordem do dono, 08/12/2026): carrossel e story com **fundo fixo** — uma cor sólida por post, sem foto de perfume no fundo, sem textura e sem gradiente — e com as **medidas do formato** registradas aqui. A skill `tweet` guarda o arquivo de conteúdo (13 cards Tipo 1 e 29 slides Tipo 2 transcritos + correções); o **como montar** (medidas, fundo, cor, texto) vive aqui. Em caso de divergência, vale esta skill para layout e cor.
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 
 ## 1. O que é
 
@@ -24,7 +24,7 @@ Dois formatos, um só sistema de construção:
 
 **Fundo fixo** = o template é uma imagem só por post: fundo sólido + cabeçalho + divisor, reutilizado igual em todos os slides do post. O que muda de slide para slide é só a frase. Nunca foto de perfume no fundo, nunca textura, nunca gradiente, nunca foto desfocada atrás (isso é colagem — Regra nº 2, reprova no QC).
 
-## 2. Rotação de fundos fortes (Elton, 08/12/2026)
+## 2. Rotação de fundos fortes (o dono, 08/12/2026)
 
 > "Quero que os posts estilo Tweet sejam coloridos com fundo forte, branco preto azul marinho, vermelho sangue para não ficar um feedback tudo igual."
 
@@ -39,7 +39,7 @@ Dois formatos, um só sistema de construção:
   - Fundos escuros (preto, azul-marinho, vermelho-sangue) → texto principal **branco #FFFFFF**; "MAISON de MiMi" em branco; "@maison.demimi" em cinza claro (#C9CDD3); linha de preço (Tipo 1) e rodapé em cinza claro (#C9CDD3); linha horizontal do cabeçalho (Tipo 2) em cinza claro (#C9CDD3).
   - **Dourado #CBAD51** (bolinha, traço, acentos) permanece igual em todos os fundos.
 - **Registrar o fundo usado junto com a peça em POSTADOS.json/.md** (mesmo padrão do registro de paleta do 60-30-10) e no log abaixo.
-- **Vale para os próximos posts Tweet a partir de 08/12/2026. Os Tweet Tipo 2 já agendados desta semana (09–13/12) NÃO são reconstruídos — seguem no fundo branco antigo, salvo ordem do Elton.**
+- **Vale para os próximos posts Tweet a partir de 08/12/2026. Os Tweet Tipo 2 já agendados desta semana (09–13/12) NÃO são reconstruídos — seguem no fundo branco antigo, salvo ordem do dono.**
 
 ### Registro de fundos usados (atualizar a cada post novo)
 
@@ -60,7 +60,7 @@ Dois formatos, um só sistema de construção:
 
 Não basta trocar o fundo: **a técnica de colorir também alterna** — nunca repetir a mesma combinação (cor de fundo + técnica) em dois Tweets consecutivos. Regra de ouro para texto sobre fundo sólido: o contraste manda mais que o matiz — texto claro sobre fundo escuro e texto escuro sobre fundo claro, sempre; o acento (dourado #CBAD51) só aparece em elementos pequenos (bolinha, traço, divisor), nunca em bloco de texto.
 
-### 3.1 60-30-10 — o padrão (Elton, 05/12/2026)
+### 3.1 60-30-10 — o padrão (o dono, 05/12/2026)
 
 60% cor dominante (o fundo), 30% cor secundária (texto secundário, cinza claro #C9CDD3 ou azul #102030), 10% destaque (dourado #CBAD51). **Uso padrão — vale para qualquer Tweet.** Ver `sistema-cores-60-30-10/SKILL.md` (12 paletas P01–P12).
 
@@ -111,7 +111,7 @@ Medidas tiradas do layout aprovado (`build_tweet_novo.py`, 08/12/2026, slide 108
 - Divisor: linha horizontal y=252, de x=70 a x=1010, largura 2 px.
 - Texto: x=72, largura máxima **936 px** (margens de 72 px), alinhado à esquerda. Slide 1: serifada bold 88 px; slides 2–5: serifada 62 px. Altura de linha 1,28× a fonte. Bloco centralizado na metade inferior: y0 = 560 + (690 − altura_do_bloco) // 2, área y 560–1250.
 
-### 4.2 Medidas novas — bolinha 10% maior + área de texto ampliada (Elton, 08/12/2026)
+### 4.2 Medidas novas — bolinha 10% maior + área de texto ampliada (o dono, 08/12/2026)
 
 > "Aumente um pouco a bolinha da foto da Fabiana. Uns 10%... E aumentar a área dos textos no carrossels para não ficar muita área vazia."
 
@@ -126,7 +126,7 @@ Medidas tiradas do layout aprovado (`build_tweet_novo.py`, 08/12/2026, slide 108
 
 Medidas tiradas dos cards aprovados (ver `tweet/SKILL.md`, Tipo 1):
 
-- **Bolinha com a foto do perfume: diâmetro ~298 px em 720 px de largura (~41%), topo a ~7% da altura (y ~90/1280), centro horizontal em 50%, borda dourada fina.** O recorte circular pode cortar a base do frasco ou do rótulo (acontece nos cards aprovados da Lira e do Bad Man Elixir) — aceito, desde que o frasco continue reconhecível e o rótulo legível no essencial. A ordem de +10% do Elton (08/12) foi para a bolinha da **Fabiana** (Tipo 2); a bolinha do perfume (Tipo 1) fica nos 298 px medidos.
+- **Bolinha com a foto do perfume: diâmetro ~298 px em 720 px de largura (~41%), topo a ~7% da altura (y ~90/1280), centro horizontal em 50%, borda dourada fina.** O recorte circular pode cortar a base do frasco ou do rótulo (acontece nos cards aprovados da Lira e do Bad Man Elixir) — aceito, desde que o frasco continue reconhecível e o rótulo legível no essencial. A ordem de +10% do dono (08/12) foi para a bolinha da **Fabiana** (Tipo 2); a bolinha do perfume (Tipo 1) fica nos 298 px medidos.
 - "MAISON de MiMi" sans bold logo abaixo da bolinha, centralizado; "@maison.demimi" sans cinza logo abaixo; traço dourado curto centralizado entre o handle e a frase.
 - Frase principal serifada grande em negrito, centralizada, 3–4 linhas; subfrase de notas serifada menor, 2 linhas; linha de preço sans cinza ("Nome · 25ml por R$75,00"); rodapé "MAISON de MiMi" sans cinza bem embaixo.
 - Fundo fixo da rotação (§2) e técnica de colorir (§3) valem aqui também — Tipo 1 e Tipo 2 contam na mesma sequência de rotação.
@@ -135,26 +135,26 @@ Medidas tiradas dos cards aprovados (ver `tweet/SKILL.md`, Tipo 1):
 
 ### Novo story tweet (Tipo 1)
 
-1. Pedir ao Elton: foto real do produto, frase curta, notas reais, preço e ml conferidos, e o horário de postagem.
+1. Pedir ao dono: foto real do produto, frase curta, notas reais, preço e ml conferidos, e o horário de postagem.
 2. Escolher o fundo: próximo da rotação (§2) — conferir o fundo do último Tweet em POSTADOS.json/.md; nunca repetir o anterior. Escolher a técnica (§3) — nunca repetir a mesma combinação (cor + técnica).
 3. Montar o card 720x1280 no layout da §5, com a foto real no padrão J'adore.
 4. Conferir preço/ml contra o CATALOGO.json antes de fechar.
-5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar fundo + técnica em POSTADOS.json/.md e no log do §2, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
+5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar fundo + técnica em POSTADOS.json/.md e no log do §2, e enviar ao dono para aprovação. Nada é publicado sem ele aprovar.
 
 ### Novo tweet emocional (Tipo 2)
 
-1. Pedir ao Elton: o tema do dia, as 4 frases em ordem + o slide 5 de fechamento, e a legenda com hashtags. Não escrever as frases por conta própria.
+1. Pedir ao dono: o tema do dia, as 4 frases em ordem + o slide 5 de fechamento, e a legenda com hashtags. Não escrever as frases por conta própria.
 2. Escolher o fundo: próximo da rotação (§2) — conferir o fundo do último Tweet em POSTADOS.json/.md; nunca repetir o anterior. Escolher a técnica (§3).
 3. Montar 5 slides 1080x1350 nas medidas da §4.2, uma frase por slide, fechando com "Manda para aquela amiga que precisa ler isso hoje."
 4. Conferir ortografia, que as frases são as do dia certo e que nenhuma repete o POSTADOS.
-5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar fundo + técnica em POSTADOS.json/.md e no log do §2, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
+5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar fundo + técnica em POSTADOS.json/.md e no log do §2, e enviar ao dono para aprovação. Nada é publicado sem ele aprovar.
 
 ## 7. Regras que continuam
 
 - **Regras nº 0–4 do QC:** imagem modelo, padrão J'adore, nunca colagem, metadados da MiMi — ler o texto integral em `mimi-criativos/BRAND-CONTEXT.md` e na skill `qc` antes de criar.
 - **Anti-repetição:** frases novas, sem repetir o POSTADOS; conferir POSTADOS.json/.md antes de criar (perfume, tema, frase, cor de fundo e técnica).
 - **Regra 6 (BRAND-CONTEXT):** nunca usar nome de marca designer em post de Brand Collection; **nunca pedir "comenta X que eu te mando" — PROIBIDO, sem exceção** (vale "comenta PERFUME", "comenta MUSE" e qualquer variação).
-- **Nunca inventar** frasco, notas, ml, preço ou frase. Nunca publicar sem aprovação do Elton.
+- **Nunca inventar** frasco, notas, ml, preço ou frase. Nunca publicar sem aprovação do dono.
 
 ## 8. O que NÃO fazer
 

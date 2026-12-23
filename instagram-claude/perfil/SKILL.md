@@ -5,7 +5,7 @@ description: Auditar o perfil @maison.demimi — foto, bio, link, grade, fixados
 
 # Perfil — instagram-claude/perfil
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-profile-optimizer` + `ig-audience-insights` do pacote do Claude, adaptadas. **Nunca logar no Instagram pelo Elton nem pedir a senha dele.**
+> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-profile-optimizer` + `ig-audience-insights` do pacote do Claude, adaptadas. **Nunca logar no Instagram pelo dono nem pedir a senha dele.**
 
 ## 1. A auditoria (9 partes)
 
@@ -23,17 +23,17 @@ No Instagram a decisão de seguir acontece no cabeçalho + nas 2–3 primeiras f
 | Grade (9 primeiros) | 27 carrosséis, 3 imagens, 0 vídeos nos últimos 30 posts | Variedade de formato (falta vídeo); nada repetido; capa legível |
 | Fixados | — | Os 3 melhores (prova, oferta, série) |
 
-Nada aqui é mudado sem o Elton aprovar — a auditoria propõe, ele decide.
+Nada aqui é mudado sem o dono aprovar — a auditoria propõe, ele decide.
 
 ## 2. Leitura de audiência (o que dá para ver de verdade)
 
 O Instagram limita e protege quem curtiu/comentou no post dos outros — **lista de curtidas/comentários de terceiros não é confiável**. O sinal que existe: **performance de posts do nicho + estatísticas do perfil**. Usar `instagram-cli` (perfil, mídias, insights) e, para o nicho, a skill `viral` (múltiplo de outlier).
 
-Limite honesto: com 133 seguidores e o post mais curtido do período com 4 curtidas, a leitura da audiência própria é mínima — a evidência vem do nicho (viral) + da aprovação do Elton, não de números da conta.
+Limite honesto: com 133 seguidores e o post mais curtido do período com 4 curtidas, a leitura da audiência própria é mínima — a evidência vem do nicho (viral) + da aprovação do dono, não de números da conta.
 
 ## 3. O que NÃO fazer
 
-- Mudar bio, foto ou fixados sem aprovação do Elton.
+- Mudar bio, foto ou fixados sem aprovação do dono.
 - Copiar bio/grade de conta grande sem adaptar (o que funciona com 2M não funciona com 133).
 - Afirmar "provado pelos números da MiMi" — não existe.
 - Pedir senha ou logar pela conta dele.

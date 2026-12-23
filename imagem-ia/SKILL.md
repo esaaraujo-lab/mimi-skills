@@ -1,24 +1,24 @@
 ---
 name: imagem-ia
-description: Rotas de IA para gerar/editar imagens da MAISON de MiMi — MegaGen, Qwen/SiliconFlow, Z.ai, Horde — com o status real de cada chave. Use quando o Python não basta e o Elton pedir geração por IA (ex.: frames do filme, frame a frame).
+description: Rotas de IA para gerar/editar imagens da MAISON de MiMi — MegaGen, Qwen/SiliconFlow, Z.ai, Horde — com o status real de cada chave. Use quando o Python não basta e o dono pedir geração por IA (ex.: frames do filme, frame a frame).
 ---
 
 # Criação de imagem por IA — MAISON de MiMi
 
-> **APOSENTADO (Elton, 15/12/2026):** DuckDuckGo e Arena.ai **por código** (401 sem sessão/anti-bot — só no navegador do Elton, sem bypass) e **Horde anônimo como padrão/último recurso** (distorce rótulo, fila longa). Registro abaixo fica só para não retestar rota morta; não propor nem usar.
+> **APOSENTADO (o dono, 15/12/2026):** DuckDuckGo e Arena.ai **por código** (401 sem sessão/anti-bot — só no navegador do dono, sem bypass) e **Horde anônimo como padrão/último recurso** (distorce rótulo, fila longa). Registro abaixo fica só para não retestar rota morta; não propor nem usar.
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` (Regras 0–4) + `prompts-mimi` (escrever o prompt). **Rota padrão é Python (`imagem-python`)** — IA só por pedido do Elton, e só a partir da foto real do produto. Exceção registrada: para os frames do filme, o Elton ordenou IAs frame a frame (03/12/2026 14:30) — ver §4.
+> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` (Regras 0–4) + `prompts-mimi` (escrever o prompt). **Rota padrão é Python (`imagem-python`)** — IA só por pedido do dono, e só a partir da foto real do produto. Exceção registrada: para os frames do filme, o dono ordenou IAs frame a frame (03/12/2026 14:30) — ver §4.
 
 ## 1. As rotas e o status real (05/12/2026)
 
 | Rota | O que faz | Status real | Quando usar |
 |---|---|---|---|
 | **MegaGen** (`~/workspace/user/files/mega_gen_hub__5__0_dlf4.py`, venv `megagen-venv/`) | CLI de geração imagem/vídeo/texto/áudio, 8 providers | Sem chave SiliconFlow, cai no Horde. **Nenhuma imagem de teste gerada** (Regra nº 0) | Ponto de entrada único das rotas de IA |
-| **Qwen-Image-Edit** (via MegaGen: Pollinations → SiliconFlow → Horde) | Edição a partir da foto real — preserva rótulo e texto; **a rota de edição mais promissora** | **Travada sem chave:** Pollinations precisa de chave Pollen (não existe); SiliconFlow precisa de chave `sk` (não existe; conta .cn bloqueada por verificação de identidade chinesa; conta internacional com Google em criação, conclusão não confirmada); hoje cai no Horde | Edição de imagem a partir da foto real — pedir ao Elton: chave SiliconFlow `sk` ou Pollen, pela entrada segura, nunca no chat |
+| **Qwen-Image-Edit** (via MegaGen: Pollinations → SiliconFlow → Horde) | Edição a partir da foto real — preserva rótulo e texto; **a rota de edição mais promissora** | **Travada sem chave:** Pollinations precisa de chave Pollen (não existe); SiliconFlow precisa de chave `sk` (não existe; conta .cn bloqueada por verificação de identidade chinesa; conta internacional com Google em criação, conclusão não confirmada); hoje cai no Horde | Edição de imagem a partir da foto real — pedir ao dono: chave SiliconFlow `sk` ou Pollen, pela entrada segura, nunca no chat |
 | **Horde** (anônimo, SD 1.5) | Geração/edição sem chave | Funciona, mas **distorce rótulos** (Invictus BC 116 reprovado 3x) e tem fila (~15 min). **Nunca para foto da Fabiana** — só produto | **APOSENTADO 15/12/2026** — não usar (ver topo) |
-| **Z.ai CogView** (conector `custom.z-ai`, helper `zai_api.py`) | Imagem (CogView) e vídeo (CogVideoX) | **BLOQUEADO por saldo insuficiente** (HTTP 429, erro 1113, testado 02/12 e 03/12). Texto GLM funciona (flash grátis) | Retestar só depois que o Elton recarregar a conta |
+| **Z.ai CogView** (conector `custom.z-ai`, helper `zai_api.py`) | Imagem (CogView) e vídeo (CogVideoX) | **BLOQUEADO por saldo insuficiente** (HTTP 429, erro 1113, testado 02/12 e 03/12). Texto GLM funciona (flash grátis) | Retestar só depois que o dono recarregar a conta |
 | **SiliconFlow** (direto) | Qwen-Image-Edit-2509 | Sem chave `sk` — ver Qwen acima | — |
-| **OpenRouter** | Pago, vários modelos | Pago — **só com opt-in explícito do Elton** | — |
+| **OpenRouter** | Pago, vários modelos | Pago — **só com opt-in explícito do dono** | — |
 | **Kimi K3.1 Pro** (NVIDIA NIM) | Texto (1M contexto) | **Falta a chave `nvapi-` gratuita** (build.nvidia.com, sem cartão, pela entrada segura); testado com chave falsa (403 = rota certa) | Texto/pesquisa, não imagem |
 
 ## 2. Como usar — o fluxo
@@ -34,17 +34,17 @@ description: Rotas de IA para gerar/editar imagens da MAISON de MiMi — MegaGen
 
 - Prometer geração por IA sem chave válida (ver §1 antes).
 - Gerar imagem aleatória ou sem foto-modelo; inventar frasco/rótulo.
-- Usar Horde para foto de pessoa; usar Dreamina com marca d'água sem cortar (decisão do Elton 02/12) — ver `ferramentas-ia`.
+- Usar Horde para foto de pessoa; usar Dreamina com marca d'água sem cortar (decisão do dono 02/12) — ver `ferramentas-ia`.
 - Pedir senha/chave no chat — chaves só pela entrada segura; nunca em arquivo, chat ou memória.
-- Pagar qualquer API sem ordem expressa do Elton.
+- Pagar qualquer API sem ordem expressa do dono.
 
 ## 4. O filme (exceção)
 
-Para os frames do filme Chance, o Elton ordenou IAs frame a frame (03/12/2026). Na prática: a IA gera os keyframes (capa/notas/detalhe/causa) e o Python/ffmpeg monta — gerar 565 frames literalmente é inviável. Sem chave, a rota fica travada (ver §1) e o filme segue na versão Python v4 (`teste-chance-animacao-v4-python.mp4`, aguardando veredito do Elton). Ver `stop-motion`.
+Para os frames do filme Chance, o dono ordenou IAs frame a frame (03/12/2026). Na prática: a IA gera os keyframes (capa/notas/detalhe/causa) e o Python/ffmpeg monta — gerar 565 frames literalmente é inviável. Sem chave, a rota fica travada (ver §1) e o filme segue na versão Python v4 (`teste-chance-animacao-v4-python.mp4`, aguardando veredito do dono). Ver `stop-motion`.
 
 Ver também: `imagem-python` (rota padrão), `prompts-mimi`, `ferramentas-ia` (mapa de ferramentas), `master-criacao-imagem` (sub-master do ramo).
 
-## 5. Gerador grátis — script próprio (13/12/2026, ordem do Elton)
+## 5. Gerador grátis — script próprio (13/12/2026, ordem do dono)
 
 `~/workspace/tools/gerador-gratis/gerar.py` (+ README com limites) — CLI
 `imagem`/`video` com fallback entre rotas, sem chave embutida
@@ -69,7 +69,7 @@ Testado com chamada real em 13/12/2026:
   URL assinada) aceitando `ARENA_SESSION_COOKIE` por ambiente/cofre — nunca
   hardcoded/chat; sem cookie falha com mensagem clara, no `auto` só entra
   com cookie. **Não testada com sessão real**; reCAPTCHA v3 pode barrar —
-  não contornar. Elton logado no navegador (Google, 13/12): Arena pelo
+  não contornar. o dono logado no navegador (Google, 13/12): Arena pelo
   navegador segue a rota garantida (batalha cega, 2 vídeos/dia).
 - **DuckDuckGo/duck.ai anônimo forçado (13/12):** sessão nova sem cookies/
   login no script (`--rota duckduckgo`, subcomando `texto`). `capabilities`
@@ -100,7 +100,7 @@ Testado com chamada real em 13/12/2026:
   Vids) testadas — **nenhuma tem rota grátis via código**; paywall/login/
   watermark/termos anti-comercial. Nenhuma rota nova no gerar.py; tabela e
   evidência no README do gerador e na skill `ferramentas-ia`.
-- **Wan adicionado (13/12 noite, ordem do Elton):** `--rota wan` no
+- **Wan adicionado (13/12 noite, ordem do dono):** `--rota wan` no
   gerar.py via Pollinations — catálogo tem `alibaba/wan-2.2-fast`
   (0,01 pollen/s, padrão), wan-2.6/2.7/3.0 e happywan, todos
   `paid_only`; anônimo testado **401**, exige chave grátis
@@ -108,7 +108,7 @@ Testado com chamada real em 13/12/2026:
   com chave entra no `auto`, `--foto` = image-to-video. HF Space oficial
   Wan-AI/Wan2.1 em erro 503, Wan2.2-S2V é speech-to-video, local inviável
   sem GPU (RAM livre ~1,2GB). Dialeto de prompt Wan: prompts-mimi §3.10.
-- **LongCat-Video adicionado (13/12 noite, ordem do Elton):** Meituan,
+- **LongCat-Video adicionado (13/12 noite, ordem do dono):** Meituan,
   13.6B, pesos MIT — texto/foto→vídeo 720p, continuação e Avatar
   áudio→personagem. Sem rota grátis via código: local pede ~83GB de
   pesos + GPU 12–16GB (ComfyUI fp8) a 80GB (oficial), VM sem GPU;
@@ -131,14 +131,14 @@ Testado com chamada real em 13/12/2026:
   restritiva. Relatório: `tools/gerador-gratis/testes/inventario/
   open-generative-ai-freevideo.md`; tabela na skill `ferramentas-ia`.
 
-## Beleza recuperada de novembro/2026 (Elton, 13/12)
+## Beleza recuperada de novembro/2026 (o dono, 13/12)
 
 Prompt de geração parte da sensação que o perfume causa (frasco = prova, não argumento) e pode gerar a foto atmosférica dos ingredientes/notas a partir da foto real do produto (photo dump, nov #11) — nunca o frasco inventado (Regra nº 0), metadados MiMi sempre (Regra nº 3). Índice em `regras-de-ouro/SKILL.md` §7.
 
 ## Enriquecimento operacional (13/12/2026)
 
 ### Antes de gerar: 3 travas
-1. **Ordem do Elton para IA neste caso** (Python é o padrão) + foto-modelo real anexada. Sem foto: parar (Regra nº 0). Foto de pessoa nunca em rota que distorce (Horde vetado para Fabiana).
+1. **Ordem do dono para IA neste caso** (Python é o padrão) + foto-modelo real anexada. Sem foto: parar (Regra nº 0). Foto de pessoa nunca em rota que distorce (Horde vetado para Fabiana).
 2. **Rota viva conferida hoje:** tabela §1 + gerador grátis §5 — chave/saldo/cota são fatos com data; prometer geração com rota travada (Z.ai saldo, SiliconFlow sem chave) é erro de planejamento, não azar. Chave só pela entrada segura, nunca no chat/arquivo.
 3. **Prompt pronto antes de gastar geração:** `prompts-mimi` — bloco fixo MiMi + dialeto do modelo (§3.10; negativo só onde o modelo aceita) + dados do catálogo; em edição por referência, descrever só o que muda (não re-descrever frasco/rótulo travados na foto); prosa coerente, luz explícita, cada palavra carregando peso.
 

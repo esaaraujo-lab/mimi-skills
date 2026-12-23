@@ -5,7 +5,7 @@ description: Plano de postagem da MAISON de MiMi — melhores horários por tipo
 
 # Plano de Postagem — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
@@ -20,14 +20,14 @@ conferir POSTADOS.json antes de criar.
 ## 4. Regras do QC que se aplicam (resumo — texto integral em `mimi-criativos/BRAND-CONTEXT.md` e `~/workspace/qc/REGRAS.md`)
 
 - **Regras nº 0–4 do QC:** imagem modelo, padrão J'adore, nunca colagem, metadados da MiMi, imagem NÃO se movimenta em vídeo — ler o texto integral em `mimi-criativos/BRAND-CONTEXT.md` (§0, §1, §9, §7/§10) e na skill `qc` antes de criar.
-- **Autorização master (novembro/2026, reativada por ordem do Elton 13/12/2026):** a aprovação do plano semanal (artes, legendas, produtos e horários) vale como autorização prévia para TODAS as postagens daquela semana — feed, carrosséis, Reels e stories nos horários agendados — sem aprovação manual por post, até o Elton revogar. Fonte: `qc/arquivo-novembro-2026/docs/Planos/autorizacao-master-postagens-instagram-maison-de-mimi.md`. O mecanismo de marcadores (`~/workspace/qc/aprovacoes/`) segue como registro e gatilho dos crons: marcadores escritos na aprovação da semana. Fora de semana aprovada, vale a trava: sem marcador, rascunho e pedido de aprovação. Os cartões de aprovação do sistema são permissão do Elton em Configurações (Conectores → Instagram → escrita em "Permitir") — esta regra não os desliga sozinha.
+- **Autorização master (novembro/2026, reativada por ordem do dono 13/12/2026):** a aprovação do plano semanal (artes, legendas, produtos e horários) vale como autorização prévia para TODAS as postagens daquela semana — feed, carrosséis, Reels e stories nos horários agendados — sem aprovação manual por post, até o dono revogar. Fonte: `qc/arquivo-novembro-2026/docs/Planos/autorizacao-master-postagens-instagram-maison-de-mimi.md`. O mecanismo de marcadores (`~/workspace/qc/aprovacoes/`) segue como registro e gatilho dos crons: marcadores escritos na aprovação da semana. Fora de semana aprovada, vale a trava: sem marcador, rascunho e pedido de aprovação. Os cartões de aprovação do sistema são permissão do dono em Configurações (Conectores → Instagram → escrita em "Permitir") — esta regra não os desliga sozinha.
 - **Nunca afirmar nota, família, preço, ml ou estoque fora do catálogo** (`~/workspace/custom-skills/catalogo-perfumes/` — coleta 08/12/2026 10:13 UTC, 105 produtos). O que não está lá é "não informado". Regra 6: nunca usar nome de marca designer em post de Brand Collection; nunca pedir "comenta X que eu te mando o link".
 - **Todos os horários deste plano são no horário de Brasília (-03)**, fuso da loja e da maior parte do público.
 
 ## 5. O que NÃO fazer
 
 - Nunca agendar sem consultar o POSTADOS (repetição) nem sem reconferir preço/estoque no catálogo.
-- Nunca publicar fora de semana aprovada sem aprovação do Elton (autorização master cobre a semana aprovada); nunca colocar preço em perfume sem estoque.
+- Nunca publicar fora de semana aprovada sem aprovação do dono (autorização master cobre a semana aprovada); nunca colocar preço em perfume sem estoque.
 - Nunca usar nome de grife designer em post de Brand Collection; nunca pedir "comenta X que eu te mando o link" (regra 6 — PROIBIDO).
 
 ## Como ler este plano — o que é dado e o que é sugestão
@@ -108,12 +108,12 @@ Cruzamento de Buffer (melhor horário + alternativas) e Sprout Social (melhor ja
 | **Segunda** | Carrossel v5 por perfume — o perfume da semana, em estoque | **19h** (Buffer: melhor 19h; Sprout: 14h–16h como alternativa) | Stories tweet — 1 card de manhã (8h) + 1 à noite (19h) | bc-007 I Love J'adore — R$70, 25ml, em estoque, Floral Frutado, notas de pêra e jasmim (padrão J'adore) |
 | **Terça** | Mitos e verdades — "5 mentiras" (carrossel) | **19h** (Buffer: melhor 19h; Sprout: janela 13h–19h) | Stories tweet — 1 card ao almoço (12h30) + 1 à noite (20h) | Série "5 mentiras" já aprovada no QC (série de 5 completa — Mentiras 4–5 aprovadas 02/12/2026; não inventar novos mitos) |
 | **Quarta** | **Post mais forte da semana:** carrossel v5 de perfume em estoque OU GTA (carrossel) | **12h** (Buffer: melhor slot da semana; Sprout: janela 12h–21h) | Stories tweet — 1 card ao almoço (12h) + 1 à noite (20h) | bc-116 Invictus Victory Victorioso — R$70, 25ml, em estoque, Amadeirado Aquático (notas: Grapefruit/Laranja/Pimenta Rosa, Lavanda/Sálvia/Madeira, Âmbar/Almíscar/Cedro). **Não usar as imagens geradas de Invictus em `~/workspace/qc/gerados/invictus-victory-116/` — nenhuma passou no QC.** |
-| **Quinta** | Tweet emocional (carrossel) OU carrossel de conselhos | **9h** (Buffer: melhor slot da semana; exceção da manhã) — alternativa: 12h30 (Sprout: 12h–14h) | Stories tweet — 1 card de manhã (9h) + 1 à noite (19h) | Tweet emocional: série 01–07/12 já aprovada no QC. Conselhos: "Conselhos Tóxicos" (10 slides, aprovado). **La Nuit Boa Noite CANCELADA pelo Elton 01/12/2026 — não postar.** |
-| **Sexta** | Carrossel sem estoque (Lote 1 ou 2) — sem preço em slide nem legenda | **15h30** (ver §2.2 — horário já usado pela loja; dentro da janela de tarde) | Stories tweet — 1 card ao almoço (12h30) + 1 à noite (20h) | Lote 1 (bc-001 Allure, bc-002 London Floral, bc-005 Gold 1 Million, bc-009 212 VIP) ou Lote 2 (bc-012 La Vie Est Belle, bc-021 Coco Mademoiselle, bc-022 Bolsinha de Luxo, bc-026 Irresistible). **Sem estoque = sem preço.** bc-012 tem divergência de preço/família no catálogo — usar preço da página (R$80) só se voltar ao estoque e o Elton confirmar. |
-| **Sábado** | Sem post de feed (dia mais fraco) — ou, se o Elton quiser, 1 Reels narrado leve | **20h** se postar (Metricool: janela forte 18h–20h) | Stories tweet — 1 card à noite (20h) | Reels narrados: usar só os 9 vídeos aprovados no QC (inclui Morning Routine Qaed — usar a versão corrigida). |
+| **Quinta** | Tweet emocional (carrossel) OU carrossel de conselhos | **9h** (Buffer: melhor slot da semana; exceção da manhã) — alternativa: 12h30 (Sprout: 12h–14h) | Stories tweet — 1 card de manhã (9h) + 1 à noite (19h) | Tweet emocional: série 01–07/12 já aprovada no QC. Conselhos: "Conselhos Tóxicos" (10 slides, aprovado). **La Nuit Boa Noite CANCELADA pelo dono 01/12/2026 — não postar.** |
+| **Sexta** | Carrossel sem estoque (Lote 1 ou 2) — sem preço em slide nem legenda | **15h30** (ver §2.2 — horário já usado pela loja; dentro da janela de tarde) | Stories tweet — 1 card ao almoço (12h30) + 1 à noite (20h) | Lote 1 (bc-001 Allure, bc-002 London Floral, bc-005 Gold 1 Million, bc-009 212 VIP) ou Lote 2 (bc-012 La Vie Est Belle, bc-021 Coco Mademoiselle, bc-022 Bolsinha de Luxo, bc-026 Irresistible). **Sem estoque = sem preço.** bc-012 tem divergência de preço/família no catálogo — usar preço da página (R$80) só se voltar ao estoque e o dono confirmar. |
+| **Sábado** | Sem post de feed (dia mais fraco) — ou, se o dono quiser, 1 Reels narrado leve | **20h** se postar (Metricool: janela forte 18h–20h) | Stories tweet — 1 card à noite (20h) | Reels narrados: usar só os 9 vídeos aprovados no QC (inclui Morning Routine Qaed — usar a versão corrigida). |
 | **Domingo** | Tweet emocional (carrossel leve) OU GTA (filme/clipe) | **20h** (Metricool: Reels têm melhor desempenho no domingo, média de 22.096 visualizações; Buffer: 21h como melhor, 20h como alternativa) | Stories tweet — 1 card à noite (20h) | GTA "The Luxury Experience" — só o material aprovado no QC (carrossel 4 slides, storyboard, clipes e filme; faltam slides 5–7, cenas 5–10 e batidas 5–17 — não inventar o que falta). |
 
-### 2.2 Horários que a loja já usa — o que já está agendado (não mexer sem o Elton)
+### 2.2 Horários que a loja já usa — o que já está agendado (não mexer sem o dono)
 
 Estes horários vêm dos encaminhamentos e **não foram verificados aqui** — estão registrados para que o plano não conflite com o que já está agendado:
 
@@ -125,7 +125,7 @@ Estes horários vêm dos encaminhamentos e **não foram verificados aqui** — e
 | **Royal Blend Nero 03/12 às 19h00** | Carrossel de 10 slides + 5 stories modelo tweet (IG + FB) | Agendado. R$380, 100ml Extrait de Parfum, em estoque (qty 1), já no site. |
 | **Stories tweet 29/11 às 14h00, 15h30, 17h00 e 18h30** | Cards tweet em stories | Já postado em 29/11. |
 
-**Lote 2 sem estoque** (bc-012, bc-021, bc-022, bc-026) está pronto e aprovado no QC — **CONFIRMADO: sextas às 15h30 — bc-012 04/12, bc-021 11/12, bc-022 18/12, bc-026 25/12** (decisão do Elton, 01/12/2026). No bc-026, a caixa aparece cortada à direita no slide 3 (não bloqueia).
+**Lote 2 sem estoque** (bc-012, bc-021, bc-022, bc-026) está pronto e aprovado no QC — **CONFIRMADO: sextas às 15h30 — bc-012 04/12, bc-021 11/12, bc-022 18/12, bc-026 25/12** (decisão do dono, 01/12/2026). No bc-026, a caixa aparece cortada à direita no slide 3 (não bloqueia).
 
 ### 2.3 Regras da grade
 
@@ -135,7 +135,7 @@ Estes horários vêm dos encaminhamentos e **não foram verificados aqui** — e
 4. **Reels só à noite (19h–20h), de segunda a quinta ou domingo.** Nunca de manhã — Reels de manhã competem com o pior período do dia [PESQUISA — Buffer: manhã 6h–11h é o pior horário, exceto quinta 9h].
 5. **Sem estoque nunca tem preço** — nem no slide, nem na legenda. CTA é aviso no WhatsApp (11) 95854-6078.
 6. **Antes de postar qualquer perfume, reconferir preço e estoque no catálogo** (coleta de 08/12/2026 10:13 UTC — se a data estiver velha, re-coletar com `coletar_catalogo.py`). Estoque muda; um post vendendo um perfume esgotado é erro de QC.
-7. **Nada vai ao ar sem aprovação do Elton** — a grade agenda rascunhos, não publicações.
+7. **Nada vai ao ar sem aprovação do dono** — a grade agenda rascunhos, não publicações.
 
 ---
 
@@ -154,7 +154,7 @@ Estes horários vêm dos encaminhamentos e **não foram verificados aqui** — e
 2. Este tema/série já foi postado nesta semana? (ex.: "5 mentiras" já saiu na terça?)
 3. Este perfume já foi postado nos últimos 7 dias em qualquer formato?
 
-**Se a resposta for sim a qualquer uma, não agendar igual — trocar o perfume, o formato ou a semana.** Exceções só com aprovação expressa do Elton (ex.: relançar um post que performou muito bem, ou repetir um perfume esgotado que voltou ao estoque — aí o post é outro: de "sem estoque" vira "voltou").
+**Se a resposta for sim a qualquer uma, não agendar igual — trocar o perfume, o formato ou a semana.** Exceções só com aprovação expressa do dono (ex.: relançar um post que performou muito bem, ou repetir um perfume esgotado que voltou ao estoque — aí o post é outro: de "sem estoque" vira "voltou").
 
 ### 3.3 O que conta como repetição
 
@@ -203,7 +203,7 @@ Anotar no `~/workspace/qc/POSTADOS.md`: data, horário, perfume (slug do catálo
 
 ## 6. Próximos passos [SUGESTÃO]
 
-1. Elton aprova (ou ajusta) esta grade — nada aqui vai ao ar sem ele.
+1. o dono aprova (ou ajusta) esta grade — nada aqui vai ao ar sem ele.
 2. Lote 2 sem estoque confirmado (§2.2: sextas 15:30, 04–25/12) — acompanhar a execução.
 3. Consultar `~/workspace/qc/POSTADOS.md` antes de cada agendamento (§3.2) e atualizá-lo no dia de cada post (§3.4).
 4. Depois de 2 semanas nesta grade, conferir **Insights → Horários mais ativos** e ajustar os horários-âncora para o pico real dos seguidores da @maison.demimi (§1.6).
@@ -213,7 +213,7 @@ Ver também: `testes-ab-criativos` — variantes em dias/horários equivalentes,
 ## Enriquecimento operacional (13/12/2026)
 
 ### Grade vigente × grade modelo (não confundir)
-A grade modelo das §§1–2 é pesquisa/sugestão de horários. A operação diária vigente é a dos crons: bom dia 07:20, stories/slots 09:20–19:20 a cada 2h alternando Tweet Tipo 1/2 e carrossel v5, boa noite 22:00 (America/Sao_Paulo), Relojoaria pausada até ordem do Elton. Planejar semana nova é preencher ESSA grade; mudar horário de cron é decisão do Elton, não do plano. Comando 103/109/119 de `comandos-muse-mimi` já nasce na grade real.
+A grade modelo das §§1–2 é pesquisa/sugestão de horários. A operação diária vigente é a dos crons: bom dia 07:20, stories/slots 09:20–19:20 a cada 2h alternando Tweet Tipo 1/2 e carrossel v5, boa noite 22:00 (America/Sao_Paulo), Relojoaria pausada até ordem do dono. Planejar semana nova é preencher ESSA grade; mudar horário de cron é decisão do dono, não do plano. Comando 103/109/119 de `comandos-muse-mimi` já nasce na grade real.
 
 ### Montar a semana (procedimento)
 1. Puxar POSTADOS inteiro: perfume, formato, gancho, cor/fundo e frase usados não voltam; série/formato repetido exige textos, ganchos, cores e CTAs novos.
@@ -230,7 +230,7 @@ A grade modelo das §§1–2 é pesquisa/sugestão de horários. A operação di
 ### Aceite
 Semana completa sem buraco silencioso, cada slot com perfume/formato/gancho/sinal, POSTADOS e catálogo conferidos, aprovação registrada. Revisão de técnica toda segunda 09:00 com métricas reais (nov #17, `crescimento-instagram`).
 
-### Passos da Moça dos Perfumes — formato semanal (tipo 47, Elton 20/12/2026)
+### Passos da Moça dos Perfumes — formato semanal (tipo 47, o dono 20/12/2026)
 Reel tutorial animado 1x/semana, **quarta 19:20** (substitui o
 reel/Tweet daquele slot), rodando as 5 variações de `edicao-video`
 (4 passos · duelo sem marca designer · bastidores · sem gastar
@@ -241,7 +241,7 @@ Se houver apresentação na peça, foto do storymodel da Fabiana
 Estreia 30/12/2026; semana 21–27/12 aprovada não muda; janeiro
 gradeado no plano mensal. Ao montar a semana, reservar o slot e
 registrar variação/tema/perfume no POSTADOS ao postar.
-Banco de estilos E1–E9 em `edicao-video` (Elton 20/12/2026): o slot
+Banco de estilos E1–E9 em `edicao-video` (o dono 20/12/2026): o slot
 alterna passos e outras técnicas virais (resultado primeiro, errado
 ✗→certo ✓, POV, linha do tempo, lista contada, layering, pergunta
 real, tipografia cinética curta), narração lenta/normal/rápida.

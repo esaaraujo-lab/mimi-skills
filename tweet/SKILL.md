@@ -5,20 +5,20 @@ description: Tweet da MAISON de MiMi — skill unificada dos dois tipos estilo T
 
 # Tweet — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
 > Skill unificada do Tweet. Consolida as skills `stories-tweet` (Tipo 1) e `tweet-emocional` (Tipo 2), que agora são ponteiros curtos para esta skill (conteúdo consolidado aqui em 02/12/2026, P3 — nada foi perdido: os 13 cards do Tipo 1 e os 29 slides do Tipo 2 estão transcritos abaixo, com as correções da verificação visual de 30/11/2026).
 >
-> **Layout e cor — casa única:** o COMO MONTAR (fundo fixo, medidas, bolinha 10% maior, área de texto ampliada, técnicas de colorir) vive em `tweet-fundo-fixo/SKILL.md` (criada 08/12/2026, ordem do Elton). Esta skill guarda o arquivo de conteúdo; para construir um post novo, ler a `tweet-fundo-fixo`.
+> **Layout e cor — casa única:** o COMO MONTAR (fundo fixo, medidas, bolinha 10% maior, área de texto ampliada, técnicas de colorir) vive em `tweet-fundo-fixo/SKILL.md` (criada 08/12/2026, ordem do dono). Esta skill guarda o arquivo de conteúdo; para construir um post novo, ler a `tweet-fundo-fixo`.
 >
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo Elton para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
+> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 
 ## 1. O que é
 
-Skill unificada do Tweet: dois tipos com o mesmo sistema visual (tipografia serifada, cabeçalho "MAISON de MiMi @maison.demimi") e **fundo forte em rotação — branco, preto, azul-marinho e vermelho-sangue (§3.1, ordem do Elton 08/12/2026)**. O que muda é a função:
+Skill unificada do Tweet: dois tipos com o mesmo sistema visual (tipografia serifada, cabeçalho "MAISON de MiMi @maison.demimi") e **fundo forte em rotação — branco, preto, azul-marinho e vermelho-sangue (§3.1, ordem do dono 08/12/2026)**. O que muda é a função:
 
 ### Os dois tipos — visão geral
 
@@ -54,7 +54,7 @@ Valores medidos nas imagens aprovadas — usar estes, não valores de memória:
 - **Rodapé "MAISON de MiMi" (Tipo 1): cinza, mediana #818489.**
 - **Linha horizontal do cabeçalho (Tipo 2): cinza bem claro, #E8E8EA** (era do fundo branco — ver §3.1 para fundos escuros).
 
-### 3.1 Fundos fortes em rotação (Elton, 08/12/2026)
+### 3.1 Fundos fortes em rotação (o dono, 08/12/2026)
 
 A rotação de fundos (branco → preto → azul-marinho → vermelho-sangue), os tons exatos, o contraste por fundo e o **registro de fundos usados** vivem numa fonte só: `tweet-fundo-fixo/SKILL.md` §2 — ler lá antes de criar um Tweet novo e registrar o fundo lá e em POSTADOS. (Cópia removida na revisão de 13/12/2026: o registro duplicado aqui estava desatualizado em relação ao log completo de `tweet-fundo-fixo`.)
 
@@ -177,7 +177,7 @@ Referências: `~/workspace/qc/carrossel/tweet-emocional-01-12/` a `.../tweet-emo
   - Legenda: "Para quem precisava ler isso hoje. Manda para aquela amiga. 🤍 #carinho #seutempo #acolhimento"
   - **O encaminhamento diz que está agendado para 07/12 às 12:30 — registre isso como afirmação do encaminhamento, não como ação verificada aqui.** O mesmo vale para os horários de 02–06/12 acima: são afirmações dos encaminhamentos, não agendamentos verificados neste workspace.
 
-**Lacuna:** o slide 5 (fechamento "Manda para aquela amiga...") não chegou para os posts de 01 a 06/12 — só o 07/12 o tem. Não copiar o slide do 07/12 para os outros sem confirmar com o Elton: cada post tem seu próprio slide 5.
+**Lacuna:** o slide 5 (fechamento "Manda para aquela amiga...") não chegou para os posts de 01 a 06/12 — só o 07/12 o tem. Não copiar o slide do 07/12 para os outros sem confirmar com o dono: cada post tem seu próprio slide 5.
 
 ### Padrão de copy/legenda/CTA — Tipo 2
 
@@ -187,35 +187,35 @@ Referências: `~/workspace/qc/carrossel/tweet-emocional-01-12/` a `.../tweet-emo
   - 04/12: #confiança #seutempo #coragem
   - 06/12: #seutempo #suaHistoria #semcomparacao
   - 07/12: #carinho #seutempo #acolhimento
-  - 01/12 e 05/12: hashtags não informadas nos encaminhamentos — **lacuna, perguntar ao Elton**.
+  - 01/12 e 05/12: hashtags não informadas nos encaminhamentos — **lacuna, perguntar ao dono**.
 - Observação: a descrição de metadados de um dos arquivos contém o superlativo "a maior referência em perfumes árabes e importados" — é metadado, não texto visível no post. Não transformar metadado em frase do post.
 
 ### Padrão de copy/legenda/CTA — Tipo 1
 
 - Frase curta, uma por card, vendendo a sensação ("O cheiro do primeiro encontro.", "Ele passa e o cheiro fica.").
 - Preço e ml sempre visíveis no card e conferidos contra o site/loja antes de postar.
-- CTA padrão da casa: site fabiana.eu.org / WhatsApp (11) 95854-6078 — confirmar com o Elton qual CTA vale para cada card, não inventar.
+- CTA padrão da casa: site fabiana.eu.org / WhatsApp (11) 95854-6078 — confirmar com o dono qual CTA vale para cada card, não inventar.
 
 ### Como criar um post novo
 
 
 ### Novo story tweet (Tipo 1)
 
-1. Pedir ao Elton: foto real do produto, frase curta, notas reais, preço e ml conferidos, e o horário de postagem.
+1. Pedir ao dono: foto real do produto, frase curta, notas reais, preço e ml conferidos, e o horário de postagem.
 2. Escolher o fundo: próximo da rotação (§3.1) — conferir o fundo do último Tweet em POSTADOS.json/.md; nunca repetir o anterior.
 3. Montar o card 720x1280 no layout da bolinha dourada, com a foto real no padrão J'adore.
 4. Conferir preço/ml contra o site antes de fechar.
-5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar o fundo usado em POSTADOS.json/.md e no log do §3.1, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
+5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar o fundo usado em POSTADOS.json/.md e no log do §3.1, e enviar ao dono para aprovação. Nada é publicado sem ele aprovar.
 
 ### Novo tweet emocional (Tipo 2)
 
-1. Pedir ao Elton: o tema do dia, as 4 frases em ordem + o slide 5 de fechamento, e a legenda com hashtags. Não escrever as frases por conta própria.
+1. Pedir ao dono: o tema do dia, as 4 frases em ordem + o slide 5 de fechamento, e a legenda com hashtags. Não escrever as frases por conta própria.
 2. Escolher o fundo: próximo da rotação (§3.1) — conferir o fundo do último Tweet em POSTADOS.json/.md; nunca repetir o anterior.
 3. Montar 5 slides no layout tweet, uma frase por slide, fechando com "Manda para aquela amiga que precisa ler isso hoje."
 4. Conferir ortografia e que as frases são as do dia certo.
-5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar o fundo usado em POSTADOS.json/.md e no log do §3.1, e enviar ao Elton para aprovação. Nada é publicado sem ele aprovar.
+5. Aplicar os metadados da MiMi (Regra nº 3), conferir contra as referências, registrar o fundo usado em POSTADOS.json/.md e no log do §3.1, e enviar ao dono para aprovação. Nada é publicado sem ele aprovar.
 
-### O que perguntar ao Elton quando faltar dado
+### O que perguntar ao dono quando faltar dado
 
 - Foto real do produto (Tipo 1) — sem ela, parar (Regra nº 0).
 - Frase, notas, ml e preço conferidos (Tipo 1) — nunca inventar.
@@ -241,7 +241,7 @@ Registradas na verificação visual de 2026-11-30, ao consolidar esta skill:
 
 ### Outras regras que valem aqui
 
-- Nunca inventar frasco, notas, ml, preço ou frase. Nunca publicar sem aprovação do Elton.
+- Nunca inventar frasco, notas, ml, preço ou frase. Nunca publicar sem aprovação do dono.
 - Regra 6 da MiMi (BRAND-CONTEXT): nunca usar nome de marca designer em post de Brand Collection; nunca pedir "comenta X que eu te mando o link" (PROIBIDO — regra 6, sem exceção).
 
 ## 5. O que NÃO fazer
@@ -278,4 +278,4 @@ Tipo 1 com Flower (25ml, R$75, em estoque — conferir catálogo; rosa bulgária
 - Duplicata exata postada como nova (card Nero repetido, mesmo SHA256), preço/ml divergente, metadado de IA.
 
 ### Aceite
-Tipo certo, frase inédita, fundo registrado no dono + POSTADOS, QC/metadados ok, aprovação do Elton.
+Tipo certo, frase inédita, fundo registrado no dono + POSTADOS, QC/metadados ok, aprovação do dono.

@@ -9,12 +9,12 @@ description: Pesquisar reels virais no nicho de perfume e transformar os que pro
 
 ## 0. O que mudou na adaptação (o que NÃO veio do original)
 
-- **Sem login, sem API paga, sem OpenCLI, sem agent-reach.** O original lê o Instagram pela sessão logada do Chrome do usuário (OpenCLI) e baixa o MP4 de cada reel. A MiMi **não** loga no Instagram por sessão de navegador nem baixa MP4 de terceiros sem necessidade: a descoberta é por `browser.search` + navegação no perfil público, e a análise é assistindo o reel (navegador/app) — frames e transcrição só quando o material já está na casa (ex.: áudio de `reels-narrados`) ou quando o Elton mandar o link/arquivo.
+- **Sem login, sem API paga, sem OpenCLI, sem agent-reach.** O original lê o Instagram pela sessão logada do Chrome do usuário (OpenCLI) e baixa o MP4 de cada reel. A MiMi **não** loga no Instagram por sessão de navegador nem baixa MP4 de terceiros sem necessidade: a descoberta é por `browser.search` + navegação no perfil público, e a análise é assistindo o reel (navegador/app) — frames e transcrição só quando o material já está na casa (ex.: áudio de `reels-narrados`) ou quando o dono mandar o link/arquivo.
 - **Sem `getreel.sh`, sem `transcribe.py`.** Os scripts do original não foram copiados. Transcrição local, se houver arquivo de áudio, é com faster-whisper local (mesmos parâmetros anti-corte do original — ver §3); nunca serviço pago de transcrição.
 - **A versão MiMi usa perfume real do catálogo** (`catalogo-perfumes`), sem marca de designer, sem preço se esgotado, foto real do produto (Regra nº 0), metadados MiMi (Regra nº 3), fundo azul #1A2E5A + 60-30-10.
 - **CTA "comenta X que eu te mando" PROIBIDO pela regra 6, sem exceção** — o original usa funil ManyChat por palavra-chave; a MiMi usa salvar / marcar uma amiga / WhatsApp (11) 95854-6078. A escada de CTA do original (§7) vale sem o degrau ManyChat.
-- **Regra anti-repetição (Elton, 05/12/2026):** gancho, texto, cor e CTA usados não voltam — conferir `~/workspace/qc/POSTADOS.md` + `POSTADOS.json` e o banco `ganchos-virais` antes de escrever a versão MiMi.
-- **Só leitura.** Nunca seguir, curtir, comentar, postar ou salvar na conta de ninguém. Nada publica sozinho — toda peça passa no `qc` e espera a aprovação do Elton.
+- **Regra anti-repetição (o dono, 05/12/2026):** gancho, texto, cor e CTA usados não voltam — conferir `~/workspace/qc/POSTADOS.md` + `POSTADOS.json` e o banco `ganchos-virais` antes de escrever a versão MiMi.
+- **Só leitura.** Nunca seguir, curtir, comentar, postar ou salvar na conta de ninguém. Nada publica sozinho — toda peça passa no `qc` e espera a aprovação do dono.
 
 ## 1. O filtro — regra 5X, em dois passos, nesta ordem
 
@@ -36,7 +36,7 @@ AMBOS. SEMPRE.
 1. **Descoberta:** `browser.search` por tema/nicho ("reels virais perfume", "viral perfume reel", gancho, formato) + explorar o feed/página pública dos perfis no navegador. Anotar: conta, seguidores, views, link.
 2. **Mediana da conta (quando o 5X não se aplica):** ler os últimos ~20 posts do perfil no navegador/`instagram-cli` e tirar a mediana de views — nunca a média (um viral distorce tudo).
 3. **Priorizar:** contas dentro de ~10x do tamanho da MiMi (@maison.demimi: 133 seguidores) para cadência e tom; contas grandes só para formato.
-4. Pedir também a coleção de **Salvos** do Elton — é o corpus mais rápido, já filtrado pelo gosto dele.
+4. Pedir também a coleção de **Salvos** do dono — é o corpus mais rápido, já filtrado pelo gosto dele.
 
 ## 3. Assistir — o passo que nunca se pula
 
@@ -145,7 +145,7 @@ A legenda faz um trabalho diferente do vídeo — em dezesseis outliers medidos,
 - Carrega o gancho e a estrutura: se a versão MiMi não abre com o gancho adaptado nem segue os mesmos passos, não é adaptação — é outro vídeo com o nome do outlier.
 - **Nada técnico que a cliente não diz:** escreva com as palavras da cliente, do `BRAND-CONTEXT`. Cada termo de indústria que fica é uma espectadora perdida.
 - **Nunca desacredite a Fabiana dentro do próprio ofício:** humildade cômica só funciona fora do que ela vende. Se a frase de ignorância lançar dúvida sobre o perfume que ela vai vender 3 segundos depois, está errada.
-- **Nunca invente o que ela disse:** cada frase de diálogo tem que rastrear algo que o Elton/Fabiana de fato disseram. Se não rastreia, marque `(A CONFIRMAR)` e deixe o Elton aprovar.
+- **Nunca invente o que ela disse:** cada frase de diálogo tem que rastrear algo que o dono/Fabiana de fato disseram. Se não rastreia, marque `(A CONFIRMAR)` e deixe o dono aprovar.
 - Se a peça promete um número, os passos têm que chegar nesse número.
 - **Anti-repetição:** antes de fechar o cartão, conferir `POSTADOS.md`/`.json` + `ganchos-virais` — gancho, texto, cor ou CTA já usados não voltam. O molde novo vira entrada para `ganchos-virais` (banco da casa) — nunca copie o gancho alheio tal qual.
 

@@ -15,7 +15,7 @@ O controle de qualidade da MiMi: compara cada imagem nova com as referências ap
 
 ## 2. Quando usar
 
-Antes de entregar qualquer imagem, carrossel, story ou vídeo — e sempre que o Elton mandar material novo para avaliação.
+Antes de entregar qualquer imagem, carrossel, story ou vídeo — e sempre que o dono mandar material novo para avaliação.
 
 ## 3. Como usar
 
@@ -27,9 +27,9 @@ Texto integral em `~/workspace/qc/REGRAS.md` (fonte canônica). Resumo abaixo �
 
 ## Regra principal
 
-**Todas as imagens que o Elton mandar para a pasta `qc` são APROVADAS.**
+**Todas as imagens que o dono mandar para a pasta `qc` são APROVADAS.**
 
-Elas são exemplos aprovados e servem como padrão de referência para avaliar novas imagens. Não inventar outros critérios de aprovação sem o Elton confirmar.
+Elas são exemplos aprovados e servem como padrão de referência para avaliar novas imagens. Não inventar outros critérios de aprovação sem o dono confirmar.
 
 ## Regras
 
@@ -85,7 +85,7 @@ Metadados obrigatórios (os mesmos das 46 imagens aprovadas com EXIF, verificado
 
 ## Regra nº 4 — INEGOCIÁVEL — MOVIMENTO EM VÍDEO (a imagem NÃO se movimenta)
 
-**Regra permanente do Elton (03/12/2026): "Não é para usar movimento de balanço ou tremendo".**
+**Regra permanente do dono (03/12/2026): "Não é para usar movimento de balanço ou tremendo".**
 
 No stop motion a imagem NÃO SE MOVIMENTA — e o enquadramento NÃO MUDA entre as cenas. UMA foto só, fixa do começo ao fim do vídeo (a foto base do produto, sem texto, mesmo crop full-bleed 9:16, mesma posição em todos os quadros); só o TEXTO muda a cada cena. NADA de zoom (nem o zoom lento), pan, slide-in, rotação, jitter ou passo marcado; NADA de vai-e-vem lateral (balanço) e NADA de tremor; NADA de trocar o enquadramento no corte. Velocidade padrão dos vídeos: 0.75x. Texto integral em `~/workspace/qc/REGRAS.md` (Regra nº 4).
 
@@ -97,7 +97,7 @@ Organização por tipo de postagem (14 imagens no lote inicial + 168 arquivos no
 
 - `stories/` — 8 imagens (1 a 8), 720x1280, cards de perfumes em formato story, estilo tweet: Royal Blend Nero, 212 VIP Rosé, Khamrah Dukhan, Libre Intense, Bad Man Elixir, Yara Rosa, Good Girl (Royal Blend repetido) + lote 30/11: 5 verdades, stories tweet 29/11, Bruna Burberry Her 01/12 (partes 1, 2 e 4)
 - `feed/` — 3 imagens (12 a 14), 1080x1440, artes no estilo GTA: Yara / Angham / Asad; Atheeri / Khamrah Qahwa; Eclaire / Musamam White Intense
-- `carrossel/` — carrosséis feed 1080x1350 por perfume/campanha (lote 30/11): 15 carrosséis v5, Morning Routine, Bareeq, GTA, 5 mentiras, Conselhos Tóxicos, La Nuit Trésor (boa-noite **CANCELADA pelo Elton 01/12/2026 — não postar**), tweets emocionais 01–07/12, Lotes 1 e 2 sem estoque (prévias), Royal Blend Nero (prévias)
+- `carrossel/` — carrosséis feed 1080x1350 por perfume/campanha (lote 30/11): 15 carrosséis v5, Morning Routine, Bareeq, GTA, 5 mentiras, Conselhos Tóxicos, La Nuit Trésor (boa-noite **CANCELADA pelo dono 01/12/2026 — não postar**), tweets emocionais 01–07/12, Lotes 1 e 2 sem estoque (prévias), Royal Blend Nero (prévias)
 - `ensaio-fotos/` — 2 imagens (9 e 10), 1760x1408, contact sheet do ensaio Tharwah Gold (duplicado) + lote 30/11: Conselhos Tóxicos (4), Sauvage (2), La Nuit Trésor (4 — material da boa-noite cancelada, só arquivo)
 - `marca-logo/` — 1 imagem (11), 1536x1536, logo MAISON DE MIMI — Parfum Store
 - `reels/` — 9 vídeos (lote 30/11): Euphoria, Morning Routine J'adore e Qaed (corrigida), Flower, Coco Virada de Natal, Bareeq Al Dahab, 212 VIP Rosé, Good Girl, vídeo do corredor da loja
@@ -116,7 +116,7 @@ Comparar com as referências aprovadas da mesma categoria:
 
 ## Novas imagens
 
-Quando o Elton mandar novas imagens para QC, salvar em `~/workspace/qc/<categoria>/` conforme o tipo de postagem (stories, feed, reels, videos, ensaio-fotos ou marca-logo) e atualizar o `README.md` da pasta `qc`.
+Quando o dono mandar novas imagens para QC, salvar em `~/workspace/qc/<categoria>/` conforme o tipo de postagem (stories, feed, reels, videos, ensaio-fotos ou marca-logo) e atualizar o `README.md` da pasta `qc`.
 
 ## QC automático (sem tokens) — `~/workspace/qc/qc_check.py`
 
@@ -135,7 +135,7 @@ do slide com RapidOCR local e confere os textos esperados — pega rótulo
 garbled de IA. Saída APROVADO/REPROVADO com o motivo exato; exit code 1
 se reprovar. Testado 02/12: 4 slides do Lote 3 Chance APROVADOS; imagem Invictus gerada por IA REPROVADA (sem EXIF) — exemplo de reprovação, não referência: nenhuma imagem em `~/workspace/qc/gerados/invictus-victory-116/` é referência.
 
-**Regra dos metadados (Elton, 03/12/2026): imagem boa sem metadados NUNCA
+**Regra dos metadados (o dono, 03/12/2026): imagem boa sem metadados NUNCA
 é descartada — os metadados da MiMi são corrigidos/escritos nela e ela
 volta para o QC. A imagem só é descartada se o CONTEÚDO reprovar. Assim
 não se perde uma boa imagem por causa de metadados.** No verificador:
@@ -146,7 +146,7 @@ rótulo, legenda), o --fix não salva a imagem. Testado 03/12: slide com
 EXIF removido foi corrigido e aprovado, com os pixels idênticos.
 
 O que continua no olho humano: Regra 2 (colagem x integração) e
-beleza/composição — fica para a aprovação semanal do Elton, não imagem
+beleza/composição — fica para a aprovação semanal do dono, não imagem
 a imagem.
 
 ## 5. O que NÃO fazer
@@ -155,7 +155,7 @@ a imagem.
 - Nunca descartar uma imagem boa só por falta de metadados — corrigir com `qc_check.py --fix` e devolver ao QC (Regra dos metadados, 03/12/2026); só descartar se o CONTEÚDO reprovar.
 - Nunca usar como referência as imagens geradas de Invictus em `~/workspace/qc/gerados/invictus-victory-116/` — nenhuma passou no QC.
 - Nunca aprovar vídeo com movimento de balanço, tremor, zoom ou pan (Regra nº 4).
-- Nunca inventar critério de aprovação sem o Elton confirmar: as imagens que ele manda para `qc` são APROVADAS e são o padrão.
+- Nunca inventar critério de aprovação sem o dono confirmar: as imagens que ele manda para `qc` são APROVADAS e são o padrão.
 
 ## Enriquecimento operacional (13/12/2026)
 
@@ -164,10 +164,10 @@ a imagem.
 2. Rodar `qc_check.py` (com `--ocr` quando houver texto/rótulo) antes do olho: EXIF, dimensões, duplicata, legenda × catálogo.
 3. Só problema de metadado → `--fix` e revalidar; conteúdo reprovado → descartar só a peça errada e regenerar só ela (Regra nº 0).
 4. Olho humano decide o que a máquina não decide: colagem × integração (Regra nº 2), beleza/composição, rótulo legível e número certo.
-5. Veredito registrado com motivo exato (regra + onde), nunca "não gostei"; aprovado segue para aprovação do Elton/marcador, reprovado volta com a correção nomeada.
+5. Veredito registrado com motivo exato (regra + onde), nunca "não gostei"; aprovado segue para aprovação do dono/marcador, reprovado volta com a correção nomeada.
 
 **Exemplo da casa:** lote 3 Chance (02/12) — 4 slides APROVADOS pelo verificador; imagem Invictus gerada por IA REPROVADA (sem EXIF, rótulo distorcido pelo Horde, 3 tentativas) e a pasta `gerados/invictus-victory-116/` virou exemplo de reprovação, nunca referência. J'adore No.007 (25ml, R$70, pêra/jasmim — conferir catálogo) é a régua de qualidade, não molde a repetir.
 
-**Erros registrados a evitar:** aprovar colagem sobre blur da própria foto; descartar imagem boa só por metadado; texto escrito na imagem gerada; modelo 3D "parecido" com o J'adore (rejeitado 4x — parecido não é o produto); usar material cancelado como referência (boa-noite La Nuit Trésor, cancelada 01/12, é só arquivo); inventar critério sem o Elton confirmar.
+**Erros registrados a evitar:** aprovar colagem sobre blur da própria foto; descartar imagem boa só por metadado; texto escrito na imagem gerada; modelo 3D "parecido" com o J'adore (rejeitado 4x — parecido não é o produto); usar material cancelado como referência (boa-noite La Nuit Trésor, cancelada 01/12, é só arquivo); inventar critério sem o dono confirmar.
 
 **Critério de aceite/QC:** `qc_check.py` 0 falhas + conferência visual contra a referência da categoria + dados (preço/ml/notas/estoque) batendo com `catalogo-perfumes` + anti-repetição em `postados`. Sem os quatro, não está aprovado — está "quase".
