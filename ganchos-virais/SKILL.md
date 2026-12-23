@@ -329,3 +329,40 @@ Mecanismo: pertencer a um grupo que entende do assunto vale mais que o produto; 
 | G113 | "Moça dos Perfumes te espera" | Apresentação da Fabiana; Passos/conselho, foto real dela |
 
 Uso: escolher pela emoção que o slot precisa disparar e cruzar com o objetivo A/B/C (§3) e o formato (§4); narração/legenda do gancho escolhido seguem `copywriting` e `legendas-instagram`, e em reel o gancho falado nos 3 primeiros segundos segue `edicao-video` — aqui fica só o banco e o mecanismo, sem duplicar aquelas skills. Rotação e proibições do §5–§6 valem iguais; registrar G + emoção + objetivo no POSTADOS.
+
+## 9. Re-ganchos de meio de vídeo — G114–G127 (método @heliocosta.jr, adaptado 23/12/2026)
+
+Referência: reel DhSxDwpt-gf, "sete frases que seguram a pessoa no
+meio do vídeo", funil "comenta ARSENAL" descartado. Método, não
+cópia: o banco G1–G113 cobre a abertura (3 primeiros segundos); o
+re-gancho cobre o meio, logo depois que a primeira curiosidade foi
+respondida, que é onde a maioria sai. Na MiMi: entre o passo 2 e o
+3 do Passos da Moça dos Perfumes, no meio do reel narrado e na
+virada do carrossel longo. Voz da Fabiana, primeira pessoa, frase
+curta falada e em tela sem cobrir frasco nem rosto. Regra de
+honestidade: o re-gancho promete, o resto do vídeo entrega — número
+guardado volta no final, detalhe não contado aparece, erro nomeado
+é corrigido. Sem entrega, vira clickbait e fere a confiança.
+
+| # | Re-gancho (Fabiana) | Mecanismo | Uso na MiMi |
+|---|---|---|---|
+| G114 | "Mas essa nem é a parte boa" | Escala: o melhor ainda vem | Passos passo 2→3; reel narrado |
+| G115 | "Calma que melhora, amiga" | Escala suave, acolhimento | Boa noite ritual; conselho |
+| G116 | "E é aqui que quase todo mundo erra" | Erro comum nomeado | Aplicação/fixação; verdade+mentira |
+| G117 | "Esse erro eu já cometi, tá?" | Erro com confissão dela | Conselho primeira pessoa |
+| G118 | "Isso só funciona por causa do próximo passo" | Dependência do passo seguinte | Passos, estrutura numerada |
+| G119 | "Sem o passo três, não adianta" | Dependência direta | Passos; guia de escolha |
+| G120 | "Guarda esse número, ele volta" | Número plantado, retorno no final | Preço/ml/horas de fixação reais do catálogo |
+| G121 | "Anota esse nome, já volto nele" | Nome plantado | Duelo de perfumes; retorno garantido |
+| G122 | "Tem um detalhe que eu não te contei" | Detalhe retido | Nota do catálogo revelada no fecho |
+| G123 | "O segredo tá no final, espera" | Detalhe retido, pedido direto | Reel curto; entrega no último slide/cena |
+| G124 | "E foi aí que deu errado comigo" | Virada narrativa | Bastidores/história da Fabiana |
+| G125 | "Quase desisti desse cheiro" | Virada com tensão | Perfume que ela aprendeu a amar |
+| G126 | "Agora a parte que dá pra copiar hoje" | Utilidade imediata | Dica aplicável; CTA salvar |
+| G127 | "Isso aqui você faz hoje à noite" | Utilidade com prazo do dia | Ritual de boa noite; aplicação |
+
+Uso: um re-gancho por vídeo, nunca dois seguidos; escolher pelo
+mecanismo que a estrutura já tem (não inventar número nem detalhe
+para caber na frase); registrar G + slot no POSTADOS, rotação do
+§5 vale igual. Execução em vídeo segue `edicao-video` e o preset
+de entrada da `motion-design`; aqui fica o banco e o mecanismo.
