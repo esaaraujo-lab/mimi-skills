@@ -527,3 +527,10 @@ auditoria de código + ordem nomeada do Elton.
   aurora glass, variety captions 9:16; os demais (pixel, bauhaus,
   cel boil) são referência distante. Uso: ficha no banco E# da
   `edicao-video`, método adaptado, nunca copiar filme/prompt.
+
+Atualização 23/12/2026: análise profunda feita (clone 613c867, só
+leitura; relatório `~/workspace/your_files/analise-earshot-2026-12-23.md`):
+MIT, sem código malicioso/ofuscado confirmado, rede zero na geração,
+upload Gemini opcional desligado. Veredito técnico era instalar
+isolado com condições, mas o Elton decidiu: **"Não instala, fica só
+a análise"**. Não instalar sem nova ordem nomeada dele.
