@@ -113,7 +113,7 @@ Não transportar intactos para o imagem-para-vídeo os termos negativos de still
 
 ## 7. Ação de vídeo e movimento de câmera
 
-Ler primeiro o [protocolo de organização de vídeo](references/video-motion-protocol.md) e, pelo roteamento dele, [direção e continuidade](references/director-workflow.md) e étodo de escrita de prompts](references/prompt-writing.md). Ao usar o Seedance 2.5, ler também a [adaptação de entrada](references/seedance-25-profile.md). Quando o usuário especifica outro modelo, adaptar àquele backend, sem forçar a troca pelo Seedance.
+Ler primeiro o [protocolo de organização de vídeo](references/video-motion-protocol.md) e, pelo roteamento dele, [direção e continuidade](references/director-workflow.md) e [método de escrita de prompts](references/prompt-writing.md). Ao usar o Seedance 2.5, ler também a [adaptação de entrada](references/seedance-25-profile.md). Quando o usuário especifica outro modelo, adaptar àquele backend, sem forçar a troca pelo Seedance.
 
 Escolher ativamente pelo enredo entre shot único contínuo, edição multi-shot, shots independentes ou extensão de vídeo existente; com informação suficiente, decidir diretamente a segmentação razoável, sem tratar “dividir em dois ou três” como pergunta obrigatória. Quando é preciso manter a capacidade de retrabalho shot a shot, pode-se entregar shot a shot; um mesmo evento pode ser agrupado por batidas, mas marcando um a um os números de shot cobertos, os pontos de corte e os estados contínuos, sem dividir em três partes iguais mecanicamente.
 
