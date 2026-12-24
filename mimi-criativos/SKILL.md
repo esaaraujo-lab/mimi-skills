@@ -233,3 +233,17 @@ nossas palavras/código e publicadas sob MIT nosso:
 `storyboard-video-ia-mimi`, `cinema-dna-mimi` e
 `character-sheet-mimi`. Originais seguem uso local apenas, sem
 cópia de texto/prompt/código.
+
+## Método cine-studio incorporado (23/12/2026, comparação sankar2389/cine-studio MIT)
+
+Método, não código (relatório: `~/workspace/your_files/comparacao-cine-studio-2026-12-23.md`):
+
+- **Bible estruturada:** ficha JSON única da Fabiana (identidade, figurino,
+  Avoid) e por perfume (foto real, notas/Preço/ml do catálogo, Avoid),
+  injetada em todo roteiro/storyboard/prompt da peça. Não substitui a foto
+  real exatamente igual (QC nº 0): bible organiza, foto manda.
+- **Quote antes de rota paga:** antes de qualquer geração paga, estimar
+  custo da peça e registrar; rota Python/CPU custo zero é o padrão.
+- **Gates derivados dos dados:** checklist da grade deriva do estado real
+  (marker, mídia, legenda, estoque) em vez de lista manual — slot só
+  avança com gate verde, como no fluxo Write→Breakdown→Visualize→Plan.

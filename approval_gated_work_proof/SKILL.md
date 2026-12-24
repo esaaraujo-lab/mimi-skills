@@ -39,3 +39,6 @@
 ## Relacionadas
 
 - Open `~/workspace/custom-skills/proof_before_ready/SKILL.md` with `muse.read` for the route matrix and real use proof that a scheduled or batched item also needs before it is called ready.
+- Cards em lote (23/12/2026): enviar todas as atividades de uma só vez em
+  um só card; agrupar aprovações ao máximo, nunca um card por arquivo/item
+  quando der para agrupar (backup Drive: 1 lote/card por rodada).
