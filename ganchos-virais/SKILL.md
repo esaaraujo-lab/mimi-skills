@@ -608,3 +608,16 @@ família dois dias seguidos.
 
 Uso: planejamento da grade mensal, um G por slot registrado
 antes da produção.
+
+## 22. Prioridade do banco por validação de audiência (24/12/2026)
+
+Leitura de insights do @maison.demimi em 24/12/2026 (134 seguidores, amostra e limites em `INDICE-SISTEMA.md`). Famílias de gancho com evidência real na conta, nesta ordem de uso:
+1. **Contraste jeito certo × jeito errado + passos numerados** — Passos, 118 Views, 96,6% não seguidores. É o gancho mais validado da casa.
+2. **POV de situação emocional com produto** — boa noite La Nuit, 33 Views, maior post.
+3. **Conselho testado em primeira pessoa** ("eu testei todos") — Conselhos, 30 e 29 Views.
+4. **História/personagem/humor com produto** — Sauvage humor 35 Views e 4 Likes; Lira noite 42 Views.
+5. **Pergunta de ocasião/identidade** ("que noite você vestiria", "qual cheiro é você") — reels e carrosséis de produto 22–27 Views.
+6. **Frase emocional de pertencimento para a amiga** — Tweet Tipo 2, 14–15 Views constantes.
+7. **Verdade ou mentira** — 14 Views, 2 Likes na edição 1.
+
+Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G204 (blocos 11–21, incorporados 24/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.

@@ -170,3 +170,7 @@
 ## 7 — Separação MiMi × Reborn: vista por projeto (13/12/2026)
 
 Vista física por projeto em `~/workspace/skills-por-projeto/{mimi,reborn,transversais}/` (symlinks para `../../custom-skills/<skill>`; gerar/conferir: `python3 ~/workspace/tools/skills-por-projeto/gerar_vista.py [--check]` — falha se skill atual não estiver classificada no mapa embutido). Contagens em 23/12/2026: **213 skills = 95 MiMi + 112 Reborn (incl. `skill-master-reborn` e `skill-master-desenvolvimento`) + 6 transversais** (moram em `transversais/` na vista). **Regra: a raiz plana `~/workspace/custom-skills/<skill>/SKILL.md` é o contrato de descoberta do runtime — NÃO mover pastas para subpastas por projeto** (quebraria descoberta, ~425 referências, 12 crons e os syncs; auditoria em `~/workspace/proactivity/separacao-skills-2026-12-13/`). A vista é só navegação: editar por ela edita a original; apagar a vista não apaga skill nenhuma.
+
+## Prioridade de uso validada por audiência (24/12/2026)
+
+Ordem de escolha de formato pelo desempenho real do @maison.demimi (detalhe, amostra e limites em `INDICE-SISTEMA.md` §Prioridade validada): 1 Passos/reel educativo Fabiana, validado forte; 2 reel de produto com história/humor/noite, validado; 3 conselhos/curiosidades carrossel, validado; 4 boa noite POV, validado; 5 carrossel de produto padrão QC v5/bom dia, validado moderado; 6 Tweet Tipo 2, validado base; 7 Verdade + Mentira, validado inicial; 8 stories, retenção da base; 9 não testados em fila de teste declarada. Nada apagado, grade e crons intactos.
