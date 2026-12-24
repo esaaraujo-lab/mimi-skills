@@ -418,3 +418,136 @@ Uso: uma batida por segundo nos 3 primeiros segundos do reel, ou
 três slides de abertura do carrossel; contexto nunca genérico
 ("dica de perfume" não é contexto, situação é). Registrar G+slot
 no POSTADOS, rotação do §5 vale igual.
+
+## 12. Cinco famílias de gancho — G142–G151 (método @filipe.viana, adaptado 24/12/2026)
+
+Referência: carrossel DgdevyLlaIq, 40 ganchos psicológicos em 5
+famílias, funil "comenta LISTA" descartado. As famílias
+psicológicas já têm banco no §8; o que entra aqui é o uso das
+cinco como mapa de escolha e os ângulos que faltavam:
+storytelling, controvérsia, curiosidade, autoridade e
+identificação. Voz da Fabiana, fato só do catálogo/loja.
+
+- Storytelling: **G142** "Eu comprei esse perfume num dia ruim, hoje ele é meu amuleto"; **G143** "Minha mãe reconheceu o cheiro antes de me ver".
+- Controvérsia: **G144** "Perfume caro não é perfume bom, e eu provo no pulso"; **G145** "Árabe não é cópia, é outra escola, deixa eu te mostrar".
+- Curiosidade: **G146** "Tem uma nota aqui que ninguém adivinha"; **G147** "O frasco é lindo, mas não é ele que segura o cheiro".
+- Autoridade: **G148** "Eu testo fixação no meu braço antes de vender qualquer um"; **G149** "Se não fixa em mim, não entra na loja".
+- Identificação: **G150** "Pra quem sai de casa às seis e volta às seis"; **G151** "Pra quem já gastou errado com perfume uma vez".
+
+Uso: escolher a família pelo objetivo do slot, uma por peça,
+registrar G+família no POSTADOS.
+
+## 13. Moldes de primeira frase fura-bolha — G152–G161 (método @rafaelaraujocn, adaptado 24/12/2026)
+
+Referência: carrossel Dg4tHeulaYE, 20 moldes de primeira frase
+para quem não segue parar, funil "comenta FRASES" descartado.
+Método: molde com lacunas preenchidas pelo assunto real; a
+primeira frase decide se a pessoa chega no card 2. Na MiMi, lacuna
+só preenche com fato de catálogo/loja, nunca número inventado —
+o próprio post manda não inventar número, regra igual à nossa.
+
+- **G152** "Pare de [erro de aplicação]. Comece a [técnica que fixa]"
+- **G153** "Eu gastei [valor real] até achar o perfume que [resultado real]"
+- **G154** "Se seu perfume some em [horas], o problema pode ser [causa]"
+- **G155** "[Número real] perfumes em estoque e eu escolhi esse pra você"
+- **G156** "Ninguém te conta isso sobre [nota/família], mas eu conto"
+- **G157** "Antes de comprar [tipo], sente esse aqui primeiro"
+- **G158** "O erro de [situação] que apaga qualquer perfume"
+- **G159** "Troquei [hábito antigo] por [hábito novo] e o cheiro ficou"
+- **G160** "Pra quem [dor real da cliente], esse é o caminho curto"
+- **G161** "Isso aqui parece [expectativa], mas na pele vira [virada real]"
+
+Uso: capa de carrossel e primeira frase falada do reel; molde sem
+fato real para preencher não sai. Registrar G+slot no POSTADOS.
+
+## 14. Gancho paradoxo "não consegue X, mas faz Y" — G162–G165 (método @_thecodingdiva_, adaptado 24/12/2026)
+
+Referência: post DhSotrzO3tC, abertura por paradoxo de
+capacidade e pipeline em setas, funil "comment VIDEO EDITOR"
+descartado. O conteúdo de ferramentas (yt-dlp, Whisper, FFmpeg)
+a casa já tem no kit de transcrição e edição, registrado em
+`ferramentas-ia` e `edicao-video`; o que entra aqui é o mecanismo
+de gancho: limitação declarada + entrega improvável.
+
+- **G162** "Esse frasco não chama atenção na prateleira, mas na pele ele manda"
+- **G163** "Não é o perfume mais caro da loja, é o que mais perguntam"
+- **G164** "Ele não grita na chegada, ele fica depois que você sai"
+- **G165** "Não parece perfume de noite, espera a nota de fundo abrir"
+
+Uso: abertura de reel/carrossel quando o produto subestima na
+aparência; a entrega Y precisa ser provada na peça.
+
+## 15. Título cinético de abertura — G166–G171 (reel @gobirdmasterclass, adaptado 24/12/2026)
+
+Referência: reel DgsrNoEo9UT, 20 intros de título cinético sem
+After Effects, funil "comment TEXT" descartado; áudio extraído e
+transcrito localmente. Método: a abertura é o título animado,
+cada estilo é uma entrada de texto com intenção (letterbox de
+cinema, contagem de capítulo, fita de ticker, cubo de palavras,
+pincelada, cascata de letras). Na MiMi já temos tipografia
+cinética nos Passos e preset entrada 0,5s na `motion-design`;
+aqui fica o mapa título→intenção para o gancho visual, texto
+nunca sobre frasco nem rosto, movimento suave sem balanço.
+
+- **G166** Letterbox cinema: barras fechando, nome do perfume em serifada — peça premium/boa noite.
+- **G167** Contagem de capítulo "PASSO 1/4" gigante — Passos, estrutura numerada.
+- **G168** Fita ticker com notas passando na base — notas do catálogo em movimento.
+- **G169** Palavra que monta letra a letra com a nota de fundo — revelação do fecho.
+- **G170** Pincelada dourada sublinhando a palavra de acento — frase da Fabiana.
+- **G171** Cascata de letras com parallax leve — abertura de reel narrado.
+
+Uso: um estilo por vídeo, rotação registrada no POSTADOS junto
+com o G falado; execução segue `motion-design`/`edicao-video`.
+
+## 16. Carrossel que viraliza × que flopa — checklist G172–G175 (método @socialmediadeelite, adaptado 24/12/2026)
+
+Referência: carrossel DhD-64MkWNY, funil de curso descartado.
+Método: título específico com resultado, 6–7 slides, pouco texto,
+isca no final, design sem cara de IA genérica, CTA de uma ação
+só. Na MiMi isso vira checklist de gancho de capa antes de
+publicar, cruzando com o padrão QC adotado em `mimi-criativos`:
+
+- **G172** Título específico com resultado real: "Fixou das 10h às 18h" só com fixação do catálogo.
+- **G173** Uma ideia por slide, texto curto, respiro — capa promete, slide 2 já entrega.
+- **G174** Isca final é conteúdo, não funil: checklist/resumo salvável no último slide, CTA único salvar ou chamar no WhatsApp, nunca "comenta X".
+- **G175** Design com identidade da casa, elementos das notas, nada de visual genérico de IA.
+
+Uso: conferir capa e estrutura de todo carrossel novo contra os
+quatro itens; registrar no POSTADOS.
+
+## 17. Carrossel para quem não segue — G176–G182 (método @renatoduran07, adaptado 24/12/2026)
+
+Referência: carrossel DhT3Y7vIDrM, 7 passos para o carrossel
+chegar em quem não segue. Método adaptado: formato alto
+1080x1350 da casa (ele cita 3:4), capa decisiva com gancho,
+**segundo slide como capa reserva** (quem pula a capa cai numa
+segunda abertura), fluxo simples gancho → tema → mensagem → CTA,
+fecho com uma ação só, recurso visual real da marca e ajustes
+pré-publicação (música sem letra quando couber, localização da
+loja). Número de alcance citado no post é ilustrativo, não entra
+como fato nosso.
+
+- **G176** Capa: gancho de uma frase + produto grande, legível em miniatura.
+- **G177** Slide 2 capa reserva: segunda frase forte para quem deslizou sem parar.
+- **G178** Fluxo visível: capa promete, meio entrega, fecho pede uma ação só.
+- **G179** CTA único por peça: salvar, compartilhar ou chamar no WhatsApp, nunca os três.
+- **G180** Foto real da marca em cena, nada de banco genérico.
+- **G181** Música sem letra em carrossel de clima, quando a peça pedir.
+- **G182** Localização marcada quando for peça de loja/bairro.
+
+## 18. Gancho visual de data — G183–G186 (método @spotdesignn, adaptado 24/12/2026)
+
+Referência: carrossel DhTwh7wICKI, animações 3D de Natal/Ano
+Novo feitas em código, funil "comenta PACK" descartado. Método:
+a data vira o gancho visual, objeto sazonal em movimento nos
+primeiros segundos segura quem passa. Na MiMi, com QC: objeto de
+data nunca substitui o frasco real, entra como elemento de cena
+junto das notas, movimento suave sem balanço, Python-first.
+
+- **G183** Bola de Natal que se monta e revela o perfume — dezembro.
+- **G184** Contagem regressiva líquida para a virada com o frasco ao lado — 31/12.
+- **G185** Caixa de presente que abre e sai o cheiro em partículas douradas — presenteável.
+- **G186** Árvore montada pelos elementos das notas do perfume — nota vira enfeite.
+
+Uso: peças de data comemorativa, gancho visual + gancho falado
+do banco; registrar G+slot no POSTADOS.
