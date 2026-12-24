@@ -551,3 +551,60 @@ junto das notas, movimento suave sem balanço, Python-first.
 
 Uso: peças de data comemorativa, gancho visual + gancho falado
 do banco; registrar G+slot no POSTADOS.
+
+## 19. Estrutura de 8 blocos do reel — G187–G194 (reel @robin_linkerpro, adaptado 24/12/2026)
+
+Referência: reel De1_SdZt527, áudio extraído e transcrito
+localmente. Estrutura: gancho → lead → corpo → loop aberto →
+corpo → loop aberto → corpo → CTA. O gancho quebra o padrão da
+rolagem, o lead ancora até os 10 segundos, cada corpo entrega um
+valor e cada loop aberto é uma frase de curiosidade que obriga a
+ficar para fechar, igual aos re-ganchos do §9, aqui com posição
+fixa no roteiro. Na MiMi, roteiro de reel narrado e Passos:
+
+- **G187** Gancho: quebra de padrão nos 3s, banco G1–G186.
+- **G188** Lead: promessa do que vem, ancora até 10s ("fica que eu te mostro na pele").
+- **G189** Corpo 1: primeira entrega, nota de topo ou situação.
+- **G190** Loop aberto 1: "mas essa nem é a parte boa" (G114) com entrega marcada.
+- **G191** Corpo 2: segunda entrega, fixação ou técnica.
+- **G192** Loop aberto 2: detalhe retido (G122), fecha no corpo 3.
+- **G193** Corpo 3: fecho da promessa, preço/ml reais se em estoque.
+- **G194** CTA único: salvar, chamar no WhatsApp ou seguir, um só.
+
+Uso: esqueleto padrão de reel narrado novo; loop sem entrega
+marcada não entra.
+
+## 20. Quatro sinais de flop antes de postar — G195–G198 (método @anacabarreto, adaptado 24/12/2026)
+
+Referência: carrossel DhFnRnDjOpC, funil "comenta GANCHO"
+descartado. Checklist de abertura: não começar como se a pessoa
+já conhecesse a Fabiana, dizer rápido o que ela vai ganhar, fato
+antes do contexto, terminar pedindo uma ação.
+
+- **G195** Abertura para quem não conhece: nome do perfume ou situação na primeira frase.
+- **G196** Ganho dito em 3s: o que ela aprende ou sente ficando.
+- **G197** Informação antes do contexto: cheiro/preço/fixação primeiro, história depois.
+- **G198** Fecho com ação pedida: salvar, compartilhar ou chamar, uma só.
+
+Uso: revisão de roteiro/capa antes de renderizar; falhou num
+item, reescreve a abertura.
+
+## 21. Calendário de ganchos por mês — G199–G204 (método @marketingharry, adaptado 24/12/2026)
+
+Referência: carrossel DhPS4scjsrP, 150 ganchos organizados por
+mês de 2027, funil "comment VIRAL" descartado. Método: banco
+planejado por calendário, molde com lacuna e marcação dos
+favoritos; copiar gancho sem entender por que funciona não
+basta. Na MiMi: grade mensal já existe, cada slot nasce com G
+escolhido do banco e mecanismo anotado, rotação sem repetir
+família dois dias seguidos.
+
+- **G199** "Se eu começasse do zero hoje, esse era meu primeiro perfume" — recomeço.
+- **G200** "Parei de [hábito] por 30 dias, olha o que aconteceu com meu cheiro" — experimento com prazo real.
+- **G201** "Como minha cliente fixou o dia todo sem reaplicar" — prova com fato da loja, sem inventar cliente.
+- **G202** "O pior conselho de perfume que eu já segui" — erro confessado.
+- **G203** "O que eu faria com [valor real] na perfumaria hoje" — orçamento real do catálogo.
+- **G204** Favorito do mês marcado no POSTADOS pelo desempenho real, vira molde do mês seguinte.
+
+Uso: planejamento da grade mensal, um G por slot registrado
+antes da produção.
