@@ -100,3 +100,28 @@ Ver também: `skill-master/SKILL.md` (master geral), `master-criacao-imagem/SKIL
 **Erros registrados a evitar:** tratar este sub-master como fonte de regra (fonte é BRAND-CONTEXT + `qc`); ler 13 sub-skills para escrever uma legenda; prometer agendamento de story ou figurinha pela API (400 Meta One / não existe na API); 429 tratado com espera de um dia quando a ordem é ir pelo navegador; retries em publicação.
 
 **Critério de aceite/QC:** pedido roteado para uma skill dona, trio pré-criação conferido, trava de aprovação respeitada e registro em POSTADOS depois. Se o mapa não tem o ramo, o entregável é a linha nova no mapa + a skill dona, não improviso.
+
+## Padrão de postagem aprovado (24/12/2026)
+
+Ordem do dono: "Atualizar a skill com mais esse padrão" — padrão de
+postagem aprovado por ele em 24/12, vale para sequência de stories e
+peças aprovadas no chat:
+
+- **Sequência de stories postada de uma única vez:** a sequência
+  inteira vai ao ar numa tacada só, na ordem, sem fatiar em postagens
+  separadas ao longo do dia.
+- **Sem card de aprovação por story** quando ele já aprovou a peça no
+  chat — a aprovação no chat é a trava cumprida; não gerar card por
+  item. Se a ferramenta exigir aprovação, **atividades agrupadas num
+  lote/card único** (regra 23/12: todas as atividades de uma só vez em
+  um só card), nunca um card por story/arquivo.
+- **Capas adaptadas para story** sem distorcer proporção nem cortar
+  texto/frasco: adaptar com respiro/fundo da cena, conferir legível
+  em 720x1280 antes de postar.
+- **CTA no último story** da sequência (DM/WhatsApp), não repetido em
+  cada story.
+- **Registro em POSTADOS** ao final da sequência (peça, horário,
+  fundo/cor usados na rotação), conferindo anti-duplicidade antes.
+- **Exclusão:** gerados reprovados no QC dele são excluídos por ordem
+  dele; fotos dele, peças já postadas e peças da grade aprovada nunca
+  são excluídas.

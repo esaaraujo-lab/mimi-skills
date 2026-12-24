@@ -321,3 +321,9 @@ acima de qualquer fundo genérico:
   (5 carrosséis, 28 slides, folha de contato e bible na pasta) —
   referência de qualidade aprovada pelo dono em 24/12/2026, ao lado
   das peças J'adore e Chants Tenderina.
+
+- **Postagem e exclusão (24/12/2026):** peça aprovada no chat posta sem
+  card por item; sequência de stories de uma única vez, CTA no último
+  story, registro em POSTADOS — detalhe em `master-instagram` § Padrão
+  de postagem aprovado. Gerado reprovado no QC dele é excluído por
+  ordem dele; foto dele, peça postada e peça da grade nunca.
