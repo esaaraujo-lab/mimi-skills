@@ -36,9 +36,15 @@
 
 - Prove the fix is in the exact artifact the user installs, not only in the main branch or another app. A change merged to main or proven on the web can still be absent from the mobile branch, the release asset or the second repository, so check that the branch and build the user actually downloads contain the change, publish that build for update, and name its version in the ready report. Uniform behavior across every app means each app is checked, not inferred from the one that was fixed first.
 
+- Never let an index or web proof carry the headline for an installed app that predates the fetching fix. When the installed release is older than the change that makes it read fresh data, state the result surface by surface, index yes, web yes, installed app version named and not yet able to see it, and publish the build that closes the gap before claiming the item is in the list or arrives without updating. Guessing that closing and reopening the app will pick it up is not proof, and a caveat under a ready headline does not repair the headline.
+
 - When the user asks to certify a defect will not happen again, add a permanent gate and sweep what is already published. Write a test or check that fails if the same class returns, such as a song pointing at a missing mod or the two machines resolving the same kit, run it over the whole published corpus, fix every hit it finds, and report the gate and the sweep result. Fixing the one reported item is not certification.
 
 - Treat approval of a visual concept as approval to mock it up, not approval of the result. Render the control in place, at real size inside the surface it will live in, and show that image before applying it to the build, because a style that sounds right in words can be rejected on sight once drawn.
+
+- Treat a storyboard as a gate, not as packaging delivered beside the finished video. When the user orders a sequence such as storymodel, then script, then storyboard, then video, show the storymodel and storyboard for the user's eye before rendering the full piece, unless the user explicitly asked for everything together. Bundling them wastes the render on a board the user would have rejected in seconds.
+
+- Run an anti-generic frame check before showing a generated video or creative as ready. Inspect frames for the product grounded with contact shadow instead of floating, light on the product matching the scene, a real textured surface instead of clip art or a gradient, framing that actually changes across shots, type that does not read as a system slide, and a story with a person, a place and a reason the product belongs there. Remake before delivery when any of these fails, and after a rejection list the defects frame by frame before remaking, so the next version answers named defects instead of guessing.
 
 - Prove the proof itself uses the same chain as the product. A render, preview or measurement made with an older engine, a different renderer, or a tool that ignores a processing chunk the app applies is not evidence about what the user will hear or see, so name the engine and every processing stage the proof included, and discard a proof that skipped a stage instead of approving from it.
 
@@ -83,3 +89,7 @@
 - Open `~/workspace/custom-skills/approval_gated_work_proof/SKILL.md` with `muse.read` when the ready claim is a scheduled slot, upload or backup behind an approval card or marker.
 
 - Open `~/workspace/custom-skills/complete_answer_first_time/SKILL.md` with `muse.read` when the deliverable is an explanation, an opinion or a file the user must be able to download.
+
+- Open `~/workspace/custom-skills/mirror_sanitization_check/SKILL.md` with `muse.read` when the ready claim is that a mirrored repository contains only the branch that belongs there.
+
+- Open `~/workspace/custom-skills/edicao-video/SKILL.md` with `muse.read` for the project video method before the anti-generic frame check on a creative.

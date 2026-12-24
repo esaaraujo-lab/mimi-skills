@@ -40,6 +40,10 @@
 
 - Put the facts the user judges by in the delivery message, such as duration, size, what changed and how it was checked. Keep that delivery summary concrete and short when the file itself is the deliverable, and keep the complete in-chat report when the report is the deliverable.
 
+- Give every named repository, resource or page the user may open as a plain copyable URL in the same message that names it, one URL per named item. A name alone, a markdown label or a card the user cannot copy from forces a chase for the link, and when a card or link fails to open, answer with the bare URL in a code block at once instead of sending another card.
+
+- Deliver the named file before the side work it spawns. When a track, video or document request expands into skills, kits, mirrors or reorganization, those fronts run after or beside the deliverable and never queue ahead of it, and a status answer attaches the current preview or storyboard when one exists instead of promising to show it when everything closes.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.

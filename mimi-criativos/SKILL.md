@@ -96,7 +96,7 @@ O repertório viral vivo está na skill `viral-mundial` (não nesta skill). O CT
 J'adore (Brand Collection No. 007, 25ml, R$70 — conferir catálogo antes de reusar preço): frasco na pedra bege, pêra e jasmim, "O cheiro suave que abraça e fica" é a régua de qualidade. Para outro perfume, manter o nível (frasco inteiro e legível, cena integrada, luz suave) e trocar padrão visual, gancho, cores e CTA — repetir a cena do J'adore reprova por anti-repetição.
 
 ### Erros a evitar (registrados)
-- Colagem: foto colada em fundo, sobre blur dela mesma ou menor sobre bege liso (Regra nº 2).
+- Colagem: foto colada em fundo, sobre blur dela mesma ou menor sobre bege liso (Regra nº 2). **Retângulo de foto sobre fundo sólido = colagem reprovada** (lição 24/12/2026, pack Sapatinho bc-124: foto retangular sobre cor sólida com faixa de texto embaixo foi reprovada pelo dono — "a imagem parece colada"). Correto: a imagem se funde ao ambiente — usar a própria cena da foto real como ambiente do slide inteiro (sangria total ou textura da cena estendida a partir das bordas reais da foto), bordas da foto dissolvendo no ambiente, queda de luz/vinheta e grade único unificando, texto sobre respiro do ambiente ou degradê de luz integrado, nunca faixa sólida separada.
 - Movimento: balanço, tremor, vai-e-vem lateral (Regra nº 4; 0,75x). Exceção nomeada: Girl Zoom In — zoom suave e contínuo nos detalhes/notas, só nesse formato (`regras-de-ouro` §7); não estender a outros vídeos por analogia.
 - Nome de marca designer, CTA "comenta X", preço de esgotado, nota inventada (7 produtos do catálogo não têm notas — copy deles é sensação/ocasião, ver `catalogo-perfumes`).
 - Reaproveitar série/formato postado como "novo" sem trocar textos, ganchos, cores e CTAs.
@@ -257,3 +257,37 @@ Método, não código (relatório: `~/workspace/your_files/comparacao-cine-studi
 - **Gates derivados dos dados:** checklist da grade deriva do estado real
   (marker, mídia, legenda, estoque) em vez de lista manual — slot só
   avança com gate verde, como no fluxo Write→Breakdown→Visualize→Plan.
+
+## Padrão visual MiMi — elementos das notas em cena (24/12/2026)
+
+Extraído do feed @maison.demimi (18 posts recentes analisados 24/12) e das
+peças padrão J'adore (No. 007) e Chants Tenderina. Ordem do dono: "Cada
+elemento das imagens deve ter os elementos das notas dos perfumes, padrão
+jadore chants Tenderina."
+
+- **Todo elemento de cena é uma nota do catálogo.** Nada decorativo sem
+  nota: J'adore tem pera à direita e jasmim branco à esquerda porque são
+  notas; Chants Tenderina tem pétalas/rosa/jasmim na base; Gossip Man tem
+  laranja fatiada (mandarina); Olympéa tem jasmim na base. Antes de montar
+  a cena, listar as notas do CATALOGO.json e mapear cada elemento a uma
+  nota (topo/corpo/fundo). Elemento sem nota correspondente sai da cena.
+- **Composição:** frasco (e caixa quando houver) centrado ou em terço,
+  pousado sobre pedra/superfície clara, elementos das notas na base, dos
+  lados e na frente, sem cobrir o frasco. Respiro grande acima do produto
+  para o título. Cena clara marfim/bege quente, luz suave de janela da
+  esquerda, sombra macia coerente, fundo liso com leve textura.
+- **Tipografia:** título serifado grande no respiro superior (nome ou
+  frase curta), frase em itálica serifada no rodapé sobre queda de luz,
+  "MAISON de MiMi" em caixa-alta espaçada abaixo. Sem sans bold gritando,
+  sem texto sobre o frasco, sem faixa sólida separada da cena.
+- **Produto exatamente igual:** cena gerada/editada a partir da foto real,
+  frasco/caixa/rótulo/cor conferidos contra a foto; texto da caixa
+  garbled = cena reprovada, regenerar sem caixa ou descartar. Recorte que
+  lava a cor do produto (rembg) não serve para esse padrão.
+- **Variação sem repetir o visual (Regra nº 1):** padrão é qualidade, não
+  template — variar paleta do fundo (marfim, ameixa noite, rosa claro),
+  posição dos elementos das notas e frase; nunca copiar a cena do J'adore
+  (pera+jasmim+pedra bege) para outro perfume cujas notas são outras.
+- Exemplo aplicado: pack Sapatinho Good Girl Glitter bc-124 (24/12):
+  amêndoa+café à esquerda/frente, jasmim sambac+tuberosa à direita,
+  cacau+tonka na frente, três cenas (clara, floral, noite ameixa).

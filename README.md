@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (94 skills)
+## Índice por ramo (95 skills)
 
 ### Regras e fundação
 
@@ -128,6 +128,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 - **[approval_gated_work_proof](approval_gated_work_proof/)**
 - **[complete_answer_first_time](complete_answer_first_time/)**
+- **[mirror_sanitization_check](mirror_sanitization_check/)**
 - **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
 - **[proof_before_ready](proof_before_ready/)**
 

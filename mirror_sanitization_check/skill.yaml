@@ -1,0 +1,23 @@
+name: mirror_sanitization_check
+title: Mirror Sanitization Check
+description: Use before mirroring skills, scripts or project files to a public, private or shared repository, so only the branch that belongs there is published, name and other-project markers are searched in contents and file names, and the destination head is verified after the push.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 9aebe162
+  - 6c9012f7
+  - db6765d2
+  - fcac1712
+  - b8441be1
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the window, no mirror publication carries the other branch folders, the user name or excluded private material into a destination where they do not belong, every sync report shows the folder list and marker hit counts for the staged tree and for the destination head after publishing, and any material left in earlier history is stated plainly instead of the mirror being called clean.
+    window_days: 14
+  needs_review: false
+  rationale: 'A public skills mirror leaked the other project branch on 2026-12-15 and the leak recurred when the user ordered a review removing every mention of his name on 2026-12-23 (9aebe162). The review found other-branch production folders and his name across many files in the public repository, the cleanup then needed a further publication removing the folders that remained (fcac1712) and putting the other branch skills in their own repository (b8441be1), while the user also ordered all activities in one card (6c9012f7) and asked to use the GitHub command line instead of cards (db6765d2). Existing backup rules say what to mirror but no skill teaches checking the staged tree folder by folder and marker by marker, verifying the destination head after the push, or stating that a clean head leaves earlier history readable. This skill is that counterfactual.'
+  review_after: '2027-01-07T03:00:00.000000+00:00'
+  reviewed_at: '2026-12-24T02:11:00.000000+00:00'
+  run_id: sirun_1798078270757
