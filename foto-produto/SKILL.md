@@ -111,3 +111,6 @@ Qaed Al Fursan (R$260, 90ml — conferir catálogo): hero da foto real sustenta 
 
 ### Aceite
 Conjunto apresentável como a página que preenche, nenhum "manter" falhando fidelidade, custo e desbloqueios nomeados.
+
+### Padrão visual adotado (24/12/2026)
+Foto de produto segue o padrão oficial em `mimi-criativos` § Padrão visual MiMi / Padrão ADOTADO: elementos de cena só das notas do catálogo, frasco pousado em superfície clara, imagem fundida ao ambiente, proporção preservada, fundos e cores alternados entre peças, texto sempre visível com teste de legibilidade. Exemplo aprovado: pack Sapatinho bc-124 no QC.

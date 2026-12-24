@@ -123,3 +123,6 @@ Bareeq tem 3 slides no QC (falta causa): entregar 3 sinalizando ou produzir a ca
 
 ### Aceite
 4 slides completos ou lacuna declarada, dados do catálogo, QC 0 falhas, legenda voz Fabiana + 4 links.
+
+### Padrão visual adotado (24/12/2026)
+Slides seguem o padrão oficial em `mimi-criativos` § Padrão ADOTADO: elementos das notas em cena, fundido ao ambiente, fundo/cor alternando a cada slide (nunca repetir consecutivo, registrar no POSTADOS), texto sempre visível. Exemplo aprovado: pack Sapatinho bc-124, carrossel 01-v5.

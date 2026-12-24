@@ -124,3 +124,6 @@ texto copiado:
 0–4), `catalogo-perfumes` (dado do perfume, sempre),
 `mimi-criativos` § Storymodel e storyboard profissional (23/12/2026:
 fontes GH auditadas, método pessoa/produto/objeto e checklist QC).
+
+### Padrão visual adotado (24/12/2026)
+Storymodel/bible já nasce no padrão oficial de `mimi-criativos` § Padrão ADOTADO: mapear cada elemento de cena a uma nota do catálogo, declarar fundo/cor da peça na rotação (sem repetir o anterior) e área de texto legível fora do frasco. Exemplo aprovado: bible do pack Sapatinho bc-124.

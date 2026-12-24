@@ -111,3 +111,6 @@ slot (capa → slides → CTA, objetivo A/B/C, gancho G#) aprovado em lote
 antes de gerar, hero conferida antes do resto do formato, `qc_check.py`
 0 falhas por peça e registro de tempo/QC de primeira/rodadas no CSV.
 Peça errada descarta só ela; correção mexe numa variável por vez.
+
+### Padrão visual adotado (24/12/2026)
+Toda rota de imagem entrega no padrão oficial de `mimi-criativos` § Padrão ADOTADO (notas em cena, fusão ao ambiente, proporção, fundos/cores alternados, texto sempre visível, metadata MiMi); QC reprova fora dele. Exemplo aprovado: pack Sapatinho bc-124.

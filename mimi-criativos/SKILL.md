@@ -291,3 +291,33 @@ jadore chants Tenderina."
 - Exemplo aplicado: pack Sapatinho Good Girl Glitter bc-124 (24/12):
   amêndoa+café à esquerda/frente, jasmim sambac+tuberosa à direita,
   cacau+tonka na frente, três cenas (clara, floral, noite ameixa).
+
+### Padrão ADOTADO (aprovação do dono, 24/12/2026 12:17)
+
+O dono aprovou o pack refeito ("Agora as imagens ficaram lindas, adota
+esse padrão, coloca nas skills, alternando fundos e cores e texto sempre
+visível"). Este padrão passa a ser o padrão oficial de imagem da MiMi,
+acima de qualquer fundo genérico:
+
+- **Imagem fundida ao ambiente (Regra nº 2):** o perfume se funde à
+  cena; retângulo de foto sobre fundo sólido, foto sobre cópia borrada
+  de si mesma e faixa sólida separada são colagem reprovada. Proporção
+  original da foto sempre preservada (nunca esticar eixo; caixa achatada
+  reprova) e metadata MiMi em toda imagem (Regra nº 3).
+- **Alternar fundos e cores:** entre peças e entre slides, nunca
+  repetir fundo nem cor consecutivos — rotação de fundos (marfim,
+  ameixa noite, rosa claro, tijolo quente, marinho etc.) e paletas
+  60-30-10 registrada no POSTADOS junto do formato, como as paletas.
+  Dentro de um carrossel, cada slide muda fundo/cor mantendo a cena
+  das notas coerente.
+- **Texto sempre visível:** contraste garantido sobre qualquer fundo
+  (queda de luz integrada, cor de texto escolhida pelo fundo, sombra
+  suave quando precisar), teste de legibilidade no QC antes de
+  entregar — ler cada slide em tamanho de celular; texto ilegível ou
+  sobre área ocupada do frasco/rosto reprova a peça, corrige-se o
+  fundo/posição, nunca se entrega assim.
+- **Exemplo aprovado do padrão:** pack Sapatinho Good Girl Glitter
+  bc-124 em `~/workspace/qc/gerados/pack-carrosseis-teste-24-12/sapatinho-good-girl-glitter/`
+  (5 carrosséis, 28 slides, folha de contato e bible na pasta) —
+  referência de qualidade aprovada pelo dono em 24/12/2026, ao lado
+  das peças J'adore e Chants Tenderina.
