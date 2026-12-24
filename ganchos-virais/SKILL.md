@@ -387,3 +387,34 @@ inventado; contraste é preço, ml, fixação ou estoque verdadeiros.
 Uso: abertura de Passos/reel narrado/carrossel; montar as 4
 peças antes de escrever, se faltar contraste o gancho não sai.
 Registrar G+slot no POSTADOS.
+
+## 11. Gancho triplo — G134–G141 (método @g4.business, adaptado 24/12/2026)
+
+Referência: carrossel Dgf1J5vlWst do G4, "framework do gancho
+triplo", funil de programa presencial descartado. Método, não
+cópia: abertura em três tempos nos primeiros segundos —
+**contexto** (dizer o tema de cara, a pessoa sabe se é para ela),
+**curiosidade** (surpresa, dor ou prova que prende) e **virada de
+expectativa** (quebrar o rumo esperado e redirecionar a atenção).
+Diferença para o §10: lá o gancho é uma frase com 4 peças; aqui é
+sequência de três batidas, serve quando a abertura precisa situar
+antes de provocar. Na MiMi: voz da Fabiana, contexto é a situação
+real dela, curiosidade nasce de nota/preço/fixação do catálogo,
+virada entrega no corpo da peça — honestidade igual ao §9, sem
+entrega vira clickbait.
+
+| # | Três batidas (Fabiana) | Uso |
+|---|---|---|
+| G134 | "Perfume pra noite. / O meu custou menos que o jantar. / E quem perguntou foi o garçom" | Reel narrado; preço real conferido |
+| G135 | "Cheiro de mulher rica. / Sem frasco de grife. / O segredo tá na nota de fundo" | Árabe 100ml; nota real revelada |
+| G136 | "Você borrifa de manhã. / Às seis ainda tá lá. / E eu só uso duas borrifadas" | Fixação do catálogo; Passos |
+| G137 | "Perfume doce enjoa, né? / Esse aqui não. / Porque o fundo é madeira, não açúcar" | Quebra de objeção; notas reais |
+| G138 | "Só tem um no estoque. / Eu podia guardar pra mim. / Mas vou te mostrar antes de acabar" | Escassez só qty real do dia |
+| G139 | "Cheguei na festa. / Ninguém viu meu vestido. / Todo mundo perguntou do cheiro" | História; projeção sem inventar número |
+| G140 | "Perfume de bolsa, 25ml. / Cabe no bolso da calça. / E fixa igual ao grande" | Contraste ml real; carrossel |
+| G141 | "Eu errava a borrifada. / Achava que era o perfume. / Era onde eu passava" | Técnica; Passos da Moça |
+
+Uso: uma batida por segundo nos 3 primeiros segundos do reel, ou
+três slides de abertura do carrossel; contexto nunca genérico
+("dica de perfume" não é contexto, situação é). Registrar G+slot
+no POSTADOS, rotação do §5 vale igual.
