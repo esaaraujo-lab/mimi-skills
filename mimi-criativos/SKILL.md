@@ -234,6 +234,16 @@ nossas palavras/código e publicadas sob MIT nosso:
 `character-sheet-mimi`. Originais seguem uso local apenas, sem
 cópia de texto/prompt/código.
 
+**Quando usar cada uma (ramo criativos/vídeo, 23/12/2026):**
+produção da loja = sempre a nossa MIT (9:16, foto real, QC 0–4);
+original externa = só consulta técnica local, nunca publicar/
+espelhar (sem licença na origem). Pares: `cinema-dna-mimi` ↔
+`cinema-dna-21x9x3` (ficha de linguagem × direção 21:9/tríptico),
+`character-sheet-mimi` ↔ `muse-character-sheet` (prancha Pillow ×
+node ComfyUI 5 poses), `storyboard-video-ia-mimi` ↔
+`seedance-storyboard-generator` (storyboard still-first × roteiro/
+assets Seedance 2.0).
+
 ## Método cine-studio incorporado (23/12/2026, comparação sankar2389/cine-studio MIT)
 
 Método, não código (relatório: `~/workspace/your_files/comparacao-cine-studio-2026-12-23.md`):

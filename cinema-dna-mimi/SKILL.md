@@ -42,3 +42,7 @@ nascerem da mesma família — o antídoto do vídeo genérico.
    de luz/cor/composição reprova o plano, refaz só ele.
 4. Série (Passos, boa noite) guarda a ficha e gira paleta/ritmo
    sem repetir duas edições seguidas.
+
+## Ver também — quando usar cada uma
+- **Esta (`cinema-dna-mimi`, nossa, MIT):** rota oficial MiMi — ficha de linguagem 9:16 antes de gerar peça da loja.
+- **`cinema-dna-21x9x3` (externa original, sem licença no repo de origem):** só referência técnica local (stills/trípticos 21:9, template chinês); nunca copiar texto/prompt nem publicar. Ver `../cinema-dna-21x9x3/LEIA-ME.md`.

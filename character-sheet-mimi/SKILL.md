@@ -41,3 +41,7 @@ modelo baixado: prancha montada em Python (Pillow) de fotos reais.
 monta a grade numerada com Pillow, painéis quadrados, fundo
 neutro, número no canto. Rótulos por arquivo opcional via
 `--rotulos "frente,3/4,perfil"`.
+
+## Ver também — quando usar cada uma
+- **Esta (`character-sheet-mimi`, nossa, MIT):** rota oficial MiMi — prancha Pillow de fotos reais, sem ComfyUI/GPU.
+- **`muse-character-sheet` (externa original, sem licença no repo de origem):** só referência técnica local do node ComfyUI 5 poses; modelos/LoRAs só com ordem do dono, nunca publicar. Ver `../muse-character-sheet/LEIA-ME.md`.

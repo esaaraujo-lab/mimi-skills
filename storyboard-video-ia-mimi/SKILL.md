@@ -42,3 +42,7 @@ designer.
 `scripts/ficha_storyboard.py roteiro.json` gera a ficha .md dos
 painéis a partir de lista de cenas (tempo, câmera, ação, texto,
 áudio, transição), validando soma dos tempos.
+
+## Ver também — quando usar cada uma
+- **Esta (`storyboard-video-ia-mimi`, nossa, MIT):** rota oficial MiMi — storyboard 9:16 still-first com QC 0–4.
+- **`seedance-storyboard-generator` (externa original, sem licença no repo de origem):** só referência técnica local p/ Seedance 2.0 (roteiro/assets/episódios); nunca copiar prompt nem publicar. Ver `../seedance-storyboard-generator/LEIA-ME.md`.

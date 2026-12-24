@@ -1,6 +1,6 @@
 # SKILL MASTER — MAISON de MiMi
 
-**Leia este arquivo primeiro. Ele é o mapa ramificado das 92 skills MiMi/transversais (incl. este master; sistema todo: 166 = 92 MiMi + 72 Reborn + 2 masters do Reborn, contagem conferida no disco em 13/12/2026, revisão de skills) — 1 linha por skill, com o caminho e quando usar. Depois daqui, leia SÓ a skill do que você vai fazer. Não leia o arquivo inteiro de cada skill toda vez.**
+**Leia este arquivo primeiro. Ele é o mapa ramificado das 95 skills MiMi (incl. este master; sistema todo: 213 = 95 MiMi + 112 Reborn + 6 transversais, contagem conferida no disco em 23/12/2026, reorganização Frente 1) — 1 linha por skill, com o caminho e quando usar. Depois daqui, leia SÓ a skill do que você vai fazer. Não leia o arquivo inteiro de cada skill toda vez.**
 
 - Criada em 05/12/2026, a pedido do dono ("uma skill master que aponte para as demais").
 - Regra de manutenção: quando uma skill nova nascer ou um tipo novo entrar no roll, acrescente 1 linha aqui (não reescreva o mapa).
@@ -38,7 +38,7 @@
 - **plano-postagem** — `custom-skills/plano-postagem/SKILL.md` — melhores horários por tipo/dia + grade semanal modelo. Usar: antes de agendar.
 - **Grades** — `~/workspace/goals/postagens-di-rias-mimi-bom-dia-stories-e-boa-noite/files/PLANO-MENSAL-DEZEMBRO-2026.md` (dezembro: 279 slots + 15 extras) + `PLANO-MENSAL-JANEIRO-2027.md` (aprovada 02/12). Usar: para saber o slot do dia.
 
-### 2 — Tipos de postagem (o roll; 1–45)
+### 2 — Tipos de postagem (o roll; 1–47)
 
 **Carrossel por perfume**
 - **1 · carrossel-perfume-v5** — `custom-skills/carrossel-perfume-v5/SKILL.md` — carrossel 1080x1350, 4 slides (capa/notas/detalhe/causa), padrão J'adore, da foto real. Usar: carrossel de feed de um perfume.
@@ -79,6 +79,10 @@
 - **7 · gta-cinematico** — `custom-skills/gta-cinematico/SKILL.md` — universo GTA "The Luxury Experience" (carrossel, storyboard, clipes, filme em 10 batidas). Usar: peça nova do universo ou conferir o que de fato chegou.
 - **legendas-instagram** — `custom-skills/legendas-instagram/SKILL.md` — sistema de texto legível (.ass + texto desenhado: tamanhos mínimos, fontes, contraste, posição). Usar: qualquer texto sobre vídeo/quadro.
 - **reels-cortes-legendas** — `custom-skills/reels-cortes-legendas/SKILL.md` — cortes verticais 9:16 a partir de vídeo longo: transcrição local faster-whisper, pontuação de trechos, reframe, legendas no padrão MiMi, exportação por plataforma; setup opt-in, não rodado. Usar: transformar vídeo longo em reels/cortes.
+- **storyboard-video-ia-mimi** — `custom-skills/storyboard-video-ia-mimi/SKILL.md` — storyboard vídeo IA nosso (MIT, still-first, QC 0–4). Usar: planejar qualquer reel gerado. Referência externa local: `seedance-storyboard-generator` (original sem licença, só consulta, nunca publicar).
+- **cinema-dna-mimi** — `custom-skills/cinema-dna-mimi/SKILL.md` — ficha de linguagem cinematográfica nossa (MIT, 9:16). Usar: declarar luz/cor/lente/ritmo antes de gerar. Referência externa local: `cinema-dna-21x9x3` (original sem licença, só consulta).
+- **character-sheet-mimi** — `custom-skills/character-sheet-mimi/SKILL.md` — folha de personagem/produto nossa (MIT, Pillow, foto real). Usar: travar identidade Fabiana/frasco. Referência externa local: `muse-character-sheet` (node ComfyUI original sem licença, só consulta).
+- **47 · Passos da Moça dos Perfumes** — spec em `edicao-video` (reel semanal quarta 19:20, aprovado 20/12). Usar: edição semanal tipo 47.
 - **edicao-video** — `custom-skills/edicao-video/SKILL.md` — montagem multi-clipes → reel e montagem de produto com espinha de vendas (gancho → dor → demo → prova → CTA), exportação ffmpeg; só o método do OpenChatCut, app NÃO instalado nem usado. Usar: montar vídeo a partir de vários clipes ou transformar material de produto em vídeo que vende.
 
 **Novos formatos (diversificação)**
@@ -123,6 +127,7 @@
 - **funil-comentario-dm** — `custom-skills/funil-comentario-dm/SKILL.md` — funil palavra-chave→DM, fechamento na DM, sorteio, collab (automação Fliqr não instalada). Usar: converter comentário em venda.
 - **busca-imagens-banco** — `custom-skills/busca-imagens-banco/SKILL.md` — busca em bancos de imagem por semelhança/marca (Openverse/Wikimedia sem chave; Pexels/Pixabay/Unsplash com chave própria) para fundo, cena, prop, textura e referência de estudo. Usar: quando a peça precisa de fundo/cena novo — foto de banco nunca substitui o frasco (Regra 0).
 - **comandos-muse-mimi** — `custom-skills/comandos-muse-mimi/SKILL.md` — 120 comandos prontos para colar no Muse, reescritos para a MiMi: Posicionamento 01–25, Conteúdo 26–50, Alcance 51–75, Vender no Insta 76–100, Recomendação 101–107, Atalhos de crescimento 108–114, Muse estrategista 115–120. Usar: ideia, roteiro, legenda, DM ou plano semanal via Muse, sem sair das regras.
+- **gerador-cpu-sem-gpu** — `custom-skills/gerador-cpu-sem-gpu/SKILL.md` — gerador procedural CPU imagem/vídeo (nunca substitui foto real/QC). Usar: fundo/motion sem GPU.
 - **analytics-perfil** — `custom-skills/analytics-perfil/SKILL.md` — framework METER, corte de vanity metrics, relatório com 3 recomendações. Usar: medir o perfil e decidir o próximo passo.
 
 ### 4 — Operação (quando cada coisa acontece)
@@ -133,7 +138,7 @@
 
 ### 5 — Reborn 338 (fica no chat do Reborn — NADA de Reborn roda aqui)
 
-- **skill-master-reborn** — `custom-skills/skill-master-reborn/SKILL.md` — **master do Reborn 338**; o mapa completo das 74 skills do ramo Reborn (72 + este master + master de desenvolvimento) vive lá, no chat do Reborn. Usar: só como ponteiro — qualquer trabalho Reborn vai para o chat do Reborn.
+- **skill-master-reborn** — `custom-skills/skill-master-reborn/SKILL.md` — **master do Reborn 338**; o mapa completo das 112 skills do ramo Reborn (incl. este master + master de desenvolvimento) vive lá, no chat do Reborn. Usar: só como ponteiro — qualquer trabalho Reborn vai para o chat do Reborn.
 
 ### 6 — Ferramentas externas adaptadas (09/12/2026 — ramo novo)
 
@@ -164,4 +169,4 @@
 
 ## 7 — Separação MiMi × Reborn: vista por projeto (13/12/2026)
 
-Vista física por projeto em `~/workspace/skills-por-projeto/{mimi,reborn,transversais}/` (symlinks para `../../custom-skills/<skill>`; gerar/conferir: `python3 ~/workspace/tools/skills-por-projeto/gerar_vista.py [--check]` — falha se skill atual não estiver classificada no mapa embutido). Contagens em 15/12/2026: **172 skills = 90 MiMi + 80 Reborn (incl. `skill-master-reborn` e `skill-master-desenvolvimento`) + 2 transversais** (`conselho-decisao`, `named_step_authorization` — ponteiro nos dois masters, moram em `transversais/` na vista). **Regra: a raiz plana `~/workspace/custom-skills/<skill>/SKILL.md` é o contrato de descoberta do runtime — NÃO mover pastas para subpastas por projeto** (quebraria descoberta, ~425 referências, 12 crons e os syncs; auditoria em `~/workspace/proactivity/separacao-skills-2026-12-13/`). A vista é só navegação: editar por ela edita a original; apagar a vista não apaga skill nenhuma.
+Vista física por projeto em `~/workspace/skills-por-projeto/{mimi,reborn,transversais}/` (symlinks para `../../custom-skills/<skill>`; gerar/conferir: `python3 ~/workspace/tools/skills-por-projeto/gerar_vista.py [--check]` — falha se skill atual não estiver classificada no mapa embutido). Contagens em 23/12/2026: **213 skills = 95 MiMi + 112 Reborn (incl. `skill-master-reborn` e `skill-master-desenvolvimento`) + 6 transversais** (moram em `transversais/` na vista). **Regra: a raiz plana `~/workspace/custom-skills/<skill>/SKILL.md` é o contrato de descoberta do runtime — NÃO mover pastas para subpastas por projeto** (quebraria descoberta, ~425 referências, 12 crons e os syncs; auditoria em `~/workspace/proactivity/separacao-skills-2026-12-13/`). A vista é só navegação: editar por ela edita a original; apagar a vista não apaga skill nenhuma.

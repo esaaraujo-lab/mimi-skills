@@ -93,6 +93,11 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[stop-motion](stop-motion/)** — Stop motion da MAISON de MiMi — GIFs animados e MP4 a partir da foto real do produto: UMA foto base, filme DINÂMICO (movimento global definido no roteiro, numa direção só, sem balanço) ou ANIMAÇÃO (os elementos dentro do quadro se mexem — frasco/caixa como camadas, spray, pétalas — quadro parado), texto que muda por cena, gerados com Pillow e montados com ffmpeg.
 - **[video-remotion](video-remotion/)** — Vídeo programático com Remotion para reels da MAISON de MiMi — criar e renderizar reels 9:16 a partir da foto real do produto e dos dados do catálogo, com legendas animadas, templates por perfume e movimento dentro da Regra 4 (sem balanço/tremor). Use quando o dono pedir um reel gerado por código, um template de reel reutilizável por perfume, legendas animadas ou renderização programática de vídeo. Não gera foto de perfume (Python-first continua valendo para imagem) e não substitui as rotas ffmpeg/stop-motion já existentes — complementa-as.
 - **[motion-design](motion-design/)** — Princípios de motion design aplicados às peças da MAISON de MiMi — timing, easing, coreografia, personalidade de movimento e os 12 princípios Disney adaptados, para reels, stories, carrosséis e a landing da loja. Define a identidade de movimento Premium da marca. Use quando planejar ou revisar qualquer animação da MiMi, antes de executar em video-remotion, animacao-gsap, stop-motion ou blender-3d. Não usa o Creator MCP remoto nem gera arquivo renderizado — só princípios e decisão.
+- **[storyboard-video-ia-mimi](storyboard-video-ia-mimi/)** — Storyboard para vídeo gerado por IA na MAISON de MiMi — do roteiro à prancha de painéis com tempo, câmera, ação, texto em tela e transição, aprovada em still antes de gerar. Reescrita clean-room nossa, licença MIT, 23/12/2026.
+- **[cinema-dna-mimi](cinema-dna-mimi/)** — Ficha de linguagem cinematográfica da MAISON de MiMi — luz, cor, lente, composição e ritmo declarados antes de gerar imagem/vídeo, adaptada ao 9:16 vertical. Reescrita clean-room nossa, licença MIT, 23/12/2026.
+- **[character-sheet-mimi](character-sheet-mimi/)** — Folha de personagem e produto com identidade travada para a MAISON de MiMi — grade de ângulos/expressões da Fabiana e do frasco a partir de foto real, sem ComfyUI nem modelo pesado. Reescrita clean-room nossa, licença MIT, 23/12/2026.
+- **[storymodel](storymodel/)** — Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do dono, com método externo auditado.
+- **[gerador-cpu-sem-gpu](gerador-cpu-sem-gpu/)** — Gerar imagens e vídeos procedurais 100% CPU com Python (numpy+Pillow+ffmpeg), sem GPU/rede/chave/modelo. Use para fundos, posters, loops, capas e motion determinístico; foto real de produto continua na imagem-python/QC.
 
 ### Copy, marketing e vendas
 
@@ -122,14 +127,9 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 ### Outras
 
 - **[approval_gated_work_proof](approval_gated_work_proof/)**
-- **[character-sheet-mimi](character-sheet-mimi/)** — Folha de personagem e produto com identidade travada para a MAISON de MiMi — grade de ângulos/expressões da Fabiana e do frasco a partir de foto real, sem ComfyUI nem modelo pesado. Reescrita clean-room nossa, licença MIT, 23/12/2026.
-- **[cinema-dna-mimi](cinema-dna-mimi/)** — Ficha de linguagem cinematográfica da MAISON de MiMi — luz, cor, lente, composição e ritmo declarados antes de gerar imagem/vídeo, adaptada ao 9:16 vertical. Reescrita clean-room nossa, licença MIT, 23/12/2026.
 - **[complete_answer_first_time](complete_answer_first_time/)**
-- **[gerador-cpu-sem-gpu](gerador-cpu-sem-gpu/)** — Gerar imagens e vídeos procedurais 100% CPU com Python (numpy+Pillow+ffmpeg), sem GPU/rede/chave/modelo. Use para fundos, posters, loops, capas e motion determinístico; foto real de produto continua na imagem-python/QC.
 - **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
 - **[proof_before_ready](proof_before_ready/)**
-- **[storyboard-video-ia-mimi](storyboard-video-ia-mimi/)** — Storyboard para vídeo gerado por IA na MAISON de MiMi — do roteiro à prancha de painéis com tempo, câmera, ação, texto em tela e transição, aprovada em still antes de gerar. Reescrita clean-room nossa, licença MIT, 23/12/2026.
-- **[storymodel](storymodel/)** — Prancha storymodel/storyboard da Fabiana — folha de referência de identidade (20 cenas, ângulos, expressões, figurino, luz) para gerar imagem/vídeo mantendo o rosto e o corpo dela, e storyboard de cenas antes do reel/filme. Criada 13/12/2026 por ordem do dono, com método externo auditado.
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.
 

@@ -65,6 +65,9 @@ description: Sub-master do ramo criação de imagem da MAISON de MiMi — mapa r
 - **edicao-video** — montagem multi-clipes → reel e montagem de produto com espinha de vendas (gancho → dor → demo → prova → CTA); só o método do OpenChatCut, app não instalado.
 - **stop-motion** — filme/animação a partir de UMA foto base.
 - **gta-cinematico** — universo GTA "The Luxury Experience".
+- **storyboard-video-ia-mimi** (nossa, MIT) — storyboard still-first; ref. externa local `seedance-storyboard-generator` (sem licença, só consulta).
+- **cinema-dna-mimi** (nossa, MIT) — ficha de linguagem 9:16; ref. externa local `cinema-dna-21x9x3` (sem licença, só consulta).
+- **character-sheet-mimi** (nossa, MIT) — folha identidade Pillow/foto real; ref. externa local `muse-character-sheet` (ComfyUI, sem licença, só consulta).
 
 Ver também: `skill-master/SKILL.md` (master geral), `master-instagram/SKILL.md` (sub-master do ramo Instagram), `regras-de-ouro/SKILL.md` (índice de regras).
 
