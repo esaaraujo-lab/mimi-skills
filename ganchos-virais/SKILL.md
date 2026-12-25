@@ -620,4 +620,29 @@ Leitura de insights do @maison.demimi em 24/12/2026 (134 seguidores, amostra e l
 6. **Frase emocional de pertencimento para a amiga** — Tweet Tipo 2, 14–15 Views constantes.
 7. **Verdade ou mentira** — 14 Views, 2 Likes na edição 1.
 
-Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G204 (blocos 11–21, incorporados 24/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
+Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G207 (blocos 11–23, incorporados 24/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
+
+## 23. Capa-definição + só 3 coisas — G205–G207 (método @mercantegi, adaptado 24/12/2026)
+
+Referência: carrossel DgxRBKfJb3m de Giovanna Mercante
+(@mercantegi), 6 slides, lido pela API oficial (legenda) + OCR
+local da capa; slides internos não legíveis pela API, o
+significado das letras do método dela não foi lido e não é
+inventado aqui. Funil "comenta a palavra" da legenda descartado.
+O que a capa ensina e entra adaptado, sem copiar texto:
+
+- **G205** Capa como verbete: palavra do tema definida em uma
+  linha ("fixação, s.f.: o tempo que o cheiro fica na pele")
+  ao lado da promessa curta. Definição ancora quem não conhece
+  o termo, promessa puxa o arrasta.
+- **G206** "Só 3 coisas" como teto declarado: a capa promete
+  número pequeno e fechado de elementos, um por slide, sem
+  lista infinita. Na MiMi: 3 notas, 3 erros, 3 sinais, sempre
+  fato de catálogo.
+- **G207** Metáfora visual única do tema na capa (o anzol do
+  gancho dela vira, aqui, elemento da nota do perfume no
+  padrão adotado) + numeração visível do slide (01/06) e
+  convite de arrastar discreto.
+
+Uso: capa de carrossel educativo (curiosidades, verdade ou
+mentira); definição nunca inventa termo, nota só do catálogo.
