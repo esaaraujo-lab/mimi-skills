@@ -620,7 +620,7 @@ Leitura de insights do @maison.demimi em 24/12/2026 (134 seguidores, amostra e l
 6. **Frase emocional de pertencimento para a amiga** — Tweet Tipo 2, 14–15 Views constantes.
 7. **Verdade ou mentira** — 14 Views, 2 Likes na edição 1.
 
-Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G211 (blocos 11–24, incorporados 24–25/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
+Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G214 (blocos 11–25, incorporados 24–25/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
 
 ## 23. Capa-definição + só 3 coisas — G205–G207 (método @mercantegi, adaptado 24/12/2026)
 
@@ -678,3 +678,27 @@ palavras da casa, sem copiar texto nem desenho:
 Uso: reel educativo de bastidores da Fabiana, estilo cortes
 0,85 com sons alternados; testar um G por vez, registrar no
 POSTADOS. G208–G211 NÃO TESTADOS.
+
+## 25. Lista-stack numerada por categoria — G212–G214 (método @marcolang.com.br, adaptado 25/12/2026)
+
+Referência: reel Df9eiy2SVNF de Marco Lang, 78s, lista de 20
+repositórios de animação em 3 categorias (skills/motores/
+complementos), item numerado 01/20 com benefício em uma frase,
+prova visual por item, CTA de salvar no começo e no fecho.
+Lido pela API oficial (legenda, transcrição, texto de tela).
+Método adaptado, sem copiar texto:
+
+- **G212** Lista-stack da MiMi: "N perfumes que fazem X" em
+  3 categorias reais do catálogo (ex.: calor/ceia/virada),
+  item numerado com progresso visível (01/N), benefício em
+  uma frase, foto real como prova. N e categorias só de fato
+  de catálogo/estoque.
+- **G213** Salvar no começo e no fecho: CTA de salvar entra
+  nos primeiros segundos ("salva pra não esquecer") e volta
+  no fim com o resumo de uma frase; sem funil de palavra.
+- **G214** Fecho-sistema em uma frase: resumir o método em
+  três papéis ("a Fabiana escolhe, a nota confirma, a pele
+  decide") — frase de assinatura reutilizável da série.
+
+Uso: reel educativo/lista estilo cortes 0,85 sons alternados;
+testar um G por vez, registrar POSTADOS. G212–G214 NÃO TESTADOS.

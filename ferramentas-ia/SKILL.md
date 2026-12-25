@@ -601,3 +601,15 @@ Postar/Story; seleção de arquivo é o passo crítico, não abre no
 automático. Senha só pelo cofre no fluxo seguro do navegador da casa,
 nunca em app de terceiro nem em texto. Cliente Linux (instaCache) e
 PWA Chrome removidos no mesmo dia por sem tela/sem rede na VM.
+
+## Candidatos de animação — fila de auditoria (reel @marcolang.com.br, 25/12/2026)
+
+Lista de 20 repositórios de animação auditada como dado, nada
+instalado. Já temos: HyperFrames (render testado), GSAP
+(`animacao-gsap`), Remotion (rota da casa), Lottie (referência).
+Candidatos a auditar um por vez, com licença conferida e ordem
+nomeada antes de instalar: skill que revisa os próprios quadros
+e cria som de transição; skill de corte no ritmo da música
+(beat-sync, casa com cortes 0,85 e sons alternados); princípios
+de animação/câmera em skill (Klik Anim). Método de lista
+incorporado em `ganchos-virais` §25 (G212–G214).
