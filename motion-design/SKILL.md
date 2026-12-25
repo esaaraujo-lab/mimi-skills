@@ -285,3 +285,19 @@ colado) e Regra 4 (contínuo, uma direção, 0,75x):
 
 Uso: escolher UMA por peça, registrar no storyboard do lote
 (`edicao-video` §6) e no POSTADOS; não empilhar as seis.
+
+## Corte rápido dinâmico — estilo Khamrah v3 aprovado (25/12/2026 13:15)
+
+Faceta de movimento da aprovação registrada em `edicao-video`
+(§ Estilo Khamrah v3) — aqui só o que é motion, sem duplicar:
+
+- **Corte seco rápido é permitido e aprovado:** a dinâmica vem do
+  ritmo dos cortes casados com a narrativa (virada de fala/beat), não
+  de mexer o quadro. Isso não revoga a Regra nº 4 (§9): dentro de
+  cada plano, movimento contínuo numa direção só, sem balanço,
+  vai-e-vem, tremor ou zoom-out; o corte troca o plano, não reinicia
+  um balanço.
+- **Som marca a transição:** whoosh/sweep/pop aprovados da pasta
+  `sons-mimi` pontuam o corte (registro dono em `edicao-video` e no
+  README da pasta); o movimento visual continua contido — quem acelera
+  é a montagem, não a câmera.

@@ -327,3 +327,12 @@ acima de qualquer fundo genérico:
   story, registro em POSTADOS — detalhe em `master-instagram` § Padrão
   de postagem aprovado. Gerado reprovado no QC dele é excluído por
   ordem dele; foto dele, peça postada e peça da grade nunca.
+
+- **Estilo de vídeo Khamrah v3 aprovado (o dono, 25/12/2026 13:15):**
+  referência de qualidade de reel de produto no padrão J'adore, com
+  cortes rápidos dinâmicos casados com a narrativa e sons de transição
+  próprios aprovados. Registro dono em `edicao-video`
+  (§ Estilo Khamrah v3), faceta de movimento em `motion-design`, sons
+  em `~/workspace/qc/sons-mimi/README.md`. Como o J'adore: padrão de
+  qualidade, não template — visual, gancho, cores e CTA variam por
+  peça (anti-repetição); aprovação de estilo não posta peça nenhuma.

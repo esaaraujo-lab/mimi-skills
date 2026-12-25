@@ -18,6 +18,17 @@
 
 - Keep the recurring version in the same batch shape, one card per run and zero when nothing changed. A daily job that regresses to per-item cards has failed even if every file eventually arrives.
 
+- Post an approved sequence all at once. Approval given in chat is the approval, so a sequence of stories or slides goes out in one run with at most one card for the whole lot, never a card per item, and when a tool forces cards mid sequence, batch everything remaining behind one.
+
+
+## Recover a blocked slot by the known route first
+
+- When the official route blocks a slot on a limit or a rejected login, take the known fallback before exploring new clients. The mobile page in the house browser is the default fallback for posting, ahead of desktop routes and ahead of installing anything, and file selection is its critical step, so prove the editor actually opens with the file before counting the route as working.
+
+- Check three prerequisites before installing an alternative client for a blocked service. Its network route must reach the service from where it runs, the credential must be enterable through the secure flow or a takeover screen the user can reach, and file selection must work there. A client that fails any of these is a dead end that costs an install and an uninstall, and a store login never goes into an untrusted browser or third party client.
+
+- Treat a browser task that is still running or waiting on sign in as pending, not as a lost slot. Keep the same task alive through the sign in, check the visible feed before any retry or failure report, and report the pending state plainly, because declaring the item dead while its task later completes teaches the user the slot was lost when it was not.
+
 ## Prove the outcome, not the plan
 
 - Verify the visible end state after each run, in the feed, the destination folder or the record the user checks. A marker present, a job created or a morning summary saying all slots are ready proves nothing about what actually went out.
@@ -39,6 +50,3 @@
 ## Relacionadas
 
 - Open `~/workspace/custom-skills/proof_before_ready/SKILL.md` with `muse.read` for the route matrix and real use proof that a scheduled or batched item also needs before it is called ready.
-- Cards em lote (23/12/2026): enviar todas as atividades de uma só vez em
-  um só card; agrupar aprovações ao máximo, nunca um card por arquivo/item
-  quando der para agrupar (backup Drive: 1 lote/card por rodada).

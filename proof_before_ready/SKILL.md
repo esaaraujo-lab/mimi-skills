@@ -22,6 +22,8 @@
 
 - Reproduce the full gesture, not a clean click. Press, slide with natural finger drift, scroll the list and lift the finger to choose, because a tap that slides can turn into a drag the control ignores and a dropdown can close the moment the finger lifts after scrolling.
 
+- Screenshot the opening frame before touching anything, and test gesture exclusion zones inside gesture areas. An app that opens cropped or off center instead of whole and centered fails before any interaction, and a double tap that zooms on empty bar must only activate the button when it lands on a control in that bar, however many taps, so exercise the empty area and every button in it separately.
+
 - Check identity, not just change. Confirm the loaded sample, track, preset or value is the one selected, on each machine or instance the control touches, including picking the same item again after a failure.
 
 - Open every secondary window the change touches in its grown state, after content loads and after a selection changes its size. Screenshot it at the smallest and largest surface and confirm it stays centered and fully visible, since a window placed correctly on its first frame can drift as it grows.
@@ -45,6 +47,10 @@
 - Treat a storyboard as a gate, not as packaging delivered beside the finished video. When the user orders a sequence such as storymodel, then script, then storyboard, then video, show the storymodel and storyboard for the user's eye before rendering the full piece, unless the user explicitly asked for everything together. Bundling them wastes the render on a board the user would have rejected in seconds.
 
 - Run an anti-generic frame check before showing a generated video or creative as ready. Inspect frames for the product grounded with contact shadow instead of floating, light on the product matching the scene, a real textured surface instead of clip art or a gradient, framing that actually changes across shots, type that does not read as a system slide, and a story with a person, a place and a reason the product belongs there. Remake before delivery when any of these fails, and after a rejection list the defects frame by frame before remaking, so the next version answers named defects instead of guessing.
+
+- Treat a code drawn scene beside a real product photo as collage, however warm the story. The scene itself must come from a real photo for the piece to read as one image, so when no usable real scene photo exists, stop and report that instead of rendering an illustrated backdrop and letting the user reject it as horrible.
+
+- Measure a creative pack against its source photo and its approved reference before showing it. Confirm the product kept its original aspect ratio in every slide, with no forced resize to fit an area, that no photo rectangle sits on a solid color or a blurred copy of itself, that every scene element maps to a catalog note with nothing decorative without a note, and that text stays legible with contrast and never over the product. Put the pack beside the approved reference standard and name what still falls short before delivery, alternate backgrounds and colors between pieces, and show the individual images at full size, because a contact sheet alone hides distortion the user then has to find.
 
 - Prove the proof itself uses the same chain as the product. A render, preview or measurement made with an older engine, a different renderer, or a tool that ignores a processing chunk the app applies is not evidence about what the user will hear or see, so name the engine and every processing stage the proof included, and discard a proof that skipped a stage instead of approving from it.
 
@@ -93,3 +99,5 @@
 - Open `~/workspace/custom-skills/mirror_sanitization_check/SKILL.md` with `muse.read` when the ready claim is that a mirrored repository contains only the branch that belongs there.
 
 - Open `~/workspace/custom-skills/edicao-video/SKILL.md` with `muse.read` for the project video method before the anti-generic frame check on a creative.
+
+- Open `~/workspace/custom-skills/mimi-criativos/SKILL.md` with `muse.read` for the adopted creative pattern and fusion method before measuring a creative pack against its reference.

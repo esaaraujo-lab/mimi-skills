@@ -578,3 +578,33 @@ não salva direção fraca: o que falta é camada visual.
 8. Checklist anti-genérico antes de entregar: tem profundidade?
    luz tem direção? algo vivo se mexe? grade aplicado? texto se
    move? câmera muda por plano? Se algum não, não entrega.
+
+## Estilo Khamrah v3 — APROVADO no QC (o dono, 25/12/2026 13:15)
+
+Registro dono desta aprovação (movimento em `motion-design`, padrão
+criativo em `mimi-criativos` — sem duplicar):
+
+- **Peça de referência:** vídeo Khamrah v3, aprovado pelo dono no QC
+  em 25/12/2026 às 13:15. Vira referência de qualidade de reel de
+  produto, ao lado do padrão J'adore (Regra nº 1) — qualidade, não
+  template: o visual não se repete peça a peça (anti-repetição).
+- **Visual:** padrão J'adore — foto real do produto integrada à cena
+  (Regras 0/2), elementos das notas do catálogo em cena, texto legível
+  fora do frasco, metadata MiMi (Regra nº 3).
+- **Montagem:** cortes rápidos e dinâmicos, casados com a narrativa —
+  cada corte cai na virada da fala/beat que ele ilustra, sem plano
+  morto entre beats. Dinâmico não é balanço: Regra nº 4 intacta
+  (sem vai-e-vem, tremor ou zoom-out; detalhe em `motion-design`).
+- **Sons de transição renovados próprios — APROVADOS no ouvido
+  (25/12/2026 13:15):** conjunto procedural da casa em
+  `~/workspace/qc/sons-mimi/` (README lá é o registro dono dos sons):
+  whoosh rápido (`02-whoosh-rapido.wav`), sweep ascendente
+  (`08-riser-swell.wav`), pop de vidro (`17-pop-vidro.wav`), spray
+  (`06-spray-perfume.wav`), sweep descendente
+  (`18-sweep-descendente.wav`) e brilho de fecho
+  (`05-brilho-fecho.wav`). Som marca o corte/virada, sempre abaixo da
+  narração; fora desta pasta aprovada, silêncio.
+- **Uso:** aplicar o estilo (corte rápido casado + som de transição
+  aprovado) nos próximos reels de produto, variando visual, gancho,
+  cores e CTA — aprovação do estilo não é aprovação de postagem de
+  peça nenhuma; cada peça segue seu QC/aprovação própria.

@@ -32,7 +32,7 @@
 
 ## Deliver the complete package in the same message
 
-- Attach the downloadable file in the same message that says it is ready. A preview the user can only listen to or look at is not a delivery, and a promise to send the file makes the user chase it. Uploading it to a repository, catalog or folder is not delivery either, so attach it in the chat even when it was also published where it belongs.
+- Attach the downloadable file in the same message that says it is ready. A preview the user can only listen to or look at, a promise to send it, an upload to a repository or folder, and a completion report naming a workspace path, auto update channel or release asset are none of them delivery. Attach it in the chat even when it was also published where it belongs, and a build that finished in the background still gets its binary attached in the completion message, or the user asks where it is hours later.
 
 - Name the file exactly as specified, in full, including authorship and version wording the user gave. A shortened or generic name is a wrong delivery even when the content is right.
 
