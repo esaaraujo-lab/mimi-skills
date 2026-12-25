@@ -575,19 +575,12 @@ loja nele entrega a sessão ao webview dele e pode acionar verificação
 da Meta. Login da MiMi nele só com ordem nomeada do dono; o caminho
 oficial segue API + navegador da casa.
 
-## Instagram PWA Chrome — rota oficial de desktop 24/12/2026
+## Instagram PWA Chrome — removido 24/12/2026
 
-Instalado em `~/workspace/tools/instagram-pwa/`: Chrome for Testing
-159.0.8154.112 próprio (414 MB, o Chromium da casa exige política
-interna e não roda solto), modo app em janela própria, perfil isolado
-em `perfil/`, atalho `instagram-pwa.desktop` com ícone oficial,
-lançador `instagram-pwa.sh`. Site oficial instagram.com, sem cliente
-de terceiro logando na conta.
-
-Limites: desktop não cria story; publicação segue pela API oficial,
-PWA é fallback visual/manual; login só pelo cofre no fluxo seguro do
-navegador quando o dono ordenar, nunca senha em texto. Na VM a rede
-direta do Chrome não alcança o Instagram pelo proxy de saída
-(ERR_TUNNEL_CONNECTION_FAILED no teste público); janela provada
-localmente (`teste-janela.png`), uso logado depende da rota de
-navegador da casa ou de rede direta.
+PWA instalado e removido no mesmo dia por ordem do dono ("Se o Chrome
+não tem utilidade, desinstala"): o Chrome solto na VM não alcança o
+Instagram pelo proxy de saída (ERR_TUNNEL_CONNECTION_FAILED), então
+não servia para uso real. Pasta, perfil isolado, atalho e lançador
+apagados, 416 MB liberados. Rota de desktop que fica: API oficial +
+navegador da casa, que alcança e loga com a senha do cofre. Desktop
+não cria story.
