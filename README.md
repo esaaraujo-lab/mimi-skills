@@ -134,4 +134,4 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.
 
-Atualizado em 24/12/2026.
+Atualizado em 25/12/2026.

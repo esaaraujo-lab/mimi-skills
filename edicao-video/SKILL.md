@@ -444,6 +444,12 @@ grade como formato semanal**. Registro: tipo **47** no roll
   substitui o reel narrado/Tweet daquele horário, não soma slot).
   Primeira edição **30/12/2026** — a semana 21–27/12 já aprovada
   não muda. Janeiro/2027 já gradeado (ver plano mensal).
+  **30/12/2026 = Chants Tenderina** (variação 1, tema cheiro leve
+  que fica no calor, peça em `~/workspace/qc/gerados/passos-chants-24-12/`,
+  marcador `APROVADO-2026-12-30-1920-story.txt`) — decisão do dono
+  24/12/2026 18:36, no lugar do Bareeq Al Dhahab planejado;
+  **Bareeq volta para a fila das próximas edições**. Reconferir
+  estoque/preço do Chants perto do dia antes de postar.
 - **Rodízio das 5 variações**, nesta ordem e depois recomeça com
   tema/perfume novos: 1 4 passos do perfume · 2 duelo sem marca
   designer · 3 bastidores MiMi · 4 sem gastar nada · 5 3 sinais/

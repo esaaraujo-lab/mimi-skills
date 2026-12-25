@@ -545,3 +545,32 @@ interações) travou no login, sem conta salva. o dono: "Não tenho,
 encerra o teste sem criar conta". Não criar conta nem assinar por
 isso; nota de viralidade é previsão, QC + POSTADOS + insights
 reais seguem sendo a verdade da casa.
+
+## Cliente Instagram para Linux — instaCache instalado e testado 24/12/2026
+
+Ordem do dono: buscar o melhor cliente, auditar e testar. Candidatos:
+Ramme (morto desde 2019), instagram-electron snap (licença não
+declarada, sem fonte pública localizada), IG-Now (ativo, mas licença
+proprietária "All Rights Reserved" e downloader injetado na página),
+instagram-cli TUI (MIT, 2,2 mil estrelas, mas API não oficial e foco
+em DM, risco de conta maior), instaCache (AGPL-3.0, ativo, release
+v2.14.3 de 21/12/2026 com sha256 publicado).
+
+Escolhido e instalado isolado em `~/workspace/tools/instagram-linux/`
+(wrapper `run-instacache.sh`, Qt 6 local extraído de pacotes Ubuntu
+sem root, ~657 MB): wrapper simples do site oficial em Qt WebEngine,
+sessão/cookies só locais em `~/.local/share/instacache/`, sem
+telemetria encontrada na auditoria estática, nenhum endpoint fora
+Instagram/Meta além de testes, sem credencial embutida, sem
+download-and-execute no uso normal (o `get.sh` curl|sh do projeto
+NÃO foi usado; release baixada com checksum conferido). Atualização
+automática do app usa pkexec: não usar, atualizar manualmente com
+nova auditoria. Teste sem login: janela abriu e carregou a página
+pública @maison.demimi (prova `teste-publico.png`); na VM o
+certificado do proxy de saída exige flag de teste só para página
+pública, nunca para login.
+
+Risco declarado: cliente de terceiro não é oficial; logar a conta da
+loja nele entrega a sessão ao webview dele e pode acionar verificação
+da Meta. Login da MiMi nele só com ordem nomeada do dono; o caminho
+oficial segue API + navegador da casa.
