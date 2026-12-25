@@ -306,3 +306,8 @@ Faceta de movimento da aprovação registrada em `edicao-video`
   nunca a mesma sequência em peças vizinhas nem a da referência; regra
   completa e registro dos conjuntos em `edicao-video` (§ Estilo
   Khamrah v3) e no README de `qc/sons-mimi/`.
+- **Velocidade da montagem 0,85 (o dono, 25/12/2026 16:19):** neste
+  estilo de cortes, transição + narração + sons juntos a **0,85x**,
+  padrão definido comparando 0,75 × 0,85 no Feliz Natal Chants.
+  Registro dono em `edicao-video` (§ Estilo Khamrah v3). Não confundir
+  com a Regra nº 4 do plano/câmera (0,75x, sem balanço), que segue.

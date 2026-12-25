@@ -336,3 +336,8 @@ acima de qualquer fundo genérico:
   em `~/workspace/qc/sons-mimi/README.md`. Como o J'adore: padrão de
   qualidade, não template — visual, gancho, cores e CTA variam por
   peça (anti-repetição); aprovação de estilo não posta peça nenhuma.
+- **Velocidade padrão 0,85 (o dono, 25/12/2026 16:19):** vídeos do
+  estilo de cortes com transições, narração e sons todos juntos a
+  **0,85x**. Registro dono em `edicao-video` (§ Estilo Khamrah v3);
+  aplica nas próximas peças e variações ao postar, sem repostar peça
+  já no ar.

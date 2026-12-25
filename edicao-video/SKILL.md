@@ -618,3 +618,11 @@ criativo em `mimi-criativos` — sem duplicar):
   até o ouvido do dono aprovar, com demo por conjunto; a sequência
   usada fica registrada no relatório da peça. Anti-repetição vale para
   som igual vale para visual, fundo e cor.
+- **Velocidade padrão 0,85 (o dono, 25/12/2026 16:19):** nos vídeos
+  do estilo de cortes, transições, narração e sons de transição vão
+  **todos juntos a 0,85x**, sem dessincronizar (comparou 0,75 postado
+  × 0,85 no Feliz Natal Chants e definiu: "Padrão .85"). Aplica nas
+  próximas peças e nas variações quando forem postadas; peça já
+  postada não se reposta por causa da velocidade. A Regra nº 4 segue
+  valendo para movimento de câmera/plano (0,75x, sem balanço) — o
+  0,85 é a velocidade da montagem narrada deste estilo.
