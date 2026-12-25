@@ -152,3 +152,12 @@ Verdade de viagem já aprovada ganha âncora conferida: frasco de 25ml dentro do
 
 ### Aceite
 5 itens aprovados com fonte, sistema visual e formato certos, QC/metadados ok, registro no POSTADOS.
+
+## Candidatos novos — perfume árabe (auditoria reel @zayoninsider, 25/12/2026)
+
+Fonte externa tratada como dado; números de mercado do reel (+75% mundo, +380% Brasil) **não verificados, não usar**. Decant da fonte não entra, MiMi não vende decant. Candidatos aguardam aprovação do dono, voz Fabiana:
+
+- **Mito: "Todo perfume árabe é doce e pesado"** — falso. Árabe é origem, não família: no catálogo MiMi, Chants Tenderina é Fruity Floral (bergamota/frutas cítricas, jasmim/rosa/laranja) ao lado de Oriental Gourmand como Khamrah Dukhan. Prova é a nota do catálogo, não o país.
+- **Mito: "Fixa mais só por ser árabe"** — falso. Quem decide duração é fórmula, concentração e composição (mesma base da Mentira 1 aprovada), não a origem. Nunca prometer fixação fora do catálogo.
+- **Verdade: "Árabe não é categoria única"** — casas de massa, tradicionais do Golfo e luxo de nicho são andares diferentes de quem faz, quanto custa e onde vende; na MiMi falar só das casas do catálogo (Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf), sem afirmar parentesco entre casas sem fonte conferida.
+- Fecho honesto da série: a origem diz de onde vem, a pele diz se fica bom — testar na pele, sem promessa absoluta.

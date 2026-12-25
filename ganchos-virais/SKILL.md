@@ -721,3 +721,22 @@ pedir comentário, CTA suave de seguir no fecho. Método adaptado:
 
 Uso: reel educativo/produto estilo cortes 0,85; testar um G por
 vez, registrar POSTADOS. G215–G217 NÃO TESTADOS.
+
+## 27. Mito árabe em três andares — G218–G220 (método @zayoninsider, adaptado 25/12/2026)
+
+Referência: reel Dg7jKfyxrO4, 132s, 122.602 Views, pergunta
+"perfume árabe é tudo igual?" respondida separando massa,
+tradicional e luxo, dois mitos no fecho. Método adaptado, sem
+copiar texto e sem os números de mercado não verificados:
+
+- **G218** Origem não é categoria: abrir negando a igualdade
+  ("árabe é de onde vem, não o cheiro que tem") e provar com
+  dois perfumes do catálogo de famílias opostas lado a lado.
+- **G219** Três andares em uma tela: quem faz, quanto custa,
+  onde vende — tabela simples só com casas do catálogo MiMi.
+- **G220** Mito duplo no fecho: "todo árabe é doce?" e "fixa
+  por ser árabe?" respondidos com nota e fórmula do catálogo,
+  fecho Fabiana: a pele decide.
+
+Uso: reel educativo/mitos estilo cortes 0,85 sons alternados;
+testar um G por vez, registrar POSTADOS. G218–G220 NÃO TESTADOS.
