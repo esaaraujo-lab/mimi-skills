@@ -657,3 +657,23 @@ pack. O que entra, adaptado:
 - Ritmo e velocidade seguem o padrão da casa: cortes casados com
   beat/fala e montagem narrada a 0,85x (acima); gráfico parado com
   música por cima, sem corte nem narrativa, não é formato MiMi.
+
+## Mapa função → som (auditoria reel @roninmedia.ae DfpAwk7IGg_, 25/12/2026)
+
+Método: cada momento da edição tem uma família de som própria, o
+ouvido entende o corte antes da imagem. Funil "comenta SOUNDS"
+descartado (proibido). Adaptado à pasta `qc/sons-mimi/`, alternando
+conjunto/ordem por perfume (regra acima), som abaixo da voz, 0,85x:
+
+| Momento | Família | Na pasta |
+|---|---|---|
+| Gancho/abertura | impacto grave ou assinatura spray+brilho | 73–75, 79–80, 05 |
+| Reveal do frasco | riser metálico/ascendente | 83 (rascunho), 08, 70–72 |
+| Transição de cena | obturador de câmera ou whoosh | 81 (rascunho), 02, 60–62 |
+| Legenda/DM digitando | teclado | 82 (rascunho) |
+| Texto surgindo (pop) | pop suave/vidro | 17, 67–69 |
+| Zoom/punch-in | whoosh rápido | 02 |
+| CTA/fecho | sino/brilho | 76–78, 05 |
+
+Sons 81–83 nasceram procedurais da casa nesta auditoria, rascunho
+até o ouvido do dono aprovar; demo em `qc/sons-mimi/`.
