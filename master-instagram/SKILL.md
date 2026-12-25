@@ -25,6 +25,7 @@ description: Sub-master do ramo Instagram da MAISON de MiMi — mapa ramificado 
 - **Conector Instagram** — `/opt/hatch/connectors/instagram/CONNECTOR.md` — `instagram-cli`: post-feed, post-story, post-reel, `--publish-at` (só feed; stories dão 400 "Meta One Required"). Conta @maison.demimi, account_id 17841443026980435.
 - **postar_story.py / agendar_feed.py** — `~/workspace/tools/instagram-oficial/` — story (plano por padrão, `--publicar` publica) e agendamento de feed.
 - **Limites:** ~100 posts API/24h; 429 = esperar ou ir pelo navegador (ordem do dono, 02/12). `post-feed` usa `--file` repetido por slide; vídeos precisam de `--cover`; **nunca `--retries`**.
+- **Fallback navegador = página mobile como padrão (o dono, 24/12/2026 21:32, "Usar o mobile como padrão"):** quando a API bate limite, a rota padrão é a página mobile do Instagram logada no navegador da casa, antes do desktop. Teste 24/12: mobile carrega logado, perfil completo, menu Criar abre Postar/Story; o passo crítico é a seleção de arquivo, que não abre no automático — selecionar e postar é o passo a executar/confirmar, sem duplicar. Cliente Linux de terceiro e PWA Chrome foram testados e removidos no mesmo dia (sem tela/sem rede na VM); rota que fica: API oficial + mobile no navegador da casa.
 - **Trava:** marcador de aprovação em `~/workspace/qc/aprovacoes/`; sem ele, o cron só prepara rascunho.
 
 ### 1 — Escrever (o método do Claude, adaptado)

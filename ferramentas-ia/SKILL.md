@@ -590,3 +590,14 @@ não servia para uso real. Pasta, perfil isolado, atalho e lançador
 apagados, 416 MB liberados. Rota de desktop que fica: API oficial +
 navegador da casa, que alcança e loga com a senha do cofre. Desktop
 não cria story.
+
+## Instagram mobile no navegador — fallback padrão 24/12/2026
+
+Ordem do dono 21:32: "Usar o mobile como padrão". Quando a API oficial
+bate o limite diário, o fallback padrão é a página mobile do Instagram
+logada no navegador da casa, antes do desktop. Teste 24/12: mobile
+carregou logado na conta da loja, perfil completo, menu Criar abriu
+Postar/Story; seleção de arquivo é o passo crítico, não abre no
+automático. Senha só pelo cofre no fluxo seguro do navegador da casa,
+nunca em app de terceiro nem em texto. Cliente Linux (instaCache) e
+PWA Chrome removidos no mesmo dia por sem tela/sem rede na VM.
