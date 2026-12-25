@@ -173,3 +173,27 @@ Manter 1 resposta curta por pergunta (1–3 frases) + versão curta para o chat.
 **Erros registrados a evitar:** inventar prazo/frete/política de troca; prometer saldo de Bónus sem conferir (`coupon_balance`); depoimento sem origem na etapa de prova; insistir após o segundo "não"; pedir dado de cartão no chat.
 
 **Aceite/QC:** toda afirmação de preço/estoque/fixação rastreável ao catálogo do dia; mensagem 1–3 linhas na voz da Fabiana; nenhum "comenta X"; reclamação/reembolso/fora-do-FAQ → humano.
+
+## Follow-up da pele (método @alicercedosnegocios, adaptado 25/12/2026)
+
+Referência: reel DhTVC25hu61, parte 1 da série de abrir uma
+perfumaria. O que entra adaptado, sem copiar texto:
+
+- Perfume não se decide na hora do teste: o cheiro de verdade
+  aparece na pele horas depois. Quem testou e não levou é
+  conversa aberta, não conversa perdida.
+- Ficha mínima da cliente no ato: nome, perfume testado,
+  gosto declarado e dia do teste. Sem ficha não há follow-up
+  nomeado, só chute.
+- Retomada nomeada 2–3 dias depois, na voz da Fabiana,
+  perguntando como o perfume ficou na pele no fim do dia e
+  oferecendo separar um se ela gostou, com preço/estoque
+  conferidos no catálogo no dia da mensagem. Uma retomada,
+  sem insistir após o segundo "não" (regras acima).
+- Memória fora da cabeça da cliente: nome do perfume, preço
+  e WhatsApp sempre escritos junto da peça/conversa, nunca
+  depender de ela lembrar.
+- Amostra de 2ml da fonte NÃO entra como operação: a MiMi
+  não vende decant e amostra grátis é decisão do dono,
+  registrada aqui como proposta pendente, nunca prometida à
+  cliente sem a palavra dele.

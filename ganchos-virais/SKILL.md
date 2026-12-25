@@ -620,7 +620,7 @@ Leitura de insights do @maison.demimi em 24/12/2026 (134 seguidores, amostra e l
 6. **Frase emocional de pertencimento para a amiga** — Tweet Tipo 2, 14–15 Views constantes.
 7. **Verdade ou mentira** — 14 Views, 2 Likes na edição 1.
 
-Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G207 (blocos 11–23, incorporados 24/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
+Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G211 (blocos 11–24, incorporados 24–25/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
 
 ## 23. Capa-definição + só 3 coisas — G205–G207 (método @mercantegi, adaptado 24/12/2026)
 
@@ -646,3 +646,35 @@ O que a capa ensina e entra adaptado, sem copiar texto:
 
 Uso: capa de carrossel educativo (curiosidades, verdade ou
 mentira); definição nunca inventa termo, nota só do catálogo.
+
+## 24. Série hipotética de perfumaria + decisão na pele — G208–G211 (método @alicercedosnegocios, adaptado 25/12/2026)
+
+Referência: reel DhTVC25hu61 de Alicerce dos Negócios
+(@alicercedosnegocios), 51s, 7.955 Views e 365 Likes na leitura
+de 25/12/2026, parte 1 de série sobre abrir uma perfumaria.
+Lido pela API oficial (legenda, transcrição e texto de tela).
+Estrutura: fundo escuro com desenho de linha branco/dourado,
+narração contínua, cartões de texto por etapa (dia zero, ficha,
+mensagem), fecho com pergunta da parte 2. Método adaptado em
+palavras da casa, sem copiar texto nem desenho:
+
+- **G208** Série hipotética da dona: "se eu abrisse a MiMi
+  hoje" em partes numeradas, cada parte um problema real da
+  loja resolvido em uma etapa. Fabiana narra em primeira
+  pessoa; a série cria retorno sem funil de palavra-chave.
+- **G209** Verdade da pele contra a fita: na fita todo perfume
+  é bonito, o cheiro de verdade aparece na pele horas depois.
+  Contraste fita × pele × fim do dia em 3 planos, notas e
+  fixação só do catálogo, sem prometer duração fora dele.
+- **G210** Memória na etiqueta: quem testa não precisa
+  lembrar do nome, nome/preço/WhatsApp vão escritos com o
+  perfume. Na MiMi vira cartão da peça e legenda com os 4
+  links; amostra/decant NÃO entra sem decisão do dono, a
+  loja não vende decant.
+- **G211** Fecho-pergunta da parte 2: terminar com a pergunta
+  que a próxima parte responde ("e quem nunca entrou na
+  loja?"), parte numerada na capa, sem "comenta X".
+
+Uso: reel educativo de bastidores da Fabiana, estilo cortes
+0,85 com sons alternados; testar um G por vez, registrar no
+POSTADOS. G208–G211 NÃO TESTADOS.
