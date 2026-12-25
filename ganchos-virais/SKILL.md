@@ -740,3 +740,27 @@ copiar texto e sem os números de mercado não verificados:
 
 Uso: reel educativo/mitos estilo cortes 0,85 sons alternados;
 testar um G por vez, registrar POSTADOS. G218–G220 NÃO TESTADOS.
+
+## 28. Comparação amigo × você, 4 motivos — G221–G223 (método @zayoninsider, adaptado 25/12/2026)
+
+Referência: reel DfsQRNUiqQQ, 48s, 409.630 Views, educativo
+animado "por que fixa no seu amigo e em você some?", 4 motivos
+numerados, último quase ninguém sabe. Fatos já estavam em
+`curiosidades-perfumes` C2.2/C2.3/C3/C8; método adaptado, sem
+copiar texto, sem decant (MiMi não vende decant):
+
+- **G221** Comparação em duas colunas: mesmo perfume, amigo ×
+  você, tela dividida fixa/some — a injustiça percebida abre,
+  a explicação absolve o perfume e a cliente.
+- **G222** Quatro motivos numerados com o último guardado:
+  pele, calor/nota leve × fundo pesado, cheiro próprio,
+  receptores do nariz de quem sente; promessa do último
+  segura até o fim, cada motivo com prova do catálogo.
+- **G223** Teste com hora marcada: pele, não papel, cheirar
+  de novo depois de 1 hora — fecho com ação concreta e
+  CTA salvar + DM/WhatsApp, sem promessa de fixação além
+  do campo do catálogo.
+
+Uso: reel educativo/mitos estilo cortes 0,85 sons alternados,
+Fabiana primeira pessoa; testar um G por vez, registrar
+POSTADOS. G221–G223 NÃO TESTADOS.

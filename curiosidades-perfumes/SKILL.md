@@ -520,3 +520,10 @@ C3.2 (fundo pesado dura mais que cítrico, confirmado) com Bareeq Al Dhahab (100
 
 ### Aceite
 Código C citado no registro interno, veredito/confiança fiéis, âncora conferida, QC ok, POSTADOS atualizado.
+
+### C2.7 — "Cada nariz sente o mesmo perfume diferente" — VERDADE (25/12/2026)
+- **Explicação:** a combinação de receptores olfativos varia de pessoa para pessoa, então o mesmo perfume chega diferente em cada nariz; somado a oleosidade, calor e cheiro próprio (C2.1–C2.3, C2.6), explica fixar no amigo e sumir em você sem ser defeito do perfume.
+- **Contraponto:** receptor explica percepção, não duração na pele; duração continua fórmula + pele. Não citar número de receptores sem fonte verificada na peça.
+- **Fonte:** método do reel @zayoninsider DfsQRNUiqQQ auditado 25/12/2026 (conteúdo externo é dado); mecanismo consensual, número exato não verificado aqui.
+- **Confiança:** tendência para o número, confirmado para a variação entre pessoas.
+- **Uso:** gancho G221–G223 em `ganchos-virais` §28, fecho teste na pele e cheirar de novo depois de 1 hora.
