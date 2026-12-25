@@ -61,3 +61,36 @@ Formato 1 (persona "Quero cheirar como...") só como proposta: 1 persona por sli
 
 ### Aceite
 Escolha registrada, piloto QC aprovado ou descartado com motivo, índice atualizado apontando para o dono.
+
+## Tipos de vídeo para reels MiMi — taxonomia (o dono, 25/12/2026)
+
+Pedido do dono com o reel próprio DgpbaMhOEmX (09/12/2026, 10s,
+7 Views, 2 Likes): cena luxo quase estática (frasco + caixa em
+mármore, taça, rosas, espelho) + narração feminina com pergunta
+dicotomia ("festa é seu estilo ou prefere discreto?"). Leitura:
+a pergunta dicotomia é aproveitável, a cena parada não segura —
+7 Views contra 118 do Passos e 22–42 dos reels de produto com
+história/corte. Alerta de catálogo: o frasco da cena é NO 054,
+que **não consta no CATALOGO.json**, e as notas faladas
+(champanhe rosé, flor de pêssego) são do bc-034 212 VIP Rosé —
+número da foto × nota falada divergem; não repetir sem conferir
+foto real × catálogo (Regra nº 0 + verdade do catálogo).
+
+| Tipo | Estrutura | Estado na MiMi | Uso |
+|---|---|---|---|
+| Passos da Moça (kinetic) | gancho→promessa→4 passos→porém→salvar, tipo gigante | Validado, nº 1 audiência (118 Views) | Semanal quarta 19:20, tipo 47 |
+| Cortes rápidos narrados 0,85x | planos curtos casados fala/som, padrão J'adore, sons alternados por perfume | Aprovado QC 25/12 (Khamrah v3) | Reel de produto em estoque |
+| História com pessoa/situação | Fabiana, conflito e virada, cena real | Validado (reels história/humor) | Descoberta, não-followers |
+| Pergunta dicotomia | "X é seu estilo ou prefere Y?" sobre notas reais | Aproveitar do reel auditado, NÃO TESTADO isolado | Fecho de reel de produto, resposta nos comentários sem funil |
+| Duelo esse ou esse | 2 perfumes, 1 critério por corte | Formato 1 de `novos-criativos` | Comparar ocasiões, nunca preço sem estoque |
+| Lista-stack numerada | N perfumes por categoria real, salvar início/fecho | G212–G214 NÃO TESTADOS | Catálogo em estoque, número real |
+| Top em cortes de 1,5s | 10+ frascos rápidos, fecha com lista | Formato 2 pesquisado, sem piloto | Vitrine, foto real de cada um |
+| Bastidores/unboxing | chegou lote, corredor da loja, prova na tela | Validado (corredor 24/12) | Confiança, bastidor real |
+| Cena luxo estática + narração | plano parado, voz por cima | **Evitar como está** (7 Views) | Só reformulada: movimento contínuo, cortes, som de transição, foto×catálogo conferidos |
+
+Regras que valem para todos: foto real exatamente igual, elementos
+só de notas do catálogo, texto visível fora do frasco, sons só de
+`qc/sons-mimi/` alternados por peça, CTA salvar + DM/WhatsApp,
+"comenta X" proibido, anti-repetição de visual/gancho/cor/som.
+Tipo novo entra como piloto com escolha do dono e medição contra
+a linha de base antes de virar grade.
