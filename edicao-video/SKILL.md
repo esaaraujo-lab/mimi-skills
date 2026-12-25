@@ -608,3 +608,13 @@ criativo em `mimi-criativos` — sem duplicar):
   aprovado) nos próximos reels de produto, variando visual, gancho,
   cores e CTA — aprovação do estilo não é aprovação de postagem de
   peça nenhuma; cada peça segue seu QC/aprovação própria.
+- **Alternância de sons (o dono, 25/12/2026 16:00):** "Precisa alternar
+  os sons de transição para não ficar tudo igual" — cada perfume/peça
+  usa **conjunto e ordem próprios** de sons de transição, casados com
+  o clima do perfume (ex.: grave/noturno, dourado/agudo, médio/nobre);
+  nenhuma peça repete a sequência de outra nem a da peça de referência
+  (Khamrah v3). Conjuntos novos nascem procedurais da casa a partir da
+  base aprovada, registrados no README de `qc/sons-mimi/` como rascunho
+  até o ouvido do dono aprovar, com demo por conjunto; a sequência
+  usada fica registrada no relatório da peça. Anti-repetição vale para
+  som igual vale para visual, fundo e cor.
