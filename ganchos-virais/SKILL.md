@@ -620,7 +620,7 @@ Leitura de insights do @maison.demimi em 24/12/2026 (134 seguidores, amostra e l
 6. **Frase emocional de pertencimento para a amiga** — Tweet Tipo 2, 14–15 Views constantes.
 7. **Verdade ou mentira** — 14 Views, 2 Likes na edição 1.
 
-Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G214 (blocos 11–25, incorporados 24–25/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
+Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G217 (blocos 11–26, incorporados 24–25/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
 
 ## 23. Capa-definição + só 3 coisas — G205–G207 (método @mercantegi, adaptado 24/12/2026)
 
@@ -702,3 +702,22 @@ Método adaptado, sem copiar texto:
 
 Uso: reel educativo/lista estilo cortes 0,85 sons alternados;
 testar um G por vez, registrar POSTADOS. G212–G214 NÃO TESTADOS.
+
+## 26. Entrega sem funil + porém honesto — G215–G217 (método @rodcoppi.ai, adaptado 25/12/2026)
+
+Referência: reel Dd37_HKld7v, 38s, promessa grande na primeira
+frase, prova na tela, porém honesto no meio, entrega direta sem
+pedir comentário, CTA suave de seguir no fecho. Método adaptado:
+
+- **G215** Anti-funil declarado: abrir ou fechar dizendo que não
+  precisa comentar nada, a informação vem direto — confiança como
+  gancho, oposto do "comenta X" proibido na MiMi.
+- **G216** Porém honesto no meio: depois da promessa, declarar o
+  limite real (qtd 1, fixação real, sem estoque) antes do CTA;
+  honestidade vira prova, não fraqueza.
+- **G217** Prova na tela: mostrar a fonte do número (catálogo,
+  POSTADOS, tela da loja) em vez de só afirmar; número sem prova
+  não entra.
+
+Uso: reel educativo/produto estilo cortes 0,85; testar um G por
+vez, registrar POSTADOS. G215–G217 NÃO TESTADOS.

@@ -613,3 +613,19 @@ e cria som de transição; skill de corte no ritmo da música
 (beat-sync, casa com cortes 0,85 e sons alternados); princípios
 de animação/câmera em skill (Klik Anim). Método de lista
 incorporado em `ganchos-virais` §25 (G212–G214).
+
+## LTX-2.5 (Lightricks) — auditado 25/12/2026, reel @rodcoppi.ai
+
+Vídeo+som local, pesos abertos no Hugging Face (repo gated, aceitar
+licença), 4K nativo e continuidade personagem/luz/voz entre cortes
+na mesma geração. Correções ao reel: não é open source — pesos sob
+LTX-2.x Community License, uso comercial grátis só abaixo de US$10M
+de faturamento/ano (código Apache-2.0); não roda em qualquer placa —
+documentação oficial pede NVIDIA 32GB+ VRAM, 32GB RAM, 100GB livres
+(quantizados da comunidade baixam p/ 12–16GB com perda); Mac Apple
+Silicon 32GB mínimo/48GB recomendado. VM da casa sem GPU, ~6GB RAM,
+71GB livres: não roda aqui, nada instalado/baixado. Interesse MiMi:
+continuidade entre cortes serviria a cena com Fabiana, mas Regra 0
+(foto real exatamente igual) continua mandando; reavaliar só com GPU
+disponível ou API com orçamento aprovado pelo dono. Método do reel
+(entrega sem funil + porém honesto) em `ganchos-virais` §26.
