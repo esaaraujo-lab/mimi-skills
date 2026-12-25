@@ -546,7 +546,13 @@ encerra o teste sem criar conta". Não criar conta nem assinar por
 isso; nota de viralidade é previsão, QC + POSTADOS + insights
 reais seguem sendo a verdade da casa.
 
-## Cliente Instagram para Linux — instaCache instalado e testado 24/12/2026
+## Cliente Instagram para Linux — instaCache testado e REMOVIDO 24/12/2026
+
+Removido na mesma noite por ordem do dono ("Então desinstala"): o app
+roda na VM sem tela para ele logar e a senha do cofre não entra em app
+de terceiro, login não executável pela casa. Pasta, sessão local e
+atalhos apagados, 657 MB liberados. Auditoria abaixo fica como
+registro; rota que fica é API oficial + navegador da casa.
 
 Ordem do dono: buscar o melhor cliente, auditar e testar. Candidatos:
 Ramme (morto desde 2019), instagram-electron snap (licença não
