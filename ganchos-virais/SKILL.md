@@ -764,3 +764,21 @@ copiar texto, sem decant (MiMi não vende decant):
 Uso: reel educativo/mitos estilo cortes 0,85 sons alternados,
 Fabiana primeira pessoa; testar um G por vez, registrar
 POSTADOS. G221–G223 NÃO TESTADOS.
+
+## 29. Não fale / fale no pós-venda — G224–G226 (método @leticiadasvendas, adaptado 25/12/2026)
+
+Referência: carrossel DhQrt3sCVLh, 8 slides caderno manuscrito,
+uma troca de frase por slide. Método adaptado, sem copiar texto:
+
+- **G224** Caderno da Fabiana: slide capa "frases que afastam
+  quem já comprou", um par não-fale/fale por slide, fecho
+  salvar + DM/WhatsApp. Visual próprio MiMi, nunca caderno
+  copiado da fonte.
+- **G225** Cliente que volta vale ouro: prova com Bônus Social
+  real e gosto registrado na ficha, sem desconto inventado.
+- **G226** Pergunta de uso como gancho de story: "já usou?
+  como ficou na pele?" com resposta aberta, sem funil de
+  palavra no comentário.
+
+Uso: carrossel educativo/story, Fabiana primeira pessoa;
+testar um G por vez, registrar POSTADOS. G224–G226 NÃO TESTADOS.

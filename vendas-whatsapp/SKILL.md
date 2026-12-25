@@ -197,3 +197,25 @@ perfumaria. O que entra adaptado, sem copiar texto:
   não vende decant e amostra grátis é decisão do dono,
   registrada aqui como proposta pendente, nunca prometida à
   cliente sem a palavra dele.
+
+## Trocas de frase no pós-venda (método @leticiadasvendas, adaptado 25/12/2026)
+
+Referência: carrossel DhQrt3sCVLh, 8 slides caderno manuscrito
+"não fale / fale". Método adaptado à MiMi, sem copiar texto:
+
+- Pergunta de uso, não de problema: em vez de conferir se
+  "deu certo", perguntar se já usou e como ficou na pele —
+  abre conversa e alimenta o follow-up da pele acima.
+- Reativação nomeada e afetuosa, nunca cobrança de sumiço:
+  nome da cliente + saudade da conversa, sem culpa.
+- Indicação guiada: em vez de pedir "alguém", perguntar quem
+  mais gostaria daquele cheiro — conecta com o Bônus Social
+  real da loja, sem inventar condição especial.
+- Próximo contato com data combinada, nunca "depois eu chamo":
+  dia certo registrado na ficha da cliente.
+- Suporte pelo uso, não pelo defeito: dúvida de aplicação,
+  fixação ou ocasião chama aqui; problema/reclamação vai
+  para humano pelas regras acima.
+- Cliente que volta é reconhecida pelo nome e pelo gosto
+  registrado, não por desconto inventado: preço e estoque
+  sempre do catálogo do dia.
