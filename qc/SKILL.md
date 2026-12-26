@@ -229,8 +229,10 @@ referenciam. Base comum a todos: QC MiMi único, 9 itens acima.
    misturar: **conselhos desenho moderno** (Fabi desenho, destrava sem
    foto), **Conselhos Tóxicos foto** (ensaio real, slides 6 e 9) e
    **caderno da Fabiana** (página pautada). 1 ideia/slide, número
-   grande, salvável, verdade antes da venda, CTA final; foto real
-   entra quando chegar, sem segurar a peça desenho. Modelos em
+   grande, salvável, verdade antes da venda, CTA final. Conselhos
+   Tóxicos continua bloqueado nas 2 fotos de ensaio (slides 6 e 9) —
+   não substituir por desenho sem aprovação de Fabiana ou o dono; o
+   desenho destrava peça nova, não a Tóxicos. Modelos em
    `carrossel-conselhos` e `carrossel-caderno-fabiana`.
 8. **Post quadrado** — 1080x1080 limpo, frasco integrado, texto topo
    com véu quando o fundo pede, EXIF lido de volta; reserva/variação
