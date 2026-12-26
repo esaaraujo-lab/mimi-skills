@@ -292,3 +292,33 @@ EXIF MiMi relido de volta e `qc_check.py` 0 falhas depois da troca.
   (ex.: Badee âmbar/almíscar são fundo de catálogo, não erro).
 - Versão corrigida de outro lado só substitui o agendado depois do
   nosso zoom 100% perfeito; até lá fica a versão nossa aprovada.
+
+### Zoom 100% nos 13 tipos — defeito → correção (26/12/2026)
+
+Auditoria peça real recente/agendada de cada tipo (tweet 4/5 em
+auditoria própria). Zoom obrigatório também em: mão/dedos, base do
+frasco, bordas de card/círculo, rodapé e tamanho final do arquivo.
+
+1. Reel Fabi: dedos atrás do frasco e estrutura do cenário conferidos
+   frame a frame; mão sem dono ou espinho de estrutura reprova.
+2. Cortes rápidos: rótulo/caixa legíveis no frame, texto sem tocar
+   frasco, fundo sem retângulo de colagem.
+3. Story produto: cena casa com a frase (noite ≠ cena diurna),
+   elemento de cena é nota do catálogo, frasco apoiado.
+6. Carrossel v5: microtexto do rótulo legível, pedestal não engole o
+   frasco, contraste do título medido no slide.
+7. Conselhos/caderno: **contar os dedos** — gesto tem que bater com o
+   número da arte ("3 conselhos" = 3 dedos); dedo a mais/fantasma
+   reprova, corrige antes do slot.
+8. Quadrado / 9. Retrato: frasco fora do centro só com intenção,
+   preço em tela só peça antiga com estoque reconferido no slot.
+10. Bom dia / 11. Boa noite: **1080x1920 sempre** (720 reprova),
+    bolinha produto círculo verdadeiro maior, crop sem cortar caixa/
+    frasco, notas do catálogo, sem preço na arte, rodapé com margem.
+12. Passos: vídeo e capa **1080x1920** (720 reprova), subtítulo sem
+    sobrepor descida da palavra gigante, karaokê legível.
+13. Capa de reel: zoom na base do frasco — retângulo/patch de colagem
+    na mesa reprova; título legível em miniatura, EXIF próprio.
+
+Correção entra no mesmo slot/arquivo agendado, original guardado
+`_antes-qc13`, EXIF relido e `qc_check.py` 0 falhas depois.
