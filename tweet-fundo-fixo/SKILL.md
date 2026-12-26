@@ -186,3 +186,14 @@ Medidas tiradas dos cards aprovados (ver `tweet/SKILL.md`, Tipo 1):
 
 ### Aceite
 Cor+técnica inéditas na sequência, medidas conferidas em 1 slide antes do lote, QC/metadados, registro no log e POSTADOS.
+
+## Comparação tweets — modelo mesclado (26/12/2026)
+
+Denominador comum com a Muse da Fabiana (ver `qc` § QC MiMi único),
+sem duplicar o layout acima:
+
+- **Story tweet:** modelo card com produto (foto real), notas, ml,
+  fixação e CTA — **sem preço** na arte.
+- **Carrossel tweet:** mescla — bolinha e frase grande nossas + nome
+  Fabiana no cabeçalho; **cores alternadas por slide** (não só entre
+  posts), com numeração de slide e rodapé no modelo deles.
