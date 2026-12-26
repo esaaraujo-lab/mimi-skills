@@ -10,9 +10,11 @@
 
 - List every top level folder in the staged tree and compare it against the scope. Remove any folder from the other branch or project before the first push, and name the removals in the report.
 
-- Search the staged contents for the markers that must not travel, such as the user's name, the other project's name and folders, private catalogs, payment details and credentials. Report the hit count per marker and fix every hit in the staged tree, because a clean folder list can still carry the name inside dozens of files.
+- Search the staged contents for the markers that must not travel, such as the user's name, the other project's name and folders, artist identity in style and production skills, private catalogs, payment details and credentials. Report the hit count per marker and fix every hit in the staged tree, because a clean folder list can still carry the name inside dozens of files.
 
 - Check file names as well as contents. A renamed folder with the other project's files inside passes a folder check and fails the user.
+
+- Keep artist identity out of style and production skills. Carry the signature technique under a style name, and strip the artist name and its aliases, profile, references and stem file names from the folder, title, contents and cross references before mirroring, with zero hits in the marker search above. When one such skill is found, sweep every sibling skill of the same class in the same run instead of fixing only the named one and leaving the user to order the rest.
 
 ## Verify the destination after publishing
 

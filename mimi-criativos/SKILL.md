@@ -341,3 +341,15 @@ acima de qualquer fundo genérico:
   **0,85x**. Registro dono em `edicao-video` (§ Estilo Khamrah v3);
   aplica nas próximas peças e variações ao postar, sem repostar peça
   já no ar.
+
+- **Pacote completo por produto (Fabiana, 26/12/2026):** "Sempre criar o
+  pacote completo, reels stories, carrossel e postagem normal" — cada
+  produto trabalhado nasce com os 4 formatos: **reel** (com capa),
+  **story**, **carrossel** e **post normal** (feed). Não entregar formato
+  solto como pacote fechado: se faltar um formato, declarar o que falta.
+  Valem todas as regras acima em cada peça (foto real integrada, padrão
+  J'adore sem repetir visual, anti-repetição, metadados MiMi, texto
+  legível nunca sobre frasco/rosto, sem marca designer, sem "comenta X");
+  preço/estoque só do catálogo reconferido — fora do catálogo ou sem
+  estoque, pacote em oficina sem preço até reconferir, e aprovação
+  (o dono ou Fabiana) antes de agendar/postar, com reconferência no slot.

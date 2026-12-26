@@ -20,6 +20,7 @@
 
 - Post an approved sequence all at once. Approval given in chat is the approval, so a sequence of stories or slides goes out in one run with at most one card for the whole lot, never a card per item, and when a tool forces cards mid sequence, batch everything remaining behind one.
 
+- Execute an explicit approval given in chat for a named piece before spawning its variations or other side fronts. A further approval card the runtime generates is a blocking step to surface and watch to completion in the same run, never a background detail left to expire while variation work is delivered and reported. Check the card and the visible end state before reporting the side work, because an approved piece that never posted is the headline, not the variations.
 
 ## Recover a blocked slot by the known route first
 

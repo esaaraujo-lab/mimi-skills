@@ -5,6 +5,7 @@
 - Criada em 05/12/2026, a pedido do dono ("uma skill master que aponte para as demais").
 - Regra de manutenção: quando uma skill nova nascer ou um tipo novo entrar no roll, acrescente 1 linha aqui (não reescreva o mapa).
 - Espelhamento (o dono, 13/12/2026 19:59): toda atualização de habilidade — nova, alterada, enriquecida ou reorganizada — entra no repo público `esaaraujo-lab/mimi-skills` E no repo particular `esaaraujo-lab/muse-backup` (procedimento e exclusões: `~/AGENTS.md`, seções de backup/repo público).
+- **Pacote completo por produto (Fabiana, 26/12/2026):** cada produto = reel (com capa) + story + carrossel + post normal; formato faltante se declara, não se entrega solto como fechado. Registro dono em `mimi-criativos` (fim do arquivo).
 - Fonte única das regras: `mimi-criativos/BRAND-CONTEXT.md` — este master só aponta, não repete regra.
 - **Sub-masters (ramificação, 05/12/2026):** `master-instagram/SKILL.md` (ramo Instagram) e `master-criacao-imagem/SKILL.md` (ramo criação de imagem) — cada um é o mapa do seu ramo, com 1 linha por sub-skill. Para trabalhar num ramo, leia o sub-master dele em vez deste arquivo.
 - Dados atuais (09/12/2026): catálogo 105 perfumes (44 em estoque, 61 esgotados, coleta 08/12/2026 10:13 UTC); POSTADOS.json autoritativo, 217 itens; fundo base azul forte escuro #1A2E5A + 60-30-10.
