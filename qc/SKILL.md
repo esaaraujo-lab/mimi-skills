@@ -285,3 +285,10 @@ rosto e produto/rótulo. Reprova, sem ressalva:
 
 Correção substitui o arquivo agendado no mesmo slot (sem duplicar),
 EXIF MiMi relido de volta e `qc_check.py` 0 falhas depois da troca.
+- Bolinha oval vertical com rosto alongado reprova: círculo verdadeiro,
+  diâmetro igual nos dois eixos, conferido no zoom.
+- Artefato na tampa/borda do frasco e sombra flutuante sem contato
+  reprovam no zoom do produto; notas da arte conferidas no catálogo
+  (ex.: Badee âmbar/almíscar são fundo de catálogo, não erro).
+- Versão corrigida de outro lado só substitui o agendado depois do
+  nosso zoom 100% perfeito; até lá fica a versão nossa aprovada.
