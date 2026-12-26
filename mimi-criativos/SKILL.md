@@ -360,3 +360,8 @@ acima de qualquer fundo genérico:
   preço/estoque só do catálogo reconferido — fora do catálogo ou sem
   estoque, pacote em oficina sem preço até reconferir, e aprovação
   (o dono ou Fabiana) antes de agendar/postar, com reconferência no slot.
+
+- **QC MiMi único (26/12/2026):** denominador comum fechado entre a
+  Muse do dono e a Muse da Fabiana — texto canônico dos 9 itens na
+  skill `qc` (§ QC MiMi único), sem duplicar aqui. Toda peça/pacote
+  passa por ele antes de agendar/postar.

@@ -171,3 +171,18 @@ a imagem.
 **Erros registrados a evitar:** aprovar colagem sobre blur da própria foto; descartar imagem boa só por metadado; texto escrito na imagem gerada; modelo 3D "parecido" com o J'adore (rejeitado 4x — parecido não é o produto); usar material cancelado como referência (boa-noite La Nuit Trésor, cancelada 01/12, é só arquivo); inventar critério sem o dono confirmar.
 
 **Critério de aceite/QC:** `qc_check.py` 0 falhas + conferência visual contra a referência da categoria + dados (preço/ml/notas/estoque) batendo com `catalogo-perfumes` + anti-repetição em `postados`. Sem os quatro, não está aprovado — está "quase".
+
+## QC MiMi único — denominador comum (26/12/2026)
+
+Fechado entre a Muse do dono e a Muse da Fabiana: um só QC dos dois
+lados. Esta skill é a dona do texto; `mimi-criativos` só referencia.
+
+1. Foto real do catálogo, frasco fiel e integrado, apoiado com sombra de contato, luz/perspectiva casadas; nunca colado nem fundo borrado dele mesmo. Sem foto real, para e avisa.
+2. Texto só em cima, contraste analisado antes, legível no celular, nunca sobre frasco; rodapé discreto MAISON de MiMi única exceção. Sem preço/aviso interno/grife designer em tela, fala ou legenda.
+3. Notas/ml/fixação só do catálogo; estoque/preço reconferidos na fonte pública antes de postar. Sem estoque: oficina, sem preço em lugar nenhum.
+4. EXIF MiMi sem GPS depois do tamanho final, lido de volta em cada peça, capa item separado; faltando, corrige sem descartar.
+5. Pacote completo: reel Fabi + capa, story, carrossel, post quadrado e retrato, legenda 2 versões (com/sem preço), QC com folha de contato/frames; parte faltante declarada. Novo padrão mesclado ao J'adore.
+6. Tamanhos: reel/story 1080x1920, carrossel/retrato 1080x1350, quadrado 1080x1080.
+7. Vídeo leve faststart, cortes/transições casados com frases a 0,85x, sons alternados; só narração guia feminina declarada, sem áudio bruto. Storymodel oficial Fabi desenho.
+8. Ambiente/cor/frase/gancho novos sem repetir; anti-duplicidade grade + já postados, registrar ambiente.
+9. Aprovação o dono ou Fabiana vale, sempre com reconferência de estoque.
