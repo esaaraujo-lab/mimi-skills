@@ -127,3 +127,15 @@ fontes GH auditadas, método pessoa/produto/objeto e checklist QC).
 
 ### Padrão visual adotado (24/12/2026)
 Storymodel/bible já nasce no padrão oficial de `mimi-criativos` § Padrão ADOTADO: mapear cada elemento de cena a uma nota do catálogo, declarar fundo/cor da peça na rotação (sem repetir o anterior) e área de texto legível fora do frasco. Exemplo aprovado: bible do pack Sapatinho bc-124.
+
+### Estilo desenho 3D de diálogo (25/12/2026)
+Auditado post @leticiadasvendas (carrossel 6 painéis, objeção de preço):
+personagens 3D cartoon em loja quente, balões de fala grandes no topo,
+diálogo objeção→resposta em sequência, expressões exageradas legíveis.
+Método MiMi sem copiar arte/personagem/texto: Fabiana cartoon a partir
+do storymodel aprovado (cabelo ombro mechas grisalhas, vestido verde-
+azulado, pingente dourado), cliente genérico original, frasco da foto
+real exatamente igual, balões compostos depois (nunca texto na geração),
+arco objeção→prova na pele→valor→CTA WhatsApp, sons alternados e
+0,85x. Exemplo: `qc/gerados/storyboard-desenho-moca-25-12/` (Chants
+Tenderina, 6 painéis com ficha tempo/câmera/áudio/transição).

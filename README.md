@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (95 skills)
+## Índice por ramo (96 skills)
 
 ### Regras e fundação
 
@@ -50,6 +50,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 - **[carrossel-5-formatos](carrossel-5-formatos/)** — Carrossel 5 Formatos da MAISON de MiMi — 5 formatos que fazem a pessoa deslizar até o final (o que caminha, o ícone que se mexe, o envelope, o zoom, do borrado ao nítido), adaptados às regras do QC, 1080x1350, a partir da foto real do produto.
 - **[carrossel-bom-dia](carrossel-bom-dia/)** — Carrossel de bom dia da MAISON de MiMi — feed 1080x1350, 3 slides (capa/notas/fechamento), slot diário 07:30, a partir da foto real do produto.
+- **[carrossel-caderno-fabiana](carrossel-caderno-fabiana/)**
 - **[carrossel-conselhos](carrossel-conselhos/)** — Carrosséis de conselhos da "moça do perfume" da MAISON de MiMi — Conselhos Tóxicos e Her (Bruna), com ensaio-fotos como base.
 - **[carrossel-edits-tecnicas](carrossel-edits-tecnicas/)** — Técnicas do tutorial Edits (Olga Lehner) adaptadas aos carrosséis da MAISON de MiMi — regra aprovada pelo dono em 02/12/2026.
 - **[carrossel-escolha-perfume-arabe](carrossel-escolha-perfume-arabe/)** — Carrossel educativo de 7 slides "antes de comprar perfume árabe" na voz da Fabiana — evolução na pele, ocasião, não comprar pelo hype, começar pelo 25ml e curadoria no DM/WhatsApp. Adaptado de @_roperfumaria (13/12/2026).
@@ -134,4 +135,4 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.
 
-Atualizado em 25/12/2026.
+Atualizado em 26/12/2026.
