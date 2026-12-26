@@ -178,11 +178,86 @@ Fechado entre a Muse do dono e a Muse da Fabiana: um só QC dos dois
 lados. Esta skill é a dona do texto; `mimi-criativos` só referencia.
 
 1. Foto real do catálogo, frasco fiel e integrado, apoiado com sombra de contato, luz/perspectiva casadas; nunca colado nem fundo borrado dele mesmo. Sem foto real, para e avisa.
-2. Texto só em cima, contraste analisado antes, legível no celular, nunca sobre frasco; rodapé discreto MAISON de MiMi única exceção. Sem preço/aviso interno/grife designer em tela, fala ou legenda.
-3. Notas/ml/fixação só do catálogo; estoque/preço reconferidos na fonte pública antes de postar. Sem estoque: oficina, sem preço em lugar nenhum.
+2. Texto só em cima, contraste analisado antes, legível no celular, nunca sobre frasco; rodapé discreto MAISON de MiMi única exceção. Sem preço/aviso interno/grife designer em tela ou fala; preço só na legenda, em 2 versões (com/sem preço), a com preço só com estoque reconferido.
+3. Notas/ml/fixação só do catálogo; estoque/preço reconferidos na fonte pública antes de postar. Sem estoque: oficina, sem preço em lugar nenhum, legenda sem preço.
 4. EXIF MiMi sem GPS depois do tamanho final, lido de volta em cada peça, capa item separado; faltando, corrige sem descartar.
 5. Pacote completo: reel Fabi + capa, story, carrossel, post quadrado e retrato, legenda 2 versões (com/sem preço), QC com folha de contato/frames; parte faltante declarada. Novo padrão mesclado ao J'adore.
 6. Tamanhos: reel/story 1080x1920, carrossel/retrato 1080x1350, quadrado 1080x1080.
 7. Vídeo leve faststart, cortes/transições casados com frases a 0,85x, sons alternados; só narração guia feminina declarada, sem áudio bruto. Storymodel oficial Fabi desenho.
 8. Ambiente/cor/frase/gancho novos sem repetir; anti-duplicidade grade + já postados, registrar ambiente.
 9. Aprovação o dono ou Fabiana vale, sempre com reconferência de estoque.
+
+## Matriz 13 tipos v2 — modelo mesclado vencedor MiMi (26/12/2026)
+
+Combate todos os tipos de mídia, iterado até modelo perfeito aprovado
+sem ressalva dos dois lados (Muse do dono × Muse da Fabiana); quem
+ganha é a MiMi. Base: `COMPARACAO-todos-tipos-mimi.md` (lado Fabiana)
+com as correções v2 abaixo, que prevalecem sobre a v1. Esta skill é a
+dona do checklist; `mimi-criativos`, `tweet-fundo-fixo`,
+`carrossel-perfume-v5`, `carrossel-conselhos`,
+`carrossel-caderno-fabiana`, `boa-noite` e Passos (tipo 47) só
+referenciam. Base comum a todos: QC MiMi único, 9 itens acima.
+
+1. **Reel Fabi desenho** — storymodel oficial painel a painel, mesma
+   Moça, frasco real integrado/apoiado, ambiente novo registrado;
+   master **com narração-guia feminina declarada** (nunca mudo, nunca
+   voz bruta/masculina), 0,85x, gancho ≤3s, espinha
+   objeção→notas→prova→valor→CTA; capa separada EXIF lido de volta;
+   legenda 2 versões.
+2. **Reel cortes rápidos 0,85x** — cortes na pausa da frase, transição
+   maior no reveal, whoosh no corte/riser antes, ducking sob a voz,
+   sons alternados por peça, movimento contínuo sem balanço/tremor,
+   -14 LUFS, leve faststart. Duração alvo **15–22s**; série de 3
+   perfumes pode passar, com justificativa no QC.
+3. **Story produto** — 1080x1920 (9:16, nunca 4:5 com tarja), frasco
+   real integrado, texto topo legível com contraste medido; enquete
+   nativa **opcional** (deixar espaço livre quando for usar; sticker é
+   de quem posta); sem preço/aviso na imagem.
+4. **Story tweet card** — frase grande na voz da Fabiana na frente,
+   card enxuto: bolinha foto real, nome, notas, ml, fixação, CTA;
+   cor/frase novas sem repetir; sem preço na imagem.
+5. **Carrossel tweet** — bolinha maior + frase serifada grande + linha
+   dourada (nosso) com nome Fabiana + @maison.demimi, cores alternadas
+   por slide, numeração e rodapé (deles); CTA no slide 5. Modelo em
+   `tweet-fundo-fixo`.
+6. **Carrossel produto v5** — capa gancho → 3 provas
+   (notas/fixação/ocasião) → veredito+CTA, frasco real integrado,
+   ambientes/frases registrados sem repetir; **microtexto do frasco
+   suavizado/garbled reprova** — descarta e refaz a peça, não aprova
+   com ressalva. Modelo em `carrossel-perfume-v5`.
+7. **Carrossel conselhos/caderno** — três modelos nomeados, não
+   misturar: **conselhos desenho moderno** (Fabi desenho, destrava sem
+   foto), **Conselhos Tóxicos foto** (ensaio real, slides 6 e 9) e
+   **caderno da Fabiana** (página pautada). 1 ideia/slide, número
+   grande, salvável, verdade antes da venda, CTA final; foto real
+   entra quando chegar, sem segurar a peça desenho. Modelos em
+   `carrossel-conselhos` e `carrossel-caderno-fabiana`.
+8. **Post quadrado** — 1080x1080 limpo, frasco integrado, texto topo
+   com véu quando o fundo pede, EXIF lido de volta; reserva/variação
+   do pacote, legenda 2 versões.
+9. **Post retrato** — 1080x1350 só no feed (nunca story com tarja),
+   peça de produto do pacote; carrossel é a peça de salvamento;
+   contraste analisado antes de queimar texto.
+10. **Bom dia** — ritual existe: **07:20 story + 07:30 carrossel** na
+    grade. Frase curta nova, cor clara nova sem repetir, produto só
+    com estoque reconferido; não duplicar tema com o story produto do
+    mesmo dia. Modelo em `carrossel-bom-dia`.
+11. **Boa noite** — dois formatos nomeados coexistem, ambos 9:16:
+    foto real de ensaio (quarto/abajur, serifada + dourado) e desenho
+    oficial Fabi no dia a dia; frase/cor novas sem repetir. Frasco
+    genérico é **exceção daquela peça, registrada no QC — não é regra
+    institucional**; regra continua frasco real apoiado. Modelo em
+    `boa-noite`/`boa-noite-ritual`.
+12. **Passos da Moça** — existe: **tipo 47, quarta 19:20**, dark
+    cinematic, tipo cinético gigante, 1 passo/tela, PASSO x/4,
+    karaokê, gancho→promessa→passos→ressalva honesta→CTA salvar;
+    topo de audiência, estilos E1–E10 rodando sem repetir dois
+    seguidos; narração-guia declarada até a voz clonada final.
+13. **Capa de reel** — arquivo separado 1080x1920 sempre, EXIF MiMi
+    próprio lido de volta dos dois lados, título ≤6 palavras legível
+    em miniatura/grade, ambiente novo, sem preço/aviso.
+
+Faltas declaradas na v1 e fechadas na v2: bom dia e Passos existem
+(acima). Pendente real: amostra limpa de voz 10–20s da Fabiana — guia
+declarada até lá. Nada posta sem aprovação o dono ou Fabiana e
+reconferência de estoque no slot.

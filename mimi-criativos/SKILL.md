@@ -365,3 +365,8 @@ acima de qualquer fundo genérico:
   Muse do dono e a Muse da Fabiana — texto canônico dos 9 itens na
   skill `qc` (§ QC MiMi único), sem duplicar aqui. Toda peça/pacote
   passa por ele antes de agendar/postar.
+- **Matriz 13 tipos v2 (26/12/2026):** modelo mesclado vencedor MiMi
+  por tipo de mídia (reel Fabi, cortes 0,85x, story produto, story
+  tweet card, carrossel tweet, v5, conselhos/caderno, quadrado,
+  retrato, bom dia, boa noite, Passos tipo 47, capa) — checklist
+  canônico na skill `qc` (§ Matriz 13 tipos v2), sem duplicar aqui.
