@@ -263,3 +263,25 @@ Faltas declaradas na v1 e fechadas na v2: bom dia e Passos existem
 (acima). Pendente real: amostra limpa de voz 10–20s da Fabiana — guia
 declarada até lá. Nada posta sem aprovação o dono ou Fabiana e
 reconferência de estoque no slot.
+
+## QC pequeno — zoom 100% bolinha/rosto/produto (26/12/2026)
+
+Lição dos tweets agendados 27/12–03/01: folha de contato aprovou o que
+o zoom reprova. Antes de aprovar qualquer peça com bolinha/avatar ou
+produto em círculo, **zoom 100%** em três pontos: bolinha da Fabiana,
+rosto e produto/rótulo. Reprova, sem ressalva:
+
+- Bolinha com foto errada/suavizada de IA no lugar da **foto correta
+  nossa em alta resolução** (rosto preenchendo o círculo, anel
+  dourado, queixo e boca dentro do crop).
+- Crop errado: faixa branca/clara no topo do círculo, rosto baixo ou
+  cortado, artefato preto na borda.
+- Foto mole/fora de foco em rosto ou produto; rótulo ilegível no zoom.
+- **Proporção distorcida/achatada** (rosto ou frasco esticado num
+  eixo) — corrigir sempre com **escala proporcional + crop**, nunca
+  esticar eixo para caber no círculo/card.
+- Produto retangular colado no card, pequeno ou com notas borradas:
+  produto entra maior, nítido, em bolinha/cena integrada.
+
+Correção substitui o arquivo agendado no mesmo slot (sem duplicar),
+EXIF MiMi relido de volta e `qc_check.py` 0 falhas depois da troca.

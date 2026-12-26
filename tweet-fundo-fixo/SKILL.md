@@ -197,3 +197,13 @@ sem duplicar o layout acima:
 - **Carrossel tweet:** mescla — bolinha e frase grande nossas + nome
   Fabiana no cabeçalho; **cores alternadas por slide** (não só entre
   posts), com numeração de slide e rodapé no modelo deles.
+
+### QC pequeno do tweet (26/12/2026)
+
+Ver `qc` § QC pequeno. No tweet, zoom 100% obrigatório na bolinha da
+Fabiana e na bolinha do produto antes de agendar: foto correta nossa
+em alta resolução, rosto preenchendo o círculo com anel dourado,
+sem faixa no topo, sem artefato, sem foto mole e **sem proporção
+achatada/distorcida** — escala proporcional + crop, nunca esticar
+eixo. Produto retangular colado ou pequeno reprova; entra maior e
+nítido na bolinha do card.
