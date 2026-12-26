@@ -342,11 +342,18 @@ acima de qualquer fundo genérico:
   aplica nas próximas peças e variações ao postar, sem repostar peça
   já no ar.
 
-- **Pacote completo por produto (Fabiana, 26/12/2026):** "Sempre criar o
-  pacote completo, reels stories, carrossel e postagem normal" — cada
-  produto trabalhado nasce com os 4 formatos: **reel** (com capa),
-  **story**, **carrossel** e **post normal** (feed). Não entregar formato
-  solto como pacote fechado: se faltar um formato, declarar o que falta.
+- **Pacote completo por produto — novo padrão Fabiana mesclado J'adore
+  (Fabiana, 26/12/2026):** "Sempre criar o pacote completo, reels
+  stories, carrossel e postagem normal"; "esse é o novo padrão"; "Sem
+  descartar o padrão jadore. Pode mesclar e misturar os dois padrões".
+  Cada produto nasce com **reel com a Fabi + capa**, **story**,
+  **carrossel** e **post normal quadrado + retrato**. Mescla: qualidade
+  J'adore (frasco real integrado/apoiado na cena, nunca colado; cena com
+  elementos das notas; respiro; texto serifado legível) + pacote
+  completo Fabiana. **Texto só em cima, com contraste medido, nunca
+  sobre frasco/rosto; sem aviso interno em tela** ("reconferir antes de
+  postar" e equivalentes nunca vão ao ar — peça limpa ou não agenda).
+  Não entregar formato solto como pacote fechado: faltante declarado.
   Valem todas as regras acima em cada peça (foto real integrada, padrão
   J'adore sem repetir visual, anti-repetição, metadados MiMi, texto
   legível nunca sobre frasco/rosto, sem marca designer, sem "comenta X");
