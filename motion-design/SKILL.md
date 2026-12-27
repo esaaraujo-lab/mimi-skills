@@ -384,5 +384,27 @@ Teste: Khamrah Dukhan 27/12,
 `qc/gerados/capa-animada-khamrah-27-12/` (capa-animada.mp4 4s
 1080x1920 319KB faststart, capa.jpg APROVADO 0 falhas).
 
+## Documentário MiMi — 4 estilos (27/12)
+
+Tema vira vídeo documentário curto num de 4 estilos visuais, método
+próprio sem copiar arte/texto de terceiros e sem funil de comentário:
+
+1. **Argila** — cenário/camadas com textura de argila e notas do
+ catálogo em cena; o frasco continua foto real integrada, nunca
+ frasco modelado de argila (parecido reprova).
+2. **Papel rasgado** — camadas rasgadas que se movem, foto real do
+ frasco apoiada entre as camadas, sombra de contato.
+3. **Mapa/mural** — rotas, pontos e colunas de jornal desenhados da
+ casa, palavra gigante atrás, câmera atravessa camadas (ver Vox).
+4. **Ficha viva** — tipografia e dados do catálogo (notas por andar,
+ ml, fixação) como cena; número só real do catálogo.
+
+Fluxo: stills dos estilos primeiro, batalha das duas Muses com QC
+zoom 100% comparando as versões, enriquece o simples, só depois
+anima o vencedor (cortes/narração/sons 0,85x, sons alternados,
+narração guia declarada). Sem preço em tela/fala, legenda 2 versões,
+assinatura e EXIF MiMi com @maison.demimi. Teste Khamrah Dukhan
+27/12 em `qc/gerados/doc-estilos-mimi-27-12/`.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

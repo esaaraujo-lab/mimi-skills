@@ -896,5 +896,19 @@ Método em `ofertas-promocoes` § Teste 100 personas.
 
 Uso: 1 G por vez, registrar POSTADOS. G245–G247 NÃO TESTADOS.
 
+## 37. Documentário 4 estilos — G248–G250
+
+Método em `motion-design` § Documentário MiMi.
+
+- **G248** Um perfume, quatro jeitos de contar: argila, papel
+ rasgado, mapa/mural, ficha viva — público escolhe o estilo.
+- **G249** Ficha viva: número real do catálogo gigante (fixação/ml)
+ abre a cena, notas por andar provam.
+- **G250** Mapa da noite: rota das notas até a ocasião, frasco real
+ no destino.
+
+Uso: 1 G por vez, registrar POSTADOS. G248–G250 NÃO TESTADOS
+(stills de teste 27/12, não postados).
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
