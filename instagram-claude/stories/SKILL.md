@@ -5,7 +5,6 @@ description: Escrever os stories do dia da MiMi — sequência de 3 a 7 frames, 
 
 # Stories — instagram-claude/stories
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-story` do pacote do Claude, adaptada. **Limites da MiMi:** stories vão pelos crons diários com marcador de aprovação — não agendam (`--publish-at` dá 400 "Meta One Required"). Figurinhas (enquete, pergunta, link, contagem) **não existem na API** — só no app, pelo dono.
 
 ## 1. Stories não são um feed menor
 
@@ -46,3 +45,6 @@ O feed é como estranhos acham a loja. Os stories são como quem já segue decid
 - Repetir frase, perfume ou tema já postado — conferir `POSTADOS.json`.
 
 Ver também: `tweet` (Tipo 1 = stories tweet 720x1280), `stories-tweet`, `boa-noite-ritual`, `plano-postagem` (horários dos crons de stories: 09:20/11:20/13:20/15:20/17:20/19:20).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

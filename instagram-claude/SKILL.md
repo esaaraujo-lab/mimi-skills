@@ -5,7 +5,6 @@ description: Skill do Claude para o Instagram, adaptada à MAISON de MiMi — op
 
 # Instagram (skill do Claude, adaptada à MiMi) — MAISON de MiMi
 
-> Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc`. As regras de lá valem por cima de qualquer skill externa — inclusive desta. Fonte original: `~/workspace/pacote-skills-mimi/externas/instagram-claude-skill` (Graph API v25, script `ig_api.py`) + `instagram-agent-skill` (13 sub-skills + scripts) + `instagram-skills` (9 sub-skills). Adaptado em 05/12/2026.
 
 ## 1. O que mudou na adaptação (o que NÃO veio do original)
 

@@ -137,9 +137,9 @@
 - **Crons Relojoaria** — 4 diários (12h/15h/17h/19h) + semana-relojoaria (domingos). Não consultam marcadores — o plano semanal é a superfície de aprovação.
 - **Conectores** — Mimi Loja (API interna, token só no cofre), Instagram (instagram-cli), Facebook (facebook_cli), Meta Ads, Z.ai, MegaGen. Ver `INDICE-SISTEMA.md` §7.
 
-### 5 — Reborn 338 (fica no chat do Reborn — NADA de Reborn roda aqui)
+### 5 — Separação de projetos
 
-- **skill-master-reborn** — `custom-skills/skill-master-reborn/SKILL.md` — **master do Reborn 338**; o mapa completo das 112 skills do ramo Reborn (incl. este master + master de desenvolvimento) vive lá, no chat do Reborn. Usar: só como ponteiro — qualquer trabalho Reborn vai para o chat do Reborn.
+- Skill de outro projeto fica no repo/chat dele; MiMi só MiMi, sem misturar.
 
 ### 6 — Ferramentas externas adaptadas (09/12/2026 — ramo novo)
 

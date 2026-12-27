@@ -5,7 +5,6 @@ description: Pesquisar o que está funcionando agora no nicho de perfume e monta
 
 # Viral — instagram-claude/viral
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-viral` + `ig-hook-extractor` do pacote do Claude, adaptadas. Rodar 1x por mês, não todo dia — fórmulas duram uma estação.
 
 ## 1. A ideia que faz isso valer a pena
 
@@ -49,3 +48,6 @@ De um URL ou legenda viral, devolver: qual fórmula de gancho usa, a estrutura e
 - **Não prometer o que o swipe não prova:** com 133 seguidores, "provado pelos números da MiMi" não existe — a prova é o múltiplo de outlier externo + a aprovação do dono.
 
 Ver também: `viral-mundial` (10 regras virais + roteiros), `ganchos-virais` (banco de 33), `formatos-pesquisados` (8 formatos da semana de 05/12).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

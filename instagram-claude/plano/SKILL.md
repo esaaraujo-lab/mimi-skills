@@ -5,7 +5,6 @@ description: Montar a semana no Instagram da MiMi — o que postar, em que forma
 
 # Plano — instagram-claude/plano
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-plan` + `ig-content-planner` do pacote do Claude, adaptadas. Na MiMi, o plano semanal é o `semana-mimi` (domingos ~18:51, UM resumo + UM pedido de aprovação) e a grade mensal é o `PLANO-MENSAL-*` — esta skill é o método, a grade é o dado.
 
 ## 1. Entrada
 
@@ -44,3 +43,6 @@ A grade mensal já fixa os horários (bom dia 07:20, stories 09:20–19:20, boa 
 - **1 gancho por post**, do banco `ganchos-virais` (G1–G33), sem repetir até o banco esgotar.
 
 Ver também: `plano-postagem` (horários e grade semanal modelo), `postados`, `catalogo-perfumes`, `viral` (swipe), `master-instagram` (sub-master do ramo).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

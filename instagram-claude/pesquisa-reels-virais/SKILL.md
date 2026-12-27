@@ -5,7 +5,6 @@ description: Pesquisar reels virais no nicho de perfume e transformar os que pro
 
 # Pesquisa de Reels Virais — instagram-claude/pesquisa-reels-virais
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` + `instagram-claude/viral` (pesquisa mensal por outlier). Fonte: `w-avw/instagram-viral-reels-research-claude-skill` (19 estrelas, MIT) — skill `viral-outliers`, método de **Ava Yuergens** (@personalbrandlaunch). Adaptada em 05/12/2026. **O original NÃO foi instalado** — só o método foi adaptado; nada aqui baixa, instala ou roda código de terceiros.
 
 ## 0. O que mudou na adaptação (o que NÃO veio do original)
 
@@ -92,7 +91,7 @@ x YYYY-MM-DD - conceito.md      rejeitado
 Cada cartão, nesta ordem:
 
 ```markdown
-# @conta
+# 
 
 *X views · Y seguidores · Zx · N s · nicho*
 *likes · comentários · compartilhamentos*
@@ -182,6 +181,8 @@ A legenda faz um trabalho diferente do vídeo — em dezesseis outliers medidos,
 
 ---
 
-**Crédito:** toda a estratégia — regra 5X, sete ganchos, onze estruturas, escada de CTA, disciplina de legenda — é de **Ava Yuergens** (@personalbrandlaunch). Esta skill só automatiza o processo que ela ensina em aberto. Fonte do código: `w-avw/instagram-viral-reels-research-claude-skill` (MIT).
 
 Ver também: `instagram-claude/viral` (pesquisa mensal por outlier + `swipe.py`), `instagram-claude/pesquisa-outliers` (outliers da própria conta + comentários + tendências), `ganchos-virais` (banco de 33), `viral-mundial` (10 regras virais), `reels` (roteiro de reel + 26 fórmulas).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

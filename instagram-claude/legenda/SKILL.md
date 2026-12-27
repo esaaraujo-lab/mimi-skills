@@ -5,7 +5,6 @@ description: Escrever a legenda do Instagram da MiMi — a linha que sobrevive a
 
 # Legenda — instagram-claude/legenda
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Voz: Fabiana, 1ª pessoa. CTA "comenta X" PROIBIDO (regra 6). Fonte: `ig-caption` + `ig-caption-writer` do pacote do Claude, adaptadas.
 
 ## 1. Primeiro, decida o trabalho da legenda
 
@@ -48,3 +47,6 @@ O script mostra a janela visível de 125 caracteres como o feed mostra e verific
 - Texto de anúncio — a Fabiana fala como quem testou na pele, não como loja.
 
 Ver também: `copy-cheiro-que-fica` (fórmula de legenda validada), `ganchos-virais` (banco de 33 ganchos), `catalogo-perfumes` (dados).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

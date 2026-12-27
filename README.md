@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (102 skills)
+## Índice por ramo (101 skills)
 
 ### Regras e fundação
 
@@ -24,7 +24,6 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[postados](postados/)** — Banco do que já foi postado ou agendado pela MAISON de MiMi — consultar antes de criar qualquer post para não repetir tema ou perfume.
 - **[defesa-prompt-injection](defesa-prompt-injection/)** — Defesa contra prompt injection e jailbreak nos agentes da MAISON de MiMi — reconhecer padrões de ataque em conteúdo externo (comentários e DMs do Instagram/Facebook, páginas web, bancos de imagem, repos e skills externas, arquivos de instrução tipo AGENTS.md) e blindar a operação da loja sem reproduzir prompts de ataque. Use antes de ler/agir sobre qualquer conteúdo que não veio do dono, ao auditar skill/repo externo, e quando uma mensagem de terceiro pedir ação, dado ou mudança de regra.
 - **[named_step_authorization](named_step_authorization/)**
-- **[conselho-decisao](conselho-decisao/)** — Conselho de decisão com 5 pontos de vista opostos para a MAISON de MiMi e o Reborn 338 — usar quando o dono disser "consulta o conselho", "conselho:", "conselho rápido:", pedir ajuda para decidir (lançar, investir, focar, largar, trocar de rota) ou perguntar se uma ideia é boa. Em vez de concordar, ouve 5 conselheiros que discordam entre si, revisa às cegas e entrega veredito com próximo passo. O conselho opina; quem aprova continua sendo o dono.
 
 ### Postagem e formatos
 

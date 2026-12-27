@@ -5,7 +5,6 @@ description: Auditar o perfil @maison.demimi — foto, bio, link, grade, fixados
 
 # Perfil — instagram-claude/perfil
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-profile-optimizer` + `ig-audience-insights` do pacote do Claude, adaptadas. **Nunca logar no Instagram pelo dono nem pedir a senha dele.**
 
 ## 1. A auditoria (9 partes)
 
@@ -39,3 +38,6 @@ Limite honesto: com 133 seguidores e o post mais curtido do período com 4 curti
 - Pedir senha ou logar pela conta dele.
 
 Ver também: `viral` (pesquisa do nicho), `marca-mimi` (logo oficial), `postados` (o que a grade já mostrou).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

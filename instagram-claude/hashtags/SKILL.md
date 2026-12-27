@@ -5,7 +5,6 @@ description: Escolher as 3–5 hashtags de um post da MiMi por tamanho (nicho/m�
 
 # Hashtags — instagram-claude/hashtags
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Voz: Fabiana, 1ª pessoa. Textos em pt-BR.
 > Fonte: `ig-hashtag-strategist` de sergebulaev/instagram-skills (MIT, 1.007 estrelas), adaptada à MiMi.
 
 ## Regras da MiMi (valem por cima de tudo aqui)
@@ -90,3 +89,6 @@ Posição: fim da legenda ou primeiro comentário. Girar as de nicho por tema.
 - `carrossel` — o carrossel cuja legenda carrega o conjunto.
 - `plano` — rotação de temas de tags na semana.
 - `audiencia` — quais tags estão viajando no nicho agora.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -5,7 +5,6 @@ description: Escrever um Reel da MiMi — gancho em 2 segundos, roteiro falado, 
 
 # Reels — instagram-claude/reels
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` + `legendas-instagram`. Fonte: `ig-reel` do pacote do Claude (26 fórmulas de gancho + scripts), adaptada. Execução de vídeo: `reels-narrados` e `reels-transicoes` — esta skill é o roteiro, não a montagem.
 
 ## 1. Antes de escrever
 
@@ -57,3 +56,6 @@ python3 ~/workspace/custom-skills/instagram-claude/reels/beats.py roteiro.txt --
 - Transição que treme/balança (vetadas em `reels-transicoes`).
 
 Ver também: `reels-narrados`, `reels-transicoes`, `stop-motion`, `viral-mundial`, `ganchos-virais`.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

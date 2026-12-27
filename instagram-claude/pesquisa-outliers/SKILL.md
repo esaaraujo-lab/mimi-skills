@@ -5,7 +5,6 @@ description: Método de pesquisa em 3 frentes — outliers da conta, mineração
 
 # Pesquisa de Outliers — instagram-claude/pesquisa-outliers
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc` + `postados`. Fonte do método: `ScrapeCreators/social-media-research-skills` (8.883 estrelas, MIT) — skills `outlier-post-finder`, `comment-mining` e `trend-discovery`. Adaptada em 05/12/2026. **O pacote original NÃO foi instalado e a API da ScrapeCreators NÃO foi contratada** — o original exige `SCRAPECREATORS_API_KEY` paga para qualquer dado; aqui o método foi reescrito para as ferramentas que a MiMi já tem.
 
 ## 0. O que mudou na adaptação (o que NÃO veio do original)
 
@@ -170,3 +169,6 @@ ganchos-virais  →  o gancho entra no banco da casa (nunca copiado tal qual)
 **Fonte do método:** `ScrapeCreators/social-media-research-skills` (MIT) — skills `outlier-post-finder` (baseline por mediana, lift 5x/2x/1,5x), `comment-mining` (baldes de classificação, relatório VOC) e `trend-discovery` (briefing com tabela de evidências). O pacote e a API paga **não** foram usados; só o método foi adaptado às ferramentas da MiMi.
 
 Ver também: `instagram-claude/viral` (pesquisa mensal + `swipe.py`), `instagram-claude/pesquisa-reels-virais` (molde frame a frame + versão MiMi), `instagram-claude/plano` (plano da semana), `ganchos-virais` (banco de 33), `postados` (não repetir).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

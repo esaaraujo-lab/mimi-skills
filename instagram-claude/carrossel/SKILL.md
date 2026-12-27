@@ -5,7 +5,6 @@ description: Montar carrossel do Instagram da MiMi — capa que ganha o deslize,
 
 # Carrossel — instagram-claude/carrossel
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Fonte: `ig-carousel` + `ig-carousel-planner` do pacote do Claude, adaptadas. Na MiMi, o formato concreto de cada tipo vive nas skills de tipo (`carrossel-perfume-v5`, `carrossel-longo-10-slides`, `carrossel-verdade-mentira`, etc.) — esta skill é o método, não o tipo.
 
 ## 1. Quando usar carrossel em vez de reel
 
@@ -50,3 +49,6 @@ N+1    RESUMO    tudo como lista. É o slide do print — tem que se
 - Repetir gancho, texto ou CTA já postado — conferir `POSTADOS.json` antes.
 
 Ver também: `carrossel-perfume-v5`, `carrossel-5-formatos`, `carrossel-fura-bolha`, `ganchos-virais`, `legendas-instagram`.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

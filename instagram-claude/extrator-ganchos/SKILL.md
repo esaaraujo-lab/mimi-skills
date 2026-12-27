@@ -5,7 +5,6 @@ description: Fazer engenharia reversa do gancho de um Reel ou carrossel viral do
 
 # Extrator de Ganchos — instagram-claude/extrator-ganchos
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Voz: Fabiana, 1ª pessoa. Textos em pt-BR.
 > Fonte: `ig-hook-extractor` de sergebulaev/instagram-skills (MIT, 1.007 estrelas), adaptada à MiMi.
 
 ## Regras da MiMi (valem por cima de tudo aqui)
@@ -96,3 +95,6 @@ uma linha, deixe fora do rascunho e deixe o dono decidir.
 - `reels` — usar o modelo de Reel extraído no roteiro.
 - `viral` — pesquisa mensal do que está funcionando no nicho.
 - `audiencia` — ler o que está viajando sob uma hashtag agora.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

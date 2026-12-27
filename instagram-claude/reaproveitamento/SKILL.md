@@ -5,7 +5,6 @@ description: Transformar uma peça que a MiMi já tem em uma semana de reels e c
 
 # Reaproveitamento — instagram-claude/reaproveitamento
 
-> Fundação: `mimi-criativos/BRAND-CONTEXT.md` + `qc`. Voz: Fabiana, 1ª pessoa. Textos em pt-BR.
 > Fonte: `ig-repurposer` de sergebulaev/instagram-skills (MIT, 1.007 estrelas), adaptada à MiMi.
 
 ## Regras da MiMi (valem por cima de tudo aqui)
@@ -43,7 +42,7 @@ dela, não um genérico).
 3. **Escolha o recipiente.** Uma afirmação ou um número → legenda única. Um ensino, uma lista ou uma construção → carrossel, um ponto por slide (estrutura para `carrossel`, gancho no slide 1 até o slide de payoff). Um vídeo longo → carrossel que entrega o payoff, não um resumo.
 4. **Re-ganche para o corte.** O Instagram esconde tudo depois de ~125 caracteres atrás do "mais". A primeira linha (ou o slide de gancho) tem que carregar o soco inteiro sozinha. O gancho da fonte quase nunca sobrevive; escreva uma primeira linha nova com uma fórmula 2026 (ver `extrator-ganchos/references/formulas-ganchos.md`), escolhida pela meta.
 5. **Reencaixe o formato.** Legenda escaneável, linhas curtas, espaço entre os beats. Carrossel: uma ideia por slide, sem muralha de texto. Corte o tecido conectivo da fonte; o Instagram recompensa o payoff adiantado.
-6. **Tire os artefatos de outra plataforma.** Remova "link na bio" trazido de outro lugar, "se inscreve", "leia mais abaixo", @s que só existem lá, numeração de thread e qualquer "como eu escrevi no LinkedIn". Um post reaproveitado não admite que foi reaproveitado.
+6. **Tire os artefatos de outra plataforma.** Remova "link na bio" trazido de outro lugar, "se inscreve", "leia mais abaixo",  que só existem lá, numeração de thread e qualquer "como eu escrevi no LinkedIn". Um post reaproveitado não admite que foi reaproveitado.
 7. **Lembrete de mídia.** O Instagram rejeita post só de texto. Confirme a imagem, o vídeo ou o conjunto de slides (foto real do produto, Regra nº 0). Legenda sem mídia não é publicável.
 8. **Hashtags no fim.** Passe o tema para `hashtags` ou aplique um conjunto dimensionado de 3–5 (ver `instagram-claude/hashtags/SKILL.md`). Um bloco só no FIM da legenda ou no primeiro comentário, nunca muralha no meio do texto.
 9. **Cartão de aprovação.** Mostre: fonte → mapeamento para o Instagram (o que virou o quê), o recipiente (legenda única ou carrossel de N slides), a fórmula usada, o gancho (sinalize se passar de 125 caracteres), o conjunto de hashtags, a mídia a anexar, a meta principal. Sem aprovação do dono, nada vai ao ar.
@@ -67,7 +66,7 @@ com gancho próprio — nunca o mesmo texto colado em outro formato:
 ## Regras de encaixe nativo (fonte → Instagram)
 
 - **Carrossel longo → Reel:** o payoff primeiro, não o resumo cena a cena. O Reel entrega a resposta; o carrossel fica como referência salva.
-- **Tweet / thread → legenda ou carrossel:** um tweet vira legenda; uma thread vira carrossel, um tweet por slide com seu próprio microponto. Tire @s e numeração.
+- **Tweet / thread → legenda ou carrossel:** um tweet vira legenda; uma thread vira carrossel, um tweet por slide com seu próprio microponto. Tire  e numeração.
 - **Legenda longa → carrossel:** a estrutura vira slides, um ponto por slide, slide de gancho primeiro, slide de payoff por último. Não cole a peça inteira numa legenda.
 - **Roteiro de vídeo → carrossel do payoff:** lidere com o payoff do vídeo, não com a intro. Monte o carrossel em torno de "o que eu descobri", não de um resumo cena a cena.
 - **Série (mentiras/conselhos) → reel:** um item da série vira o gancho do Reel; a série completa fica no carrossel.
@@ -86,7 +85,7 @@ com gancho próprio — nunca o mesmo texto colado em outro formato:
 ## Anti-padrões (a skill recusa)
 
 - Copiar e colar a fonte com edições leves (isso não é reaproveitar).
-- Manter os artefatos da plataforma de origem ("link na bio", "se inscreve", @s, numeração de thread).
+- Manter os artefatos da plataforma de origem ("link na bio", "se inscreve", , numeração de thread).
 - Gancho que só faz sentido depois do corte de 125 caracteres.
 - Muralha de hashtags no meio da legenda em vez de um bloco no fim.
 - Apresentar legenda sem mídia como pronta para postar.
@@ -105,3 +104,6 @@ com gancho próprio — nunca o mesmo texto colado em outro formato:
 - `extrator-ganchos` — roubar a forma de um gancho que funcionou para re-ganchar a peça.
 - `plano` — encaixar a semana reaproveitada na grade.
 - `reels` — roteiro do Reel que nasce da peça.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
