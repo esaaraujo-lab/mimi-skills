@@ -879,3 +879,18 @@ copiar texto, sem depoimento inventado.
   entre frascos reais em estoque como o "tudo começou com".
 
 Uso: 1 G por vez, registrar POSTADOS. G239–G241 NÃO TESTADOS.
+
+## 35. Carrossel viral 1min — G242–G244 (método @renatoduran07, adaptado 27/12/2026)
+
+Método em `carrossel-5-formatos` § Carrossel viral em 1 minuto:
+referência alto engajamento nicho, analisar formato sem copiar.
+
+- **G242** Promessa-lista salvável: "N árabes para conhecer uma
+  vez" + salvar na capa, 1 perfume real por slide.
+- **G243** Ocasião como título do slide: noite doce/dia
+  elegante/fresco com presença, notas+fixação catálogo prova.
+- **G244** Resumo comparável no fecho: lista ocasião→perfume→
+  fixação, CTA salvar + DM/WhatsApp, sem preço em tela.
+
+Uso: 1 G por vez, registrar POSTADOS. G242–G244 NÃO TESTADOS
+(teste criado 27/12, não postado).

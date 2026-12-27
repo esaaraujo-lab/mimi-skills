@@ -165,3 +165,22 @@ Formato 2 com Lattafa Qaed Al Fursan (90ml, R$260, em estoque — conferir catá
 
 ### Aceite
 Um formato, resolução no último slide, frasco inteiro/legível em todos, dados do catálogo, QC 0 falhas, gancho+paleta registrados no POSTADOS.
+
+## Carrossel viral em 1 minuto — método @renatoduran07 adaptado (27/12/2026)
+
+Método, sem copiar texto/arte: 1) achar carrossel alto engajamento
+no nicho perfume; 2) analisar formato — gancho, estrutura de
+slides, CTA — nunca copiar conteúdo; 3) adaptar ao nicho MiMi:
+gancho forte, 1 ponto por slide, pouco texto, exemplo real,
+CTA salvar/DM/WhatsApp. Funil "comenta X" descartado.
+
+Teste 27/12: referência @asyifasakinah_ carrossel árabe
+28.264 likes/194 comentários (14/03/2026) — promessa-lista na
+capa, 1 perfume por slide, CTA salvar. Adaptado MiMi 7 slides
+1080x1350 "5 árabes para conhecer uma vez": capa promessa +
+salvar, Khamrah/Ameerat/Qaed/Bareeq/Chants foto real catálogo
+26/12 qtd 2 cada, notas/fixação catálogo, sem preço em tela,
+resumo salvável + CTA DM/WhatsApp. QC zoom rótulos legíveis,
+frasco natural apoiado, `qc_check.py` APROVADO 0 falhas.
+Peça `qc/gerados/carrossel-viral-1min-27-12/`, não postada.
+Hooks G242–G244 em `ganchos-virais`.
