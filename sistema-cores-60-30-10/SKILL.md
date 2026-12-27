@@ -116,3 +116,23 @@ Ver também: `arte-algoritmica` (fundos generativos nas paletas P01–P12) e `de
 
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
+
+## Terceira cor é a memória (27/12/2026)
+
+Duas cores deixam a peça correta; a terceira, a que aparece menos, é a
+que faz lembrar. 60% fundo neutro/dominante e 30% apoio organizam;
+**10% destaque decide para onde o olho vai** e só entra em três lugares:
+botão/CTA principal, selo e palavra-chave. Destaque espalhado perde a
+função e vira ruído.
+
+- Paletas de teste da casa: azul-marinho profundo `#172D4D` + marfim
+  `#F4F1EA` + ouro antigo `#B58A45`; menta pálida `#CFE8E1` + azul
+  meia-noite `#002941` + coral salmão `#FD6E6E`; creme quente `#F5E8D9`
+  + oliva profundo `#3F5228` + laranja tijolo `#D8492E`. Entram na
+  rotação sem repetir paleta seguida no mesmo formato.
+- **Contraste dentro do destaque:** sobre ouro e coral, texto branco
+  reprova; texto do botão vai escuro (azul-marinho). Sobre laranja
+  tijolo, branco só em letra grande e negrito. Conferir contraste do
+  texto sobre a cor de destaque antes do QC, não só fundo × título.
+- QC: contar onde o destaque aparece. Mais de selo + palavra-chave +
+  CTA = reprova e volta para secundária.

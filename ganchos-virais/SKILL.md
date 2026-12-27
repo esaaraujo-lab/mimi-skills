@@ -942,3 +942,17 @@ Método em `conselho-marketing-mimi`.
 
 Uso: 1 G por vez, registrar POSTADOS. G251–G253 NÃO TESTADOS
 (teste conselho 27/12, não postado).
+
+## 39. Terceira cor — G257–G259
+
+Método em `sistema-cores-60-30-10` § Terceira cor é a memória.
+
+- **G257** Duas organizam, a terceira lembra: mostrar a mesma peça em
+  3 paletas, destaque só no selo.
+- **G258** Olho vai no 10%: palavra-chave e CTA na cor de destaque,
+  resto neutro.
+- **G259** Botão que se lê: contraste do texto sobre o destaque como
+  prova de cuidado.
+
+Uso: 1 G por vez, registrar POSTADOS. G257–G259 NÃO TESTADOS
+(teste paleta 27/12, não postado).
