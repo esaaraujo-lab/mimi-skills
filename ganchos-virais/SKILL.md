@@ -928,3 +928,17 @@ Uso: 1 G por vez, registrar POSTADOS. G251–G253 NÃO TESTADOS
 ---
 
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
+
+## 38. Conselho de marketing — G251–G253
+
+Método em `conselho-marketing-mimi`.
+
+- **G251** Conselho debate a oferta: 12 cadeiras por função opinam
+  e se enfrentam, melhor ideia fecha a peça.
+- **G252** Objeção julgada: abrir peça pela maior objeção real e
+  responder com prova do catálogo.
+- **G253** Mapa 90 dias salvável: checklist semana a semana da
+  ocasião/coleção, CTA salvar + DM/WhatsApp.
+
+Uso: 1 G por vez, registrar POSTADOS. G251–G253 NÃO TESTADOS
+(teste conselho 27/12, não postado).
