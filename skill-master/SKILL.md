@@ -1,6 +1,5 @@
 # SKILL MASTER — MAISON de MiMi
 
-**Leia este arquivo primeiro. Ele é o mapa ramificado das 95 skills MiMi (incl. este master; sistema todo: 213 = 95 MiMi + 112 Reborn + 6 transversais, contagem conferida no disco em 23/12/2026, reorganização Frente 1) — 1 linha por skill, com o caminho e quando usar. Depois daqui, leia SÓ a skill do que você vai fazer. Não leia o arquivo inteiro de cada skill toda vez.**
 
 - Criada em 05/12/2026, a pedido do dono ("uma skill master que aponte para as demais").
 - Regra de manutenção: quando uma skill nova nascer ou um tipo novo entrar no roll, acrescente 1 linha aqui (não reescreva o mapa).
@@ -168,9 +167,7 @@
 - **seo-loja** — `custom-skills/seo-loja/SKILL.md` — auditoria de SEO da loja. Nome de exibição: **SEO Loja MiMi**. Combina com: teste-webapp, catalogo-perfumes, design-frontend. Usar: melhorar a loja no Google.
 - **pesquisa-cliente** — `custom-skills/pesquisa-cliente/SKILL.md` — pesquisa de cliente (DMs, WhatsApp, avaliações) + concorrência. Nome de exibição: **Pesquisa de Cliente MiMi**. Combina com: copywriting, postados, testes-ab-criativos, analytics-perfil, copy-anuncios, ofertas-promocoes, comunidade-retencao. Usar: entender a cliente antes de criar.
 
-## 7 — Separação MiMi × Reborn: vista por projeto (13/12/2026)
 
-Vista física por projeto em `~/workspace/skills-por-projeto/{mimi,reborn,transversais}/` (symlinks para `../../custom-skills/<skill>`; gerar/conferir: `python3 ~/workspace/tools/skills-por-projeto/gerar_vista.py [--check]` — falha se skill atual não estiver classificada no mapa embutido). Contagens em 23/12/2026: **213 skills = 95 MiMi + 112 Reborn (incl. `skill-master-reborn` e `skill-master-desenvolvimento`) + 6 transversais** (moram em `transversais/` na vista). **Regra: a raiz plana `~/workspace/custom-skills/<skill>/SKILL.md` é o contrato de descoberta do runtime — NÃO mover pastas para subpastas por projeto** (quebraria descoberta, ~425 referências, 12 crons e os syncs; auditoria em `~/workspace/proactivity/separacao-skills-2026-12-13/`). A vista é só navegação: editar por ela edita a original; apagar a vista não apaga skill nenhuma.
 
 ## Prioridade de uso validada por audiência (24/12/2026)
 

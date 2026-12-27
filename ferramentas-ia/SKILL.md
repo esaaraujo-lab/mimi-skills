@@ -198,7 +198,6 @@ com chave própria em cada um; na prática, 3–5 provedores.
  (free = snapshot com 30 dias de atraso; premium US$19/ano = mesmo dia)
  — confiança de supply-chain a aceitar conscientemente; prompts saem
  para os provedores habilitados (Kilo loga prompts p/ treino), então
- nada sensível da MiMi/Reborn por essa rota.
 5. CTA do reel ("comenta CODE") é proibido na MiMi; número de tokens do
  post não se cita como fixo.
 
@@ -301,7 +300,6 @@ do catálogo da API NVIDIA em 05/12/2026 — não confundir.
  telefone em build.nvidia.com).
 - **Local inviável com número**: Q4_K_M ~321 GiB (IQ1_M ~117 GiB) contra
  VM de 7,8 GiB RAM, sem GPU, 52G livres. Não baixar pesos/Ollama dele.
-- Cruzada: `ia-apis-opcionais` (APIs free do Reborn AI).
 
 ## find-skills — catalogada 15/12/2026 (ordem do dono)
 
