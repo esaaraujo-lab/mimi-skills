@@ -26,6 +26,14 @@ Nesta ordem, sem retry cego:
 5. **Rajada**: criar muitos contêineres no mesmo segundo aciona limite de burst. Um disparo por vez, espaçado.
 6. **Resultado incerto**: se a publicação pode ter saído, conferir feed/POSTADOS antes de qualquer nova tentativa. Nunca `--retries` em escrita; após 429, zero retry na API naquele slot — fallback imediato.
 
+## Diagnóstico fino: cota, rate limit e contêiner fantasma
+
+- **Medir antes de concluir**: `scripts/quota_check.py` (somente leitura) consulta `content_publishing_limit` com token do ambiente/cofre; sem variáveis, só imprime o modelo com placeholders `{IG_USER_ID}`/`{IG_ACCESS_TOKEN}` e não chama a rede. Token nunca em chat, argumento de comando salvo, código ou backup.
+- **Rate limit ≠ cota de publicação**: erro de rajada (limite de chamadas em janela curta) pede espaçar e esperar; cota de publicação estourada pede esperar a janela móvel ou trocar de rota. Registrar código/subcódigo/id de rastreio de cada erro para distinguir — não tratar todo 429 igual.
+- **Contêiner fantasma (hipótese, não fato)**: contêiner criado e não publicado pode ou não pesar em algum contador interno — não afirmar sem prova. Teste da casa: medir `quota_usage` antes de criar, depois de criar e depois de publicar 1 item controlado; só o delta medido vira regra. Enquanto não medido: não criar contêiner especulativo, não deixar filho de carrossel órfão sem registrar, e item abortado fica marcado para não recriar em rajada.
+- **Polling espaçado**: consultar status com espera crescente (~5s, dobrando até ~30s, máx. 15 tentativas), nunca em loop apertado — polling agressivo também consome limite de chamadas. Pronto publica; erro/expirado aborta o item; timeout marca incerto e confere antes de recriar.
+- **Stories em orçamento separado**: story não disputa a cota do feed na nossa operação — rota Business Suite/mobile e contagem própria no plano do dia. Se um dia story entrar por app Graph próprio, medir se consome do mesmo `quota_usage` antes de somar no orçamento; até lá, tratar como separado e não gastar cota de feed com story.
+
 ## Arquitetura da fila (regras)
 
 - **Orçamento 24h móvel**: rota atual máx. **12 publicações API** (margem sob o teto ~15); grade tem prioridade, extra só com folga. App próprio verificado: teto de código 48, subindo por rampa medida, nunca de uma vez.
