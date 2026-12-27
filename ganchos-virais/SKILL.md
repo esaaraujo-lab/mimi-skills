@@ -782,3 +782,25 @@ uma troca de frase por slide. Método adaptado, sem copiar texto:
 
 Uso: carrossel educativo/story, Fabiana primeira pessoa;
 testar um G por vez, registrar POSTADOS. G224–G226 NÃO TESTADOS.
+
+## 30. Vox camadas, palavra gigante — G227–G229 (método @gabeberaldo, adaptado 27/12/2026)
+
+Referência: reel DhaolncxVoU, editorial em camadas fundo preto
+pontinhos, palavra gigante colorida atrás do produto recortado,
+texto branco pequeno sincronizado à narração. Método completo em
+`motion-design` § Vox camadas; sem copiar texto/arte.
+
+- **G227** Nota gigante: abrir com a nota de topo em caixa alta
+  ocupando a tela atrás do frasco real ("CANELA") e frase curta
+  de presença — a nota vira o gancho, não o nome do perfume.
+- **G228** Uma palavra por andar: topo → coração → fundo, cada
+  quadro uma palavra gigante da nota daquele andar, texto
+  pequeno prova com as notas do catálogo; fixação só do campo.
+- **G229** Verbo de fecho: última palavra é o efeito honesto
+  ("FICA") + nome/ml/CTA DM-WhatsApp, sem preço em tela e sem
+  promessa além do catálogo.
+
+Uso: reel produto Vox camadas, 4 stills aprovados antes de
+animar, narração guia 0,85x sons alternados; testar um G por
+vez, registrar POSTADOS. G227–G229 NÃO TESTADOS (stills Khamrah
+Dukhan 27/12 aguardando aprovação).

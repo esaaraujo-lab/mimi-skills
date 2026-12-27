@@ -311,3 +311,40 @@ Faceta de movimento da aprovação registrada em `edicao-video`
   padrão definido comparando 0,75 × 0,85 no Feliz Natal Chants.
   Registro dono em `edicao-video` (§ Estilo Khamrah v3). Não confundir
   com a Regra nº 4 do plano/câmera (0,75x, sem balanço), que segue.
+
+## Vox camadas — palavra gigante atrás do frasco (reel @gabeberaldo DhaolncxVoU, adaptado 27/12/2026)
+
+Método adaptado, sem copiar texto/arte da fonte. Formato editorial
+em camadas, distinto do padrão J'adore (não substitui):
+
+1. **Fundo preto com pontinhos** (grade de pontos cinza, parada —
+   é o chão que dá a sensação de profundidade).
+2. **Palavra gigante em cor** atrás do produto: 1 palavra por
+   quadro, nota do catálogo ou verbo de efeito honesto (CANELA,
+   TÂMARA, BAUNILHA, FICA), cor da família do perfume, sangrando
+   nas bordas. Palavra longa encolhe até caber — letra cortada
+   que some a palavra reprova no zoom.
+3. **Foto real recortada como camada** na frente da palavra
+   (rembg isnet, `tools/bg-remove-venv`), frasco+caixa fiéis,
+   rótulo legível, proporção natural (frasco nunca gigante),
+   sombra de contato suave. Recorte é camada editorial deste
+   formato nomeado — não vira licença para colar frasco em
+   cenário fingido (Regra 2 segue nos outros formatos).
+4. **Texto branco pequeno** no topo, 1–2 linhas, é a frase da
+   narração daquele quadro; sem preço em tela/fala, legenda
+   2 versões, notas/fixação só do catálogo.
+5. **Câmera atravessa as camadas:** palavra cresce e passa pela
+   câmera, frasco cresce menos (parallax), pontinhos quase
+   parados. Cada camada **entra rápido e freia** (preset
+   entrada 0,5s, ease-out forte, motion blur seletivo no
+   elemento rápido). Sem balanço/vai-e-vem (Regra 4); cortes
+   entre quadros no ritmo da narração guia 0,85x, sons
+   alternados (`sons-mimi`).
+6. **4 quadros parados antes de animar:** stills 1080x1920
+   aprovados no zoom 100% (recorte, rótulo, palavra, texto)
+   antes de qualquer render — storyboard-first da casa.
+
+Teste: Khamrah Dukhan 27/12, `qc/gerados/vox-camadas-khamrah-27-12/`
+(quadro-01..04, contato, roteiro, legenda 2 versões), qc_check
+APROVADO 0 falhas (aviso fundo preto é o formato), EXIF MiMi.
+Hooks G227–G229 em `ganchos-virais`.
