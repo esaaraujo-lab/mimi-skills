@@ -118,28 +118,28 @@ Envios e tempo assistido mandam; curtida é vaidade. Palavra-chave na 1ª frase 
 
 ### Erros registrados
 - Tweet texto repetido 9x em 7 dias e 0 saves/comentários em 30 dias (diagnóstico 101): repetição mata sinal — POSTADOS antes de recomendar.
-- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue. Agente comentando sozinho em perfis do segmento (reel @afonsomolina 14/12): proibição removida pelo dono em 14/12/2026, aviso de risco em `comunidade-retencao` §11.
+- Isca "comenta X" para inflar comentário (regra 6), comprar seguidor/pod/automação, tendência sem estratégia, conteúdo só para quem já segue. Agente comentando sozinho em perfis do segmento: proibição removida pelo dono em 14/12/2026, aviso de risco em `comunidade-retencao` §11.
 - Engenharia reversa copiando superfície: extrair mecanismo (gancho + gatilho de envio), rodar contrafactual e replicabilidade; se é contexto/sorte, dizer que não replica.
 
 ### Aceite
 Diagnóstico com estágio nomeado, 3 ações com evidência, teste registrado no log. Comandos 51–75 (alcance), 101–107 (recomendação), 108–114 (atalhos).
 
-## 10. Proporção 70-20-10 da grade (método @ritikperwani, adaptado 27/12/2026)
+## 10. Proporção 70-20-10 da grade
 
 Mecanismo adaptado, sem copiar texto/arte e sem funil de comentário:
 a semana se planeja por **intenção primária do slot**, não por formato.
 
 - **70% DESEJO** — descoberta e aspiração: perfume em cena/ocasião,
-  notas do catálogo, bom dia/boa noite, reel/story de produto, série
-  Ano Novo. Preço só na legenda (estoque reconferido) não converte a
-  peça em venda; sem preço em tela/fala no padrão novo.
+ notas do catálogo, bom dia/boa noite, reel/story de produto, série
+ Ano Novo. Preço só na legenda (estoque reconferido) não converte a
+ peça em venda; sem preço em tela/fala no padrão novo.
 - **20% HISTÓRIA** — Fabiana/Moça em primeira pessoa, conselhos,
-  curiosidades, verdade+mentira, tweet emocional, bastidores, Passos.
-  É o que cria vínculo e envio; não é enchimento entre produtos.
+ curiosidades, verdade+mentira, tweet emocional, bastidores, Passos.
+ É o que cria vínculo e envio; não é enchimento entre produtos.
 - **10% VENDA** — oferta como função principal: apresentação com
-  preço/estoque reconferidos e CTA de compra DM/WhatsApp, carrossel
-  v5 de veredito. Sem estoque nunca é venda (sem preço em lugar
-  nenhum; vira desejo ou história com CTA de aviso).
+ preço/estoque reconferidos e CTA de compra DM/WhatsApp, carrossel
+ v5 de veredito. Sem estoque nunca é venda (sem preço em lugar
+ nenhum; vira desejo ou história com CTA de aviso).
 
 **Como auditar (toda semana, antes de fechar a grade):** etiquetar
 cada slot D/H/V pela intenção primária (uma etiqueta por slot; extras
@@ -159,3 +159,6 @@ nascer desejo-pesada (~50 desejo · 8 história · 6 venda), sem
 remexer nos extras aprovados. Hooks: `ganchos-virais` §32
 (G233–G235, NÃO TESTADOS). Não confundir com o 60-30-10 de cores
 (`sistema-cores-60-30-10`).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

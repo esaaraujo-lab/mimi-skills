@@ -103,19 +103,19 @@ Hero animada 7,6–10,8s (1 cena + 2 falas; ex. Flower 10,8s, 212 VIP Rosé 10,2
 ### Aceite
 Roteiro conferido contra catálogo, hero real no frame 1, voz certa para o formato, legenda legível no celular, QC/aprovação, POSTADOS. Comandos: `comandos-muse-mimi` 27, 44, 107, 110.
 
-## Voz: Chatterbox e Handy avaliados (reel DguiD4wBC13, 13/12/2026)
+## Voz: Chatterbox e Handy avaliados
 
 > **Chatterbox APOSENTADO (o dono, 15/12/2026)** — não cabe na RAM da VM e o projeto está sem manutenção; registro abaixo é histórico.
 
 - **Chatterbox** (resemble-ai/chatterbox, MIT): clona voz de 5–10s e tem
-  modelo pt-BR, mas os pesos somam ≈3,2GB + torch — não cabe nos
-  1,1–1,7GB livres típicos da VM; não instalado. Projeto aposentado
-  (ago/2026, arquivo MIT, marca d'água Perth na saída). Narração final
-  segue voz clonada da Fabiana; rascunho segue Kokoro
-  (`tools/voz-cortes/`). Revisitar só se a VM ganhar RAM/GPU.
+ modelo pt-BR, mas os pesos somam ≈3,2GB + torch — não cabe nos
+ 1,1–1,7GB livres típicos da VM; não instalado. Projeto aposentado
+ (ago/2026, arquivo MIT, marca d'água Perth na saída). Narração final
+ segue voz clonada da Fabiana; rascunho segue Kokoro
+ (`tools/voz-cortes/`). Revisitar só se a VM ganhar RAM/GPU.
 - **Handy** (cjpais/Handy, MIT): ditado desktop offline tipo Wispr Flow
-  — útil no computador do dono, inútil na VM headless; transcrição da
-  casa segue faster-whisper local. Detalhe: skill `ferramentas-ia`.
+ — útil no computador do dono, inútil na VM headless; transcrição da
+ casa segue faster-whisper local. Detalhe: skill `ferramentas-ia`.
 
 ## Gate de aprovação e QA (kurbaitaev/ghost-editor, MIT, auditado 14/12/2026)
 
@@ -125,32 +125,31 @@ Nome na imagem vinha errado (`kurbaiteev` 404). Só método; não instalar (Mac,
 - QA: −14 LUFS/−1,5 dBTP, legenda ≥48px contraste ≥3:1, nada sobre o rosto, últimos 0,4s sem flash, silêncio >0,8s na fala é defeito.
 - Correção do dono vira regra registrada reutilizável. Detalhe completo em `edicao-video`.
 
-## Overlay sincronizado à fala (reel @descomplicandosites, 14/12/2026)
+## Overlay sincronizado à fala
 Nome citado na narração (perfume, nota, preço em estoque) aparece na
 tela no momento da fala, pelos timestamps do faster-whisper, com
 fonte/cores MiMi, fora do frasco/rosto e da safe zone. Plano de
 edição em texto aprovado antes do corte; preview barato antes do
 master. Detalhe e estrutura de pastas do projeto em `edicao-video`.
 
-## Loop storytelling 4 passos (método @boltbr, adaptado 27/12/2026)
+## Loop storytelling 4 passos
 
-Referência: reel DhagGS5yqST. Método adaptado, sem copiar texto,
 cena ou áudio. Estrutura de retenção em loop para reel narrado
 MiMi (Fabiana primeira pessoa, foto real integrada, 0,85x cortes,
 sons alternados, sem preço em tela/fala):
 
 1. **Jogo/prazo (0–3s):** abrir no meio de uma situação com
-   relógio — compromisso, chegada, escolha antes de sair. O
-   prazo é da cena, nunca urgência de venda inventada.
+ relógio — compromisso, chegada, escolha antes de sair. O
+ prazo é da cena, nunca urgência de venda inventada.
 2. **Grande pergunta:** a dúvida que a cliente realmente tem
-   ("vai pesar?", "some em uma hora?") dita em voz alta e na
-   tela, ≤8 palavras. É a promessa do reel: o roteiro cumpre.
+ ("vai pesar?", "some em uma hora?") dita em voz alta e na
+ tela, ≤8 palavras. É a promessa do reel: o roteiro cumpre.
 3. **Drible A→B:** a resposta esperada (A) é desviada pela
-   prova do catálogo (B) — notas por andar, ocasião, fixação
-   do campo. Um drible por reel; prova, não adjetivo.
+ prova do catálogo (B) — notas por andar, ocasião, fixação
+ do campo. Um drible por reel; prova, não adjetivo.
 4. **Novo gancho no fecho:** última frase reabre o loop com
-   outra pergunta/situação que só o próximo reel responde,
-   sem funil "comenta X". CTA DM/WhatsApp + salvar.
+ outra pergunta/situação que só o próximo reel responde,
+ sem funil "comenta X". CTA DM/WhatsApp + salvar.
 
 Regras: prazo e pergunta honestos, notas/ml/fixação só do
 catálogo, estoque reconferido no slot, preço só na legenda
@@ -160,12 +159,12 @@ com estoque. Testar um G por vez, registrar POSTADOS.
 - Jogo/prazo: "Faltam dez minutos pra eu sair. E agora?"
 - Grande pergunta: "Oud de noite pesa demais?"
 - Drible A→B: "Eu achava que sim. Aí vem açafrão e lavanda
-  primeiro, oud e rosa damascena no meio, âmbar no fundo.
-  Não é peso: é presença que fica até 12h no catálogo."
+ primeiro, oud e rosa damascena no meio, âmbar no fundo.
+ Não é peso: é presença que fica até 12h no catálogo."
 - Novo gancho: "Mas e de manhã, ele aguenta o calor? Isso
-  eu te mostro no próximo." + CTA DM/WhatsApp.
+ eu te mostro no próximo." + CTA DM/WhatsApp.
 
-## Banco 50 reels — dores/desejos/perguntas (método @caiomktviral, adaptado 27/12/2026)
+## Banco 50 reels — dores/desejos/perguntas
 
 Método adaptado, sem copiar texto/cena/áudio: banco de
 **20 dores (D01–D20) + 20 desejos (J01–J20)** da cliente MiMi
@@ -185,29 +184,31 @@ QC MiMi único + zoom 100%, 1 roteiro por slot sem repetir
 perfume+gancho do POSTADOS, registrar G+slot. Nada do banco
 está postado nem agendado; produzir só com aprovação.
 
-## Resultado / pessoa / caminho (método @gabeberaldo, adaptado 27/12/2026)
+## Resultado / pessoa / caminho
 
-Referência: reel DhYsgZRAY_U. Antes de gravar, preencher 3 linhas
 e juntar numa frase-gancho; método reescrito, sem copiar texto.
 
 - **Resultado:** o que muda para quem assiste, com número só se
-  real (catálogo/estoque/avaliação verificada: ex. fixação do
-  campo, 25ml, 4,96/5 em 200 avaliações). Número inventado reprova.
+ real (catálogo/estoque/avaliação verificada: ex. fixação do
+ campo, 25ml, 4,96/5 em 200 avaliações). Número inventado reprova.
 - **Pessoa:** uma pessoa só, nunca "minhas clientes" genérico.
-  Na MiMi: a Fabiana em primeira pessoa (experiência dela) ou
-  cliente real identificável com depoimento verdadeiro registrado.
-  **Nunca inventar depoimento, nome, antes/depois ou elogio.**
-  Sem pessoa real, a pessoa é a Fabiana testando/decidindo.
+ Na MiMi: a Fabiana em primeira pessoa (experiência dela) ou
+ cliente real identificável com depoimento verdadeiro registrado.
+ **Nunca inventar depoimento, nome, antes/depois ou elogio.**
+ Sem pessoa real, a pessoa é a Fabiana testando/decidindo.
 - **Caminho:** o que levou até lá e é o que o vídeo mostra —
-  notas por andar do catálogo, ocasião, aplicação, escolha entre
-  dois frascos reais em estoque.
+ notas por andar do catálogo, ocasião, aplicação, escolha entre
+ dois frascos reais em estoque.
 - Frase-gancho: "[pessoa] saiu de [antes] para [depois], e tudo
-  começou com [caminho]." Teste: ler em voz alta; se nem a
-  Fabiana quiser saber o resto, trocar o resultado, não enfeitar.
+ começou com [caminho]." Teste: ler em voz alta; se nem a
+ Fabiana quiser saber o resto, trocar o resultado, não enfeitar.
 - Combina com loop 4 passos (jogo/pergunta/drible/novo gancho) e
-  70-20-10: resultado desejo, pessoa história, caminho prova;
-  venda só nos 10%, preço só legenda estoque reconferido.
+ 70-20-10: resultado desejo, pessoa história, caminho prova;
+ venda só nos 10%, preço só legenda estoque reconferido.
 - Exemplo honesto (sem depoimento): "Eu saí do perfume que some
-  antes do almoço para um que fica até 12h, e tudo começou
-  trocando a família: açafrão e lavanda, oud e rosa damascena,
-  âmbar no fundo." (Badee, fixação catálogo; conferir estoque.)
+ antes do almoço para um que fica até 12h, e tudo começou
+ trocando a família: açafrão e lavanda, oud e rosa damascena,
+ âmbar no fundo." (Badee, fixação catálogo; conferir estoque.)
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

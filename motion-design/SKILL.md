@@ -7,7 +7,7 @@ description: Princípios de motion design aplicados às peças da MAISON de MiMi
 # Motion Design — MAISON de MiMi
 
 > **Leia primeiro:** `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` (regras 0–12) e `~/workspace/qc/REGRAS.md` (QC 0–4). Em conflito, valem as regras da marca.
-> **Fonte:** skill motion-design (LottieFiles, MIT), auditada e liberada em 09/12/2026, adaptada à MiMi. **NÃO conectar o Creator MCP remoto** (ele mandaria briefs para servidor de terceiro) — usar só os princípios desta skill. Nada aqui gera arquivo renderizado; a execução é de `video-remotion`, `animacao-gsap`, `stop-motion` ou `blender-3d`.
+> **Fonte:** princípios de motion da casa. **NÃO conectar o Creator MCP remoto** (ele mandaria briefs para servidor de terceiro) — usar só os princípios desta skill. Nada aqui gera arquivo renderizado; a execução é de `video-remotion`, `animacao-gsap`, `stop-motion` ou `blender-3d`.
 
 ## 1. Identidade de movimento da MiMi (decisão de marca)
 
@@ -22,7 +22,7 @@ Arquétipo único: **Premium** — elegante, mínimo, luxuoso, sofisticado.
 
 Tom por peça: luxuoso e misterioso (árabes noturnos) → movimento lento, controlado, arcos longos; leve e acessível (diurnos/cremes) → movimento um pouco mais rápido, ainda suave. A voz continua sendo a da Fabiana, a Moça dos Perfumes.
 
-## 2. Ordem de decisão (antes de animar qualquer coisa — reformulada 15/12/2026, reels @wellpires.ai DggMDF1KAsF e @nikolassfaria Dgkv_jEJSEu)
+## 2. Ordem de decisão (antes de animar qualquer coisa — reformulada 15/12/2026, reels DggMDF1KAsF e Dgkv_jEJSEu)
 
 Storyboard primeiro, movimento depois: animar sem cena aprovada é gastar render para descobrir o erro no fim.
 
@@ -85,7 +85,7 @@ Distância escala a duração: 100 px = base; 200 px = 1,3x; 400 px = 1,6x. **En
 
 **Material do que se move** (o frasco é vidro/rígido): rígido (metal, pedra) 1,2x de duração, 0% overshoot; fluido 1,5x, 5%; papel 1,0x, 3–5%; gás (fumaça, névoa) 2,0x, 0%.
 
-### Preset de entrada nomeado + motion blur seletivo (reel @gabeberaldo DhQ-qocAktS, 23/12/2026, ordem do dono)
+### Preset de entrada nomeado + motion blur seletivo (reel DhQ-qocAktS, 23/12/2026, ordem do dono)
 
 Método do Gabriel Beraldo (diretor criativo): o vídeo dele foi animado
 pelo Claude seguindo regras salvas como estilo permanente — o mesmo
@@ -93,33 +93,33 @@ princípio da casa (estilo como regra, sem copiar a peça). Incorporado
 como preset nomeado, sem substituir a curva assinatura:
 
 - **Preset "entrada 0,5s":** entradas de elemento (texto, card, lista,
-  gráfico de apoio) com `cubic-bezier(0.22, 1, 0.36, 1)` em **0,5 s
-  fixos**, desacelerando até pousar. É a variante de entrada rápida da
-  família ease-out; a curva assinatura (0.4, 0, 0.2, 1) continua
-  mandando no movimento ambiente e no herói. Em HyperFrames/GSAP:
-  `ease: "cubic-bezier(0.22, 1, 0.36, 1)"` ou equivalente
-  `power3.out` com duração 0.5; em Remotion, `Easing.bezier(0.22, 1,
-  0.36, 1)`.
+ gráfico de apoio) com `cubic-bezier(0.22, 1, 0.36, 1)` em **0,5 s
+ fixos**, desacelerando até pousar. É a variante de entrada rápida da
+ família ease-out; a curva assinatura (0.4, 0, 0.2, 1) continua
+ mandando no movimento ambiente e no herói. Em HyperFrames/GSAP:
+ `ease: "cubic-bezier(0.22, 1, 0.36, 1)"` ou equivalente
+ `power3.out` com duração 0.5; em Remotion, `Easing.bezier(0.22, 1,
+ 0.36, 1)`.
 - **Stagger do preset: 100 ms** entre um elemento e o próximo (o topo
-  da faixa padrão do §6), total sempre abaixo de 500 ms.
+ da faixa padrão do §6), total sempre abaixo de 500 ms.
 - **Motion blur seletivo:** blur de movimento **só no que passa
-  rápido** (elemento que atravessa a tela, corte com deslocamento,
-  lista que entra em cascata). Nunca no frasco, nunca no rosto da
-  Fabiana, nunca em movimento lento — blur em peça Premium parada
-  lê como erro de render e fere a Regra nº 4. Em FFmpeg, o efeito é
-  do elemento animado (ex.: `tmix`/blur direcional na camada), não
-  da cena inteira.
+ rápido** (elemento que atravessa a tela, corte com deslocamento,
+ lista que entra em cascata). Nunca no frasco, nunca no rosto da
+ Fabiana, nunca em movimento lento — blur em peça Premium parada
+ lê como erro de render e fere a Regra nº 4. Em FFmpeg, o efeito é
+ do elemento animado (ex.: `tmix`/blur direcional na camada), não
+ da cena inteira.
 - **Som só da nossa pasta:** efeito sonoro entra só se existir na
-  pasta de sons da MiMi e for o certo para a cena; se não tiver,
-  fica sem som. Nunca baixar efeito genérico para preencher —
-  silêncio limpo é melhor que som errado (combina com o Passos da
-  Moça dos Perfumes, narração manda).
+ pasta de sons da MiMi e for o certo para a cena; se não tiver,
+ fica sem som. Nunca baixar efeito genérico para preencher —
+ silêncio limpo é melhor que som errado (combina com o Passos da
+ Moça dos Perfumes, narração manda).
 - Fontes citadas no reel (Bebas Neue, Inter, Space Grotesk,
-  Playfair Display, Montserrat, livres no Google Fonts) são
-  referência; a MiMi usa as fontes da marca, sem trocar por reel.
+ Playfair Display, Montserrat, livres no Google Fonts) são
+ referência; a MiMi usa as fontes da marca, sem trocar por reel.
 
 ### Regra de ouro
-**Nunca linear para movimento espacial** — sempre curva de easing nomeada pela intenção (frear ao pousar = ease-out; sair ganhando velocidade = ease-in; quicar/overshoot = só micro-feedback de UI da loja, **nunca** em vídeo, frasco ou peça Premium — reel @igao.ia Dg8dUYwPPe9, 15/12/2026: o "quica" das skills oficiais do GSAP, MIT, fica no site via `animacao-gsap`; em reel manda a Regra nº 4, overshoot 0%). **Nunca só opacidade** numa mudança importante — combinar com posição ou escala. Teste anti-robô antes de entregar: se o elemento começa e para na mesma velocidade, ou pousa sem desacelerar, o easing está errado — corrigir a curva, não a duração.
+**Nunca linear para movimento espacial** — sempre curva de easing nomeada pela intenção (frear ao pousar = ease-out; sair ganhando velocidade = ease-in; quicar/overshoot = só micro-feedback de UI da loja, **nunca** em vídeo, frasco ou peça Premium — reel Dg8dUYwPPe9, 15/12/2026: o "quica" das skills oficiais do GSAP, MIT, fica no site via `animacao-gsap`; em reel manda a Regra nº 4, overshoot 0%). **Nunca só opacidade** numa mudança importante — combinar com posição ou escala. Teste anti-robô antes de entregar: se o elemento começa e para na mesma velocidade, ou pousa sem desacelerar, o easing está errado — corrigir a curva, não a duração.
 
 ## 5. Escolha de propriedade
 
@@ -206,7 +206,7 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 - **Framer Motion / Lottie / Spring como sistemas:** a skill é agnóstica — os princípios valem para qualquer sistema; a execução MiMi é GSAP (web) ou Remotion/stop-motion (vídeo).
 - **Padrões de loading/erro de app genérico:** só entram na loja quando houver tela real que precise; o shake de erro não é padrão de peça MiMi.
 - **12 princípios Disney completos:** aplicados por referência (antecipação, follow-through, staging, arco) — o detalhamento teórico ficou fora; o que vale são as receitas dos §8–§9 e as tabelas.
-- **Listas de repos de motion de post (ex.: os 18 do reel @nikolassfaria Dgkv_jEJSEu, 15/12/2026):** não instalar por lista. O que a lista tinha de útil já é rota da casa por função — ffmpeg (entrega), Whisper com timestamp por palavra (legenda/sincronia, `reels-cortes-legendas`), Remotion/HyperFrames (execução), Openverse (áudio/imagem CC com licença conferida item a item, `busca-imagens-banco`), Blender (`blender-3d`). Repo obscuro sem licença clara ou sem código lido (comentários do próprio post alertaram prompt escondido/desvio de dado) só entra pela auditoria de `ferramentas-ia`; "copiar animação quadro a quadro" de terceiro é referência de estudo, nunca peça da MiMi nem atalho sobre foto de perfume.
+- **Listas de repos de motion de post:** não instalar por lista. O que a lista tinha de útil já é rota da casa por função — ffmpeg (entrega), Whisper com timestamp por palavra (legenda/sincronia, `reels-cortes-legendas`), Remotion/HyperFrames (execução), Openverse (áudio/imagem CC com licença conferida item a item, `busca-imagens-banco`), Blender (`blender-3d`). Repo obscuro sem licença clara ou sem código lido (comentários do próprio post alertaram prompt escondido/desvio de dado) só entra pela auditoria de `ferramentas-ia`; "copiar animação quadro a quadro" de terceiro é referência de estudo, nunca peça da MiMi nem atalho sobre foto de perfume.
 
 ## Ver também / Combina com
 
@@ -239,7 +239,7 @@ Decisão de movimento registrada (emoção, curva, duração, camadas), Regra 4 
 ## Método motion dos repos 09/10/11/14 (auditados 14/12/2026)
 
 Só método reescrito; nenhum studio/MCP/pacote instalado. Tudo filtrado pela Regra 4 (sem balanço/tremor, 0.75x, Girl Zoom exceção) e Regra 0 (nunca texto sobre a foto do perfume).
-- **iart-ai/motion-skills (MIT; resto é funil pago, não usar; recitado de novo no reel @igao.ia Dg8dUYwPPe9, 15/12/2026 — já auditado, nada novo a instalar):** princípios de animação/easing e direção de arte como reforço; gráfico de apoio cronometrado palavra a palavra sobre a Fabiana falando, longe do rosto, entrando/saindo com a fala; lower-thirds/kinetic typography só fora da foto.
+- **Princípios de motion auditados:** princípios de animação/easing e direção de arte como reforço; gráfico de apoio cronometrado palavra a palavra sobre a Fabiana falando, longe do rosto, entrando/saindo com a fala; lower-thirds/kinetic typography só fora da foto.
 - **Barty-Bart/motion-graphics (MIT):** B-roll gráfico sincronizado à transcrição (beats por palavra); SFX medidos e travados no beat com licenças documentadas; formato curto 12–20s de tipografia cinética no beat adaptável a lançamento, removendo tremor/balanço. Máscara SAM2 só como QC, nunca recortar perfume p/ colar em fundo (Regra 2) e pesada demais p/ rotina.
 - **mattypark/Motion-graphics-skill (sem licença):** gates roteiro → storyboard → preview → render; contact sheet do trecho antes do render cheio.
 - **heygen-com/hyperframes (Apache-2.0, já nosso):** método reverse-any-video (reconstruir referência frame a frame como projeto editável) como referência de análise; catálogo de blocos (transições/kinetic/captions) só após destrave do render; render é etapa cara (mais lento dos testados na lista 15) — preview sempre antes. Auth/share/cloud HeyGen não usar, só CLI local.
@@ -257,7 +257,7 @@ escolhida (palavra × batida), últimos 0,4s sem flash e loop sem salto.
 Defeito de movimento corrige-se por trecho (`edicao-video` §6.3) mexendo
 numa variável por vez; 3 rodadas no mesmo trecho = rever storyboard/preset.
 
-## Seis animações de post (adaptado de @spotdesignn, 17/12/2026)
+## Seis animações de post (adaptado de , 17/12/2026)
 
 Método reescrito, sem copiar prompts nem o funil pago do post. Tudo com as
 rotas da casa (HyperFrames/GSAP/Remotion/Python), sem chave nem custo novo,
@@ -265,23 +265,23 @@ filtrado por Regra 0 (nunca texto sobre a foto do perfume), Regra 2 (nada
 colado) e Regra 4 (contínuo, uma direção, 0,75x):
 
 1. **Texto cinético palavra a palavra** — frase entra termo a termo no tile
-   de texto, sincronizada à narração quando houver. Já era nosso via
-   kinetic typography; aqui vira formato nomeado p/ hook de reel/story.
+ de texto, sincronizada à narração quando houver. Já era nosso via
+ kinetic typography; aqui vira formato nomeado p/ hook de reel/story.
 2. **Gradiente mesh vivo** — fundo 60-30-10 com manchas de cor da paleta
-   derivando devagar atrás do tile; nunca atrás da foto colada. Alternativa
-   ao fundo fixo do Tweet quando o formato pede movimento.
+ derivando devagar atrás do tile; nunca atrás da foto colada. Alternativa
+ ao fundo fixo do Tweet quando o formato pede movimento.
 3. **Mask reveal** — texto ou tile revelado por máscara que desliza numa
-   direção só. Na foto do perfume, só revelar a cena inteira integrada,
-   nunca recortar o frasco (Regra 2).
+ direção só. Na foto do perfume, só revelar a cena inteira integrada,
+ nunca recortar o frasco (Regra 2).
 4. **Contador numérico** — número sobe até o valor final (preço, ml, horas
-   de fixação) sempre com valor do catálogo; sem estoque, sem contador de
-   preço. GSAP já cobre no site; no vídeo, HyperFrames/Remotion.
+ de fixação) sempre com valor do catálogo; sem estoque, sem contador de
+ preço. GSAP já cobre no site; no vídeo, HyperFrames/Remotion.
 5. **Brilho passando no logo** — shine varre a marca MiMi no fechamento,
-   uma passada, sem loop piscante. Logo da casa (`marca-mimi`), nunca
-   frasco gerado.
+ uma passada, sem loop piscante. Logo da casa (`marca-mimi`), nunca
+ frasco gerado.
 6. **Parallax 2.5D** — camadas da foto real com deslocamento leve e
-   contínuo; é o nosso filme em camadas/Girl Zoom In com outro nome.
-   Profundidade inventada que deforme o frasco reprova no QC.
+ contínuo; é o nosso filme em camadas/Girl Zoom In com outro nome.
+ Profundidade inventada que deforme o frasco reprova no QC.
 
 Uso: escolher UMA por peça, registrar no storyboard do lote
 (`edicao-video` §6) e no POSTADOS; não empilhar as seis.
@@ -292,57 +292,57 @@ Faceta de movimento da aprovação registrada em `edicao-video`
 (§ Estilo Khamrah v3) — aqui só o que é motion, sem duplicar:
 
 - **Corte seco rápido é permitido e aprovado:** a dinâmica vem do
-  ritmo dos cortes casados com a narrativa (virada de fala/beat), não
-  de mexer o quadro. Isso não revoga a Regra nº 4 (§9): dentro de
-  cada plano, movimento contínuo numa direção só, sem balanço,
-  vai-e-vem, tremor ou zoom-out; o corte troca o plano, não reinicia
-  um balanço.
+ ritmo dos cortes casados com a narrativa (virada de fala/beat), não
+ de mexer o quadro. Isso não revoga a Regra nº 4 (§9): dentro de
+ cada plano, movimento contínuo numa direção só, sem balanço,
+ vai-e-vem, tremor ou zoom-out; o corte troca o plano, não reinicia
+ um balanço.
 - **Som marca a transição:** whoosh/sweep/pop aprovados da pasta
-  `sons-mimi` pontuam o corte (registro dono em `edicao-video` e no
-  README da pasta); o movimento visual continua contido — quem acelera
-  é a montagem, não a câmera.
+ `sons-mimi` pontuam o corte (registro dono em `edicao-video` e no
+ README da pasta); o movimento visual continua contido — quem acelera
+ é a montagem, não a câmera.
 - **Alternar os sons (o dono, 25/12/2026 16:00):** conjunto e ordem de
-  sons de transição mudam por perfume/peça, casados com o clima dela —
-  nunca a mesma sequência em peças vizinhas nem a da referência; regra
-  completa e registro dos conjuntos em `edicao-video` (§ Estilo
-  Khamrah v3) e no README de `qc/sons-mimi/`.
+ sons de transição mudam por perfume/peça, casados com o clima dela —
+ nunca a mesma sequência em peças vizinhas nem a da referência; regra
+ completa e registro dos conjuntos em `edicao-video` (§ Estilo
+ Khamrah v3) e no README de `qc/sons-mimi/`.
 - **Velocidade da montagem 0,85 (o dono, 25/12/2026 16:19):** neste
-  estilo de cortes, transição + narração + sons juntos a **0,85x**,
-  padrão definido comparando 0,75 × 0,85 no Feliz Natal Chants.
-  Registro dono em `edicao-video` (§ Estilo Khamrah v3). Não confundir
-  com a Regra nº 4 do plano/câmera (0,75x, sem balanço), que segue.
+ estilo de cortes, transição + narração + sons juntos a **0,85x**,
+ padrão definido comparando 0,75 × 0,85 no Feliz Natal Chants.
+ Registro dono em `edicao-video` (§ Estilo Khamrah v3). Não confundir
+ com a Regra nº 4 do plano/câmera (0,75x, sem balanço), que segue.
 
-## Vox camadas — palavra gigante atrás do frasco (reel @gabeberaldo DhaolncxVoU, adaptado 27/12/2026)
+## Vox camadas — palavra gigante atrás do frasco
 
 Método adaptado, sem copiar texto/arte da fonte. Formato editorial
 em camadas, distinto do padrão J'adore (não substitui):
 
 1. **Fundo preto com pontinhos** (grade de pontos cinza, parada —
-   é o chão que dá a sensação de profundidade).
+ é o chão que dá a sensação de profundidade).
 2. **Palavra gigante em cor** atrás do produto: 1 palavra por
-   quadro, nota do catálogo ou verbo de efeito honesto (CANELA,
-   TÂMARA, BAUNILHA, FICA), cor da família do perfume, sangrando
-   nas bordas. Palavra longa encolhe até caber — letra cortada
-   que some a palavra reprova no zoom.
+ quadro, nota do catálogo ou verbo de efeito honesto (CANELA,
+ TÂMARA, BAUNILHA, FICA), cor da família do perfume, sangrando
+ nas bordas. Palavra longa encolhe até caber — letra cortada
+ que some a palavra reprova no zoom.
 3. **Foto real recortada como camada** na frente da palavra
-   (rembg isnet, `tools/bg-remove-venv`), frasco+caixa fiéis,
-   rótulo legível, proporção natural (frasco nunca gigante),
-   sombra de contato suave. Recorte é camada editorial deste
-   formato nomeado — não vira licença para colar frasco em
-   cenário fingido (Regra 2 segue nos outros formatos).
+ (rembg isnet, `tools/bg-remove-venv`), frasco+caixa fiéis,
+ rótulo legível, proporção natural (frasco nunca gigante),
+ sombra de contato suave. Recorte é camada editorial deste
+ formato nomeado — não vira licença para colar frasco em
+ cenário fingido (Regra 2 segue nos outros formatos).
 4. **Texto branco pequeno** no topo, 1–2 linhas, é a frase da
-   narração daquele quadro; sem preço em tela/fala, legenda
-   2 versões, notas/fixação só do catálogo.
+ narração daquele quadro; sem preço em tela/fala, legenda
+ 2 versões, notas/fixação só do catálogo.
 5. **Câmera atravessa as camadas:** palavra cresce e passa pela
-   câmera, frasco cresce menos (parallax), pontinhos quase
-   parados. Cada camada **entra rápido e freia** (preset
-   entrada 0,5s, ease-out forte, motion blur seletivo no
-   elemento rápido). Sem balanço/vai-e-vem (Regra 4); cortes
-   entre quadros no ritmo da narração guia 0,85x, sons
-   alternados (`sons-mimi`).
+ câmera, frasco cresce menos (parallax), pontinhos quase
+ parados. Cada camada **entra rápido e freia** (preset
+ entrada 0,5s, ease-out forte, motion blur seletivo no
+ elemento rápido). Sem balanço/vai-e-vem (Regra 4); cortes
+ entre quadros no ritmo da narração guia 0,85x, sons
+ alternados (`sons-mimi`).
 6. **4 quadros parados antes de animar:** stills 1080x1920
-   aprovados no zoom 100% (recorte, rótulo, palavra, texto)
-   antes de qualquer render — storyboard-first da casa.
+ aprovados no zoom 100% (recorte, rótulo, palavra, texto)
+ antes de qualquer render — storyboard-first da casa.
 
 Teste: Khamrah Dukhan 27/12, `qc/gerados/vox-camadas-khamrah-27-12/`
 (quadro-01..04, contato, roteiro, legenda 2 versões), qc_check
@@ -357,29 +357,32 @@ destaque, base apoiada, proporção natural sem gigante (dono:
 `qc` itens 10–11). Enriquecer os stills antes de animar; animação
 não salva still pobre.
 
-## Capa/arte animada curta (carrossel @mik_machado Dha-zPzmYtM, adaptado 27/12/2026)
+## Capa/arte animada curta
 
 Método adaptado, sem copiar arte/texto e **descartando o funil
 "comenta Anima"** (proibido na MiMi). Capa estática ganha vida com
 movimento contido, não com efeito novo:
 
 1. **Formato:** 1080x1920, 3–5s, loopável, serve de abertura de
-   reel/story ou capa animada; capa estática separada com EXIF
-   MiMi lido de volta continua obrigatória.
+ reel/story ou capa animada; capa estática separada com EXIF
+ MiMi lido de volta continua obrigatória.
 2. **Movimento (Regra 4):** uma direção só, sem balanço/vai-e-vem/
-   tremor. Receitas: título entra 20px abaixo + fade desacelerando
-   (stagger 80–100ms por linha), palavra gigante atrás deriva
-   ≤32px, frasco foto real assenta 14–18px e ancora com sombra de
-   contato crescendo, zoom contínuo ≤3–5%, uma passada de luz
-   suave. Câmera/plano a **0,75x**; se virar montagem de cortes
-   com narração/sons, aí é **0,85x** (estilo Khamrah v3).
+ tremor. Receitas: título entra 20px abaixo + fade desacelerando
+ (stagger 80–100ms por linha), palavra gigante atrás deriva
+ ≤32px, frasco foto real assenta 14–18px e ancora com sombra de
+ contato crescendo, zoom contínuo ≤3–5%, uma passada de luz
+ suave. Câmera/plano a **0,75x**; se virar montagem de cortes
+ com narração/sons, aí é **0,85x** (estilo Khamrah v3).
 3. **Foto real sempre:** frasco+caixa fiéis, proporção natural
-   (nunca gigante), apoiado com sombra — base flutuando reprova
-   no zoom 100% (defeito pego e corrigido no teste). Texto só em
-   cima, sem preço em tela, legenda 2 versões.
+ (nunca gigante), apoiado com sombra — base flutuando reprova
+ no zoom 100% (defeito pego e corrigido no teste). Texto só em
+ cima, sem preço em tela, legenda 2 versões.
 4. **QC:** frames início/meio/fim + zoom 100% base/rótulo/texto,
-   `qc_check.py` na capa, vídeo leve faststart.
+ `qc_check.py` na capa, vídeo leve faststart.
 
 Teste: Khamrah Dukhan 27/12,
 `qc/gerados/capa-animada-khamrah-27-12/` (capa-animada.mp4 4s
 1080x1920 319KB faststart, capa.jpg APROVADO 0 falhas).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

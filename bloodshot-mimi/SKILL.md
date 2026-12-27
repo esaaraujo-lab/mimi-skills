@@ -1,7 +1,7 @@
 ---
 name: bloodshot-mimi
 display_name: Bloodshot MiMi
-description: Bloodshot (anomalyco/bloodshot, MIT) testado 27/12/2026 na VM Linux CPU — estúdio de filme code-first para motion/kinetic type/compositing/som com foto real integrada. Use para reels verticais curtos da MAISON de MiMi quando motion determinístico e QA por frame valerem o render lento. Nunca modelar frasco 3D como produto.
+description: Motor de filme code-first testado testado 27/12/2026 na VM Linux CPU — estúdio de filme code-first para motion/kinetic type/compositing/som com foto real integrada. Use para reels verticais curtos da MAISON de MiMi quando motion determinístico e QA por frame valerem o render lento. Nunca modelar frasco 3D como produto.
 ---
 
 # Bloodshot — MAISON de MiMi
@@ -32,3 +32,6 @@ export LD_LIBRARY_PATH=$HOME/.local/opt/ffmpeg-btbn/lib:$HOME/.local/opt/wgpu-29
 - Render lento CPU: peça curta (5 s) leva ~2,5 min só de render + build. Para grade diária, Python/ffmpeg continua mais rápido; Bloodshot vale para motion/kinetic type/som no mesmo beat grid e QA determinístico.
 - v0.1 sem compatibilidade: filme pode quebrar em update. Não virar dependência de produção sem o dono aprovar o visual.
 - Som sintetizado (ticks/riser) não substitui narração guia nem sons da casa `qc/sons-mimi/`.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

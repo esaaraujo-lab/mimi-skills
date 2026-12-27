@@ -123,8 +123,8 @@ Quando o dono mandar novas imagens para QC, salvar em `~/workspace/qc/<categoria
 Antes de olhar qualquer imagem, rodar o verificador — ele checa de graça o
 que é mecânico e só deixa para o olho humano o que é visual:
 
-  python3 ~/workspace/qc/qc_check.py <imagem...> --tipo carrossel|story \
-      --legenda <legenda.txt> --id <id-do-catalogo> [--ocr] [--esperado "texto"]
+ python3 ~/workspace/qc/qc_check.py <imagem...> --tipo carrossel|story \
+ --legenda <legenda.txt> --id <id-do-catalogo> [--ocr] [--esperado "texto"]
 
 O que ele verifica: EXIF MiMi completo (Regra 3, com correção de encoding),
 dimensões do formato, arquivo legível e não em branco, fundo bege claro
@@ -201,65 +201,65 @@ dona do checklist; `mimi-criativos`, `tweet-fundo-fixo`,
 referenciam. Base comum a todos: QC MiMi único, 9 itens acima.
 
 1. **Reel Fabi desenho** — storymodel oficial painel a painel, mesma
-   Moça, frasco real integrado/apoiado, ambiente novo registrado;
-   master **com narração-guia feminina declarada** (nunca mudo, nunca
-   voz bruta/masculina), 0,85x, gancho ≤3s, espinha
-   objeção→notas→prova→valor→CTA; capa separada EXIF lido de volta;
-   legenda 2 versões.
+ Moça, frasco real integrado/apoiado, ambiente novo registrado;
+ master **com narração-guia feminina declarada** (nunca mudo, nunca
+ voz bruta/masculina), 0,85x, gancho ≤3s, espinha
+ objeção→notas→prova→valor→CTA; capa separada EXIF lido de volta;
+ legenda 2 versões.
 2. **Reel cortes rápidos 0,85x** — cortes na pausa da frase, transição
-   maior no reveal, whoosh no corte/riser antes, ducking sob a voz,
-   sons alternados por peça, movimento contínuo sem balanço/tremor,
-   -14 LUFS, leve faststart. Duração alvo **15–22s**; série de 3
-   perfumes pode passar, com justificativa no QC.
+ maior no reveal, whoosh no corte/riser antes, ducking sob a voz,
+ sons alternados por peça, movimento contínuo sem balanço/tremor,
+ -14 LUFS, leve faststart. Duração alvo **15–22s**; série de 3
+ perfumes pode passar, com justificativa no QC.
 3. **Story produto** — 1080x1920 (9:16, nunca 4:5 com tarja), frasco
-   real integrado, texto topo legível com contraste medido; enquete
-   nativa **opcional** (deixar espaço livre quando for usar; sticker é
-   de quem posta); sem preço/aviso na imagem.
+ real integrado, texto topo legível com contraste medido; enquete
+ nativa **opcional** (deixar espaço livre quando for usar; sticker é
+ de quem posta); sem preço/aviso na imagem.
 4. **Story tweet card** — frase grande na voz da Fabiana na frente,
-   card enxuto: bolinha foto real, nome, notas, ml, fixação, CTA;
-   cor/frase novas sem repetir; sem preço na imagem.
+ card enxuto: bolinha foto real, nome, notas, ml, fixação, CTA;
+ cor/frase novas sem repetir; sem preço na imagem.
 5. **Carrossel tweet** — bolinha maior + frase serifada grande + linha
-   dourada (nosso) com nome Fabiana + @maison.demimi, cores alternadas
-   por slide, numeração e rodapé (deles); CTA no slide 5. Modelo em
-   `tweet-fundo-fixo`.
+ dourada (nosso) com nome Fabiana + @maison.demimi, cores alternadas
+ por slide, numeração e rodapé (deles); CTA no slide 5. Modelo em
+ `tweet-fundo-fixo`.
 6. **Carrossel produto v5** — capa gancho → 3 provas
-   (notas/fixação/ocasião) → veredito+CTA, frasco real integrado,
-   ambientes/frases registrados sem repetir; **microtexto do frasco
-   suavizado/garbled reprova** — descarta e refaz a peça, não aprova
-   com ressalva. Modelo em `carrossel-perfume-v5`.
+ (notas/fixação/ocasião) → veredito+CTA, frasco real integrado,
+ ambientes/frases registrados sem repetir; **microtexto do frasco
+ suavizado/garbled reprova** — descarta e refaz a peça, não aprova
+ com ressalva. Modelo em `carrossel-perfume-v5`.
 7. **Carrossel conselhos/caderno** — três modelos nomeados, não
-   misturar: **conselhos desenho moderno** (Fabi desenho, destrava sem
-   foto), **Conselhos Tóxicos foto** (ensaio real, slides 6 e 9) e
-   **caderno da Fabiana** (página pautada). 1 ideia/slide, número
-   grande, salvável, verdade antes da venda, CTA final. Conselhos
-   Tóxicos continua bloqueado nas 2 fotos de ensaio (slides 6 e 9) —
-   não substituir por desenho sem aprovação de Fabiana ou o dono; o
-   desenho destrava peça nova, não a Tóxicos. Modelos em
-   `carrossel-conselhos` e `carrossel-caderno-fabiana`.
+ misturar: **conselhos desenho moderno** (Fabi desenho, destrava sem
+ foto), **Conselhos Tóxicos foto** (ensaio real, slides 6 e 9) e
+ **caderno da Fabiana** (página pautada). 1 ideia/slide, número
+ grande, salvável, verdade antes da venda, CTA final. Conselhos
+ Tóxicos continua bloqueado nas 2 fotos de ensaio (slides 6 e 9) —
+ não substituir por desenho sem aprovação de Fabiana ou o dono; o
+ desenho destrava peça nova, não a Tóxicos. Modelos em
+ `carrossel-conselhos` e `carrossel-caderno-fabiana`.
 8. **Post quadrado** — 1080x1080 limpo, frasco integrado, texto topo
-   com véu quando o fundo pede, EXIF lido de volta; reserva/variação
-   do pacote, legenda 2 versões.
+ com véu quando o fundo pede, EXIF lido de volta; reserva/variação
+ do pacote, legenda 2 versões.
 9. **Post retrato** — 1080x1350 só no feed (nunca story com tarja),
-   peça de produto do pacote; carrossel é a peça de salvamento;
-   contraste analisado antes de queimar texto.
+ peça de produto do pacote; carrossel é a peça de salvamento;
+ contraste analisado antes de queimar texto.
 10. **Bom dia** — ritual existe: **07:20 story + 07:30 carrossel** na
-    grade. Frase curta nova, cor clara nova sem repetir, produto só
-    com estoque reconferido; não duplicar tema com o story produto do
-    mesmo dia. Modelo em `carrossel-bom-dia`.
+ grade. Frase curta nova, cor clara nova sem repetir, produto só
+ com estoque reconferido; não duplicar tema com o story produto do
+ mesmo dia. Modelo em `carrossel-bom-dia`.
 11. **Boa noite** — dois formatos nomeados coexistem, ambos 9:16:
-    foto real de ensaio (quarto/abajur, serifada + dourado) e desenho
-    oficial Fabi no dia a dia; frase/cor novas sem repetir. Frasco
-    genérico é **exceção daquela peça, registrada no QC — não é regra
-    institucional**; regra continua frasco real apoiado. Modelo em
-    `boa-noite`/`boa-noite-ritual`.
+ foto real de ensaio (quarto/abajur, serifada + dourado) e desenho
+ oficial Fabi no dia a dia; frase/cor novas sem repetir. Frasco
+ genérico é **exceção daquela peça, registrada no QC — não é regra
+ institucional**; regra continua frasco real apoiado. Modelo em
+ `boa-noite`/`boa-noite-ritual`.
 12. **Passos da Moça** — existe: **tipo 47, quarta 19:20**, dark
-    cinematic, tipo cinético gigante, 1 passo/tela, PASSO x/4,
-    karaokê, gancho→promessa→passos→ressalva honesta→CTA salvar;
-    topo de audiência, estilos E1–E10 rodando sem repetir dois
-    seguidos; narração-guia declarada até a voz clonada final.
+ cinematic, tipo cinético gigante, 1 passo/tela, PASSO x/4,
+ karaokê, gancho→promessa→passos→ressalva honesta→CTA salvar;
+ topo de audiência, estilos E1–E10 rodando sem repetir dois
+ seguidos; narração-guia declarada até a voz clonada final.
 13. **Capa de reel** — arquivo separado 1080x1920 sempre, EXIF MiMi
-    próprio lido de volta dos dois lados, título ≤6 palavras legível
-    em miniatura/grade, ambiente novo, sem preço/aviso.
+ próprio lido de volta dos dois lados, título ≤6 palavras legível
+ em miniatura/grade, ambiente novo, sem preço/aviso.
 
 Faltas declaradas na v1 e fechadas na v2: bom dia e Passos existem
 (acima). Pendente real: amostra limpa de voz 10–20s da Fabiana — guia
@@ -274,26 +274,26 @@ produto em círculo, **zoom 100%** em três pontos: bolinha da Fabiana,
 rosto e produto/rótulo. Reprova, sem ressalva:
 
 - Bolinha com foto errada/suavizada de IA no lugar da **foto correta
-  nossa em alta resolução** (rosto preenchendo o círculo, anel
-  dourado, queixo e boca dentro do crop).
+ nossa em alta resolução** (rosto preenchendo o círculo, anel
+ dourado, queixo e boca dentro do crop).
 - Crop errado: faixa branca/clara no topo do círculo, rosto baixo ou
-  cortado, artefato preto na borda.
+ cortado, artefato preto na borda.
 - Foto mole/fora de foco em rosto ou produto; rótulo ilegível no zoom.
 - **Proporção distorcida/achatada** (rosto ou frasco esticado num
-  eixo) — corrigir sempre com **escala proporcional + crop**, nunca
-  esticar eixo para caber no círculo/card.
+ eixo) — corrigir sempre com **escala proporcional + crop**, nunca
+ esticar eixo para caber no círculo/card.
 - Produto retangular colado no card, pequeno ou com notas borradas:
-  produto entra maior, nítido, em bolinha/cena integrada.
+ produto entra maior, nítido, em bolinha/cena integrada.
 
 Correção substitui o arquivo agendado no mesmo slot (sem duplicar),
 EXIF MiMi relido de volta e `qc_check.py` 0 falhas depois da troca.
 - Bolinha oval vertical com rosto alongado reprova: círculo verdadeiro,
-  diâmetro igual nos dois eixos, conferido no zoom.
+ diâmetro igual nos dois eixos, conferido no zoom.
 - Artefato na tampa/borda do frasco e sombra flutuante sem contato
-  reprovam no zoom do produto; notas da arte conferidas no catálogo
-  (ex.: Badee âmbar/almíscar são fundo de catálogo, não erro).
+ reprovam no zoom do produto; notas da arte conferidas no catálogo
+ (ex.: Badee âmbar/almíscar são fundo de catálogo, não erro).
 - Versão corrigida de outro lado só substitui o agendado depois do
-  nosso zoom 100% perfeito; até lá fica a versão nossa aprovada.
+ nosso zoom 100% perfeito; até lá fica a versão nossa aprovada.
 
 ### Zoom 100% nos 13 tipos — defeito → correção (26/12/2026)
 
@@ -302,25 +302,28 @@ auditoria própria). Zoom obrigatório também em: mão/dedos, base do
 frasco, bordas de card/círculo, rodapé e tamanho final do arquivo.
 
 1. Reel Fabi: dedos atrás do frasco e estrutura do cenário conferidos
-   frame a frame; mão sem dono ou espinho de estrutura reprova.
+ frame a frame; mão sem dono ou espinho de estrutura reprova.
 2. Cortes rápidos: rótulo/caixa legíveis no frame, texto sem tocar
-   frasco, fundo sem retângulo de colagem.
+ frasco, fundo sem retângulo de colagem.
 3. Story produto: cena casa com a frase (noite ≠ cena diurna),
-   elemento de cena é nota do catálogo, frasco apoiado.
+ elemento de cena é nota do catálogo, frasco apoiado.
 6. Carrossel v5: microtexto do rótulo legível, pedestal não engole o
-   frasco, contraste do título medido no slide.
+ frasco, contraste do título medido no slide.
 7. Conselhos/caderno: **contar os dedos** — gesto tem que bater com o
-   número da arte ("3 conselhos" = 3 dedos); dedo a mais/fantasma
-   reprova, corrige antes do slot.
+ número da arte ("3 conselhos" = 3 dedos); dedo a mais/fantasma
+ reprova, corrige antes do slot.
 8. Quadrado / 9. Retrato: frasco fora do centro só com intenção,
-   preço em tela só peça antiga com estoque reconferido no slot.
+ preço em tela só peça antiga com estoque reconferido no slot.
 10. Bom dia / 11. Boa noite: **1080x1920 sempre** (720 reprova),
-    bolinha produto círculo verdadeiro maior, crop sem cortar caixa/
-    frasco, notas do catálogo, sem preço na arte, rodapé com margem.
+ bolinha produto círculo verdadeiro maior, crop sem cortar caixa/
+ frasco, notas do catálogo, sem preço na arte, rodapé com margem.
 12. Passos: vídeo e capa **1080x1920** (720 reprova), subtítulo sem
-    sobrepor descida da palavra gigante, karaokê legível.
+ sobrepor descida da palavra gigante, karaokê legível.
 13. Capa de reel: zoom na base do frasco — retângulo/patch de colagem
-    na mesa reprova; título legível em miniatura, EXIF próprio.
+ na mesa reprova; título legível em miniatura, EXIF próprio.
 
 Correção entra no mesmo slot/arquivo agendado, original guardado
 `_antes-qc13`, EXIF relido e `qc_check.py` 0 falhas depois.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

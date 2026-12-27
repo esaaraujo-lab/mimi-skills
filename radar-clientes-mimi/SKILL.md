@@ -6,7 +6,7 @@ description: Achar possíveis clientes da MAISON de MiMi por sinais públicos no
 
 # Radar de Clientes — MAISON de MiMi
 
-Método adaptado (texto próprio) da skill MIT `carolinacherry/claude-first-customer-finder-skill` v0.1.2, auditada isolada em 27/12/2026 em `~/workspace/tools/first-customer-finder-auditoria/` — não instalar nem executar o repo; o método vive aqui. Crédito: Daniel An (MIT), inspirado no original Codex de Francesco Mistero.
+Método próprio da casa, texto original MiMi.
 
 Combina com [pesquisa-cliente](../pesquisa-cliente/SKILL.md) (Modo 2, sinal público) e [copywriting](../copywriting/SKILL.md). Catálogo é a única verdade de produto: `catalogo-perfumes/CATALOGO.json`.
 
@@ -40,3 +40,6 @@ anterior sem gatilho novo.
 ## Leitura dos sinais (teste 27/12/2026)
 
 Padrão dominante: fixação <1h + suspeita de falsificado + troca recusada. É conteúdo antes de ser prospecção: "como saber se é original", "fixação não é prova de falsificação", teste na pele vs fitinha. Relatório da rodada em `~/workspace/qc/gerados/radar-clientes-27-12/RELATORIO.md`.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

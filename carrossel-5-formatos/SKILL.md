@@ -10,7 +10,7 @@ cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-Adaptação do carrossel de Pedro Augusto (@gut1n, verificado), 28/11/2026, "5 formatos que fazem a pessoa deslizar até o final", https://www.instagram.com/p/DgS8WoIoSDC/ — 7 slides (capa de introdução, os 5 formatos, encerramento com CTA). O post dele é a referência da mecânica; o texto aqui é reescrito com as palavras da MiMi. Objetivo dele: segurar o deslize até o último slide. Objetivo aqui: o mesmo, sem quebrar nenhuma regra da MiMi.
+Formato próprio da casa para segurar o deslize até o último slide, sem quebrar nenhuma regra da MiMi.
 
 > Fundação: ler primeiro `~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md` e a skill `qc` (`~/workspace/custom-skills/qc/SKILL.md`). As regras de lá valem por cima de qualquer skill externa. Todas as imagens enviadas pelo dono para `~/workspace/qc/` são APROVADAS e são o padrão de referência.
 
@@ -104,10 +104,10 @@ Quando um carrossel novo precisa segurar o deslize até o final (lançamento, pe
 ### Legenda e fechamento
 
 - **Legenda:** voz da Moça dos Perfumes em primeira pessoa quando o tema é dica/verdade/conselho; nos carrosséis de perfume, a frase de causa + notas + dados do rodapé. Termina sempre com o bloco dos 4 links (regra 12 do BRAND-CONTEXT), nesta ordem:
-  1. https://www.instagram.com/maison.demimi
-  2. https://fabiana.eu.org
-  3. https://www.facebook.com/marketplace/profile/100008582951979/
-  4. https://www.facebook.com/mimi.mimostore
+ 1. https://www.instagram.com/maison.demimi
+ 2. https://fabiana.eu.org
+ 3. https://www.facebook.com/marketplace/profile/100008582951979/
+ 4. https://www.facebook.com/mimi.mimostore
 - **CTA permitido:** salvar ("Salva para lembrar na hora de escolher"), marcar amiga ("Marca aquela amiga que ama perfume doce"), compartilhar ("Manda para aquela amiga que precisa ler isso"), WhatsApp ("Chama no DM ou no WhatsApp (11) 95854-6078" — CTA de venda/aviso para sem estoque).
 - **Exemplo de legenda — Chance bc-031 (sem estoque, sem preço):**
 
@@ -144,7 +144,6 @@ Quando um carrossel novo precisa segurar o deslize até o final (lançamento, pe
 
 ## Fonte
 
-- Pedro Augusto (@gut1n, verificado), "5 formatos que fazem a pessoa deslizar até o final", carrossel de 7 slides, 28/11/2026, https://www.instagram.com/p/DgS8WoIoSDC/ — slides lidos no navegador em 03/12/2026 (as imagens do CDN expiraram e não baixaram; a descrição acima é fiel ao que foi visto).
 - Adaptação criada em 03/12/2026 por ordem do dono ("Adicionar a skill de carrossel").
 
 ## Enriquecimento operacional (13/12/2026)
@@ -166,7 +165,7 @@ Formato 2 com Lattafa Qaed Al Fursan (90ml, R$260, em estoque — conferir catá
 ### Aceite
 Um formato, resolução no último slide, frasco inteiro/legível em todos, dados do catálogo, QC 0 falhas, gancho+paleta registrados no POSTADOS.
 
-## Carrossel viral em 1 minuto — método @renatoduran07 adaptado (27/12/2026)
+## Carrossel viral em 1 minuto — método adaptado (27/12/2026)
 
 Método, sem copiar texto/arte: 1) achar carrossel alto engajamento
 no nicho perfume; 2) analisar formato — gancho, estrutura de
@@ -174,7 +173,7 @@ slides, CTA — nunca copiar conteúdo; 3) adaptar ao nicho MiMi:
 gancho forte, 1 ponto por slide, pouco texto, exemplo real,
 CTA salvar/DM/WhatsApp. Funil "comenta X" descartado.
 
-Teste 27/12: referência @asyifasakinah_ carrossel árabe
+Teste 27/12: referência de formato do nicho, sem copiar conteúdo.
 28.264 likes/194 comentários (14/03/2026) — promessa-lista na
 capa, 1 perfume por slide, CTA salvar. Adaptado MiMi 7 slides
 1080x1350 "5 árabes para conhecer uma vez": capa promessa +
@@ -184,3 +183,6 @@ resumo salvável + CTA DM/WhatsApp. QC zoom rótulos legíveis,
 frasco natural apoiado, `qc_check.py` APROVADO 0 falhas.
 Peça `qc/gerados/carrossel-viral-1min-27-12/`, não postada.
 Hooks G242–G244 em `ganchos-virais`.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

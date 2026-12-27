@@ -11,12 +11,12 @@ description: Banco de ganchos virais da MAISON de MiMi — 113 ganchos (G1–G10
 
 O banco único de ganchos da MiMi. **Um gancho por post, frase principal máx. 8 palavras, 1 ideia por slide** (regras de texto, o dono 05/12/2026). O gancho é a primeira frase que o seguidor lê — ele decide se a pessoa para ou rola. Nenhum gancho se repete: gancho usado não volta em nenhuma série nem formato até o banco esgotar (regra anti-repetição, o dono 05/12/2026).
 
-**Ordem de escolha (reformulada 15/12/2026, a partir do carrossel @abrecarvalho DhDN_wgllCJ — 30 ganchos de reels de perfumaria em 3 objetivos; slides sem texto extraível, nenhuma frase dela copiada): objetivo → família/tipo → formato.** Antes escolhia-se pela família/formato do slot; agora o slot primeiro declara o que a peça tem de fazer — **(A) atrair quem ainda não conhece a loja, (B) gerar conversa, (C) despertar desejo de compra** — e só então se puxa a família que serve a esse objetivo (§3) e o formato que o carrega (§4). Gancho bonito no objetivo errado é gancho errado: peça de descoberta não abre com preço, peça de desejo não abre com curiosidade sem produto, peça de conversa não fecha com monólogo.
+**Ordem de escolha (reformulada 15/12/2026,): objetivo → família/tipo → formato.** Antes escolhia-se pela família/formato do slot; agora o slot primeiro declara o que a peça tem de fazer — **(A) atrair quem ainda não conhece a loja, (B) gerar conversa, (C) despertar desejo de compra** — e só então se puxa a família que serve a esse objetivo (§3) e o formato que o carrega (§4). Gancho bonito no objetivo errado é gancho errado: peça de descoberta não abre com preço, peça de desejo não abre com curiosidade sem produto, peça de conversa não fecha com monólogo.
 
 - **G1–G10** vivem na skill `carrossel-verdade-mentira` (sementes do dono: "Vou te contar um segredo", "Coisas que ninguém te conta", "Vou trazer um babado" + 7 pesquisados) — aqui só o ponteiro, não a cópia.
 - **G11–G33** são os 23 novos desta skill (ordem do dono, 05/12/2026 21:57: "expandir os maiores e adaptar em outros formatos").
-- **G34–G73** são os 40 novos por tipo (emoção, curiosidade, do contra, identidade, história, desejo/solução, autoridade/venda, quebra de padrão), adaptados do carrossel da @alinevenditti de 13/12/2026 por ordem do dono — estrutura de tipos dela, ganchos reescritos na voz da Fabiana (§7).
-- **G74–G113** são os 40 do bloco psicológico por emoção (curiosidade, medo de errar, desejo de ser notada, prova social, perda/escassez honesta, identidade, alívio, pertencimento), método do carrossel do @bruno.wambier de 21/12/2026 adaptado por ordem do dono 22/12 — ganchos próprios da casa, nada copiado (§8).
+- **G34–G73** são os 40 novos por tipo (emoção, curiosidade, do contra, identidade, história, desejo/solução, autoridade/venda, quebra de padrão), adaptados do carrossel da de 13/12/2026 por ordem do dono — estrutura de tipos dela, ganchos reescritos na voz da Fabiana (§7).
+- **G74–G113** são os 40 do bloco psicológico por emoção (curiosidade, medo de errar, desejo de ser notada, prova social, perda/escassez honesta, identidade, alívio, pertencimento) de 21/12/2026 adaptado por ordem do dono 22/12 — ganchos próprios da casa, nada copiado (§8).
 - **Total do banco: 113 ganchos** (10 + 23 + 40 + 40). As 8 variações de reserva segredo/revelação continuam no §4 de `carrossel-verdade-mentira` — não entram aqui para não duplicar.
 
 > **Honestidade sobre os números:** o @maison.demimi tem 133 seguidores e o engajamento próprio é mínimo — o post mais curtido do período (reel 27/11/2026) tem **4 curtidas, 0 comentários**. Os ganchos abaixo são os padrões que estão viralizando fora (com prova e fonte) adaptados à MiMi com tópico de fonte confirmada. Nada aqui é "provado pelos números da MiMi".
@@ -168,7 +168,6 @@ Objetivo A/B/C declarado e cumprido pelo critério do §3, gancho único ≤8 pa
 
 ## 7. Banco por tipo — G34–G73 (Aline Venditti, adaptado 13/12/2026)
 
-Fonte: carrossel "40 ganchos psicológicos" da @alinevenditti (Aline Gonçalves Venditti), 13/12/2026, https://www.instagram.com/p/Dg58fh6AQeC/ — 8 tipos, 5 ganchos por tipo. **Limitação registrada:** os slides não trouxeram texto extraível pela API (on_screen_text vazio; só a estrutura de tipos e a legenda) — os 40 abaixo são ganchos próprios da casa escritos sobre os 8 tipos dela, não transcrição. Descartado: CTA "comenta CRI40G" (proibido aqui) e a venda da ferramenta "O Criador". Mesmas regras do banco: frase ≤8 palavras, 1 por post, usado não volta, exemplo só com dado de catálogo/C-code conferido na hora, CTA salvar/marcar/DM/WhatsApp.
 
 ### Emoção (G34–G38) — primeira frase desperta sentimento antes da informação
 | # | Gancho | Uso na MiMi |
@@ -246,7 +245,6 @@ Famílias novas no resumo do §3: emoção = bom dia/boa noite/Tweet; curiosidad
 
 ## 8. Bloco psicológico — G74–G113 (Bruno Wambier, método adaptado 22/12/2026)
 
-Fonte: carrossel "40 ganchos psicológicos que geram engajamento instantâneo" do @bruno.wambier (Bruno Wambier), 21/12/2026, https://www.instagram.com/p/DhNaDZYE8_Y/ — tese: se a primeira frase não desperta uma emoção, a pessoa rola e o resto não importa. **Limitação registrada:** slides internos sem texto extraível pela API (só capa e legenda) — nada dele foi copiado; os 40 abaixo são ganchos próprios da casa organizados pela emoção que a primeira frase dispara, não pelo formato. Descartado: funil "comenta GANCHO que eu mando no direct" (proibido aqui, sem exceção) e o produto dele (Professor Mentor). Diferença para o §7: lá o eixo é o tipo de gancho; aqui é a emoção psicológica acionada — ao escolher, declarar emoção + objetivo A/B/C (§3). Mesmas regras: frase ≤8 palavras, 1 por post, usado não volta, dado só do catálogo/C-code conferido na hora, sem marca designer, sem promessa falsa, CTA salvar/marcar/DM/WhatsApp. Escassez só com estoque real conferido no catálogo no dia; prova social só com fato real da loja, nunca depoimento ou número inventado.
 
 ### Curiosidade — lacuna aberta que só fecha no corpo (objetivo A)
 Mecanismo: o cérebro não tolera pergunta sem resposta visível e fica para fechar o loop.
@@ -330,9 +328,8 @@ Mecanismo: pertencer a um grupo que entende do assunto vale mais que o produto; 
 
 Uso: escolher pela emoção que o slot precisa disparar e cruzar com o objetivo A/B/C (§3) e o formato (§4); narração/legenda do gancho escolhido seguem `copywriting` e `legendas-instagram`, e em reel o gancho falado nos 3 primeiros segundos segue `edicao-video` — aqui fica só o banco e o mecanismo, sem duplicar aquelas skills. Rotação e proibições do §5–§6 valem iguais; registrar G + emoção + objetivo no POSTADOS.
 
-## 9. Re-ganchos de meio de vídeo — G114–G127 (método @heliocosta.jr, adaptado 23/12/2026)
+## 9. Re-ganchos de meio de vídeo — G114–G127
 
-Referência: reel DhSxDwpt-gf, "sete frases que seguram a pessoa no
 meio do vídeo", funil "comenta ARSENAL" descartado. Método, não
 cópia: o banco G1–G113 cobre a abertura (3 primeiros segundos); o
 re-gancho cobre o meio, logo depois que a primeira curiosidade foi
@@ -367,7 +364,7 @@ para caber na frase); registrar G + slot no POSTADOS, rotação do
 §5 vale igual. Execução em vídeo segue `edicao-video` e o preset
 de entrada da `motion-design`; aqui fica o banco e o mecanismo.
 
-## 10. Gancho de 4 peças (23/12/2026, reel @heliocosta.jr DhGpGFMIVbv)
+## 10. Gancho de 4 peças (23/12/2026, reel DhGpGFMIVbv)
 
 Método auditado e adaptado, funil "comenta ARSENAL" descartado.
 Toda abertura forte tem 4 peças: **sujeito** (quem), **ação** (o
@@ -388,7 +385,7 @@ Uso: abertura de Passos/reel narrado/carrossel; montar as 4
 peças antes de escrever, se faltar contraste o gancho não sai.
 Registrar G+slot no POSTADOS.
 
-## 11. Gancho triplo — G134–G141 (método @g4.business, adaptado 24/12/2026)
+## 11. Gancho triplo — G134–G141
 
 Referência: carrossel Dgf1J5vlWst do G4, "framework do gancho
 triplo", funil de programa presencial descartado. Método, não
@@ -419,7 +416,7 @@ três slides de abertura do carrossel; contexto nunca genérico
 ("dica de perfume" não é contexto, situação é). Registrar G+slot
 no POSTADOS, rotação do §5 vale igual.
 
-## 12. Cinco famílias de gancho — G142–G151 (método @filipe.viana, adaptado 24/12/2026)
+## 12. Cinco famílias de gancho — G142–G151
 
 Referência: carrossel DgdevyLlaIq, 40 ganchos psicológicos em 5
 famílias, funil "comenta LISTA" descartado. As famílias
@@ -437,7 +434,7 @@ identificação. Voz da Fabiana, fato só do catálogo/loja.
 Uso: escolher a família pelo objetivo do slot, uma por peça,
 registrar G+família no POSTADOS.
 
-## 13. Moldes de primeira frase fura-bolha — G152–G161 (método @rafaelaraujocn, adaptado 24/12/2026)
+## 13. Moldes de primeira frase fura-bolha — G152–G161
 
 Referência: carrossel Dg4tHeulaYE, 20 moldes de primeira frase
 para quem não segue parar, funil "comenta FRASES" descartado.
@@ -460,7 +457,7 @@ o próprio post manda não inventar número, regra igual à nossa.
 Uso: capa de carrossel e primeira frase falada do reel; molde sem
 fato real para preencher não sai. Registrar G+slot no POSTADOS.
 
-## 14. Gancho paradoxo "não consegue X, mas faz Y" — G162–G165 (método @_thecodingdiva_, adaptado 24/12/2026)
+## 14. Gancho paradoxo "não consegue X, mas faz Y" — G162–G165
 
 Referência: post DhSotrzO3tC, abertura por paradoxo de
 capacidade e pipeline em setas, funil "comment VIDEO EDITOR"
@@ -477,9 +474,8 @@ de gancho: limitação declarada + entrega improvável.
 Uso: abertura de reel/carrossel quando o produto subestima na
 aparência; a entrega Y precisa ser provada na peça.
 
-## 15. Título cinético de abertura — G166–G171 (reel @gobirdmasterclass, adaptado 24/12/2026)
+## 15. Título cinético de abertura — G166–G171
 
-Referência: reel DgsrNoEo9UT, 20 intros de título cinético sem
 After Effects, funil "comment TEXT" descartado; áudio extraído e
 transcrito localmente. Método: a abertura é o título animado,
 cada estilo é uma entrada de texto com intenção (letterbox de
@@ -499,7 +495,7 @@ nunca sobre frasco nem rosto, movimento suave sem balanço.
 Uso: um estilo por vídeo, rotação registrada no POSTADOS junto
 com o G falado; execução segue `motion-design`/`edicao-video`.
 
-## 16. Carrossel que viraliza × que flopa — checklist G172–G175 (método @socialmediadeelite, adaptado 24/12/2026)
+## 16. Carrossel que viraliza × que flopa — checklist G172–G175
 
 Referência: carrossel DhD-64MkWNY, funil de curso descartado.
 Método: título específico com resultado, 6–7 slides, pouco texto,
@@ -515,7 +511,7 @@ publicar, cruzando com o padrão QC adotado em `mimi-criativos`:
 Uso: conferir capa e estrutura de todo carrossel novo contra os
 quatro itens; registrar no POSTADOS.
 
-## 17. Carrossel para quem não segue — G176–G182 (método @renatoduran07, adaptado 24/12/2026)
+## 17. Carrossel para quem não segue — G176–G182
 
 Referência: carrossel DhT3Y7vIDrM, 7 passos para o carrossel
 chegar em quem não segue. Método adaptado: formato alto
@@ -535,7 +531,7 @@ como fato nosso.
 - **G181** Música sem letra em carrossel de clima, quando a peça pedir.
 - **G182** Localização marcada quando for peça de loja/bairro.
 
-## 18. Gancho visual de data — G183–G186 (método @spotdesignn, adaptado 24/12/2026)
+## 18. Gancho visual de data — G183–G186
 
 Referência: carrossel DhTwh7wICKI, animações 3D de Natal/Ano
 Novo feitas em código, funil "comenta PACK" descartado. Método:
@@ -552,9 +548,8 @@ junto das notas, movimento suave sem balanço, Python-first.
 Uso: peças de data comemorativa, gancho visual + gancho falado
 do banco; registrar G+slot no POSTADOS.
 
-## 19. Estrutura de 8 blocos do reel — G187–G194 (reel @robin_linkerpro, adaptado 24/12/2026)
+## 19. Estrutura de 8 blocos do reel — G187–G194
 
-Referência: reel De1_SdZt527, áudio extraído e transcrito
 localmente. Estrutura: gancho → lead → corpo → loop aberto →
 corpo → loop aberto → corpo → CTA. O gancho quebra o padrão da
 rolagem, o lead ancora até os 10 segundos, cada corpo entrega um
@@ -574,7 +569,7 @@ fixa no roteiro. Na MiMi, roteiro de reel narrado e Passos:
 Uso: esqueleto padrão de reel narrado novo; loop sem entrega
 marcada não entra.
 
-## 20. Quatro sinais de flop antes de postar — G195–G198 (método @anacabarreto, adaptado 24/12/2026)
+## 20. Quatro sinais de flop antes de postar — G195–G198
 
 Referência: carrossel DhFnRnDjOpC, funil "comenta GANCHO"
 descartado. Checklist de abertura: não começar como se a pessoa
@@ -589,7 +584,7 @@ antes do contexto, terminar pedindo uma ação.
 Uso: revisão de roteiro/capa antes de renderizar; falhou num
 item, reescreve a abertura.
 
-## 21. Calendário de ganchos por mês — G199–G204 (método @marketingharry, adaptado 24/12/2026)
+## 21. Calendário de ganchos por mês — G199–G204
 
 Referência: carrossel DhPS4scjsrP, 150 ganchos organizados por
 mês de 2027, funil "comment VIRAL" descartado. Método: banco
@@ -622,35 +617,34 @@ Leitura de insights do @maison.demimi em 24/12/2026 (134 seguidores, amostra e l
 
 Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a ordem das famílias acima; **G134–G217 (blocos 11–26, incorporados 24–25/12/2026) estão NÃO TESTADOS** — fila de teste um bloco por vez, registrando G + slot no POSTADOS, medindo Views/Likes/Shares contra a linha de base (reel de produto 22–42, carrossel 14–30, Tweet Tipo 2 14–15) antes de promover qualquer bloco a validado.
 
-## 23. Capa-definição + só 3 coisas — G205–G207 (método @mercantegi, adaptado 24/12/2026)
+## 23. Capa-definição + só 3 coisas — G205–G207
 
 Referência: carrossel DgxRBKfJb3m de Giovanna Mercante
-(@mercantegi), 6 slides, lido pela API oficial (legenda) + OCR
+(), 6 slides, lido pela API oficial (legenda) + OCR
 local da capa; slides internos não legíveis pela API, o
 significado das letras do método dela não foi lido e não é
 inventado aqui. Funil "comenta a palavra" da legenda descartado.
 O que a capa ensina e entra adaptado, sem copiar texto:
 
 - **G205** Capa como verbete: palavra do tema definida em uma
-  linha ("fixação, s.f.: o tempo que o cheiro fica na pele")
-  ao lado da promessa curta. Definição ancora quem não conhece
-  o termo, promessa puxa o arrasta.
+ linha ("fixação, s.f.: o tempo que o cheiro fica na pele")
+ ao lado da promessa curta. Definição ancora quem não conhece
+ o termo, promessa puxa o arrasta.
 - **G206** "Só 3 coisas" como teto declarado: a capa promete
-  número pequeno e fechado de elementos, um por slide, sem
-  lista infinita. Na MiMi: 3 notas, 3 erros, 3 sinais, sempre
-  fato de catálogo.
+ número pequeno e fechado de elementos, um por slide, sem
+ lista infinita. Na MiMi: 3 notas, 3 erros, 3 sinais, sempre
+ fato de catálogo.
 - **G207** Metáfora visual única do tema na capa (o anzol do
-  gancho dela vira, aqui, elemento da nota do perfume no
-  padrão adotado) + numeração visível do slide (01/06) e
-  convite de arrastar discreto.
+ gancho dela vira, aqui, elemento da nota do perfume no
+ padrão adotado) + numeração visível do slide (01/06) e
+ convite de arrastar discreto.
 
 Uso: capa de carrossel educativo (curiosidades, verdade ou
 mentira); definição nunca inventa termo, nota só do catálogo.
 
-## 24. Série hipotética de perfumaria + decisão na pele — G208–G211 (método @alicercedosnegocios, adaptado 25/12/2026)
+## 24. Série hipotética de perfumaria + decisão na pele — G208–G211
 
-Referência: reel DhTVC25hu61 de Alicerce dos Negócios
-(@alicercedosnegocios), 51s, 7.955 Views e 365 Likes na leitura
+(), 51s, 7.955 Views e 365 Likes na leitura
 de 25/12/2026, parte 1 de série sobre abrir uma perfumaria.
 Lido pela API oficial (legenda, transcrição e texto de tela).
 Estrutura: fundo escuro com desenho de linha branco/dourado,
@@ -659,29 +653,28 @@ mensagem), fecho com pergunta da parte 2. Método adaptado em
 palavras da casa, sem copiar texto nem desenho:
 
 - **G208** Série hipotética da dona: "se eu abrisse a MiMi
-  hoje" em partes numeradas, cada parte um problema real da
-  loja resolvido em uma etapa. Fabiana narra em primeira
-  pessoa; a série cria retorno sem funil de palavra-chave.
+ hoje" em partes numeradas, cada parte um problema real da
+ loja resolvido em uma etapa. Fabiana narra em primeira
+ pessoa; a série cria retorno sem funil de palavra-chave.
 - **G209** Verdade da pele contra a fita: na fita todo perfume
-  é bonito, o cheiro de verdade aparece na pele horas depois.
-  Contraste fita × pele × fim do dia em 3 planos, notas e
-  fixação só do catálogo, sem prometer duração fora dele.
+ é bonito, o cheiro de verdade aparece na pele horas depois.
+ Contraste fita × pele × fim do dia em 3 planos, notas e
+ fixação só do catálogo, sem prometer duração fora dele.
 - **G210** Memória na etiqueta: quem testa não precisa
-  lembrar do nome, nome/preço/WhatsApp vão escritos com o
-  perfume. Na MiMi vira cartão da peça e legenda com os 4
-  links; amostra/decant NÃO entra sem decisão do dono, a
-  loja não vende decant.
+ lembrar do nome, nome/preço/WhatsApp vão escritos com o
+ perfume. Na MiMi vira cartão da peça e legenda com os 4
+ links; amostra/decant NÃO entra sem decisão do dono, a
+ loja não vende decant.
 - **G211** Fecho-pergunta da parte 2: terminar com a pergunta
-  que a próxima parte responde ("e quem nunca entrou na
-  loja?"), parte numerada na capa, sem "comenta X".
+ que a próxima parte responde ("e quem nunca entrou na
+ loja?"), parte numerada na capa, sem "comenta X".
 
 Uso: reel educativo de bastidores da Fabiana, estilo cortes
 0,85 com sons alternados; testar um G por vez, registrar no
 POSTADOS. G208–G211 NÃO TESTADOS.
 
-## 25. Lista-stack numerada por categoria — G212–G214 (método @marcolang.com.br, adaptado 25/12/2026)
+## 25. Lista-stack numerada por categoria — G212–G214
 
-Referência: reel Df9eiy2SVNF de Marco Lang, 78s, lista de 20
 repositórios de animação em 3 categorias (skills/motores/
 complementos), item numerado 01/20 com benefício em uma frase,
 prova visual por item, CTA de salvar no começo e no fecho.
@@ -689,163 +682,158 @@ Lido pela API oficial (legenda, transcrição, texto de tela).
 Método adaptado, sem copiar texto:
 
 - **G212** Lista-stack da MiMi: "N perfumes que fazem X" em
-  3 categorias reais do catálogo (ex.: calor/ceia/virada),
-  item numerado com progresso visível (01/N), benefício em
-  uma frase, foto real como prova. N e categorias só de fato
-  de catálogo/estoque.
+ 3 categorias reais do catálogo (ex.: calor/ceia/virada),
+ item numerado com progresso visível (01/N), benefício em
+ uma frase, foto real como prova. N e categorias só de fato
+ de catálogo/estoque.
 - **G213** Salvar no começo e no fecho: CTA de salvar entra
-  nos primeiros segundos ("salva pra não esquecer") e volta
-  no fim com o resumo de uma frase; sem funil de palavra.
+ nos primeiros segundos ("salva pra não esquecer") e volta
+ no fim com o resumo de uma frase; sem funil de palavra.
 - **G214** Fecho-sistema em uma frase: resumir o método em
-  três papéis ("a Fabiana escolhe, a nota confirma, a pele
-  decide") — frase de assinatura reutilizável da série.
+ três papéis ("a Fabiana escolhe, a nota confirma, a pele
+ decide") — frase de assinatura reutilizável da série.
 
 Uso: reel educativo/lista estilo cortes 0,85 sons alternados;
 testar um G por vez, registrar POSTADOS. G212–G214 NÃO TESTADOS.
 
-## 26. Entrega sem funil + porém honesto — G215–G217 (método @rodcoppi.ai, adaptado 25/12/2026)
+## 26. Entrega sem funil + porém honesto — G215–G217
 
-Referência: reel Dd37_HKld7v, 38s, promessa grande na primeira
 frase, prova na tela, porém honesto no meio, entrega direta sem
 pedir comentário, CTA suave de seguir no fecho. Método adaptado:
 
 - **G215** Anti-funil declarado: abrir ou fechar dizendo que não
-  precisa comentar nada, a informação vem direto — confiança como
-  gancho, oposto do "comenta X" proibido na MiMi.
+ precisa comentar nada, a informação vem direto — confiança como
+ gancho, oposto do "comenta X" proibido na MiMi.
 - **G216** Porém honesto no meio: depois da promessa, declarar o
-  limite real (qtd 1, fixação real, sem estoque) antes do CTA;
-  honestidade vira prova, não fraqueza.
+ limite real (qtd 1, fixação real, sem estoque) antes do CTA;
+ honestidade vira prova, não fraqueza.
 - **G217** Prova na tela: mostrar a fonte do número (catálogo,
-  POSTADOS, tela da loja) em vez de só afirmar; número sem prova
-  não entra.
+ POSTADOS, tela da loja) em vez de só afirmar; número sem prova
+ não entra.
 
 Uso: reel educativo/produto estilo cortes 0,85; testar um G por
 vez, registrar POSTADOS. G215–G217 NÃO TESTADOS.
 
-## 27. Mito árabe em três andares — G218–G220 (método @zayoninsider, adaptado 25/12/2026)
+## 27. Mito árabe em três andares — G218–G220
 
-Referência: reel Dg7jKfyxrO4, 132s, 122.602 Views, pergunta
 "perfume árabe é tudo igual?" respondida separando massa,
 tradicional e luxo, dois mitos no fecho. Método adaptado, sem
 copiar texto e sem os números de mercado não verificados:
 
 - **G218** Origem não é categoria: abrir negando a igualdade
-  ("árabe é de onde vem, não o cheiro que tem") e provar com
-  dois perfumes do catálogo de famílias opostas lado a lado.
+ ("árabe é de onde vem, não o cheiro que tem") e provar com
+ dois perfumes do catálogo de famílias opostas lado a lado.
 - **G219** Três andares em uma tela: quem faz, quanto custa,
-  onde vende — tabela simples só com casas do catálogo MiMi.
+ onde vende — tabela simples só com casas do catálogo MiMi.
 - **G220** Mito duplo no fecho: "todo árabe é doce?" e "fixa
-  por ser árabe?" respondidos com nota e fórmula do catálogo,
-  fecho Fabiana: a pele decide.
+ por ser árabe?" respondidos com nota e fórmula do catálogo,
+ fecho Fabiana: a pele decide.
 
 Uso: reel educativo/mitos estilo cortes 0,85 sons alternados;
 testar um G por vez, registrar POSTADOS. G218–G220 NÃO TESTADOS.
 
-## 28. Comparação amigo × você, 4 motivos — G221–G223 (método @zayoninsider, adaptado 25/12/2026)
+## 28. Comparação amigo × você, 4 motivos — G221–G223
 
-Referência: reel DfsQRNUiqQQ, 48s, 409.630 Views, educativo
 animado "por que fixa no seu amigo e em você some?", 4 motivos
 numerados, último quase ninguém sabe. Fatos já estavam em
 `curiosidades-perfumes` C2.2/C2.3/C3/C8; método adaptado, sem
 copiar texto, sem decant (MiMi não vende decant):
 
 - **G221** Comparação em duas colunas: mesmo perfume, amigo ×
-  você, tela dividida fixa/some — a injustiça percebida abre,
-  a explicação absolve o perfume e a cliente.
+ você, tela dividida fixa/some — a injustiça percebida abre,
+ a explicação absolve o perfume e a cliente.
 - **G222** Quatro motivos numerados com o último guardado:
-  pele, calor/nota leve × fundo pesado, cheiro próprio,
-  receptores do nariz de quem sente; promessa do último
-  segura até o fim, cada motivo com prova do catálogo.
+ pele, calor/nota leve × fundo pesado, cheiro próprio,
+ receptores do nariz de quem sente; promessa do último
+ segura até o fim, cada motivo com prova do catálogo.
 - **G223** Teste com hora marcada: pele, não papel, cheirar
-  de novo depois de 1 hora — fecho com ação concreta e
-  CTA salvar + DM/WhatsApp, sem promessa de fixação além
-  do campo do catálogo.
+ de novo depois de 1 hora — fecho com ação concreta e
+ CTA salvar + DM/WhatsApp, sem promessa de fixação além
+ do campo do catálogo.
 
 Uso: reel educativo/mitos estilo cortes 0,85 sons alternados,
 Fabiana primeira pessoa; testar um G por vez, registrar
 POSTADOS. G221–G223 NÃO TESTADOS.
 
-## 29. Não fale / fale no pós-venda — G224–G226 (método @leticiadasvendas, adaptado 25/12/2026)
+## 29. Não fale / fale no pós-venda — G224–G226
 
 Referência: carrossel DhQrt3sCVLh, 8 slides caderno manuscrito,
 uma troca de frase por slide. Método adaptado, sem copiar texto:
 
 - **G224** Caderno da Fabiana: slide capa "frases que afastam
-  quem já comprou", um par não-fale/fale por slide, fecho
-  salvar + DM/WhatsApp. Visual próprio MiMi, nunca caderno
-  copiado da fonte.
+ quem já comprou", um par não-fale/fale por slide, fecho
+ salvar + DM/WhatsApp. Visual próprio MiMi, nunca caderno
+ copiado da fonte.
 - **G225** Cliente que volta vale ouro: prova com Bônus Social
-  real e gosto registrado na ficha, sem desconto inventado.
+ real e gosto registrado na ficha, sem desconto inventado.
 - **G226** Pergunta de uso como gancho de story: "já usou?
-  como ficou na pele?" com resposta aberta, sem funil de
-  palavra no comentário.
+ como ficou na pele?" com resposta aberta, sem funil de
+ palavra no comentário.
 
 Uso: carrossel educativo/story, Fabiana primeira pessoa;
 testar um G por vez, registrar POSTADOS. G224–G226 NÃO TESTADOS.
 
-## 30. Vox camadas, palavra gigante — G227–G229 (método @gabeberaldo, adaptado 27/12/2026)
+## 30. Vox camadas, palavra gigante — G227–G229
 
-Referência: reel DhaolncxVoU, editorial em camadas fundo preto
 pontinhos, palavra gigante colorida atrás do produto recortado,
 texto branco pequeno sincronizado à narração. Método completo em
 `motion-design` § Vox camadas; sem copiar texto/arte.
 
 - **G227** Nota gigante: abrir com a nota de topo em caixa alta
-  ocupando a tela atrás do frasco real ("CANELA") e frase curta
-  de presença — a nota vira o gancho, não o nome do perfume.
+ ocupando a tela atrás do frasco real ("CANELA") e frase curta
+ de presença — a nota vira o gancho, não o nome do perfume.
 - **G228** Uma palavra por andar: topo → coração → fundo, cada
-  quadro uma palavra gigante da nota daquele andar, texto
-  pequeno prova com as notas do catálogo; fixação só do campo.
+ quadro uma palavra gigante da nota daquele andar, texto
+ pequeno prova com as notas do catálogo; fixação só do campo.
 - **G229** Verbo de fecho: última palavra é o efeito honesto
-  ("FICA") + nome/ml/CTA DM-WhatsApp, sem preço em tela e sem
-  promessa além do catálogo.
+ ("FICA") + nome/ml/CTA DM-WhatsApp, sem preço em tela e sem
+ promessa além do catálogo.
 
 Uso: reel produto Vox camadas, 4 stills aprovados antes de
 animar, narração guia 0,85x sons alternados; testar um G por
 vez, registrar POSTADOS. G227–G229 NÃO TESTADOS (stills Khamrah
 Dukhan 27/12 aguardando aprovação).
 
-## 31. Loop storytelling 4 passos — G230–G232 (método @boltbr, adaptado 27/12/2026)
+## 31. Loop storytelling 4 passos — G230–G232
 
-Referência: reel DhagGS5yqST, jogo/prazo → grande pergunta →
 drible A→B → novo gancho. Método completo em `reels-narrados`
 § Loop storytelling; sem copiar texto.
 
 - **G230** Prazo de cena: abrir faltando minutos para sair/
-  chegar, perfume como decisão do relógio — prazo da cena,
-  nunca escassez inventada.
+ chegar, perfume como decisão do relógio — prazo da cena,
+ nunca escassez inventada.
 - **G231** Grande pergunta + drible: dúvida real da cliente
-  respondida ao contrário pela prova do catálogo (notas por
-  andar, fixação do campo), um drible por reel.
+ respondida ao contrário pela prova do catálogo (notas por
+ andar, fixação do campo), um drible por reel.
 - **G232** Fecho que reabre: última frase vira a pergunta do
-  próximo reel (outra ocasião/estação), loop sem funil de
-  comentário, CTA DM/WhatsApp + salvar.
+ próximo reel (outra ocasião/estação), loop sem funil de
+ comentário, CTA DM/WhatsApp + salvar.
 
 Uso: reel narrado Fabiana 0,85x, foto real integrada, sem
 preço em tela/fala; testar um G por vez, registrar POSTADOS.
 G230–G232 NÃO TESTADOS (exemplo Badee em `reels-narrados`).
 
-## 32. Proporção 70-20-10 — G233–G235 (método @ritikperwani, adaptado 27/12/2026)
+## 32. Proporção 70-20-10 — G233–G235
 
 Regra de grade em `crescimento-instagram` §10: 70% desejo ·
 20% história · 10% venda, etiqueta por intenção primária do slot,
 sem funil de comentário.
 
 - **G233** Desejo sem preço: abrir pela ocasião/cena ("cheiro de
-  quem chegou"), notas do catálogo como prova, CTA DM/WhatsApp —
-  preço só na legenda com estoque reconferido.
+ quem chegou"), notas do catálogo como prova, CTA DM/WhatsApp —
+ preço só na legenda com estoque reconferido.
 - **G234** História da Moça: conselho/curiosidade/bastidor em
-  primeira pessoa da Fabiana, perfume entra como exemplo, não como
-  oferta; fecho de salvar/enviar.
+ primeira pessoa da Fabiana, perfume entra como exemplo, não como
+ oferta; fecho de salvar/enviar.
 - **G235** Venda honesta dos 10%: apresentação direta com
-  preço/ml/estoque reconferidos na legenda e CTA de compra, sem
-  escassez inventada e sem preço em tela/fala no padrão novo.
+ preço/ml/estoque reconferidos na legenda e CTA de compra, sem
+ escassez inventada e sem preço em tela/fala no padrão novo.
 
 Uso: etiquetar D/H/V ao montar a semana, auditar antes de fechar,
 ajustar a próxima grade se sair da tolerância de ±5 pp; testar um G
 por vez, registrar POSTADOS. G233–G235 NÃO TESTADOS.
 
-## 33. Banco 50 reels dores/desejos — G236–G238 (método @caiomktviral, adaptado 27/12/2026)
+## 33. Banco 50 reels dores/desejos — G236–G238
 
 Banco completo em `reels-narrados` § Banco 50 reels e arquivo
 `your_files/banco-50-reels-mimi-dores-desejos-perguntas-roteiros.md`:
@@ -853,57 +841,60 @@ Banco completo em `reels-narrados` § Banco 50 reels e arquivo
 até 90s, catálogo honesto, 35/10/5 desejo/história/venda.
 
 - **G236** Pergunta-dor: abrir com a dor em forma de pergunta
-  ("Por que seu perfume some antes do almoço?"), resposta com
-  prova do catálogo, sem promessa absoluta.
+ ("Por que seu perfume some antes do almoço?"), resposta com
+ prova do catálogo, sem promessa absoluta.
 - **G237** Pergunta-desejo: abrir pelo desejo ("Como ser
-  lembrada pelo cheiro?"), perfume como caminho, notas por
-  andar como prova.
+ lembrada pelo cheiro?"), perfume como caminho, notas por
+ andar como prova.
 - **G238** Pergunta de escolha: dúvida de compra honesta
-  ("Perfume de 25ml vale a pena?"), venda só nos 10%, preço
-  só na legenda com estoque reconferido.
+ ("Perfume de 25ml vale a pena?"), venda só nos 10%, preço
+ só na legenda com estoque reconferido.
 
 Uso: 1 G por vez, 1 roteiro por slot, registrar POSTADOS.
 G236–G238 NÃO TESTADOS.
 
-## 34. Resultado/pessoa/caminho — G239–G241 (método @gabeberaldo, adaptado 27/12/2026)
+## 34. Resultado/pessoa/caminho — G239–G241
 
 Método em `reels-narrados` § Resultado/pessoa/caminho; sem
 copiar texto, sem depoimento inventado.
 
 - **G239** Frase-gancho completa: pessoa real (Fabiana ou cliente
-  com depoimento registrado) + antes→depois + caminho, lida em
-  voz alta antes de gravar.
+ com depoimento registrado) + antes→depois + caminho, lida em
+ voz alta antes de gravar.
 - **G240** Resultado com número real: fixação/ml/avaliação
-  verificada como prova, nunca número inventado ou promessa.
+ verificada como prova, nunca número inventado ou promessa.
 - **G241** Caminho mostrado: notas por andar/ocasião/escolha
-  entre frascos reais em estoque como o "tudo começou com".
+ entre frascos reais em estoque como o "tudo começou com".
 
 Uso: 1 G por vez, registrar POSTADOS. G239–G241 NÃO TESTADOS.
 
-## 35. Carrossel viral 1min — G242–G244 (método @renatoduran07, adaptado 27/12/2026)
+## 35. Carrossel viral 1min — G242–G244
 
 Método em `carrossel-5-formatos` § Carrossel viral em 1 minuto:
 referência alto engajamento nicho, analisar formato sem copiar.
 
 - **G242** Promessa-lista salvável: "N árabes para conhecer uma
-  vez" + salvar na capa, 1 perfume real por slide.
+ vez" + salvar na capa, 1 perfume real por slide.
 - **G243** Ocasião como título do slide: noite doce/dia
-  elegante/fresco com presença, notas+fixação catálogo prova.
+ elegante/fresco com presença, notas+fixação catálogo prova.
 - **G244** Resumo comparável no fecho: lista ocasião→perfume→
-  fixação, CTA salvar + DM/WhatsApp, sem preço em tela.
+ fixação, CTA salvar + DM/WhatsApp, sem preço em tela.
 
 Uso: 1 G por vez, registrar POSTADOS. G242–G244 NÃO TESTADOS
 (teste criado 27/12, não postado).
 
-## 36. Teste 100 personas — G245–G247 (método @luiz.cobello, adaptado 27/12/2026)
+## 36. Teste 100 personas — G245–G247
 
 Método em `ofertas-promocoes` § Teste 100 personas.
 
 - **G245** Objeção primeiro: abrir pela maior dor das personas
-  ("oud de noite pesa? dose certa"), prova do catálogo.
+ ("oud de noite pesa? dose certa"), prova do catálogo.
 - **G246** Kit presente soma transparente: 2 frascos reais em
-  estoque, preço = soma, sem desconto inventado.
+ estoque, preço = soma, sem desconto inventado.
 - **G247** Sem baixar preço: valor por ocasião/fixação real em
-  vez de corte.
+ vez de corte.
 
 Uso: 1 G por vez, registrar POSTADOS. G245–G247 NÃO TESTADOS.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

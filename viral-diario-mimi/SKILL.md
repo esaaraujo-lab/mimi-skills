@@ -17,14 +17,14 @@ description: Pesquisa viral diária fora do Brasil e tipos de mídia 14–23 da 
 ## Protocolo diário
 
 1. Pesquisar o dia anterior fora do Brasil (perfume/beleza/conteúdo);
-   catalogar fonte · data · país · formato · gancho, declarando janela
-   e limite da fonte. Métrica de fornecedor é sinal, não promessa.
+ catalogar fonte · data · país · formato · gancho, declarando janela
+ e limite da fonte. Métrica de fornecedor é sinal, não promessa.
 2. Comparar com os 13 tipos + tipos aprovados; propor no máximo
-   3 ajustes/tipos por dia, com prioridade e métrica.
+ 3 ajustes/tipos por dia, com prioridade e métrica.
 3. Iterar aqui × Muse da Fabiana: proposta → crítica com regra/motivo
-   → ajuste, até os dois aprovarem **sem ressalva** ou registrar impasse.
+ → ajuste, até os dois aprovarem **sem ressalva** ou registrar impasse.
 4. Aprovado entra nesta skill dos dois lados e nos espelhos;
-   reprovado/impasse fica registrado com motivo, sem gerar peça.
+ reprovado/impasse fica registrado com motivo, sem gerar peça.
 5. Nenhum tipo novo aposenta os 13 tipos da matriz v2.
 
 ## Tipos 14–23 — aprovados sem ressalva dos dois lados (27/12/2026)
@@ -100,12 +100,15 @@ salvamentos, compartilhamentos, DMs com intenção; story votos/respostas.
 
 - Peça só nasce de tipo aprovado sem ressalva dos dois lados.
 - QC MiMi único 9 itens + zoom 100% (`qc/SKILL.md`), pacote completo
-  mesclado ao padrão J'adore, parte faltante declarada.
+ mesclado ao padrão J'adore, parte faltante declarada.
 - Estoque/preço reconferidos no slot; sem estoque, sem preço em lugar
-  nenhum; preço nunca em tela/fala, legenda em 2 versões.
+ nenhum; preço nunca em tela/fala, legenda em 2 versões.
 - Notas/ml/fixação só do catálogo; sem nome de grife designer;
-  CTA "comenta X que eu te mando" proibido.
+ CTA "comenta X que eu te mando" proibido.
 - Slot livre sem furar a grade nem duplicar peça/perfume do dia;
-  anti-duplicidade grade + já postados.
+ anti-duplicidade grade + já postados.
 - Aprovação do dono ou da Fabiana vale, sempre com reconferência
-  de estoque antes de postar.
+ de estoque antes de postar.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

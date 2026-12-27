@@ -20,7 +20,7 @@ description: "Desenhar ofertas e promoções da MAISON de MiMi — cupons, bundl
 
 É o programa de indicação da loja — **não inventar outro cupom por cima dele sem ordem do dono**:
 
-- **Cupom = o @ da pessoa** no Instagram (ex.: cupom `@fulana`).
+- **Cupom = o @ da pessoa** no Instagram (ex.: cupom = handle da pessoa).
 - **R$1 por amigo indicado** que comprar com o cupom.
 - **Desconto máximo de R$10 por compra** (o cupom da cliente abate até R$10 do pedido dela).
 - **Derretimento:** quando o saldo atinge R$10, perde R$0,10 por dia após 7 dias.
@@ -37,9 +37,9 @@ description: "Desenhar ofertas e promoções da MAISON de MiMi — cupons, bundl
 ## A equação do valor
 
 ```
-              Resultado dos sonhos  ×  Probabilidade percebida de conseguir
-  Valor  =  ─────────────────────────────────────────────────────────────────
-              Demora até o resultado  ×  Esforço e sacrifício
+ Resultado dos sonhos × Probabilidade percebida de conseguir
+ Valor = ─────────────────────────────────────────────────────────────────
+ Demora até o resultado × Esforço e sacrifício
 ```
 
 | Alavanca | O que significa na MiMi | Como mexer |
@@ -153,7 +153,7 @@ Perfume é **hedônico** (comprado por prazer, experiência, cheiro) — e produ
 
 **Aceite/QC:** preço cheio = catálogo do dia, prazo com data/hora/motivo ou "sem prazo", condição antes da recompensa, aprovação do dono antes de anunciar.
 
-## Teste 100 personas — metade/atual/dobro (método @luiz.cobello, adaptado 27/12/2026)
+## Teste 100 personas — metade/atual/dobro
 
 Antes de baixar preço: criar 100 personas por segmento, cada uma
 com motivo pra dizer não, e mostrar a oferta de 3 jeitos — metade,
@@ -167,3 +167,6 @@ Teste Badee 27/12: metade 55 compradores/R$7.425, atual
 41/R$11.070, dobro-kit casal 12/R$6.480 — desconto trouxe gente e
 tirou receita; objeção nº 1 projeção no trabalho, responde com
 ocasião/dose. Relatório em your_files/teste-100-personas-oferta-mimi-27-12.md.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
