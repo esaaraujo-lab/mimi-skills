@@ -1,0 +1,111 @@
+---
+name: viral-diario-mimi
+description: Pesquisa viral diária fora do Brasil e tipos de mídia 14–23 da MAISON de MiMi, aprovados sem ressalva pelos dois lados em 27/12/2026, com fila de teste e travas de QC, estoque e slot.
+---
+
+# Viral diário — MAISON de MiMi
+
+> Canônico de QC: `qc/SKILL.md` (QC MiMi único 9 itens + zoom 100% +
+> matriz 13 tipos). Esta skill não repete o QC; referencia.
+> Criativos/pacote completo: `mimi-criativos`. Ganchos: `ganchos-virais`.
+> Fontes: pesquisa diária da Muse da Fabiana, arquivos
+> `viral-diario-2026-12-26.md` (sinais de 25/12) e
+> `viral-diario-2026-12-27.md` (sinais de 26/12), com fonte, data real,
+> país só quando a fonte afirma e limite honesto de cada janela.
+> Método adaptado, sem copiar texto, arte, cena ou áudio de criador.
+
+## Protocolo diário
+
+1. Pesquisar o dia anterior fora do Brasil (perfume/beleza/conteúdo);
+   catalogar fonte · data · país · formato · gancho, declarando janela
+   e limite da fonte. Métrica de fornecedor é sinal, não promessa.
+2. Comparar com os 13 tipos + tipos aprovados; propor no máximo
+   3 ajustes/tipos por dia, com prioridade e métrica.
+3. Iterar aqui × Muse da Fabiana: proposta → crítica com regra/motivo
+   → ajuste, até os dois aprovarem **sem ressalva** ou registrar impasse.
+4. Aprovado entra nesta skill dos dois lados e nos espelhos;
+   reprovado/impasse fica registrado com motivo, sem gerar peça.
+5. Nenhum tipo novo aposenta os 13 tipos da matriz v2.
+
+## Tipos 14–23 — aprovados sem ressalva dos dois lados (27/12/2026)
+
+### 14. Stack da Moça — reel receita 3 camadas
+0–2s resultado; camada 1 base, 2 coração, 3 assinatura, um frasco real
+apoiado/integrado por painel. Só perfumes do catálogo em estoque
+reconferido; ordem e doses são sugestão da Moça, sem promessa de
+fixação/projeção somada; efeito dito como percepção. Total/preço só na
+legenda com estoque dos três reconferido.
+
+### 15. Menu cortina — "Você cheira a…" reel/story
+3 conceitos-cena próprios da MiMi (mesa posta, janela da manhã, varanda
+da noite), cada um revela 1–2 frascos reais; texto topo grande, sons da
+casa, narração curta. Sem copiar cortina/luva/layout de marca terceira;
+nome-cena é apelido nosso; notas só do catálogo; ambiente novo registrado.
+
+### 16. Mais elogiados / orçamento vence — reel ranking honesto
+Top 3–5 com critério declarado e dado real nosso ("mais pedidos no DM
+esta semana") ou "favoritos da Moça" sem dado. Nunca inventar prova
+social, elogio, ranking ou número sem fonte. Masculino primeiro.
+Preço nunca em tela/fala; legenda em 2 versões, com preço só com
+estoque reconferido no slot.
+
+### 17. Pacote Wrapped — carrossel 6–10 conjuntos rotulados
+Cada slide um rótulo (clima/ocasião) + frasco real; critério do conjunto
+declarado; último slide resumo salvável + CTA. Não repetir o conjunto
+anterior. Pós-Natal vira descoberta de janeiro, depois mensal.
+
+### 18. Regra absoluta da Moça — reel 12–18s
+Regra em 1 frase na voz da Fabiana, primeira pessoa, prova visual,
+nuance na legenda. Verdade antes da venda: sem absoluto falso sobre
+perfume e sem claim de saúde/pele.
+
+### 19. Erro primeiro — reel correção
+Mostra o erro comum real, marca X, corrige, resultado. Situação
+recriada no storymodel oficial; sem reutilizar vídeo/áudio de terceiro
+e sem ridicularizar cliente.
+
+### 20. Rotação por humor / frasco pequeno — story+reel skin-close
+Humor é ocasião de uso, não promessa de efeito; skin-close só quando
+catálogo/família sustenta. 25ml como rotação por clima/humor, sem
+prometer decant/amostra que a MiMi não vende.
+
+### 21. Teaser do meio + close do gesto — reel 12–20s
+Abre no meio da aplicação em close extremo do gesto nosso, payoff
+nomeado no texto topo, volta ao passo 1 e entrega. Frasco real
+apoiado/integrado no painel seguinte; sem claim de fixação/projeção
+além do catálogo; sem copiar cena de criador. Métrica: retenção 3s +
+conclusão.
+
+### 22. Cética honesta — "não recompraria, trocaria por…"
+Veredito cético no gancho, mostra cada item, pareia crítica com troca
+do catálogo, fecha com vencedor. Sem denegrir marca/grife designer e
+sem inventar defeito: critica perfil/hábito ("doce demais para o meu
+dia"), só verdade da Fabiana. Preço só na legenda reconferida.
+Métrica: salvamento + DM qualificado.
+
+### 23. Conselho preso no mês — carrossel/story datado
+Janela de data no título ("Janeiro: 3 trocas de cheiro para o calor"),
+1 ideia por slide, conjunto rotulado, último slide resumo salvável +
+CTA. Estoque de cada item reconferido; sem preço em tela.
+Métrica: salvamento + retorno no mês seguinte.
+
+## Fila de teste
+
+**16 → 14 → 18 → 21 → 23 → 22**, um de cada vez, medido; depois
+15/17/19/20 em série. Repetir só se ganhar em salvamento/DM
+qualificado, não só em view. Métricas: retenção 3s, conclusão/replay,
+salvamentos, compartilhamentos, DMs com intenção; story votos/respostas.
+
+## Travas (valem para qualquer peça destes tipos)
+
+- Peça só nasce de tipo aprovado sem ressalva dos dois lados.
+- QC MiMi único 9 itens + zoom 100% (`qc/SKILL.md`), pacote completo
+  mesclado ao padrão J'adore, parte faltante declarada.
+- Estoque/preço reconferidos no slot; sem estoque, sem preço em lugar
+  nenhum; preço nunca em tela/fala, legenda em 2 versões.
+- Notas/ml/fixação só do catálogo; sem nome de grife designer;
+  CTA "comenta X que eu te mando" proibido.
+- Slot livre sem furar a grade nem duplicar peça/perfume do dia;
+  anti-duplicidade grade + já postados.
+- Aprovação do dono ou da Fabiana vale, sempre com reconferência
+  de estoque antes de postar.

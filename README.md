@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (96 skills)
+## Índice por ramo (97 skills)
 
 ### Regras e fundação
 
@@ -132,7 +132,8 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[mirror_sanitization_check](mirror_sanitization_check/)**
 - **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
 - **[proof_before_ready](proof_before_ready/)**
+- **[viral-diario-mimi](viral-diario-mimi/)** — Pesquisa viral diária fora do Brasil e tipos de mídia 14–23 da MAISON de MiMi, aprovados sem ressalva pelos dois lados em 27/12/2026, com fila de teste e travas de QC, estoque e slot.
 
 Scripts genéricos incluídos: `instagram-claude/` traz utilitários Python (swipe, hookscore, beats, caption) usados pelas skills de reels/legenda.
 
-Atualizado em 26/12/2026.
+Atualizado em 27/12/2026.

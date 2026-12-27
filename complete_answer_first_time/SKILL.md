@@ -40,6 +40,8 @@
 
 - Put the facts the user judges by in the delivery message, such as duration, size, what changed and how it was checked. Keep that delivery summary concrete and short when the file itself is the deliverable, and keep the complete in-chat report when the report is the deliverable.
 
+- Prove a media attachment opens, plays and downloads before calling it delivered. Probe the finished file for container, codec, duration and size, decode a frame from it, and send a light compatible encode with faststart for video instead of assuming a file that exists in the workspace plays in the chat. When the user reports a video does not open, play or download, regenerate or re-encode it by a different route and resend the new file, never the same attachment again, and name what changed in the encode.
+
 - Give every named repository, resource or page the user may open as a plain copyable URL in the same message that names it, one URL per named item. A name alone, a markdown label or a card the user cannot copy from forces a chase for the link, and when a card or link fails to open, answer with the bare URL in a code block at once instead of sending another card.
 
 - Deliver the named file before the side work it spawns. When a track, video or document request expands into skills, kits, mirrors or reorganization, those fronts run after or beside the deliverable and never queue ahead of it, and a status answer attaches the current preview or storyboard when one exists instead of promising to show it when everything closes. When a side front finishes first, its completion message still carries the named deliverable stage and preview when one exists, never the side result alone, because the user then has to ask where the file they ordered is.
