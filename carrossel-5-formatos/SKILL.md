@@ -185,4 +185,46 @@ Peça `qc/gerados/carrossel-viral-1min-27-12/`, não postada.
 Hooks G242–G244 em `ganchos-virais`.
 
 ---
+## Checklist anti-erro de carrossel — método MiMi (27/12/2026)
+
+Procedimento próprio da casa, reescrito: antes de fechar qualquer
+carrossel, passar o pente fino em duas frentes. Erro achado =
+corrige na fonte, nunca aprova com ressalva.
+
+**Design que lê no celular**
+- Hierarquia clara: 1 ideia por slide, título grande legível,
+  subtítulo curto, respiro — tela cheia de texto reprova.
+- Contraste analisado antes; nada de cor que briga com o frasco
+  nem enfeite que rouba o produto. Bonito que não lê, reprova.
+- Slides diferentes entre si: enquadramento, fundo e função
+  mudam a cada slide; repetir a mesma cena reprova.
+- Foto real do catálogo integrada, nunca banco de imagens nem
+  frasco genérico; gancho visual na capa (frasco bem apresentado,
+  proporção natural, tampa íntegra e opaca).
+- **Dupla capa**: slide 2 também funciona como capa — reabre a
+  dúvida/promessa para quem entrou pelo meio do carrossel.
+
+**Conteúdo que avança**
+- Promessa concreta na capa, sem vagueza; cada slide entrega um
+  passo e abre curiosidade para o próximo (progressão, não lista
+  solta nem tudo de uma vez).
+- Exemplo real e dado real do catálogo (notas por andar, ml,
+  fixação) — nada genérico, nada inventado.
+- Gancho do banco da casa, um por vez, registrado; tema com
+  interesse real do público MiMi (ocasião, dor, desejo).
+- Fecho salvável e compartilhável: resumo comparável em um slide
+  + CTA específico (salvar, DM/WhatsApp), nunca CTA genérica nem
+  funil de comentário. Sem preço em tela; legenda em 2 versões.
+
+Teste 27/12: carrossel 6 slides 1080x1350 Ameerat Al Arab 100ml
+(catálogo 26/12 qtd 2, fixação 8–10h), dupla capa com dúvida de
+fixação, progressão abertura→coração→fundo com notas do catálogo,
+resumo salvável + CTA específico, sem preço em tela, foto real
+integrada, enquadramentos variados. QC zoom tampa íntegra/rótulo
+legível, `qc_check.py` APROVADO 0 falhas (2 avisos fundo vinho
+intencional). Peça `qc/gerados/carrossel-anti-erro-27-12/`, não
+postada; batalha das duas Muses pedida. Hooks G251–G253.
+
+---
+
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -911,4 +911,20 @@ Uso: 1 G por vez, registrar POSTADOS. G248–G250 NÃO TESTADOS
 (stills de teste 27/12, não postados).
 
 ---
+## 38. Carrossel anti-erro — G251–G253
+
+Método em `carrossel-5-formatos` § Checklist anti-erro.
+
+- **G251** Dupla capa: slide 2 reabre a dúvida ("mas espera:
+  ele dura?") com dado real do catálogo.
+- **G252** Progressão por andar: abertura→coração→fundo, um
+  passo por slide, curiosidade aberta para o próximo.
+- **G253** Resumo salvável: ocasião + ml + fixação num slide só,
+  CTA específico salvar/DM/WhatsApp.
+
+Uso: 1 G por vez, registrar POSTADOS. G251–G253 NÃO TESTADOS
+(carrossel de teste 27/12, não postado).
+
+---
+
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
