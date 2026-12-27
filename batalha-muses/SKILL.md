@@ -35,7 +35,7 @@ Referências (não duplicar conteúdo): QC canônico em `qc/SKILL.md`, pacote co
 ## 4. Critérios que reprovam na batalha
 
 - **Foto real sempre**: frasco fiel à foto do catálogo, integrado à cena, apoiado com sombra de contato, luz/perspectiva casadas. Nunca colado, nunca sobre fundo borrado dele mesmo, nunca frasco modelado/genérico como produto. Sem foto real: para e avisa.
-- **Frasco em proporção natural** (~20% da largura do quadro como referência), bem apresentado: entrada, luz, reflexo, base apoiada, rótulo legível. **Frasco gigante dominando o quadro reprova.**
+- **Frasco em proporção natural** (~20% da largura do quadro como referência), bem apresentado: entrada, luz, reflexo, base apoiada, rótulo legível. **Frasco gigante dominando o quadro reprova. Tampa deformada, parcialmente transparente/translúcida, derretida ou divergente da foto real reprova** (27/12) — tampa fiel, opaca e íntegra em todas as cenas/capa, conferida no zoom 100% das duas Muses.
 - **Simples demais reprova**: riqueza visual é critério — camadas, notas do catálogo em cena, profundidade, textura, tipografia caprichada. Peça pobre/vazia volta para enriquecer antes de animar/postar.
 - **Zoom 100% obrigatório**: corte errado, banda branca, artefato, foco mole, rosto achatado/alongado, oval em vez de círculo verdadeiro, testa/cabeça cortada, foto retangular colada, frasco/barra flutuando, remendo de colagem, contagem de dedos errada, microtexto pseudo, rótulo divergente da foto, cena × frase desencontradas — tudo reprova. Correção por escala proporcional + corte, nunca esticar eixo.
 - **Texto só em cima**, contraste analisado antes, legível no celular, nunca sobre o frasco; rodapé discreto MAISON de MiMi é a única exceção. Sem preço, sem aviso interno e sem grife designer em tela ou fala.
@@ -47,7 +47,7 @@ Referências (não duplicar conteúdo): QC canônico em `qc/SKILL.md`, pacote co
 ## 5. Aprovação
 
 - **Aprovação do dono OU da Fabiana vale** para postar, sempre com reconferência de estoque no slot.
-- A crítica do dono/Fabiana sobre uma peça (ex.: frasco enorme, simples demais, apresentação do frasco) vira regra na skill dona e rodada nova da batalha — nunca fica só no chat.
+- A crítica do dono/Fabiana sobre uma peça (ex.: frasco enorme, simples demais, apresentação do frasco, tampa deformada/transparente) vira regra na skill dona e rodada nova da batalha — nunca fica só no chat.
 - O olho do dono e da Fabiana é o QC final: folha de contato, QC automático e aprovação das duas Muses não substituem o olho deles.
 
 ## 6. Assinatura e metadados
