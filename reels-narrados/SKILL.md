@@ -184,3 +184,30 @@ no slot), sem promessa de fixação absoluta, sem funil
 QC MiMi único + zoom 100%, 1 roteiro por slot sem repetir
 perfume+gancho do POSTADOS, registrar G+slot. Nada do banco
 está postado nem agendado; produzir só com aprovação.
+
+## Resultado / pessoa / caminho (método @gabeberaldo, adaptado 27/12/2026)
+
+Referência: reel DhYsgZRAY_U. Antes de gravar, preencher 3 linhas
+e juntar numa frase-gancho; método reescrito, sem copiar texto.
+
+- **Resultado:** o que muda para quem assiste, com número só se
+  real (catálogo/estoque/avaliação verificada: ex. fixação do
+  campo, 25ml, 4,96/5 em 200 avaliações). Número inventado reprova.
+- **Pessoa:** uma pessoa só, nunca "minhas clientes" genérico.
+  Na MiMi: a Fabiana em primeira pessoa (experiência dela) ou
+  cliente real identificável com depoimento verdadeiro registrado.
+  **Nunca inventar depoimento, nome, antes/depois ou elogio.**
+  Sem pessoa real, a pessoa é a Fabiana testando/decidindo.
+- **Caminho:** o que levou até lá e é o que o vídeo mostra —
+  notas por andar do catálogo, ocasião, aplicação, escolha entre
+  dois frascos reais em estoque.
+- Frase-gancho: "[pessoa] saiu de [antes] para [depois], e tudo
+  começou com [caminho]." Teste: ler em voz alta; se nem a
+  Fabiana quiser saber o resto, trocar o resultado, não enfeitar.
+- Combina com loop 4 passos (jogo/pergunta/drible/novo gancho) e
+  70-20-10: resultado desejo, pessoa história, caminho prova;
+  venda só nos 10%, preço só legenda estoque reconferido.
+- Exemplo honesto (sem depoimento): "Eu saí do perfume que some
+  antes do almoço para um que fica até 12h, e tudo começou
+  trocando a família: açafrão e lavanda, oud e rosa damascena,
+  âmbar no fundo." (Badee, fixação catálogo; conferir estoque.)

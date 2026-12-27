@@ -864,3 +864,18 @@ até 90s, catálogo honesto, 35/10/5 desejo/história/venda.
 
 Uso: 1 G por vez, 1 roteiro por slot, registrar POSTADOS.
 G236–G238 NÃO TESTADOS.
+
+## 34. Resultado/pessoa/caminho — G239–G241 (método @gabeberaldo, adaptado 27/12/2026)
+
+Método em `reels-narrados` § Resultado/pessoa/caminho; sem
+copiar texto, sem depoimento inventado.
+
+- **G239** Frase-gancho completa: pessoa real (Fabiana ou cliente
+  com depoimento registrado) + antes→depois + caminho, lida em
+  voz alta antes de gravar.
+- **G240** Resultado com número real: fixação/ml/avaliação
+  verificada como prova, nunca número inventado ou promessa.
+- **G241** Caminho mostrado: notas por andar/ocasião/escolha
+  entre frascos reais em estoque como o "tudo começou com".
+
+Uso: 1 G por vez, registrar POSTADOS. G239–G241 NÃO TESTADOS.
