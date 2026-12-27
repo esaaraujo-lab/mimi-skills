@@ -190,5 +190,15 @@ a dupla sustenta o texto, o 10% assina. Nunca fundo chapado sozinho.
 Folhas do portfólio para QC visual: `qc/gerados/portfolio-cores-mimi-27-12/`
 (folha P01–P12 e folha P13–P24, assinatura e metadados MiMi).
 
+## Mescla dupla-cor × formatos (27/12/2026)
+P25–P28 (e qualquer dupla do portfólio) entram como camada nos outros
+carrosséis e no reel: amostra nomeada no topo + cena na grade da
+dupla, estrutura do formato dono preservada (v5, verdade+mentira com
+claro=verdade/escuro=mentira, conselhos, escolha, 5 formatos, longo,
+fura-bolha, tweet). Nunca repetir dupla em slides seguidos nem paleta
+do post anterior do formato; registrar paleta em POSTADOS. Reel:
+uma dupla por clipe de ~2s, corte na troca, capa na última dupla.
+Método completo em `viral-diario-mimi` tipo 27.1.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

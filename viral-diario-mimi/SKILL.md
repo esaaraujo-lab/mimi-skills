@@ -170,5 +170,41 @@ salvamentos, compartilhamentos, DMs com intenção; story votos/respostas.
 - Aprovação do dono ou da Fabiana vale, sempre com reconferência
  de estoque antes de postar.
 
+### 27.1 Mescla dupla-cor × outros carrosséis + reel (27/12/2026)
+A dupla nota-cor não é formato isolado: é camada de leitura que entra
+nos carrosséis da casa sem apagar a estrutura de cada um. Matriz:
+**v5** capa/notas/detalhe/causa ganham amostra nomeada no topo e grade
+da dupla na cena; **verdade+mentira** verdade = tom claro da dupla,
+mentira = tom escuro, mesma paleta codifica o veredito; **conselhos**
+um conselho por dupla, cor muda quando o conselho muda; **escolha**
+duplas viram as opções da escolha, fechamento com a ficha; **5
+formatos/longo/fura-bolha** amostra abre, cena aplicada prova, virada
+troca a dupla; **tweet** fundo na dupla em rotação, bolinha/texto com
+contraste conferido. Regras: 3–5 duplas por peça, nunca repetir dupla
+em slides seguidos nem paleta do post anterior do formato, texto só
+topo, frasco real apoiado/integrado, preço nunca em tela, nota/ml/
+fixação só do catálogo (fora do catálogo: sem preço/ml/nota, só nome).
+**Reel da técnica:** 1080x1920, 4 clipes de ~2s (uma dupla por clipe),
+corte seco na troca de dupla com som de transição da casa alternado,
+zoom/pan contínuo numa direção só, fechamento nome do perfume + um
+pedido só, capa = último clipe. Métrica: salvamento + escolha da
+dupla + DM; reel mede também conclusão/replay.
+
+### 26.1 Inundar reels numa semana — veredito da casa (27/12/2026)
+Opinião registrada: **inundar cru, não; rajada medida, sim.** Mecanismo
+a favor: cada reel é bilhete novo no algoritmo, alcance soma mesmo com
+view baixa, repetição no nicho cria reconhecimento e a janela de
+distribuição para conta pequena pode fechar. Trade-off contra: teto
+real da API (429 já bate na grade normal), estoque curto (qty 1 gera
+DM sem produto), fadiga de quem segue, e qualidade aqui é confiança de
+compra — peça simples/errada destrói o que o volume constrói. Formato
+aprovado para testar: **+1 reel/dia em slot livre por 7 dias** (não
+furar a grade), reaproveitando pacote já aprovado com gancho/capa/
+dupla novos, perfume nunca repetido no dia e preferindo nunca-postado
+ou estoque ≥2; sem preço em tela, QC zoom das duas Muses sem ressalva.
+Parar/reduzir se: 429, duplicidade, DM/salvamento caírem 3 dias, ou
+peça precisar baixar padrão para caber. Medir alcance somado, visitas
+ao perfil, DM com intenção e salvamento — nunca view isolada.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

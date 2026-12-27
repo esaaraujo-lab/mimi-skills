@@ -280,5 +280,11 @@ Tipo 1 com Flower (25ml, R$75, em estoque — conferir catálogo; rosa bulgária
 ### Aceite
 Tipo certo, frase inédita, fundo registrado no dono + POSTADOS, QC/metadados ok, aprovação do dono.
 
+## Mescla dupla nota-cor (27/12/2026)
+Este formato aceita a camada dupla nota-cor (`viral-diario-mimi`
+tipo 27.1, paletas em `sistema-cores-60-30-10`): fundo na dupla em rotação, contraste do texto conferido. Texto só
+topo, frasco real apoiado/integrado, preço nunca em tela, nunca
+repetir dupla em slides seguidos.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -146,5 +146,11 @@ deslizou. Por isso o slide 2 é uma **segunda capa**, não continuação:
 6. Música instrumental e localização da loja quando o formato permitir;
    formato MiMi segue 4:5 1080x1350 (3:4 não adotado).
 
+## Mescla dupla nota-cor (27/12/2026)
+Este formato aceita a camada dupla nota-cor (`viral-diario-mimi`
+tipo 27.1, paletas em `sistema-cores-60-30-10`): amostra abre, cena aplicada prova, virada troca a dupla. Texto só
+topo, frasco real apoiado/integrado, preço nunca em tela, nunca
+repetir dupla em slides seguidos.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

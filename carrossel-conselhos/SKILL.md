@@ -124,5 +124,11 @@ Conselho ancorado no No.027 Hypnotic Poison Apple (25ml, R$75, em estoque — co
 ### Aceite
 Capa + conselhos completos ou lacuna declarada, voz Fabiana, QC/metadados ok, aprovação registrada, POSTADOS atualizado.
 
+## Mescla dupla nota-cor (27/12/2026)
+Este formato aceita a camada dupla nota-cor (`viral-diario-mimi`
+tipo 27.1, paletas em `sistema-cores-60-30-10`): um conselho por dupla, cor muda com o conselho. Texto só
+topo, frasco real apoiado/integrado, preço nunca em tela, nunca
+repetir dupla em slides seguidos.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

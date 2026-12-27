@@ -1058,3 +1058,14 @@ Método em `viral-diario-mimi` tipo 27.
 
 Uso: 1 G por vez, registrar POSTADOS. G275–G277 NÃO TESTADOS
 (teste dupla nota-cor 27/12, não postado).
+
+## 46. Mescla dupla-cor + rajada de reels — G278–G280
+Método em `viral-diario-mimi` tipos 27.1 e 26.1.
+- **G278** Mesma ficha, outra dupla: mesmo perfume, dupla nova por
+  formato (v5/conselho/escolha) — repetição com leitura nova.
+- **G279** Troca a dupla, fica o cheiro: reel de 4 clipes, corte seco
+  a cada dupla, fechamento com nome e um pedido só.
+- **G280** Nunca postado: abrir com perfume inédito no feed, sem
+  preço se fora do catálogo, escolha da dupla como convite aberto.
+Uso: 1 G por vez, registrar POSTADOS. G278–G280 NÃO TESTADOS
+(teste mescla/reel Tharwah Gold 27/12, não postado).

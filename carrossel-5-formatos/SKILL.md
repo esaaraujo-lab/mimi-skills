@@ -228,3 +228,9 @@ postada; batalha das duas Muses pedida. Hooks G254–G256.
 ---
 
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
+
+## Mescla dupla nota-cor (27/12/2026)
+Este formato aceita a camada dupla nota-cor (`viral-diario-mimi`
+tipo 27.1, paletas em `sistema-cores-60-30-10`): amostra abre, cena aplicada prova, virada troca a dupla. Texto só
+topo, frasco real apoiado/integrado, preço nunca em tela, nunca
+repetir dupla em slides seguidos.

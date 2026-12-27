@@ -66,5 +66,11 @@ Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo) em pir�
 ### Aceite
 10 slides com arco fechado, slide 8 conferido no dia, legenda gancho+narrativa+4 links, QC 0 falhas, aprovação do dono.
 
+## Mescla dupla nota-cor (27/12/2026)
+Este formato aceita a camada dupla nota-cor (`viral-diario-mimi`
+tipo 27.1, paletas em `sistema-cores-60-30-10`): amostra abre, cena aplicada prova, virada troca a dupla. Texto só
+topo, frasco real apoiado/integrado, preço nunca em tela, nunca
+repetir dupla em slides seguidos.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
