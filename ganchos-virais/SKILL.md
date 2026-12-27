@@ -804,3 +804,23 @@ Uso: reel produto Vox camadas, 4 stills aprovados antes de
 animar, narração guia 0,85x sons alternados; testar um G por
 vez, registrar POSTADOS. G227–G229 NÃO TESTADOS (stills Khamrah
 Dukhan 27/12 aguardando aprovação).
+
+## 31. Loop storytelling 4 passos — G230–G232 (método @boltbr, adaptado 27/12/2026)
+
+Referência: reel DhagGS5yqST, jogo/prazo → grande pergunta →
+drible A→B → novo gancho. Método completo em `reels-narrados`
+§ Loop storytelling; sem copiar texto.
+
+- **G230** Prazo de cena: abrir faltando minutos para sair/
+  chegar, perfume como decisão do relógio — prazo da cena,
+  nunca escassez inventada.
+- **G231** Grande pergunta + drible: dúvida real da cliente
+  respondida ao contrário pela prova do catálogo (notas por
+  andar, fixação do campo), um drible por reel.
+- **G232** Fecho que reabre: última frase vira a pergunta do
+  próximo reel (outra ocasião/estação), loop sem funil de
+  comentário, CTA DM/WhatsApp + salvar.
+
+Uso: reel narrado Fabiana 0,85x, foto real integrada, sem
+preço em tela/fala; testar um G por vez, registrar POSTADOS.
+G230–G232 NÃO TESTADOS (exemplo Badee em `reels-narrados`).

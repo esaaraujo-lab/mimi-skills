@@ -131,3 +131,36 @@ tela no momento da fala, pelos timestamps do faster-whisper, com
 fonte/cores MiMi, fora do frasco/rosto e da safe zone. Plano de
 edição em texto aprovado antes do corte; preview barato antes do
 master. Detalhe e estrutura de pastas do projeto em `edicao-video`.
+
+## Loop storytelling 4 passos (método @boltbr, adaptado 27/12/2026)
+
+Referência: reel DhagGS5yqST. Método adaptado, sem copiar texto,
+cena ou áudio. Estrutura de retenção em loop para reel narrado
+MiMi (Fabiana primeira pessoa, foto real integrada, 0,85x cortes,
+sons alternados, sem preço em tela/fala):
+
+1. **Jogo/prazo (0–3s):** abrir no meio de uma situação com
+   relógio — compromisso, chegada, escolha antes de sair. O
+   prazo é da cena, nunca urgência de venda inventada.
+2. **Grande pergunta:** a dúvida que a cliente realmente tem
+   ("vai pesar?", "some em uma hora?") dita em voz alta e na
+   tela, ≤8 palavras. É a promessa do reel: o roteiro cumpre.
+3. **Drible A→B:** a resposta esperada (A) é desviada pela
+   prova do catálogo (B) — notas por andar, ocasião, fixação
+   do campo. Um drible por reel; prova, não adjetivo.
+4. **Novo gancho no fecho:** última frase reabre o loop com
+   outra pergunta/situação que só o próximo reel responde,
+   sem funil "comenta X". CTA DM/WhatsApp + salvar.
+
+Regras: prazo e pergunta honestos, notas/ml/fixação só do
+catálogo, estoque reconferido no slot, preço só na legenda
+com estoque. Testar um G por vez, registrar POSTADOS.
+
+### Exemplo — Badee Al Oud for Glory (estoque 26/12: 100ml, qtd 2, fixação até 12h)
+- Jogo/prazo: "Faltam dez minutos pra eu sair. E agora?"
+- Grande pergunta: "Oud de noite pesa demais?"
+- Drible A→B: "Eu achava que sim. Aí vem açafrão e lavanda
+  primeiro, oud e rosa damascena no meio, âmbar no fundo.
+  Não é peso: é presença que fica até 12h no catálogo."
+- Novo gancho: "Mas e de manhã, ele aguenta o calor? Isso
+  eu te mostro no próximo." + CTA DM/WhatsApp.
