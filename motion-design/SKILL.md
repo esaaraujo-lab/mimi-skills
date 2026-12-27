@@ -348,3 +348,30 @@ Teste: Khamrah Dukhan 27/12, `qc/gerados/vox-camadas-khamrah-27-12/`
 (quadro-01..04, contato, roteiro, legenda 2 versões), qc_check
 APROVADO 0 falhas (aviso fundo preto é o formato), EXIF MiMi.
 Hooks G227–G229 em `ganchos-virais`.
+
+## Capa/arte animada curta (carrossel @mik_machado Dha-zPzmYtM, adaptado 27/12/2026)
+
+Método adaptado, sem copiar arte/texto e **descartando o funil
+"comenta Anima"** (proibido na MiMi). Capa estática ganha vida com
+movimento contido, não com efeito novo:
+
+1. **Formato:** 1080x1920, 3–5s, loopável, serve de abertura de
+   reel/story ou capa animada; capa estática separada com EXIF
+   MiMi lido de volta continua obrigatória.
+2. **Movimento (Regra 4):** uma direção só, sem balanço/vai-e-vem/
+   tremor. Receitas: título entra 20px abaixo + fade desacelerando
+   (stagger 80–100ms por linha), palavra gigante atrás deriva
+   ≤32px, frasco foto real assenta 14–18px e ancora com sombra de
+   contato crescendo, zoom contínuo ≤3–5%, uma passada de luz
+   suave. Câmera/plano a **0,75x**; se virar montagem de cortes
+   com narração/sons, aí é **0,85x** (estilo Khamrah v3).
+3. **Foto real sempre:** frasco+caixa fiéis, proporção natural
+   (nunca gigante), apoiado com sombra — base flutuando reprova
+   no zoom 100% (defeito pego e corrigido no teste). Texto só em
+   cima, sem preço em tela, legenda 2 versões.
+4. **QC:** frames início/meio/fim + zoom 100% base/rótulo/texto,
+   `qc_check.py` na capa, vídeo leve faststart.
+
+Teste: Khamrah Dukhan 27/12,
+`qc/gerados/capa-animada-khamrah-27-12/` (capa-animada.mp4 4s
+1080x1920 319KB faststart, capa.jpg APROVADO 0 falhas).
