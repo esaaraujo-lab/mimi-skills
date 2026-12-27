@@ -23,7 +23,7 @@ Referências (não duplicar conteúdo): QC canônico em `qc/SKILL.md`, pacote co
 
 ## 3. Fluxo da batalha
 
-1. **Proposta** — um lado cria a peça (pacote completo quando aplicável: reel com capa, story, carrossel, post quadrado + retrato, legenda em 2 versões com/sem preço; parte faltante declarada).
+1. **Proposta em duas versões** — cada lado cria a sua versão da mesma peça (mesmo perfume, mesmo slot, mesmo formato; pacote completo quando aplicável: reel com capa, story, carrossel, post quadrado + retrato, legenda em 2 versões com/sem preço; parte faltante declarada). **Comparar sempre as duas versões lado a lado para ficar com a melhor imagem** — nunca aprovar uma versão sozinha sem a outra na mesa.
 2. **Envio para a outra Muse** — arquivos leves primeiro (folha de contato, QC, legenda), depois as peças; lote leve para não travar o envio.
 3. **QC zoom 100% do outro lado** — bolinha/rosto/produto/texto em zoom, nunca só folha de contato. Crítica sempre com regra + motivo + correção pedida, nunca gosto solto.
 4. **Ajuste** — quem criou corrige só o defeito apontado; o que já está certo não se refaz.

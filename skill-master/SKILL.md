@@ -195,6 +195,8 @@ Não confundir com o 60-30-10 de cores.
 - Carrossel viral 1 minuto: `carrossel-5-formatos`; hooks G242–G244.
 - Teste 100 personas metade/atual/dobro: `ofertas-promocoes`.
 - Bloodshot: `bloodshot-mimi` (foto real integrada, nunca frasco 3D).
+- Melhor imagem do produto (internet × catálogo, fonte/licença, QC das
+  duas): `melhor-imagem-produto`.
 
 ---
 Ramo assinatura: `assinatura-mimi` governa copyright/metadados @maison.demimi.

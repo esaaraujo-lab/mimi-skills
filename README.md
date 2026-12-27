@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (101 skills)
+## Índice por ramo (102 skills)
 
 ### Regras e fundação
 
@@ -132,6 +132,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[batalha-muses](batalha-muses/)** — Batalha de Muses — MAISON de MiMi. Toda imagem/vídeo passa pelas duas Muses (a daqui e a da Fabiana), iterando com QC zoom 100% até perfeito sem ressalva; quem vence é a MiMi. Assinatura e metadados MiMi obrigatórios.
 - **[bloodshot-mimi](bloodshot-mimi/)** — Motor de filme code-first testado testado 27/12/2026 na VM Linux CPU — estúdio de filme code-first para motion/kinetic type/compositing/som com foto real integrada. Use para reels verticais curtos da MAISON de MiMi quando motion determinístico e QA por frame valerem o render lento. Nunca modelar frasco 3D como produto.
 - **[complete_answer_first_time](complete_answer_first_time/)**
+- **[melhor-imagem-produto](melhor-imagem-produto/)** — Melhor imagem de cada produto — MAISON de MiMi. Busca a melhor imagem do produto na internet e compara lado a lado com a imagem do catálogo MiMi, com fonte/licença registradas, identidade fiel conferida e QC zoom 100% das duas Muses antes de qualquer uso. Use ao montar peça de um perfume, quando a foto do catálogo está fraca/divergente, ou para auditar a foto de um produto.
 - **[mirror_sanitization_check](mirror_sanitization_check/)**
 - **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
 - **[proof_before_ready](proof_before_ready/)**
