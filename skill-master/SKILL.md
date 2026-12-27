@@ -183,3 +183,15 @@ Ordem de escolha de formato pelo desempenho real do @maison.demimi (detalhe, amo
 Dono: `crescimento-instagram` §10 (com a auditoria 21–27/12 e dos
 extras 28/12–03/01); hooks G233–G235 em `ganchos-virais` §32.
 Não confundir com o 60-30-10 de cores.
+
+## Adições 27/12/2026 — mapa (dono de cada uma, sem duplicar)
+
+- QC frasco natural/apresentação + simples reprova: `qc` itens 10–11.
+- Vox camadas/capa animada rica: `motion-design`; hooks G227–G229.
+- Radar dores semanal: `radar-clientes-mimi` (cron segunda ~08:59).
+- 70-20-10: `crescimento-instagram` §10; hooks G233–G235.
+- Loop storytelling + banco 50 reels + resultado/pessoa/caminho:
+  `reels-narrados`; hooks G230–G232, G236–G241.
+- Carrossel viral 1 minuto: `carrossel-5-formatos`; hooks G242–G244.
+- Teste 100 personas metade/atual/dobro: `ofertas-promocoes`.
+- Bloodshot: `bloodshot-mimi` (foto real integrada, nunca frasco 3D).

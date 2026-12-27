@@ -27,6 +27,16 @@ Combina com [pesquisa-cliente](../pesquisa-cliente/SKILL.md) (Modo 2, sinal púb
 5. **Rascunho** (<90 palavras): contexto público, problema exato, MiMi em uma frase, uma pergunta leve. Só rascunho.
 6. **Relatório**: tabela nota/link/data/sinal/rascunho + padrões de dor para conteúdo (gancho, conselho, verdade+mentira). Registrar rodada e não repetir pessoa já listada.
 
+## Rotina semanal — dores viram conteúdo (27/12/2026)
+
+Toda semana (cron `radar-dores-clientes-semanal`, segunda ~08:59
+America/Sao_Paulo): rodar o radar, rankear as maiores dores e
+transformar a dor do topo em conteúdo MiMi com solução honesta do
+catálogo (estoque reconferido, QC zoom, slot livre, aprovação
+o dono/Fabiana). Nunca contatar ninguém da lista; a resposta é a
+peça pública, não abordagem. Não repetir dor/pessoa de rodada
+anterior sem gatilho novo.
+
 ## Leitura dos sinais (teste 27/12/2026)
 
 Padrão dominante: fixação <1h + suspeita de falsificado + troca recusada. É conteúdo antes de ser prospecção: "como saber se é original", "fixação não é prova de falsificação", teste na pele vs fitinha. Relatório da rodada em `~/workspace/qc/gerados/radar-clientes-27-12/RELATORIO.md`.

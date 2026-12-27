@@ -349,6 +349,14 @@ Teste: Khamrah Dukhan 27/12, `qc/gerados/vox-camadas-khamrah-27-12/`
 APROVADO 0 falhas (aviso fundo preto é o formato), EXIF MiMi.
 Hooks G227–G229 em `ganchos-virais`.
 
+**Riqueza obrigatória (QC 27/12):** Vox/capa "interessante mas
+simples" reprova. Cada quadro nasce rico: camadas com notas do
+catálogo em cena, profundidade, luz/reflexo, textura e tipografia
+caprichada; apresentação do frasco é item próprio — entrada,
+destaque, base apoiada, proporção natural sem gigante (dono:
+`qc` itens 10–11). Enriquecer os stills antes de animar; animação
+não salva still pobre.
+
 ## Capa/arte animada curta (carrossel @mik_machado Dha-zPzmYtM, adaptado 27/12/2026)
 
 Método adaptado, sem copiar arte/texto e **descartando o funil
