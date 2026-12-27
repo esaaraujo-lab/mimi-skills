@@ -1030,3 +1030,17 @@ Método em `viral-diario-mimi` tipo 25.
 
 Uso: 1 G por vez, registrar POSTADOS. G269–G271 NÃO TESTADOS
 (teste virada tardia 27/12, não postado).
+
+## 44. Rajada de presença com piso de QC — G272–G274
+
+Método em `viral-diario-mimi` tipo 26.
+
+- **G272** Presença todo dia: mesmo perfume, ângulo novo a cada
+  peça (dor, ocasião, ficha) — repetição com variação, nunca cópia.
+- **G273** Padrão sempre: fechar reafirmando a ficha do catálogo
+  em cena; volume não autoriza peça simples nem dado inventado.
+- **G274** Reconhecimento no nicho: série curta nomeada da casa,
+  selo/frase repetidos até a pessoa reconhecer antes de ler.
+
+Uso: 1 G por vez, registrar POSTADOS. G272–G274 NÃO TESTADOS
+(teste rajada de presença 27/12, não postado).

@@ -99,16 +99,6 @@ dado fora do catálogo; sem dado na ficha, dizer "não informado".
 Preço nunca em tela/fala; legenda em 2 versões. Métrica: DM
 qualificado + salvamento.
 
-### 24. Resposta da ficha — carrossel/reel anti-"não sei"
-Abre na frustração de perguntar e ouvir "não sei" ao escolher perfume;
-alívio imediato: aqui a resposta vem da ficha do catálogo (notas,
-ocasião, ml, fixação, estoque conferido), nunca de chute. Um frasco
-real prova a resposta; fecha com DM/WhatsApp para a dúvida da pessoa.
-Nunca prometer responder o que é proibido, burlar regra ou inventar
-dado fora do catálogo; sem dado na ficha, dizer "não informado".
-Preço nunca em tela/fala; legenda em 2 versões. Métrica: DM
-qualificado + salvamento.
-
 ### 25. Virada tardia com prova-marca — reel/carrossel
 Cinco peças, nesta ordem: (1) capa reconhecível em 1s — frasco real
 ou rosto da Fabiana, nunca imagem genérica; (2) âncora do dia —
@@ -126,6 +116,22 @@ antes do nome ser lido. Notas/ml/fixação só do catálogo, preço
 nunca em tela/fala. Métrica: retenção até a virada + conclusão +
 DM qualificado; se a retenção cair antes da virada, encurtar a
 âncora, nunca antecipar o perfume sem registrar o teste.
+
+### 26. Rajada de presença com piso de QC — sprint de volume
+Princípio: reconhecimento nasce de repetição no nicho — muitas peças
+curtas somam alcance mesmo com view baixa por peça, e cada peça é um
+bilhete novo no teste do algoritmo. Na MiMi o volume NUNCA compra
+queda de padrão: piso inegociável é o QC único (foto real, frasco
+fiel/integrado, tampa íntegra, texto topo, sem preço em tela, EXIF,
+zoom 100%). Formato adaptado: sprint medido de 30 dias somando
+peças curtas reaproveitáveis (variação de gancho/capa/ângulo de
+pacote já aprovado, tipos 16–25) aos slots livres, sem furar a
+grade, sem repetir perfume/tema no dia e sem prometer seguidor.
+Teto prático: limite diário da API e fadiga do feed — rajada que
+gera 429, duplicidade ou peça simples reprova no QC e para.
+Métrica: alcance somado + reconhecimento (visitas ao perfil,
+seguidores qualificados) + DM com intenção, nunca view isolada;
+se DM/salvamento caírem, reduzir volume antes de baixar padrão.
 
 ## Fila de teste
 
