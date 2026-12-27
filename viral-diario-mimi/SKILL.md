@@ -133,6 +133,22 @@ Métrica: alcance somado + reconhecimento (visitas ao perfil,
 seguidores qualificados) + DM com intenção, nunca view isolada;
 se DM/salvamento caírem, reduzir volume antes de baixar padrão.
 
+### 27. Dupla nota-cor aplicada — carrossel/reel
+Mecanismo: apresentar pares nomeados em amostras de cor e logo
+depois mostrar o par aplicado numa cena real — a pessoa escolhe a
+dupla favorita e salva para comparar. Na MiMi cada dupla nasce de
+nota do catálogo (topo/coração/fundo viram cor + neutro de apoio,
+nomes próprios da casa, nunca paleta/nome copiado de fora):
+amostra nomeada no topo, cena integrada full-bleed com a grade
+daquela dupla, frasco real apoiado, texto só no topo, sem preço
+em tela. Estrutura: 3–4 duplas, uma por slide/clipe, fechamento
+com nome/ml da ficha e um pedido só (salvar OU DM/WhatsApp);
+escolha da favorita é convite aberto, nunca "comenta X que eu te
+mando". Cor é leitura da nota, não promessa: nota/ml/fixação só
+do catálogo, sem dado = "não informado". Métrica: salvamento +
+escolha declarada da dupla + DM qualificado; se salvamento cair,
+trocar a dupla de abertura antes de mexer no frasco/cena.
+
 ## Fila de teste
 
 **16 → 14 → 18 → 21 → 23 → 22**, um de cada vez, medido; depois

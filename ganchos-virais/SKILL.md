@@ -925,6 +925,7 @@ Método em `carrossel-5-formatos` § Checklist anti-erro.
 Uso: 1 G por vez, registrar POSTADOS. G254–G256 NÃO TESTADOS
 (carrossel de teste 27/12, não postado).
 
+
 ---
 
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
@@ -1044,3 +1045,16 @@ Método em `viral-diario-mimi` tipo 26.
 
 Uso: 1 G por vez, registrar POSTADOS. G272–G274 NÃO TESTADOS
 (teste rajada de presença 27/12, não postado).
+## 45. Dupla nota-cor aplicada — G275–G277
+
+Método em `viral-diario-mimi` tipo 27.
+
+- **G275** Qual dupla é a sua cara: abrir com duas amostras de
+  cor nomeadas da nota de topo e a cena aplicada logo abaixo.
+- **G276** Nota que vira cor: coração/fundo em pares próprios da
+  casa, um por slide, frasco real integrado na grade da dupla.
+- **G277** Favorita da ficha: fechar com nome/ml do catálogo e
+  um pedido só (salvar ou DM/WhatsApp), escolha aberta da dupla.
+
+Uso: 1 G por vez, registrar POSTADOS. G275–G277 NÃO TESTADOS
+(teste dupla nota-cor 27/12, não postado).

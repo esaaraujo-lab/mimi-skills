@@ -137,7 +137,7 @@ função e vira ruído.
 
 ## Portfólio ampliado de paletas (27/12/2026)
 
-Portfólio da casa passa a **P01–P24**. P13–P24 entram na mesma rotação:
+Portfólio da casa passa a **P01–P28**. P13–P28 entram na mesma rotação:
 nunca repetir paleta em dois posts seguidos do mesmo formato, registrar em
 POSTADOS, terceira cor (10%) só em selo, palavra-chave e CTA. Em perfumaria
 quem brilha é o frasco: fundo neutro ou profundo, destaque pontual, foto
@@ -173,11 +173,19 @@ Regras de montagem de qualquer paleta nova do portfólio:
 | P22 | Petróleo Laranja | Petróleo `#07333A` | Areia clara `#F1E7D3` | Laranja vivo `#FF6A2B` | Masculino, lançamento, CTA forte |
 | P23 | Chocolate Caramelo | Café expresso `#3B2418` | Creme de leite `#F6EDE1` | Mel dourado `#E0A96D` | Acolhedor, presente, boa noite |
 | P24 | Autoridade Bordô | Bordô tinta `#2A1420` | Branco frio `#F5F7FA` | Latão `#B08D57` | Autoridade, ranking, verdade+mentira |
+| P25 | Noite Gelo | Azul-noite `#16233F` | Branco gelo `#F2F5F9` | Prata fria `#B9C6D6` | Fresco noturno, masculino, autoridade calma |
+| P26 | Oliva Linho | Verde-oliva `#55613C` | Linho `#E8DFC9` | Mostarda suave `#C9A227` | Herbal, natural, bom dia, unissex |
+| P27 | Terracota Areia | Terracota `#A85B38` | Areia `#EAD9BE` | Cacau `#4A2E1F` | Quente, especiado, presente, outono |
+| P28 | Fendi Névoa | Fendi `#8A7A68` | Off-white `#F7F3EC` | Grafite quente `#3E3833` | Minimalista rico, floral limpo, carrossel |
 
-Contraste conferido na entrada do portfólio: pares 60×30 de P13–P24 entre
+Contraste conferido na entrada do portfólio: pares 60×30 de P13–P28 entre
 7,1:1 e 16,9:1; texto escuro sobre o destaque entre 5,1:1 e 10,9:1.
 Destaque claro (P13/P15) nunca carrega texto branco nem título sobre a base
 clara — nesses casos o 10% é selo/CTA com texto escuro.
+
+P25–P28 são duplas escuro/claro de leitura imediata: amostra nomeada +
+cena aplicada na mesma grade (`viral-diario-mimi` tipo 27, dupla nota-cor);
+a dupla sustenta o texto, o 10% assina. Nunca fundo chapado sozinho.
 
 Folhas do portfólio para QC visual: `qc/gerados/portfolio-cores-mimi-27-12/`
 (folha P01–P12 e folha P13–P24, assinatura e metadados MiMi).
