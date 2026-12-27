@@ -911,18 +911,18 @@ Uso: 1 G por vez, registrar POSTADOS. G248–G250 NÃO TESTADOS
 (stills de teste 27/12, não postados).
 
 ---
-## 38. Carrossel anti-erro — G251–G253
+## 39. Carrossel anti-erro — G254–G256
 
 Método em `carrossel-5-formatos` § Checklist anti-erro.
 
-- **G251** Dupla capa: slide 2 reabre a dúvida ("mas espera:
+- **G254** Dupla capa: slide 2 reabre a dúvida ("mas espera:
   ele dura?") com dado real do catálogo.
-- **G252** Progressão por andar: abertura→coração→fundo, um
+- **G255** Progressão por andar: abertura→coração→fundo, um
   passo por slide, curiosidade aberta para o próximo.
-- **G253** Resumo salvável: ocasião + ml + fixação num slide só,
+- **G256** Resumo salvável: ocasião + ml + fixação num slide só,
   CTA específico salvar/DM/WhatsApp.
 
-Uso: 1 G por vez, registrar POSTADOS. G251–G253 NÃO TESTADOS
+Uso: 1 G por vez, registrar POSTADOS. G254–G256 NÃO TESTADOS
 (carrossel de teste 27/12, não postado).
 
 ---

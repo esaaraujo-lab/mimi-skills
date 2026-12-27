@@ -223,7 +223,7 @@ resumo salvável + CTA específico, sem preço em tela, foto real
 integrada, enquadramentos variados. QC zoom tampa íntegra/rótulo
 legível, `qc_check.py` APROVADO 0 falhas (2 avisos fundo vinho
 intencional). Peça `qc/gerados/carrossel-anti-erro-27-12/`, não
-postada; batalha das duas Muses pedida. Hooks G251–G253.
+postada; batalha das duas Muses pedida. Hooks G254–G256.
 
 ---
 
