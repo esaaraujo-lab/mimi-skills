@@ -25,17 +25,17 @@ description: Funil comentário→DM do @maison.demimi — palavra-chave de entre
 
 ```
 COMENTÁRIO com a palavra-chave
-        │
-        ▼
+ │
+ ▼
 RESPOSTA PÚBLICA (5–8 variações, rotacionando) — "te mandei na DM 📩"
-        │
-        ▼
+ │
+ ▼
 MENSAGEM DE ABERTURA (opcional, 1 botão) — a pessoa toca e a conversa abre
-        │
-        ▼
+ │
+ ▼
 ENTREGA NA DM — o bem prometido + UMA pergunta fácil
-        │
-        ▼ (ela responde)
+ │
+ ▼ (ela responde)
 QUALIFICAÇÃO → QUENTE / MORNA / AGORA NÃO / FORA DO PERFIL → ver §4
 ```
 
@@ -137,7 +137,7 @@ A maioria dos sorteios traz caçadores de prêmio que deixam de seguir no dia do
 
 ## 6. Proposta de collab / parceria (`brand-pitch`, adaptado)
 
-Na MiMi a proposta não é vender post patrocinado — é **collab com criadoras e marcas do nicho** (perfume, beleza, lifestyle) e parceiros (ex.: Relojoaria). Marcas compram resultado, não número de seguidores.
+Na MiMi a proposta não é vender post — é **collab com criadoras e marcas do nicho** (perfume, beleza, lifestyle) e parceiros (ex.: Relojoaria). Marcas compram resultado, não número de seguidores.
 
 1. **O kit de mídia (números reais apenas):** uma página — quem é a MiMi em uma linha + nicho e público em uma linha; seguidores, alcance de 90 dias, mediana de views de Reels, média de envios e saves por alcance; 3 melhores posts com os números (múltiplo de outlier); prova de funil (palavras-chave e quantas vezes dispararam — dizer "disparos", nunca "DMs entregues" nem "cliques", que não são medidos); marcas parceiras reais (só as reais); contato. **Cada número com seu período. Nunca arredondar para cima nem inventar.** Número pequeno? Vender o encaixe do nicho e a profundidade do engajamento.
 2. **A proposta (5 linhas):** (1) uma observação específica sobre a marca/criadora — lançamento, campanha, produto; nunca elogio genérico; (2) a ideia — um conceito concreto de Reel ou série no mundo dela; (3) por que a MiMi — encaixe de público + um número; (4) o mecanismo — "quem comenta {PALAVRA-CHAVE} recebe a oferta na DM na hora; você recebe contagem de comentários e disparos, não só views; venda rastreada com código ou link único"; (5) um pedido pequeno — "Quer que eu mande o conceito e os valores?"
@@ -151,17 +151,17 @@ Na MiMi a proposta não é vender post patrocinado — é **collab com criadoras
 Imprimir o funil inteiro num bloco só para o dono aprovar:
 
 ```
-FUNIL  ·  "{nome da automação}"
-post:         {primeira linha da legenda}
-gatilho:      PALAVRA-CHAVE  GUIA, guias, guia pf
-resposta:     6 variações, limite 300
-abertura DM:  "Oi! Aqui está o guia…"  [Me manda 📩]
-porta:        off
-entrega DM:   BOTÃO  "Aqui está o guia…"  [Ver o guia → https://…]
-fallback IA:  off
-ritmo:        imediato
+FUNIL · "{nome da automação}"
+post: {primeira linha da legenda}
+gatilho: PALAVRA-CHAVE GUIA, guias, guia pf
+resposta: 6 variações, limite 300
+abertura DM: "Oi! Aqui está o guia…" [Me manda 📩]
+porta: off
+entrega DM: BOTÃO "Aqui está o guia…" [Ver o guia → https://…]
+fallback IA: off
+ritmo: imediato
 
-CTA da legenda:  Quer o guia? Escreve GUIA nos comentários que te mando na DM 📩
+CTA da legenda: Quer o guia? Escreve GUIA nos comentários que te mando na DM 📩
 ```
 
 **Sem conector instalado, o passo "ligar" não existe** — o bloco acima vira um checklist de copiar-e-colar para a futura ferramenta, ou para a resposta manual. Quando (e se) o dono ligar o Fliqr: criar a automação **pausada**, conferir que cada bloco pretendido está ativo, mostrar o id e o status pausado, e só ligar com o "sim" dele. Testar comentando a palavra-chave de uma segunda conta. Se já existir uma automação no post, **atualizar a existente** em vez de empilhar uma segunda.
@@ -196,3 +196,6 @@ CTA da legenda:  Quer o guia? Escreve GUIA nos comentários que te mando na DM �
 **Erros registrados a evitar:** legenda "comenta PERFUME" copiada de viral (divergência registrada em `viral-mundial`, legenda do corredor); DM para quem não pediu; resposta pública com link; prometer na legenda o que a DM não entrega.
 
 **Aceite/QC:** nenhum CTA proibido em peça/legenda/resposta; entrega real antes da pergunta; bloco de aprovação (§7) mostrado ao dono antes de qualquer ligação; números de collab com fonte e período.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

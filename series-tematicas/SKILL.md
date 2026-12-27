@@ -31,34 +31,34 @@ palavras, preço só no slide do perfume, CTA só no último slide.
 
 Extraídas das 20 imagens validadas. Padrão AUTORIZADO pelo dono em 05/12/2026.
 
-1. **Formato:** carrossel 1080x1350 (4:5), vertical. Foto real do frasco como
-   base (Regra nº 0) — o díptico de notas é gerado A PARTIR da foto real.
+1. **Formato:** carrossel (4:5), vertical. Foto real do frasco como
+ base (Regra nº 0) — o díptico de notas é gerado A PARTIR da foto real.
 2. **Fundo:** azul forte escuro #1A2E5A (base 60-30-10 — ver `sistema-cores-60-30-10/SKILL.md`) nos slides de produto e de texto; bege claro (#EFE8D6 aprox.) só como secundária (30%) e no padrão J'adore explícito (frasco na pedra bege).
 3. **Topo do slide de produto:** família em caixa alta espaçada e dourada
-   (ex.: "ÂMBAR BAUNILHA", "ORIENTAL GOURMAND", "OS QUATRO BAUNILHUDOS") +
-   nome do perfume em serifada grande escura (ex.: "027 HYPNOTIC POISON",
-   "KHAMRAH", "LA NUIT TRÉSOR", "CLASSIQUE") + traço dourado curto abaixo.
+ (ex.: "ÂMBAR BAUNILHA", "ORIENTAL GOURMAND", "OS QUATRO BAUNILHUDOS") +
+ nome do perfume em serifada grande escura (ex.: "027 HYPNOTIC POISON",
+ "KHAMRAH", "LA NUIT TRÉSOR", "CLASSIQUE") + traço dourado curto abaixo.
 4. **Díptico frasco/notas:** metade esquerda = frasco real inteiro (com a caixa
-   ao lado, quando há); metade direita = o MESMO frasco "transparente", com as
-   notas DENTRO dele (favas de baunilha, canela, tâmaras, coco, amêndoa,
-   flores) — o frasco vira vitrine dos ingredientes.
+ ao lado, quando há); metade direita = o MESMO frasco "transparente", com as
+ notas DENTRO dele (favas de baunilha, canela, tâmaras, coco, amêndoa,
+ flores) — o frasco vira vitrine dos ingredientes.
 5. **Faixa inferior escura:** nos slides de produto, a base do slide é uma faixa
-   escura (quase preta) com: frase de causa em serifada itálica branca
-   ("O veneno que vicia.", "O tesouro da noite.", "O clássico que nunca sai
-   de cena.", "O calor que abraça a noite."), notas em serifada branca
-   separadas por "·", preço em dourado ("R$75 · 25ml · EDP").
+ escura (quase preta) com: frase de causa em serifada itálica branca
+ ("O veneno que vicia.", "O tesouro da noite.", "O clássico que nunca sai
+ de cena.", "O calor que abraça a noite."), notas em serifada branca
+ separadas por "·", preço em dourado ("R$75 · 25ml · EDP").
 6. **Rodapé fixo:** "MAISON de MiMi" em caixa alta espaçada, sempre no rodapé
-   de todos os slides.
+ de todos os slides.
 7. **Slides de pergunta:** fundo sólido do sistema 60-30-10 (azul forte escuro #1A2E5A) ou extensão do próprio fundo da foto — **PROIBIDO: foto desfocada (colagem, Regra nº 2 — "Regra do ffmpeg")** — + pergunta em
-   serifada itálica clara, centralizada, com traço dourado ("Qual baunilha é
-   a sua cara — a doce, a quente ou a misteriosa?", "Qual lado é mais você
-   hoje — o floral ou o oriental?").
+ serifada itálica clara, centralizada, com traço dourado ("Qual baunilha é
+ a sua cara — a doce, a quente ou a misteriosa?", "Qual lado é mais você
+ hoje — o floral ou o oriental?").
 8. **Slides de texto puro (5 Mentiras):** alternância azul-marinho e bege;
-   "MENTIRA N" em caixa alta espaçada dourada com traço curto; título em bold
-   grande; explicação em peso regular; rodapé MAISON de MiMi.
+ "MENTIRA N" em caixa alta espaçada dourada com traço curto; título em bold
+ grande; explicação em peso regular; rodapé MAISON de MiMi.
 9. **Nunca:** trocar o frasco, inventar nota, pôr preço em perfume sem
-   estoque, usar marca designer, escrever texto fora do padrão tipográfico
-   (serifada para nomes/frases, sans bold para títulos de mentiras).
+ estoque, usar marca designer, escrever texto fora do padrão tipográfico
+ (serifada para nomes/frases, sans bold para títulos de mentiras).
 
 ## Formato 1 — Série "Quatro por uma nota" (Baunilhudos)
 
@@ -171,3 +171,6 @@ de bom dia narrado em 1ª pessoa, cena cotidiana + perfume.
 
 ### Aceite
 8/6/7 slides conforme o formato, notas e preços conferidos um a um, QC/metadados ok, POSTADOS registrado.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

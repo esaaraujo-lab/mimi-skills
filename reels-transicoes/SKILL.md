@@ -29,9 +29,9 @@ conferir POSTADOS.json antes de criar.
 
 ```bash
 python3 gerar_reel.py --id bc-031 --nome Chance --fotos <pasta-dos-slides> \
-    --saida reel-chance.mp4 [--duracao 3] [--transicao 0.6] \
-    [--audio narracao.wav] [--musica musica.mp3] [--gl GL_CROSSWARP] \
-    [--sem-grade] [--plano]
+ --saida reel-chance.mp4 [--duracao 3] [--transicao 0.6] \
+ [--audio narracao.wav] [--musica musica.mp3] [--gl GL_CROSSWARP] \
+ [--sem-grade] [--plano]
 ```
 
 - `--plano`: só mostra o plano (texto, beats, transições) sem gerar.
@@ -98,3 +98,6 @@ Chance bc-031 (sem estoque): v2 10,2s FADE→GL_CROSSWARP→CIRCLEOPEN com easin
 
 ### Aceite
 Plano conferido, release check OK, assistir no celular (legenda, frasco inteiro, sem tremor), aprovação/semana aprovada, POSTADOS.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

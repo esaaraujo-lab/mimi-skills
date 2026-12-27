@@ -41,7 +41,7 @@ description: Sub-master do ramo criação de imagem da MAISON de MiMi — mapa r
 
 ### 2 — Tipos de peça (o que a imagem vira)
 
-- **carrossel-perfume-v5** — carrossel 1080x1350, 4 slides, padrão J'adore.
+- **carrossel-perfume-v5** — carrossel, 4 slides, padrão J'adore.
 - **carrossel-sem-estoque** — carrossel de perfume sem estoque, sem preço em lugar nenhum.
 - **carrossel-5-formatos** — 5 formatos de retenção de deslize, um por carrossel.
 - **carrossel-edits-tecnicas** — 4 técnicas do tutorial Edits (Poppins, bloco amarelo #FFF3C6, estrelas).
@@ -51,7 +51,7 @@ description: Sub-master do ramo criação de imagem da MAISON de MiMi — mapa r
 - **series-tematicas** — séries por nota/família/duelo/um perfume só.
 - **novos-criativos** — 8 formatos de diversificação (duelo, 1 perfume 3 ocasiões, guia de Natal, adivinha, guia de aplicação, bastidores, depoimento, enquete).
 - **boa-noite-ritual** — carrossel 7 slides, ritual noturno com horários.
-- **tweet** — Tipo 1 stories 720x1280 + Tipo 2 carrossel 1080x1350.
+- **tweet** — Tipo 1 stories 720x1280 + Tipo 2 carrossel.
 - **stories-validados** — reutilizar uma das 66 stories já validadas (`qc/stories/validados/`), sem repetir.
 - **mitos-verdades / carrossel-conselhos / carrossel-verdade-mentira** — séries da Moça dos Perfumes.
 - **cartao-pix** — cartão Pix impresso (QR original, 2 por A4).
@@ -114,3 +114,6 @@ Peça errada descarta só ela; correção mexe numa variável por vez.
 
 ### Padrão visual adotado (24/12/2026)
 Toda rota de imagem entrega no padrão oficial de `mimi-criativos` § Padrão ADOTADO (notas em cena, fusão ao ambiente, proporção, fundos/cores alternados, texto sempre visível, metadata MiMi); QC reprova fora dele. Exemplo aprovado: pack Sapatinho bc-124.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

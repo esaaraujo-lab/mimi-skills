@@ -66,8 +66,8 @@ Altura de linha 1,3–1,35×. Tracking 6–10 px nos rótulos em caixa alta.
 ## Posição — zonas do quadro 720x1280
 
 ```
-y 0–280    FAIXA DE CIMA — título, rótulo, 1ª linha de notas
-y 280–930  MEIO — SÓ O PRODUTO. Nenhum texto aqui, nunca.
+y 0–280 FAIXA DE CIMA — título, rótulo, 1ª linha de notas
+y 280–930 MEIO — SÓ O PRODUTO. Nenhum texto aqui, nunca.
 y 930–1160 FAIXA DE BAIXO — notas (resto), frase, CTA
 y 1160–1280 FUNDO — só a marca "MAISON de MiMi" (a UI do Instagram cobre)
 Margem lateral: texto dentro de x 20–700 (largura máx. 680 px);
@@ -129,10 +129,10 @@ Style: MiMi,Poppins Bold,46,&H00FFFFFF,&H00FFD700,&H00000000,&H00000000,-1,0,0,0
 | [blitzcut — legendas profissionais](https://blitzcutai.com/blog/how-to-make-captions-look-professional) | Sans bold, branco padrão, amarelo secundário, contorno 3–4 px, 7–10% da altura, centro-baixo na zona segura |
 | [reloop — 12 fontes para legendas](https://reloop.so/blog/article/best-fonts-for-subtitles/) | Roboto/Montserrat/Poppins SemiBold; comparar no mesmo vídeo, no tamanho do celular |
 | [wordcaps — palavra por palavra (guia)](https://paulvolk-mac.github.io/wordcaps/how-to-make-word-by-word-captions.html) | Whisper + ASS karaoke (`\k`) + FFmpeg, grátis; 1–3 palavras por vez; bold + contorno escuro 2–4 px |
-| Instagram — [@kyliewetnight, reel DZxtpVYxX5X](https://www.instagram.com/reel/DZxtpVYxX5X/) | 5 pontos: fonte grande e legível, fontes recomendadas (Classic, Modern Bold, DM Sans), texto nas zonas seguras, texto parado, legenda sempre (acessibilidade) |
-| Instagram — [@bizwithlaurelle, reel DayWgUPRFPo](https://www.instagram.com/reel/DayWgUPRFPo/) | Sistema de 3 fontes de marca: headline bold, fonte de apoio com contraste, fonte de legenda fácil de ler (CapCut) |
-| Instagram — [@afonsomolina, reel DgL4DBhJ-J0](https://www.instagram.com/reel/DgL4DBhJ-J0/) (pt-BR) | Branco com contorno/sombra preto é o padrão — "aumenta o teu alcance" pela naturalidade |
-| Instagram — [Sydney, reel DKAyz1EAfIf](https://www.instagram.com/reel/DKAyz1EAfIf/) | Legendas de narrador: branco e amarelo em negrito, feitas à mão no CapCut |
+| Instagram — [, reel]( | 5 pontos: fonte grande e legível, fontes recomendadas (Classic, Modern Bold, DM Sans), texto nas zonas seguras, texto parado, legenda sempre (acessibilidade) |
+| Instagram — [, reel]( | Sistema de 3 fontes de marca: headline bold, fonte de apoio com contraste, fonte de legenda fácil de ler (CapCut) |
+| Instagram — [, reel]( (pt-BR) | Branco com contorno/sombra preto é o padrão — "aumenta o teu alcance" pela naturalidade |
+| Instagram — [Sydney, reel]( | Legendas de narrador: branco e amarelo em negrito, feitas à mão no CapCut |
 
 ## Teste (03/12/2026)
 
@@ -161,3 +161,6 @@ Ver também: `video-remotion` (legendas animadas palavra por palavra no reel, me
 
 ### Aceite
 Texto lido no celular sem zoom, zonas respeitadas, caption com gancho+CTA+4 links conferidos.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

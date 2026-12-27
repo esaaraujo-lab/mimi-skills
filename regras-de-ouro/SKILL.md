@@ -53,7 +53,7 @@ description: Índice ramificado de todas as regras de ouro da MAISON de MiMi —
 ### 5 — Séries (o que é o quê; não fundir)
 
 - **VERDADES, MITOS e MENTIRAS são três séries distintas (o dono, 05/12/2026)** — aparecem separadas no master e no índice; não fundir mitos com verdades nem mentiras com mitos. → `mitos-verdades/SKILL.md`, `curiosidades-perfumes/SKILL.md`.
-- **Carrossel verdade+mentira quinzenal, tipo 42 (o dono, 05/12/2026 21:54)** — semana sim, semana não, UM só carrossel mesclando 3 verdades + 3 mentiras, ganchos mais viralizados, sem repetir o já feito; ao lado das séries separadas, não no lugar delas. → `carrossel-verdade-mentira/SKILL.md`.
+- **Carrossel verdade+mentira quinzenal, tipo 42 (o dono, 05/12/2026 21:54)** — semana sim, semana não, UM só carrossel 3 verdades + 3 mentiras, ganchos mais viralizados, sem repetir o já feito; ao lado das séries separadas, não no lugar delas. → `carrossel-verdade-mentira/SKILL.md`.
 - **5 verdades / 5 mentiras** — séries completas de 5 + capa (+ fechamento nas mentiras); verdades reescritas 05/12 em 3 formatos; mentiras versões `-novo` validadas 05/12. → `mitos-verdades/SKILL.md`.
 - **MITOS (série a criar)** — sem material próprio ainda; candidatos layering (C5.6) e validade (C6.6), aguardam aprovação do dono; nada inventado. → `mitos-verdades/SKILL.md`, `curiosidades-perfumes/SKILL.md`.
 - **Conselhos tóxicos novos** — bloqueados até o dono mandar 2 fotos novas da Fabiana (slides 6 e 9 são placeholders). → `carrossel-conselhos/SKILL.md`.
@@ -74,7 +74,7 @@ Fonte: regras de ouro de novembro (`qc/arquivo-novembro-2026/docs/Planos/regras-
 
 - **Vender a sensação, não o frasco (nov #1)** — o gancho e a imagem vendem a sensação e a impressão que o perfume deixa; o frasco aparece como prova, nunca como argumento principal. → `copy-cheiro-que-fica/SKILL.md`, `mimi-criativos/SKILL.md`.
 - **Photo dump atmosférico (nov #11)** — carrossel 7–10 slides estilo câmera: foto real do produto + fotos atmosféricas dos ingredientes/notas + detalhe + cartão de engajamento + gancho, 4:5, pouco texto na imagem. Atmosférica só de banco gratuito (Pexels/Unsplash/Openverse) ou gerada a partir da foto do produto; nunca substitui o frasco (Regra nº 0) e leva metadados MiMi (Regra nº 3). → `busca-imagens-banco/SKILL.md`, `master-criacao-imagem/SKILL.md`.
-- **Aesthetic Carousel (nov #15)** — sequência visual intencional, não slides aleatórios: paleta e luz conversam de slide pra slide. Evitar carrossel supereditado e frase motivacional genérica. → `master-criacao-imagem/SKILL.md`.
+- **Aesthetic Carousel (nov #15)** — sequência visual intencional, não slides aleatórios: paleta e luz conversam de slide pra slide. Evitar carrossel e frase motivacional genérica. → `master-criacao-imagem/SKILL.md`.
 - **Reel narrado padrão v2 (nov #3)** — legenda creme sem caixa preta, produto inteiro sem corte em todos os quadros, transições suaves (xfade); nunca imagem estática passada por vídeo. Convive com a Regra nº 4 (sem balanço/tremor/zoom/pan). → `reels-narrados/SKILL.md`, `legendas-instagram/SKILL.md`.
 - **Girl Zoom In (nov #15) — APLICADO por ordem do dono 13/12/2026:** zoom nos detalhes/notas do perfume, suave e contínuo numa direção só, como formato permitido de vídeo (exceção nomeada à Regra nº 4, ver acima). Sem balanço, tremor ou vai-e-vem; velocidade padrão 0.75x segue. Zoom entre slides estáticos continua valendo no carrossel-5-formatos. → `edicao-video/SKILL.md`, `reels-transicoes/SKILL.md`.
 - **Voz cruzada Aria/Helio (nov #14) — APLICADA por ordem do dono 13/12/2026:** nos Reels narrados, perfume masculino → voz feminina sensual (Aria); feminino → voz masculina sensual e provocante (Helio); unissex → Aria. A voz é quem sente o perfume no outro (POV do desejo) e o texto acompanha. Tom sensual e elegante, nunca vulgar. → `reels-narrados/SKILL.md`.
@@ -101,3 +101,6 @@ Fonte: regras de ouro de novembro (`qc/arquivo-novembro-2026/docs/Planos/regras-
 
 ### Aceite
 Peça só sai do rascunho com: foto-modelo nomeada, dado do catálogo conferido na coleta vigente, POSTADOS consultado, QC 0 falhas, aprovação do dono ou semana aprovada (autorização master). Faltando um item, declarar qual — nunca entregar parcial como se estivesse completo (§2, peças completas).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

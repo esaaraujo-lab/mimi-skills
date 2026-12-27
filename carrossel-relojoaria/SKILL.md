@@ -32,10 +32,10 @@ Quando um perfume em estoque, de alto valor, com foto real + copy, vai para a p�
 
 
 - **Post de várias fotos no Facebook (4 imagens), NÃO carrossel do Instagram.** 4 slides 1080x1350, no padrão v5 da MiMi (capa / notas / detalhe / causa) — ver a skill `carrossel-perfume-v5`.
-  1. **Capa:** foto real do produto (capa v5 aprovada ou foto limpa do site), com o **gancho de relógio em 2 linhas** em Poppins Bold azul-marinho sobre bloco amarelo #FFF3C6 (técnica Edits aprovada 02/12, skill `carrossel-edits-tecnicas`).
-  2. **Notas:** fundo bege liso (padrão do slide de notas do J'adore), notas do catálogo (topo/coração/fundo). Nunca foto desfocada como fundo — é colagem e reprova (Regra nº 2).
-  3. **Detalhe:** recorte do frasco na foto real.
-  4. **Causa:** "O QUE ELE/ELA CAUSA" + frase em 2 linhas.
+ 1. **Capa:** foto real do produto (capa v5 aprovada ou foto limpa do site), com o **gancho de relógio em 2 linhas** em Poppins Bold azul-marinho sobre bloco amarelo #FFF3C6 (técnica Edits aprovada 02/12, skill `carrossel-edits-tecnicas`).
+ 2. **Notas:** fundo bege liso (padrão do slide de notas do J'adore), notas do catálogo (topo/coração/fundo). Nunca foto desfocada como fundo — é colagem e reprova (Regra nº 2).
+ 3. **Detalhe:** recorte do frasco na foto real.
+ 4. **Causa:** "O QUE ELE/ELA CAUSA" + frase em 2 linhas.
 - **Sem preço nos slides** — o preço fica na legenda (só quando em estoque; sem estoque, sem preço em lugar nenhum — regra 11).
 - **Metadados da MiMi em todos os slides** (Regra nº 3 — ver `~/workspace/qc/REGRAS.md`), verificados no final do build.
 
@@ -89,7 +89,7 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 
 1. A peça é preparada pelo script (`daily_relojoaria.py`) numa pasta datada (`2026-12-03-1200-<slug>/`) com os 4 slides, `legenda.txt` e `NOTA.md`, e registrada no POSTADOS.json/.md como "pronto sem data". **O script NÃO publica e NÃO agenda.**
 2. Publicar pelo **Business Suite**, trocando o contexto para **Relojoaria StoreShop** (portfólio relogiosimportados011).
-3. No seletor "Postar em": **só a página Relojoaria StoreShop**. **Desmarcar o Instagram @relogiosimportados011** — ele não é o @maison.demimi e não deve receber o post.
+3. No seletor "Postar em": **só a página Relojoaria StoreShop**. **Desmarcar o Instagram ** — ele não é o @maison.demimi e não deve receber o post.
 4. Post de **várias fotos** (4 imagens), só no Facebook — não é carrossel do Instagram.
 5. **Nunca publicar sem a aprovação do dono no momento.**
 
@@ -116,7 +116,7 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 1. Pedir ao dono: foto real do produto (sem ela, parar — Regra nº 0) e confirmar preço/ml/estoque no catálogo.
 2. Adicionar o perfume nos mapas `PHOTO` (foto real verificada no disco + recorte do detalhe) e `COPY` (nome, superlativo e frase curta tirados da descrição do catálogo, causa em 2 linhas) do `daily_relojoaria.py` — nunca inventar nota, preço, ml ou fixação.
 3. Rodar o script (`python3 ~/workspace/qc/gerados/relojoaria-ads/daily_relojoaria.py [--data AAAA-MM-DD] [--slot 1200|1900]`), que monta os 4 slides, escreve a legenda, verifica o EXIF MiMi e registra no POSTADOS como "pronto sem data".
-4. Enviar ao dono para aprovação. Nada é publicado sem ele aprovar — a publicação é via Business Suite, só na página Relojoaria, com @relogiosimportados011 desmarcado.
+4. Enviar ao dono para aprovação. Nada é publicado sem ele aprovar — a publicação é via Business Suite, só na página Relojoaria, com desmarcado.
 
 ### Arquivos de referência
 
@@ -139,7 +139,6 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 - Foto de perfume fora do padrão J'adore, frasco distorcido/cortado, colagem (Regras nº 1 e 2).
 - Gancho de relógio repetido, ou gancho que não fala de relógio.
 - Preço ou ml diferente do catálogo; perfume já postado na Relojoaria; perfume sem estoque na rotação.
-- Post publicado no Instagram @relogiosimportados011 ou no @maison.demimi (o destino é **só** a página Relojoaria no Facebook).
 - Legenda sem os 4 links da regra 12 ou fora da ordem; legenda sem o redirecionamento para a MiMi.
 - Metadado de IA ou metadados da MiMi ausentes (Regra nº 3).
 
@@ -149,7 +148,7 @@ Fila: canônica em `daily_relojoaria.py` (função `choose_next`, mapas `PHOTO`/
 1. **Pausada por ordem do dono em 13/12/2026** ("Pausa as postagens da Relojoaria por enquanto"): crons dos slots e da preparação semanal desativados. Nada nesta skill autoriza retomar, preparar fila ou publicar — retomada só com ordem expressa dele.
 2. Antes de qualquer retomada, conferir nesta ordem: login da página funcionando (o bloqueio era login rejeitado; só o dono tem acesso), Marlon alinhado para responder comentários, fila reconferida no POSTADOS (perfume já usado lá não volta) e estoque/preço pelo slug no catálogo do dia.
 3. Regra mais estrita que a MiMi continua: só em estoque entra; esgotado nunca posta aqui, nem sem preço. Gancho de relógio inédito, sem preço nos slides, preço só na legenda.
-4. Publicação continua manual via Business Suite, só na página Relojoaria, Instagram @relogiosimportados011 desmarcado, aprovação do dono no momento — crons não consultam marcadores, então peça preparada não é autorização.
+4. Publicação continua manual via Business Suite, só na página Relojoaria, Instagram desmarcado, aprovação do dono no momento — crons não consultam marcadores, então peça preparada não é autorização.
 
 ### Exemplo da casa (referência histórica, não fila)
 Royal Blend Nero (100ml, R$380 — conferir catálogo) e Lattafa Asad Bourbon (100ml, R$375 — conferir catálogo) foram as peças de 02/12; servem de padrão de gancho/legenda, não voltam para a fila.
@@ -160,3 +159,6 @@ Royal Blend Nero (100ml, R$380 — conferir catálogo) e Lattafa Asad Bourbon (1
 
 ### Aceite (só na retomada ordenada)
 Login provado, fila e estoque conferidos, peça QC aprovada, publicação manual aprovada no momento.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

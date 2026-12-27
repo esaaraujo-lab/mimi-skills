@@ -36,9 +36,12 @@ Opções: `--seed` (mesma seed = mesmo resultado), `--texto`,
 
 - Sem GPU, sem rede, sem chave, sem modelo — offline total.
 - Não substitui foto real: produto MiMi segue `imagem-python` + QC
-  Regra nº 0. Isto é fundo/poster/loop/motion, não foto gerada.
+ Regra nº 0. Isto é fundo/poster/loop/motion, não foto gerada.
 - Novo estilo = função `estilo(w,h,t,rng,texto) -> Image` registrada
-  em `STYLES`; animação vem de `t` (segundos), loop perfeito pede
-  funções periódicas em `t`.
-- Testado 14/12/2026: imagem 1080² ~0,5s CPU; vídeo 720² 3s@24fps
-  H.264 válido (ffprobe), render ~14s nesta VM.
+ em `STYLES`; animação vem de `t` (segundos), loop perfeito pede
+ funções periódicas em `t`.
+- Testado 14/12/2026: imagem 1080² ~0,5s CPU; vídeo 720² 3s
+ H.264 válido (ffprobe), render ~14s nesta VM.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

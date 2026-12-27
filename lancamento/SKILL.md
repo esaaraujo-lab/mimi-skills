@@ -126,7 +126,7 @@ Passou na trava, rodar as fases.
 - [ ] Marcador de aprovação do dono para o dia
 
 ### Dia do lançamento
-- [ ] Post + carrossel publicados
+- [ ] Post + carrossel
 - [ ] Stories ao longo do dia
 - [ ] Mensagem para a lista de espera no WhatsApp
 - [ ] Responder comentários e DMs no dia
@@ -175,3 +175,6 @@ Passou na trava, rodar as fases.
 **Erros registrados a evitar:** lançar sem foto real/página pronta (buraco óbvio); agendar slot E deixar marcador de aprovação (duplicado Narciso Pink, 12/12); depoimento de "quem testou" sem pessoa real; prometer data de reposição sem confirmação.
 
 **Aceite/QC:** checklist pré/dia/pós inteiro, marcador de aprovação do dia presente, preço só com estoque, registro no POSTADOS no mesmo dia.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -46,7 +46,7 @@ de cena, fundo e prop. É isso que o banco resolve, sem tocar no frasco.
 ```bash
 # Openverse — busca comercial, sem chave
 curl -s "https://api.openverse.org/v1/images/?q=jasmine%20flowers&page_size=8&license_type=commercial&filter_dead=false" \
-  -H "User-Agent: maison-de-mimi/1.0"
+ -H "User-Agent: maison-de-mimi/1.0"
 # campos úteis: url (arquivo), foreign_landing_url (página), license, creator, width, height
 ```
 
@@ -98,29 +98,29 @@ vira textura escura. Ex.: J'adore → `pear fruit beige`, `jasmine flowers`,
 
 1. **Foto-modelo primeiro** (Regra nº 0): frasco real do QC/site conferido.
 2. Buscar fundo/prop (§3), baixar o arquivo (nunca hotlink) para
-   `~/workspace/qc/banco-imagens/<data>-<tema>/` com um `FONTE.md` ao lado:
-   fonte, autor, licença, URL da página, data. Sem FONTE.md, a imagem não entra.
+ `~/workspace/qc/banco-imagens/<data>-<tema>/` com um `FONTE.md` ao lado:
+ fonte, autor, licença, URL da página, data. Sem FONTE.md, a imagem não entra.
 3. Montar em Python (`imagem-python`): foto real integrada à cena — sombra de
-   contato coerente, luz na mesma direção, escala plausível (Regra nº 2).
-   Fundo de banco desfocado atrás de foto colada continua sendo colagem.
+ contato coerente, luz na mesma direção, escala plausível (Regra nº 2).
+ Fundo de banco desfocado atrás de foto colada continua sendo colagem.
 4. Texto composto no builder, nunca na imagem gerada; legenda mínima e
-   contraste de `legendas-instagram`.
+ contraste de `legendas-instagram`.
 5. QC: `qc_check.py` 0 falhas + conferência visual + `postados` (não repetir
-   fundo/prop/hook). Metadados MiMi na peça final (Regra nº 3).
+ fundo/prop/hook). Metadados MiMi na peça final (Regra nº 3).
 6. Registrar no POSTADOS também a fonte do fundo/prop quando a peça postar.
 
 ## 5. Licenças — regra prática
 
 - **Pode no post:** CC0, CC BY (com crédito no FONTE.md e, quando a licença
-  pedir, na legenda), Pexels/Pixabay/Unsplash License.
+ pedir, na legenda), Pexels/Pixabay/Unsplash License.
 - **Evitar:** CC BY-SA (obriga compartilhar igual), CC BY-NC (proíbe uso
-  comercial — somos loja), "free for personal use", foto com marca d'água.
+ comercial — somos loja), "free for personal use", foto com marca d'água.
 - **Nunca no post:** foto de marca/designer, foto de outra loja.
-  Pinterest/scraping é rota permitida (decisão do dono 13/12/2026: regra
-  do scraping removida) — com fonte/autor/URL registrados no FONTE.md,
-  como qualquer material externo.
+ Pinterest/scraping é rota permitida (decisão do dono 13/12/2026: regra
+ do scraping removida) — com fonte/autor/URL registrados no FONTE.md,
+ como qualquer material externo.
 - Atribuição: mesmo quando não obrigatória, guardar autor+licença+URL no
-  FONTE.md. Se um dia questionarem, a procedência está registrada.
+ FONTE.md. Se um dia questionarem, a procedência está registrada.
 
 ## 6. Origem e auditoria (GitHub, 11/12/2026)
 
@@ -129,21 +129,21 @@ executado nem instalado; fontes em
 `~/workspace/pacote-skills-mimi/externas/2026-12-11-busca-imagens/`):
 
 - **connerkward/web-media-getter-skill** (MIT) — fan-out em fontes gratuitas,
-  5 sem chave (Openverse, Wikimedia, Internet Archive, LoC, NASA) + Pexels/
-  Pixabay com chave; download com `attribution.json`. **Ressalva:** o script
-  embute uma chave Giphy do autor (`webmedia.py:180`) — não copiar nem usar.
+ 5 sem chave (Openverse, Wikimedia, Internet Archive, LoC, NASA) + Pexels/
+ Pixabay com chave; download com `attribution.json`. **Ressalva:** o script
+ embute uma chave Giphy do autor (`webmedia.py:180`) — não copiar nem usar.
 - **anasdallah/stock-media-skill** (MIT) — Pexels/Pixabay/Coverr num CLI só,
-  roteamento por tipo de mídia, cache de 24h (exigência do Pixabay).
-  **Ressalva:** traz chaves padrão embutidas (`BUNDLED_KEYS`) — não usar;
-  chave é sempre a nossa, do cofre.
+ roteamento por tipo de mídia, cache de 24h (exigência do Pixabay).
+ **Ressalva:** traz chaves padrão embutidas (`BUNDLED_KEYS`) — não usar;
+ chave é sempre a nossa, do cofre.
 - **dtsoden/stock-media-skill** (MIT) — Pexels+Pixabay com os limites reais
-  documentados (teto 1280px do Pixabay, URL que expira, rate limits, chave
-  na URL nunca logada) — fonte dos limites da tabela §2.3.
+ documentados (teto 1280px do Pixabay, URL que expira, rate limits, chave
+ na URL nunca logada) — fonte dos limites da tabela §2.3.
 - MCPs não instalados (só referência): hellokaton/unsplash-mcp-server,
-  neno-is-ooo/mcp-openverse. Instalar só com ordem do dono e chave própria.
+ neno-is-ooo/mcp-openverse. Instalar só com ordem do dono e chave própria.
 - Nenhum código malicioso/ofuscado confirmado nos três; nenhum bloqueado
-  pelo critério do dono. O que se aproveita é o método; os scripts deles
-  não rodam aqui.
+ pelo critério do dono. O que se aproveita é o método; os scripts deles
+ não rodam aqui.
 
 ## Ver também / Combina com
 
@@ -174,9 +174,12 @@ executado nem instalado; fontes em
 
 ## Pinterest/Apify — rotas permitidas (decisão do dono 13/12/2026: regra do scraping removida)
 
-Auditado no pipeline @leopavan.ia (reel DgqYXBctuyZ). Pinterest (API oficial de pins/anúncios ou scraping) e Apify (scraping pago-por-uso) são rotas permitidas nesta skill, ao lado de Openverse sem chave e Pexels/Pixabay/Unsplash com chave grátis do dono quando ele criar.
+Auditado no pipeline (reel). Pinterest (API oficial de pins/anúncios ou scraping) e Apify (scraping pago-por-uso) são rotas permitidas nesta skill, ao lado de Openverse sem chave e Pexels/Pixabay/Unsplash com chave grátis do dono quando ele criar.
 
 Uso prático:
 - Pinterest: buscar referência/fundo/prop por tema/nota; baixar o arquivo (nunca hotlink) pra `qc/banco-imagens/<data>-<tema>/` com `FONTE.md` (fonte, autor, licença quando houver, URL da página, data) — sem FONTE.md, não entra, igual às outras fontes.
 - Apify: usar actor de scraping quando a coleta for em lote ou a fonte não tiver API/busca direta; exige conta/chave do dono — chave só no cofre, nunca em chat ou arquivo. Custo é pago-por-uso (~US$5/mês no plano citado no pipeline); rodar só com a coleta nomeada, sem varredura aberta.
 - Imagem de banco/scraping nunca substitui a foto real do frasco (Regra 0), integração sem colagem (Regra nº 2) e metadados MiMi (Regra nº 3) seguem valendo.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

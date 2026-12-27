@@ -72,3 +72,6 @@ Ver também: `master-instagram` (sub-master do ramo Instagram), `instagram-marke
 **Erros registrados a evitar:** ressuscitar `ig_api.py`/token em `.env`; resposta automática de DM/comentário (a MiMi responde manual); humanizador genérico no lugar da voz da Fabiana; `--files` no lugar de `--file` repetido; `--retries` em publicação; mais de 5 hashtags; legenda sem os 4 links da regra 12.
 
 **Critério de aceite/QC:** sub-skill dona seguida, regras da casa por cima do original, QC aprovado, trava respeitada e POSTADOS atualizado. Publicou sem marcador ou sem registro = processo reprovado, mesmo se o post ficou bonito.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

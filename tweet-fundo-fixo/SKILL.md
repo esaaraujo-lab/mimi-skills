@@ -1,6 +1,6 @@
 ---
 name: tweet-fundo-fixo
-description: Posts estilo Tweet da MAISON de MiMi — carrossel e story com fundo fixo (cor sólida) e medidas do formato. Casa única do layout Tweet: Tipo 1 (story 720x1280) e Tipo 2 (carrossel 1080x1350, 5 slides). Bolinha da Fabiana 10% maior, área de texto ampliada, rotação de fundos fortes e técnicas de colorir (60-30-10, 70-20-10, 50-30-20, monocromático, complementar, análogo).
+description: Posts estilo Tweet da MAISON de MiMi — carrossel e story com fundo fixo (cor sólida) e medidas do formato. Casa única do layout Tweet: Tipo 1 (story 720x1280) e Tipo 2 (carrossel, 5 slides). Bolinha da Fabiana 10% maior, área de texto ampliada, rotação de fundos fortes e técnicas de colorir (60-30-10, 70-20-10, 50-30-20, monocromático, complementar, análogo).
 ---
 
 # Tweet Fundo Fixo — MAISON de MiMi
@@ -29,15 +29,15 @@ Dois formatos, um só sistema de construção:
 > "Quero que os posts estilo Tweet sejam coloridos com fundo forte, branco preto azul marinho, vermelho sangue para não ficar um feedback tudo igual."
 
 - **Rotação fixa, nesta ordem: branco → preto → azul-marinho → vermelho-sangue → branco…** Tons exatos:
-  - **Branco: #FFFFFF** (o fundo antigo, medido).
-  - **Preto: #000000** (preto puro).
-  - **Azul-marinho: #1A2E5A** (o azul forte MiMi, mesmo da P01 do 60-30-10).
-  - **Vermelho-sangue: #7A0E0E** (vermelho escuro; mesmo tom do P04 vermelho sangue do 60-30-10).
+ - **Branco: #FFFFFF** (o fundo antigo, medido).
+ - **Preto: #000000** (preto puro).
+ - **Azul-marinho: #1A2E5A** (o azul forte MiMi, mesmo da P01 do 60-30-10).
+ - **Vermelho-sangue: #7A0E0E** (vermelho escuro; mesmo tom do P04 vermelho sangue do 60-30-10).
 - **Nunca repetir a mesma cor em dois posts Tweet consecutivos** — Tipo 1 e Tipo 2 contam na MESMA sequência (o que o feed vê é "post Tweet", não o subtipo). Ao criar um post novo, conferir o fundo do último Tweet postado em POSTADOS.json/.md e pegar o próximo da rotação.
 - **Contraste legível sempre:**
-  - Fundo branco → texto azul-marinho bem escuro (#102030, medido).
-  - Fundos escuros (preto, azul-marinho, vermelho-sangue) → texto principal **branco #FFFFFF**; "MAISON de MiMi" em branco; "@maison.demimi" em cinza claro (#C9CDD3); linha de preço (Tipo 1) e rodapé em cinza claro (#C9CDD3); linha horizontal do cabeçalho (Tipo 2) em cinza claro (#C9CDD3).
-  - **Dourado #CBAD51** (bolinha, traço, acentos) permanece igual em todos os fundos.
+ - Fundo branco → texto azul-marinho bem escuro (#102030, medido).
+ - Fundos escuros (preto, azul-marinho, vermelho-sangue) → texto principal **branco #FFFFFF**; "MAISON de MiMi" em branco; "@maison.demimi" em cinza claro (#C9CDD3); linha de preço (Tipo 1) e rodapé em cinza claro (#C9CDD3); linha horizontal do cabeçalho (Tipo 2) em cinza claro (#C9CDD3).
+ - **Dourado #CBAD51** (bolinha, traço, acentos) permanece igual em todos os fundos.
 - **Registrar o fundo usado junto com a peça em POSTADOS.json/.md** (mesmo padrão do registro de paleta do 60-30-10) e no log abaixo.
 - **Vale para os próximos posts Tweet a partir de 08/12/2026. Os Tweet Tipo 2 já agendados desta semana (09–13/12) NÃO são reconstruídos — seguem no fundo branco antigo, salvo ordem do dono.**
 
@@ -100,7 +100,7 @@ Três matizes a 120° (ex.: vermelho, amarelo, azul) competem entre si e cansam 
 | Série de acolhimento, mesmo tom | Análogo |
 | Texto em bloco com 3 cores fortes | Tríade — proibido aqui |
 
-## 4. Medidas do formato — Tipo 2 (carrossel 1080x1350)
+## 4. Medidas do formato — Tipo 2 (carrossel)
 
 Medidas tiradas do layout aprovado (`build_tweet_novo.py`, 08/12/2026, slide 1080x1350). Usar estes valores, não valores de memória.
 
@@ -193,10 +193,10 @@ Denominador comum com a Muse da Fabiana (ver `qc` § QC MiMi único),
 sem duplicar o layout acima:
 
 - **Story tweet:** modelo card com produto (foto real), notas, ml,
-  fixação e CTA — **sem preço** na arte.
+ fixação e CTA — **sem preço** na arte.
 - **Carrossel tweet:** mescla — bolinha e frase grande nossas + nome
-  Fabiana no cabeçalho; **cores alternadas por slide** (não só entre
-  posts), com numeração de slide e rodapé no modelo deles.
+ Fabiana no cabeçalho; **cores alternadas por slide** (não só entre
+ posts), com numeração de slide e rodapé no modelo deles.
 
 ### QC pequeno do tweet (26/12/2026)
 
@@ -207,3 +207,6 @@ sem faixa no topo, sem artefato, sem foto mole e **sem proporção
 achatada/distorcida** — escala proporcional + crop, nunca esticar
 eixo. Produto retangular colado ou pequeno reprova; entra maior e
 nítido na bolinha do card.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

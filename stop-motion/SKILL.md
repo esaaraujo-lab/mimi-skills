@@ -32,10 +32,10 @@ O pipeline tem três etapas, e o roteiro é o documento-mestre (pedido do dono, 
 
 ```
 roteiro-chance.md ──► gerar_stopmotion.py --roteiro ──► frame_0000.png … frame_0223.png
-                                                              │ (Pillow, a partir da foto real)
-                                                              ▼
-                                                    teste-chance-roteiro.mp4 + .gif
-                                                              (ffmpeg)
+ │ (Pillow, a partir da foto real)
+ ▼
+ teste-chance-roteiro.mp4 + .gif
+ (ffmpeg)
 ```
 
 **A tensão, registrada e não resolvida sozinha:** "como num filme de stop mesmo" sugere movimento quadro a quadro, mas a Regra nº 4 proibia a foto de se mover — o dono resolveu em 03/12/2026 10:37: dinâmico sim, balançando não. O movimento do roteiro é o meio-termo autorizado: deriva contínua numa direção só, sem volta, sem tremor, sem pulo no corte. Qualquer movimento fora disso (vai-e-vem, tremor, zoom-out, troca de enquadramento) continua proibido — e só o dono autoriza outra coisa, explicitamente.
@@ -70,7 +70,7 @@ O filme com planos estáticos + deriva "parece só transição" — o dono quer 
 
 - **Campos no roteiro:** por cena, `Imagem: <dur>s` (segmento de imagem animada) e `Tile: <dur>s` (segmento do tile); no cabeçalho, `Transição: <dur>s` (padrão 0,6s — uma transição entre cada par de segmentos, 7 no filme de 4 cenas); `Duração:` = Imagem + Tile.
 - **Transição:** wipe suave com borda macia (~90 px) e easing — o tile SOBE da base do quadro sobre a imagem; o tile DESCE revelando a próxima imagem (WIPEUP + DISSOLVE da curadoria MiMi-safe). Sem corte seco, sem pulo de enquadramento, sem distorcer o frasco. O relógio de cada segmento começa no início da transição que o revela (a imagem já anima enquanto o tile sai de cima dela).
-- **Conteúdo dos tiles (`tile_cena()` no script):** capa — título + frase-gancho + narração entre aspas; notas — AS NOTAS (TOPO / CORAÇÃO / FUNDO) — a narração desta cena É o cartão; detalhe — "25ml · Até 8h" + gênero · concentração + narração entre aspas; causa — frase da causa + CTA em bloco amarelo (a narração É a frase). Todos levam o rodapé "MAISON de MiMi". **Largura do texto no tile: 640 px (não 680)** — a linha tem que caber DENTRO da moldura (x 30..690); com 680 a linha do CORAÇÃO encostava na moldura (defeito achado e corrigido no v2).
+- **Conteúdo dos tiles (`tile_cena` no script):** capa — título + frase-gancho + narração entre aspas; notas — AS NOTAS (TOPO / CORAÇÃO / FUNDO) — a narração desta cena É o cartão; detalhe — "25ml · Até 8h" + gênero · concentração + narração entre aspas; causa — frase da causa + CTA em bloco amarelo (a narração É a frase). Todos levam o rodapé "MAISON de MiMi". **Largura do texto no tile: 640 px (não 680)** — a linha tem que caber DENTRO da moldura (x 30..690); com 680 a linha do CORAÇÃO encostava na moldura (defeito achado e corrigido no v2).
 
 **Enquadramento — imagem fixa (o dono, 03/12/2026 14:05: "A imagem ficou muito grande no slide. Deve ficar mais centralizada pois se trata de uma imagem fixa..."):** nas cenas de imagem do filme, a foto é uma imagem FIXA — a foto INTEIRA (com o seu próprio fundo), MENOR e CENTRALIZADA no quadro 720x1280, com o FUNDO DA PRÓPRIA FOTO estendido até preencher o quadro (`estender_fundo` no script — gradiente vertical do fundo limpo + pena adaptativa na costura; costura medida em 1/255). Campo no roteiro: `Enquadramento: foto 640` (largura da foto no quadro, 360–720 px; flag CLI `--foto-largura` vence). Sem ele, a foto em tela cheia (cover, como nas v1/v2). Com ele, a foto fica no retângulo centrado ((720−W)/2, (1280−H)/2) e as camadas (caixa/frasco) vão para o lugar de descanso DENTRO do retângulo, na mesma escala — a animação acontece dentro da foto; a entrada desliza pelo fundo estendido até o lugar. Os efeitos dimensionam pelo fator do enquadramento (pétalas nascem ao redor do frasco, spray e brilho escalam, brilho fade idem). **Nada de bege liso por baixo: foto menor sobre fundo bege É colagem (Regra nº 2, sem exceção) — a v3 fez isso e o dono reprovou em 03/12/2026 14:20 ("O tamanho ficou bom, mas errou no QC pois está colado a foto no fundo..."); o adendo da "exceção para o filme" foi revogado.** Nunca fundo desfocado da própria foto (ver a Regra nº 2 em `~/workspace/qc/REGRAS.md`).
 
@@ -98,14 +98,14 @@ Diferença para `reels-transicoes`:
 
 ```bash
 python3 gerar_stopmotion.py --id bc-031 --nome Chance \
-    --foto ~/workspace/qc/fotos-site/bc-031.jpg \
-    --saida stop-chance \
-    [--roteiro roteiro-chance.md] [--movimento "deriva +X 24px"] \
-    [--frase-capa "O cheiro da sorte que acompanha você"] \
-    [--frase-causa "A sorte que acompanha você."] [--crop-x 140] \
-    [--fps 24] [--hold 1] [--desenhos 48] \
-    [--gif-largura 360] [--loop 1] [--pingpong] [--end-hold 1.0] \
-    [--velocidade 0.75] [--audio narracao-chance.wav] [--plano]
+ --foto ~/workspace/qc/fotos-site/bc-031.jpg \
+ --saida stop-chance \
+ [--roteiro roteiro-chance.md] [--movimento "deriva +X 24px"] \
+ [--frase-capa "O cheiro da sorte que acompanha você"] \
+ [--frase-causa "A sorte que acompanha você."] [--crop-x 140] \
+ [--fps 24] [--hold 1] [--desenhos 48] \
+ [--gif-largura 360] [--loop 1] [--pingpong] [--end-hold 1.0] \
+ [--velocidade 0.75] [--audio narracao-chance.wav] [--plano]
 ```
 
 - `--roteiro`: roteiro Markdown (ver `ROTEIRO-TEMPLATE.md`) — o documento-mestre: textos e durações de cada cena vêm dele e sobrescrevem o catálogo; a `Foto base:` do roteiro vale como `--foto`. Precedência: flag CLI > roteiro > catálogo. Com `Plano:` em alguma cena, entra o modo filme (ver acima).
@@ -192,3 +192,6 @@ Chance (bc-031, esgotado — conferir catálogo; marmelo/toranja, jacinto/jasmim
 
 ### Aceite
 Roteiro ida-e-volta relê igual, movimento medido monotônico, frasco intacto/legível, QC + metadados ok, aprovação do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

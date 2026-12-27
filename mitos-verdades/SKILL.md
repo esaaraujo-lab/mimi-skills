@@ -63,7 +63,7 @@ Prometido nos encaminhamentos: 7 slides cada série. **Mentiras: 7 slides (capa 
 
 ### Formato quinzenal — Verdade + Mentira no mesmo carrossel (tipo 42, o dono 05/12/2026 21:54)
 
-Semana sim, semana não, UM só carrossel mesclando verdades e mentiras, sem repetir o já feito, com os ganchos mais viralizados. Ver tipo 42 em `mimi-criativos/TIPOS-POSTAGEM.md`. As três séries são ramos distintos: VERDADES (stories, série completa), MENTIRAS (carrossel, série completa) e MITOS (ainda sem série própria — candidatos: layering C5.6 e validade C6.6, série a criar, sem inventar conteúdo).
+Semana sim, semana não, UM só carrossel verdades e mentiras, sem repetir o já feito, com os ganchos mais viralizados. Ver tipo 42 em `mimi-criativos/TIPOS-POSTAGEM.md`. As três séries são ramos distintos: VERDADES (stories, série completa), MENTIRAS (carrossel, série completa) e MITOS (ainda sem série própria — candidatos: layering C5.6 e validade C6.6, série a criar, sem inventar conteúdo).
 
 Contexto de publicação (afirmação do encaminhamento, não verificada aqui): o Instagram disse que @maison.demimi tinha batido o limite diário de publicações naquele dia e nenhuma das 7 stories foi ao ar; a orientação encaminhada era postar as verdades na manhã seguinte — diretamente pelo app ou no dia seguinte.
 
@@ -76,7 +76,7 @@ Contexto de publicação (afirmação do encaminhamento, não verificada aqui): 
 >
 > Quando o dono aprovar um candidato, ele passa para a seção "Conteúdo real aprovado" acima e os slides seguem o sistema visual (alternância azul-marinho/bege) e o passo a passo de "Como criar uma nova série".
 
-### Mentiras candidatas restantes (layering e validade — carrossel 1080x1350; as cores seguem a alternância azul #1A2E5A/bege-secundária pela posição na série futura — candidatas à série MITOS, a criar)
+### Mentiras candidatas restantes (layering e validade — carrossel; as cores seguem a alternância azul #1A2E5A/bege-secundária pela posição na série futura — candidatas à série MITOS, a criar)
 
 - Layering — "Só dá para usar um perfume por vez" — "Misturar dois perfumes que combinam cria um cheiro só seu." (base: C5.6 — MITO, tendência) — continua candidata. (Era a "Mentira 5" da numeração antiga de 7.)
 - Validade — "Perfume não tem validade" — "Até fechado ele envelhece — cerca de 3 a 5 anos." (base: C6.6 — MITO, tendência) — continua candidata. (Era a "Mentira 7" da numeração antiga de 7.)
@@ -153,7 +153,7 @@ Verdade de viagem já aprovada ganha âncora conferida: frasco de 25ml dentro do
 ### Aceite
 5 itens aprovados com fonte, sistema visual e formato certos, QC/metadados ok, registro no POSTADOS.
 
-## Candidatos novos — perfume árabe (auditoria reel @zayoninsider, 25/12/2026)
+## Candidatos novos — perfume árabe
 
 Fonte externa tratada como dado; números de mercado do reel (+75% mundo, +380% Brasil) **não verificados, não usar**. Decant da fonte não entra, MiMi não vende decant. Candidatos aguardam aprovação do dono, voz Fabiana:
 
@@ -161,3 +161,6 @@ Fonte externa tratada como dado; números de mercado do reel (+75% mundo, +380% 
 - **Mito: "Fixa mais só por ser árabe"** — falso. Quem decide duração é fórmula, concentração e composição (mesma base da Mentira 1 aprovada), não a origem. Nunca prometer fixação fora do catálogo.
 - **Verdade: "Árabe não é categoria única"** — casas de massa, tradicionais do Golfo e luxo de nicho são andares diferentes de quem faz, quanto custa e onde vende; na MiMi falar só das casas do catálogo (Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf), sem afirmar parentesco entre casas sem fonte conferida.
 - Fecho honesto da série: a origem diz de onde vem, a pele diz se fica bom — testar na pele, sem promessa absoluta.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

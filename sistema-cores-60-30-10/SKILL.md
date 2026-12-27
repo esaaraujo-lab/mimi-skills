@@ -14,12 +14,12 @@ description: Sistema de cores 60-30-10 da MAISON de MiMi — fundo azul forte es
 ## A regra
 
 - **60% — Dominante (fundo/base):** AZUL FORTE ESCURO `#1A2E5A` em todos os
-  formatos. É a cor que o olho vê primeiro e que amarra o feed.
+ formatos. É a cor que o olho vê primeiro e que amarra o feed.
 - **30% — Secundária (blocos, faixas, cartões):** varia por formato (ver tabela).
-  Nunca é o azul da base nem o dourado do destaque.
+ Nunca é o azul da base nem o dourado do destaque.
 - **10% — Destaque (rótulos, títulos curtos, filetes, CTAs):** dourado `#CBAD51`
-  na maioria dos formatos; terracota `#A34A28` só onde indicado. Pouco uso,
-  sempre pontual — destaque demais vira segunda cor dominante.
+ na maioria dos formatos; terracota `#A34A28` só onde indicado. Pouco uso,
+ sempre pontual — destaque demais vira segunda cor dominante.
 
 ## Paleta por formato
 
@@ -39,12 +39,12 @@ Rodapé "MAISON de MiMi" sempre em dourado ou creme, nunca em cor nova.
 
 1. Pintar o fundo com a dominante (60%) antes de qualquer outro elemento.
 2. Reservar a secundária (30%) para UM elemento por slide: o bloco do texto,
-   a faixa do preço ou o cartão da pergunta — nunca os três ao mesmo tempo.
+ a faixa do preço ou o cartão da pergunta — nunca os três ao mesmo tempo.
 3. O destaque (10%) só em rótulo ("VERDADE N", "CONSELHO N"), filete e CTA.
-   Se o destaque aparece em mais de 10% da área, trocar por secundária.
+ Se o destaque aparece em mais de 10% da área, trocar por secundária.
 4. Foto de produto ou da MiMi: full-bleed ou integrada ao fundo azul (Regra
-   nº 2 — nunca colada). Sobre foto, texto só com contorno/faixa (ver
-   `legendas-instagram`).
+ nº 2 — nunca colada). Sobre foto, texto só com contorno/faixa (ver
+ `legendas-instagram`).
 5. Conferir no QC: fundo fora do bege agora é o padrão, não aviso para corrigir.
 
 ## Variação de formato (anti-óbvio)
@@ -64,11 +64,11 @@ edição/formato. **Regras de rotação:**
 
 1. Nunca repetir a mesma paleta em dois posts seguidos do mesmo formato.
 2. Verdade = tom CLARO da paleta; mentira = tom ESCURO da paleta (a cor
-   codifica o tipo — ver `carrossel-verdade-mentira`).
+ codifica o tipo — ver `carrossel-verdade-mentira`).
 3. Registrar a paleta usada junto com a peça em `POSTADOS.md` / `.json`
-   (controle de repetição, como os ganchos).
+ (controle de repetição, como os ganchos).
 4. Texto: claro sobre escuro, escuro sobre claro — conferir contraste antes
-   do QC (ver `legendas-instagram`).
+ do QC (ver `legendas-instagram`).
 
 > Honestidade sobre validação: o engajamento próprio da MiMi é mínimo
 > (post mais curtido do período: 4 curtidas) — "validado na MiMi" aqui
@@ -113,3 +113,6 @@ Ver também: `arte-algoritmica` (fundos generativos nas paletas P01–P12) e `de
 **Erros registrados a evitar:** bege como base por hábito depois da ordem do azul forte (05/12); secundária em três elementos ao mesmo tempo; dourado espalhado como fundo; paleta nova inventada fora de P01–P12; repetir paleta porque "combinou" sem olhar o post anterior do formato; fundo de banco/generativo fora da paleta escolhida.
 
 **Critério de aceite/QC:** proporções 60/30/10 visíveis na peça, contraste legível no tamanho final, paleta diferente da anterior do formato e registrada. Fundo fora do bege não é erro — é o padrão; erro é fugir do sistema.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

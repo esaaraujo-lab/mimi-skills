@@ -64,7 +64,7 @@ Mostra o erro comum real, marca X, corrige, resultado. Situação
 recriada no storymodel oficial; sem reutilizar vídeo/áudio de terceiro
 e sem ridicularizar cliente.
 
-### 20. Rotação por humor / frasco pequeno — story+reel skin-close
+### 20. Rotação por humor / frasco pequeno — story+reel
 Humor é ocasião de uso, não promessa de efeito; skin-close só quando
 catálogo/família sustenta. 25ml como rotação por clima/humor, sem
 prometer decant/amostra que a MiMi não vende.

@@ -364,7 +364,7 @@ para caber na frase); registrar G + slot no POSTADOS, rotação do
 §5 vale igual. Execução em vídeo segue `edicao-video` e o preset
 de entrada da `motion-design`; aqui fica o banco e o mecanismo.
 
-## 10. Gancho de 4 peças (23/12/2026, reel DhGpGFMIVbv)
+## 10. Gancho de 4 peças (23/12/2026, reel)
 
 Método auditado e adaptado, funil "comenta ARSENAL" descartado.
 Toda abertura forte tem 4 peças: **sujeito** (quem), **ação** (o
@@ -387,7 +387,7 @@ Registrar G+slot no POSTADOS.
 
 ## 11. Gancho triplo — G134–G141
 
-Referência: carrossel Dgf1J5vlWst do G4, "framework do gancho
+Referência: carrossel do G4, "framework do gancho
 triplo", funil de programa presencial descartado. Método, não
 cópia: abertura em três tempos nos primeiros segundos —
 **contexto** (dizer o tema de cara, a pessoa sabe se é para ela),
@@ -418,7 +418,7 @@ no POSTADOS, rotação do §5 vale igual.
 
 ## 12. Cinco famílias de gancho — G142–G151
 
-Referência: carrossel DgdevyLlaIq, 40 ganchos psicológicos em 5
+Referência: carrossel, 40 ganchos psicológicos em 5
 famílias, funil "comenta LISTA" descartado. As famílias
 psicológicas já têm banco no §8; o que entra aqui é o uso das
 cinco como mapa de escolha e os ângulos que faltavam:
@@ -436,7 +436,7 @@ registrar G+família no POSTADOS.
 
 ## 13. Moldes de primeira frase fura-bolha — G152–G161
 
-Referência: carrossel Dg4tHeulaYE, 20 moldes de primeira frase
+Referência: carrossel, 20 moldes de primeira frase
 para quem não segue parar, funil "comenta FRASES" descartado.
 Método: molde com lacunas preenchidas pelo assunto real; a
 primeira frase decide se a pessoa chega no card 2. Na MiMi, lacuna
@@ -459,7 +459,7 @@ fato real para preencher não sai. Registrar G+slot no POSTADOS.
 
 ## 14. Gancho paradoxo "não consegue X, mas faz Y" — G162–G165
 
-Referência: post DhSotrzO3tC, abertura por paradoxo de
+Referência: post, abertura por paradoxo de
 capacidade e pipeline em setas, funil "comment VIDEO EDITOR"
 descartado. O conteúdo de ferramentas (yt-dlp, Whisper, FFmpeg)
 a casa já tem no kit de transcrição e edição, registrado em
@@ -497,7 +497,7 @@ com o G falado; execução segue `motion-design`/`edicao-video`.
 
 ## 16. Carrossel que viraliza × que flopa — checklist G172–G175
 
-Referência: carrossel DhD-64MkWNY, funil de curso descartado.
+Referência: carrossel, funil de curso descartado.
 Método: título específico com resultado, 6–7 slides, pouco texto,
 isca no final, design sem cara de IA genérica, CTA de uma ação
 só. Na MiMi isso vira checklist de gancho de capa antes de
@@ -513,7 +513,7 @@ quatro itens; registrar no POSTADOS.
 
 ## 17. Carrossel para quem não segue — G176–G182
 
-Referência: carrossel DhT3Y7vIDrM, 7 passos para o carrossel
+Referência: carrossel, 7 passos para o carrossel
 chegar em quem não segue. Método adaptado: formato alto
 1080x1350 da casa (ele cita 3:4), capa decisiva com gancho,
 **segundo slide como capa reserva** (quem pula a capa cai numa
@@ -533,7 +533,7 @@ como fato nosso.
 
 ## 18. Gancho visual de data — G183–G186
 
-Referência: carrossel DhTwh7wICKI, animações 3D de Natal/Ano
+Referência: carrossel, animações 3D de Natal/Ano
 Novo feitas em código, funil "comenta PACK" descartado. Método:
 a data vira o gancho visual, objeto sazonal em movimento nos
 primeiros segundos segura quem passa. Na MiMi, com QC: objeto de
@@ -571,7 +571,7 @@ marcada não entra.
 
 ## 20. Quatro sinais de flop antes de postar — G195–G198
 
-Referência: carrossel DhFnRnDjOpC, funil "comenta GANCHO"
+Referência: carrossel, funil "comenta GANCHO"
 descartado. Checklist de abertura: não começar como se a pessoa
 já conhecesse a Fabiana, dizer rápido o que ela vai ganhar, fato
 antes do contexto, terminar pedindo uma ação.
@@ -586,7 +586,7 @@ item, reescreve a abertura.
 
 ## 21. Calendário de ganchos por mês — G199–G204
 
-Referência: carrossel DhPS4scjsrP, 150 ganchos organizados por
+Referência: carrossel, 150 ganchos organizados por
 mês de 2027, funil "comment VIRAL" descartado. Método: banco
 planejado por calendário, molde com lacuna e marcação dos
 favoritos; copiar gancho sem entender por que funciona não
@@ -619,8 +619,8 @@ Blocos do banco por estado: G1–G133 têm uso histórico na conta e seguem a or
 
 ## 23. Capa-definição + só 3 coisas — G205–G207
 
-Referência: carrossel DgxRBKfJb3m de Giovanna Mercante
-(), 6 slides, lido pela API oficial (legenda) + OCR
+Referência: carrossel de Giovanna Mercante
+, 6 slides, lido pela API oficial (legenda) + OCR
 local da capa; slides internos não legíveis pela API, o
 significado das letras do método dela não foi lido e não é
 inventado aqui. Funil "comenta a palavra" da legenda descartado.
@@ -639,12 +639,12 @@ O que a capa ensina e entra adaptado, sem copiar texto:
  padrão adotado) + numeração visível do slide (01/06) e
  convite de arrastar discreto.
 
-Uso: capa de carrossel educativo (curiosidades, verdade ou
+Uso: capa de carrossel (curiosidades, verdade ou
 mentira); definição nunca inventa termo, nota só do catálogo.
 
 ## 24. Série hipotética de perfumaria + decisão na pele — G208–G211
 
-(), 51s, 7.955 Views e 365 Likes na leitura
+, 51s, 7.955 Views e 365 Likes na leitura
 de 25/12/2026, parte 1 de série sobre abrir uma perfumaria.
 Lido pela API oficial (legenda, transcrição e texto de tela).
 Estrutura: fundo escuro com desenho de linha branco/dourado,
@@ -669,7 +669,7 @@ palavras da casa, sem copiar texto nem desenho:
  que a próxima parte responde ("e quem nunca entrou na
  loja?"), parte numerada na capa, sem "comenta X".
 
-Uso: reel educativo de bastidores da Fabiana, estilo cortes
+Uso: reel de bastidores da Fabiana, estilo cortes
 0,85 com sons alternados; testar um G por vez, registrar no
 POSTADOS. G208–G211 NÃO TESTADOS.
 
@@ -693,7 +693,7 @@ Método adaptado, sem copiar texto:
  três papéis ("a Fabiana escolhe, a nota confirma, a pele
  decide") — frase de assinatura reutilizável da série.
 
-Uso: reel educativo/lista estilo cortes 0,85 sons alternados;
+Uso: reel/lista estilo cortes 0,85 sons alternados;
 testar um G por vez, registrar POSTADOS. G212–G214 NÃO TESTADOS.
 
 ## 26. Entrega sem funil + porém honesto — G215–G217
@@ -711,7 +711,7 @@ pedir comentário, CTA suave de seguir no fecho. Método adaptado:
  POSTADOS, tela da loja) em vez de só afirmar; número sem prova
  não entra.
 
-Uso: reel educativo/produto estilo cortes 0,85; testar um G por
+Uso: reel/produto estilo cortes 0,85; testar um G por
 vez, registrar POSTADOS. G215–G217 NÃO TESTADOS.
 
 ## 27. Mito árabe em três andares — G218–G220
@@ -729,7 +729,7 @@ copiar texto e sem os números de mercado não verificados:
  por ser árabe?" respondidos com nota e fórmula do catálogo,
  fecho Fabiana: a pele decide.
 
-Uso: reel educativo/mitos estilo cortes 0,85 sons alternados;
+Uso: reel/mitos estilo cortes 0,85 sons alternados;
 testar um G por vez, registrar POSTADOS. G218–G220 NÃO TESTADOS.
 
 ## 28. Comparação amigo × você, 4 motivos — G221–G223
@@ -751,13 +751,13 @@ copiar texto, sem decant (MiMi não vende decant):
  CTA salvar + DM/WhatsApp, sem promessa de fixação além
  do campo do catálogo.
 
-Uso: reel educativo/mitos estilo cortes 0,85 sons alternados,
+Uso: reel/mitos estilo cortes 0,85 sons alternados,
 Fabiana primeira pessoa; testar um G por vez, registrar
 POSTADOS. G221–G223 NÃO TESTADOS.
 
 ## 29. Não fale / fale no pós-venda — G224–G226
 
-Referência: carrossel DhQrt3sCVLh, 8 slides caderno manuscrito,
+Referência: carrossel, 8 slides caderno manuscrito,
 uma troca de frase por slide. Método adaptado, sem copiar texto:
 
 - **G224** Caderno da Fabiana: slide capa "frases que afastam
@@ -770,7 +770,7 @@ uma troca de frase por slide. Método adaptado, sem copiar texto:
  como ficou na pele?" com resposta aberta, sem funil de
  palavra no comentário.
 
-Uso: carrossel educativo/story, Fabiana primeira pessoa;
+Uso: carrossel/story, Fabiana primeira pessoa;
 testar um G por vez, registrar POSTADOS. G224–G226 NÃO TESTADOS.
 
 ## 30. Vox camadas, palavra gigante — G227–G229

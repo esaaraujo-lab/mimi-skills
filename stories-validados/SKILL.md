@@ -15,13 +15,13 @@ postado como story no @maison.demimi, pronto para reutilizar **sem repetir**
 (V64/V65) e todas as demais que já passaram no QC.
 
 - **Pasta das prontas:** `~/workspace/qc/stories/validados/` — **66 arquivos**,
-  todos **720x1280 (9:16)**, metadados MiMi (Regra nº 3),
-  `qc_check.py --tipo story`: **66/66 APROVADO, 0 falhas** (05/12/2026).
+ todos **720x1280 (9:16)**, metadados MiMi (Regra nº 3),
+ `qc_check.py --tipo story`: **66/66 APROVADO, 0 falhas** (05/12/2026).
 - **Build reproduzível:** `validados/build_validados.py` (cópia / downscale /
-  crop central / extensão do fundo da própria foto — nunca colagem, Regra nº 2).
+ crop central / extensão do fundo da própria foto — nunca colagem, Regra nº 2).
 - **Contagem:** postadas 27 · agendadas 06/12: 15 · agendado sem confirmação
-  no ar 2 (V08 Flower, V35 Polo Blue) · prontas sem data 17 ·
-  QC aprovado aguardando o dono 5 (conselhos).
+ no ar 2 (V08 Flower, V35 Polo Blue) · prontas sem data 17 ·
+ QC aprovado aguardando o dono 5 (conselhos).
 
 ## 2. Regra de reutilização (anti-repetição, o dono 05/12/2026)
 
@@ -104,3 +104,6 @@ V64/V65 Chants Tenderina (100ml, R$250, em estoque — conferir catálogo no dia
 
 ### Aceite
 ID, status, estoque e slot conferidos no dia, QC 0 falhas, uso registrado no POSTADOS.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

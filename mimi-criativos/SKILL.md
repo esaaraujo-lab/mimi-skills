@@ -52,14 +52,14 @@ Responda sempre em português.
 Índice completo em `TIPOS-POSTAGEM.md` nesta pasta. Uma skill por tipo, criada a partir do material aprovado em `~/workspace/qc/` (lote inicial + lote 30/11/2026). Todas seguem as Regras 0–4 (ver `mimi-criativos/BRAND-CONTEXT.md` e a skill `qc`).
 
 1. `carrossel-perfume-v5` — carrossel v5 por perfume (4 slides: capa, notas, detalhe, causa), 1080x1350.
-2. `mitos-verdades` — "5 mentiras" (carrossel 1080x1350) e "5 verdades" (stories 1080x1920), um só sistema visual.
+2. `mitos-verdades` — "5 mentiras" (carrossel) e "5 verdades" (stories 1080x1920), um só sistema visual.
 3. `carrossel-conselhos` — Conselhos Tóxicos, La Nuit Boa Noite (**CANCELADA pelo dono 01/12/2026 — não postar; material fica só como avaliação arquivada**) e Bruna Burberry Her, com ensaio-fotos como base.
-4. `tweet-emocional` — posts tweet emocionais 01–07/12, carrossel 1080x1350, fundo branco, uma frase por slide.
+4. `tweet-emocional` — posts tweet emocionais 01–07/12, carrossel, fundo branco, uma frase por slide.
 5. `stories-tweet` — cards tweet 720x1280 com foto real do perfume, frase curta e preço/ml.
 6. `reels-narrados` — Reels narrados 9:16, incluindo Morning Routine (usar a versão corrigida do Qaed).
 7. `gta-cinematico` — GTA "The Luxury Experience": carrossel, storyboard, clipes e filme em 10 batidas.
 8. `carrossel-sem-estoque` — carrosséis sem estoque (Lotes 1 e 2), sem preço em slide nem legenda.
-9. `tweet` — **Tweet unificado**: Tipo 1 Stories Tweet com bolinha (720x1280, foto do perfume, frase + notas + preço) e Tipo 2 Tweet simples/emocional (carrossel 1080x1350, 01–07/12). Consolida `tweet-emocional` (item 4) e `stories-tweet` (item 5), que continuam existindo como subtipos desta skill.
+9. `tweet` — **Tweet unificado**: Tipo 1 Stories Tweet com bolinha (720x1280, foto do perfume, frase + notas + preço) e Tipo 2 Tweet simples/emocional (carrossel, 01–07/12). Consolida `tweet-emocional` (item 4) e `stories-tweet` (item 5), que continuam existindo como subtipos desta skill.
 10. `curiosidades-perfumes` — mitos, verdades e mentiras sobre perfumes em 7 temas (grife vs. árabe, pele/pH, fixação, projeção, aplicação, armazenamento, decantes), cada tema nas 3 versões: carrossel, stories e reels.
 11. `prompts-mimi` — prompts de geração de imagem e vídeo no padrão MiMi, adaptados de skills do GitHub, com a análise dos 21 vídeos do QC (`ANALISE-VIDEOS.md`).
 12. `viral-mundial` — os maiores virais do mundo (perfume e qualquer nicho) virando 10 regras reutilizáveis por formato, com 3 roteiros prontos.
@@ -116,36 +116,36 @@ objeto + storyboard de produção.
 
 ### Fontes GH auditadas (23/12/2026, método adaptado, nada copiado)
 - `OYYH-Apple/video-storyboard-generator` (MIT, 82★, ativo): skill
-  Claude de storyboard profissional — tipos de vídeo com duração/
-  ritmo, gramática de câmera (6 movimentos base, 20+ cinematográficos
-  com emoção), composição (terços, moldura, escala de planos),
-  regra de teto de duração por plano e checagem lógica entre planos
-  antes de gerar. **Entra o método:** plano com câmera+composição+
-  emoção declarados e checagem de continuidade antes do render.
+ Claude de storyboard profissional — tipos de vídeo com duração/
+ ritmo, gramática de câmera (6 movimentos base, 20+ cinematográficos
+ com emoção), composição (terços, moldura, escala de planos),
+ regra de teto de duração por plano e checagem lógica entre planos
+ antes de gerar. **Entra o método:** plano com câmera+composição+
+ emoção declarados e checagem de continuidade antes do render.
 - `beatra-ai/ai-storyboard-generator-skill` (MIT-0, 19★, ativo):
-  brief/roteiro → shot list prática + 1–4 keyframes, mesmo personagem
-  e produto em todos os quadros. Render exige conta/créditos Beatra:
-  **não entra a ferramenta**, entra o método shot list + keyframe
-  com identidade travada entre quadros.
+ brief/roteiro → shot list prática + 1–4 keyframes, mesmo personagem
+ e produto em todos os quadros. Render exige conta/créditos Beatra:
+ **não entra a ferramenta**, entra o método shot list + keyframe
+ com identidade travada entre quadros.
 - `talvanes/character-turnaround-sheets` (MIT, 7★, ativo, com testes):
-  folha de modelo por perfil travado único — hero, turnaround
-  frente/3-4/perfil/costas + grade de rostos, troca de figurino sem
-  trocar identidade, lista "Avoid" automática contra deriva (rosto
-  muda, acessório migra, tom de pele desloca). **Entra o método:**
-  perfil travado + referência da imagem anterior a cada passo +
-  lista de proibidos por prancha.
+ folha de modelo por perfil travado único — hero, turnaround
+ frente/3-4/perfil/costas + grade de rostos, troca de figurino sem
+ trocar identidade, lista "Avoid" automática contra deriva (rosto
+ muda, acessório migra, tom de pele desloca). **Entra o método:**
+ perfil travado + referência da imagem anterior a cada passo +
+ lista de proibidos por prancha.
 - `liangdabiao/Seedance2-Storyboard-Generator` (3.124★, sem licença)
-  e `dacnay816y62-hub/cinema-dna-21x9x3` (1.782★, sem licença):
-  populares, mas sem licença = só leitura de método geral, sem
-  cópia de texto/código/prompt; dependem de gerador externo.
-  Referência, não fonte.
+ e `dacnay816y62-hub/cinema-dna-21x9x3` (1.782★, sem licença):
+ populares, mas sem licença = só leitura de método geral, sem
+ cópia de texto/código/prompt; dependem de gerador externo.
+ Referência, não fonte.
 - `muse-collective-26/muse-character-sheet` (12★, sem licença):
-  nó ComfyUI de folha 5 poses com confirmar/refazer. Sem licença e
-  fora da nossa rota Python-first: referência do gesto
-  confirmar/refazer painel a painel, nada instalado.
+ nó ComfyUI de folha 5 poses com confirmar/refazer. Sem licença e
+ fora da nossa rota Python-first: referência do gesto
+ confirmar/refazer painel a painel, nada instalado.
 - Busca "product storyboard" no GH não achou repo sério (0★, parado):
-  storymodel de produto é método nosso, abaixo, a partir da foto
-  real — nenhum repo externo substitui a Regra nº 0.
+ storymodel de produto é método nosso, abaixo, a partir da foto
+ real — nenhum repo externo substitui a Regra nº 0.
 Instalação (ordem do dono 23/12 18:59, "pode instalar todas, as
 sem licença também"): os 6 repos estão isolados em
 `~/workspace/tools/storymodel-skills/` (README lá com estado de
@@ -158,35 +158,35 @@ estática: nenhum código malicioso/obfuscado confirmado.
 
 ### Storymodel de pessoa (Fabiana)
 - Fonte real primeiro: fotos de ensaio dela; identidade inventada
-  não é a Fabiana. Prancha 12–20 painéis numerados, figurino e luz
-  únicos, fundo neutro (padrão: Model Study 20 cenas, 13/12).
+ não é a Fabiana. Prancha 12–20 painéis numerados, figurino e luz
+ únicos, fundo neutro (padrão: Model Study 20 cenas, 13/12).
 - Perfil travado escrito uma vez (rosto, cabelo, corpo, figurino,
-  acessórios) e repetido em todo prompt/painel; cada geração nova
-  recebe a imagem anterior aprovada como referência.
+ acessórios) e repetido em todo prompt/painel; cada geração nova
+ recebe a imagem anterior aprovada como referência.
 - Lista "Avoid" da prancha: rosto diferente, acessório que migra,
-  tom de pele deslocado, mão deformada, texto na imagem.
+ tom de pele deslocado, mão deformada, texto na imagem.
 - Troca de figurino/cenário muda só isso; identidade não muda.
-  Painel reprovado refaz só ele (confirmar/refazer), nunca a prancha
-  inteira sem necessidade.
+ Painel reprovado refaz só ele (confirmar/refazer), nunca a prancha
+ inteira sem necessidade.
 
 ### Storymodel de produto (perfume)
 - Foto real do frasco é a identidade: exatamente igual, rótulo
-  legível, cor e forma intactos (QC nº 0). Sem foto real: parar e
-  avisar, nunca gerar frasco parecido (rejeitado 4x no J'adore 3D).
+ legível, cor e forma intactos (QC nº 0). Sem foto real: parar e
+ avisar, nunca gerar frasco parecido (rejeitado 4x no J'adore 3D).
 - Prancha do produto: frasco inteiro frente, 3/4, detalhe do
-  rótulo, detalhe da tampa, frasco com caixa, escala na mão/mesa,
-  recorte limpo para integração. Foto quadrada em cena vertical:
-  compor cenário em volta, nunca cortar caixa/frasco na lateral
-  (erro da v1 skate, 23/12).
+ rótulo, detalhe da tampa, frasco com caixa, escala na mão/mesa,
+ recorte limpo para integração. Foto quadrada em cena vertical:
+ compor cenário em volta, nunca cortar caixa/frasco na lateral
+ (erro da v1 skate, 23/12).
 - Perfil travado do produto: nome, ml, preço, notas e estoque só do
-  `catalogo-perfumes`; sem nome de marca designer na peça.
+ `catalogo-perfumes`; sem nome de marca designer na peça.
 
 ### Storymodel de objeto/cena
 - Objetos de cena (pedra, flor, fruta, mesa, fundo) têm prancha
-  própria quando repetem entre peças: mesmo objeto, mesma luz,
-  ângulos úteis. Objeto nunca rouba o protagonismo do frasco nem
-  entra aleatório: cada objeto justifica nota, estação ou ocasião
-  do catálogo.
+ própria quando repetem entre peças: mesmo objeto, mesma luz,
+ ângulos úteis. Objeto nunca rouba o protagonismo do frasco nem
+ entra aleatório: cada objeto justifica nota, estação ou ocasião
+ do catálogo.
 
 ### Storyboard profissional (o padrão que substitui o reprovado)
 Cada cena é um painel 9:16 com composição real desenhada/montada
@@ -194,9 +194,9 @@ Cada cena é um painel 9:16 com composição real desenhada/montada
 ao lado ou abaixo, a ficha da cena:
 1. Número da cena e tempo (início–fim, duração do plano).
 2. Plano e câmera: escala (geral/médio/close/detalhe), movimento
-   com seta no painel (dolly, zoom suave, parado), emoção do plano.
+ com seta no painel (dolly, zoom suave, parado), emoção do plano.
 3. Ação em uma frase e texto exato que aparece na tela (≤8 palavras
-   na frase principal, nunca sobre frasco/rosto).
+ na frase principal, nunca sobre frasco/rosto).
 4. Áudio: narração exata ou silêncio/música da pasta da MiMi.
 5. Transição para a próxima cena (corte seco, dissolve 0,5s).
 Antes de renderizar: checagem lógica entre cenas — continuidade de
@@ -211,19 +211,19 @@ antes do vídeo; vídeo nasce do storyboard, não o contrário.
 - [ ] Cena integrada, sem colagem e sem fundo borrado de si mesmo.
 - [ ] Texto fora do frasco/rosto, legível, preço/ml/notas do catálogo.
 - [ ] Câmera declarada por cena, movimento suave contínuo 0,75x,
-      sem balanço/tremor (Regra nº 4).
+ sem balanço/tremor (Regra nº 4).
 - [ ] Tempos somam a duração alvo; gancho 0–3s; CTA só no fecho.
 - [ ] Metadados MiMi, sem metadado de IA (Regra nº 3).
 
 ### O que NÃO fazer (erro registrado 23/12)
 - Grade de caixas com texto chamando de storyboard: painel sem
-  composição real reprova no olho do dono, mesmo com tempos certos.
+ composição real reprova no olho do dono, mesmo com tempos certos.
 - Vídeo antes do storyboard aprovado, ou storyboard feito depois
-  para justificar o vídeo.
+ para justificar o vídeo.
 - Recorte vertical que corta caixa/frasco, colagem evidente,
-  tipografia fraca nos tiles.
+ tipografia fraca nos tiles.
 - Instalar skill/repo externo direto da busca, copiar prompt de
-  repo sem licença, ou mandar peça para serviço pago sem ordem.
+ repo sem licença, ou mandar peça para serviço pago sem ordem.
 
 > Qualidade de vídeo anti-genérico (23/12/2026): pipeline completo em `edicao-video`, seção "Qualidade anti-genérico". Storymodel/storyboard aqui, execução e grade lá.
 
@@ -249,14 +249,14 @@ assets Seedance 2.0).
 Método, não código (relatório: `~/workspace/your_files/comparacao-cine-studio-2026-12-23.md`):
 
 - **Bible estruturada:** ficha JSON única da Fabiana (identidade, figurino,
-  Avoid) e por perfume (foto real, notas/Preço/ml do catálogo, Avoid),
-  injetada em todo roteiro/storyboard/prompt da peça. Não substitui a foto
-  real exatamente igual (QC nº 0): bible organiza, foto manda.
+ Avoid) e por perfume (foto real, notas/Preço/ml do catálogo, Avoid),
+ injetada em todo roteiro/storyboard/prompt da peça. Não substitui a foto
+ real exatamente igual (QC nº 0): bible organiza, foto manda.
 - **Quote antes de rota paga:** antes de qualquer geração paga, estimar
-  custo da peça e registrar; rota Python/CPU custo zero é o padrão.
+ custo da peça e registrar; rota Python/CPU custo zero é o padrão.
 - **Gates derivados dos dados:** checklist da grade deriva do estado real
-  (marker, mídia, legenda, estoque) em vez de lista manual — slot só
-  avança com gate verde, como no fluxo Write→Breakdown→Visualize→Plan.
+ (marker, mídia, legenda, estoque) em vez de lista manual — slot só
+ avança com gate verde, como no fluxo Write→Breakdown→Visualize→Plan.
 
 ## Padrão visual MiMi — elementos das notas em cena (24/12/2026)
 
@@ -266,31 +266,31 @@ elemento das imagens deve ter os elementos das notas dos perfumes, padrão
 jadore chants Tenderina."
 
 - **Todo elemento de cena é uma nota do catálogo.** Nada decorativo sem
-  nota: J'adore tem pera à direita e jasmim branco à esquerda porque são
-  notas; Chants Tenderina tem pétalas/rosa/jasmim na base; Gossip Man tem
-  laranja fatiada (mandarina); Olympéa tem jasmim na base. Antes de montar
-  a cena, listar as notas do CATALOGO.json e mapear cada elemento a uma
-  nota (topo/corpo/fundo). Elemento sem nota correspondente sai da cena.
+ nota: J'adore tem pera à direita e jasmim branco à esquerda porque são
+ notas; Chants Tenderina tem pétalas/rosa/jasmim na base; Gossip Man tem
+ laranja fatiada (mandarina); Olympéa tem jasmim na base. Antes de montar
+ a cena, listar as notas do CATALOGO.json e mapear cada elemento a uma
+ nota (topo/corpo/fundo). Elemento sem nota correspondente sai da cena.
 - **Composição:** frasco (e caixa quando houver) centrado ou em terço,
-  pousado sobre pedra/superfície clara, elementos das notas na base, dos
-  lados e na frente, sem cobrir o frasco. Respiro grande acima do produto
-  para o título. Cena clara marfim/bege quente, luz suave de janela da
-  esquerda, sombra macia coerente, fundo liso com leve textura.
+ pousado sobre pedra/superfície clara, elementos das notas na base, dos
+ lados e na frente, sem cobrir o frasco. Respiro grande acima do produto
+ para o título. Cena clara marfim/bege quente, luz suave de janela da
+ esquerda, sombra macia coerente, fundo liso com leve textura.
 - **Tipografia:** título serifado grande no respiro superior (nome ou
-  frase curta), frase em itálica serifada no rodapé sobre queda de luz,
-  "MAISON de MiMi" em caixa-alta espaçada abaixo. Sem sans bold gritando,
-  sem texto sobre o frasco, sem faixa sólida separada da cena.
+ frase curta), frase em itálica serifada no rodapé sobre queda de luz,
+ "MAISON de MiMi" em caixa-alta espaçada abaixo. Sem sans bold gritando,
+ sem texto sobre o frasco, sem faixa sólida separada da cena.
 - **Produto exatamente igual:** cena gerada/editada a partir da foto real,
-  frasco/caixa/rótulo/cor conferidos contra a foto; texto da caixa
-  garbled = cena reprovada, regenerar sem caixa ou descartar. Recorte que
-  lava a cor do produto (rembg) não serve para esse padrão.
+ frasco/caixa/rótulo/cor conferidos contra a foto; texto da caixa
+ garbled = cena reprovada, regenerar sem caixa ou descartar. Recorte que
+ lava a cor do produto (rembg) não serve para esse padrão.
 - **Variação sem repetir o visual (Regra nº 1):** padrão é qualidade, não
-  template — variar paleta do fundo (marfim, ameixa noite, rosa claro),
-  posição dos elementos das notas e frase; nunca copiar a cena do J'adore
-  (pera+jasmim+pedra bege) para outro perfume cujas notas são outras.
+ template — variar paleta do fundo (marfim, ameixa noite, rosa claro),
+ posição dos elementos das notas e frase; nunca copiar a cena do J'adore
+ (pera+jasmim+pedra bege) para outro perfume cujas notas são outras.
 - Exemplo aplicado: pack Sapatinho Good Girl Glitter bc-124 (24/12):
-  amêndoa+café à esquerda/frente, jasmim sambac+tuberosa à direita,
-  cacau+tonka na frente, três cenas (clara, floral, noite ameixa).
+ amêndoa+café à esquerda/frente, jasmim sambac+tuberosa à direita,
+ cacau+tonka na frente, três cenas (clara, floral, noite ameixa).
 
 ### Padrão ADOTADO (aprovação do dono, 24/12/2026 12:17)
 
@@ -300,73 +300,76 @@ visível"). Este padrão passa a ser o padrão oficial de imagem da MiMi,
 acima de qualquer fundo genérico:
 
 - **Imagem fundida ao ambiente (Regra nº 2):** o perfume se funde à
-  cena; retângulo de foto sobre fundo sólido, foto sobre cópia borrada
-  de si mesma e faixa sólida separada são colagem reprovada. Proporção
-  original da foto sempre preservada (nunca esticar eixo; caixa achatada
-  reprova) e metadata MiMi em toda imagem (Regra nº 3).
+ cena; retângulo de foto sobre fundo sólido, foto sobre cópia borrada
+ de si mesma e faixa sólida separada são colagem reprovada. Proporção
+ original da foto sempre preservada (nunca esticar eixo; caixa achatada
+ reprova) e metadata MiMi em toda imagem (Regra nº 3).
 - **Alternar fundos e cores:** entre peças e entre slides, nunca
-  repetir fundo nem cor consecutivos — rotação de fundos (marfim,
-  ameixa noite, rosa claro, tijolo quente, marinho etc.) e paletas
-  60-30-10 registrada no POSTADOS junto do formato, como as paletas.
-  Dentro de um carrossel, cada slide muda fundo/cor mantendo a cena
-  das notas coerente.
+ repetir fundo nem cor consecutivos — rotação de fundos (marfim,
+ ameixa noite, rosa claro, tijolo quente, marinho etc.) e paletas
+ 60-30-10 registrada no POSTADOS junto do formato, como as paletas.
+ Dentro de um carrossel, cada slide muda fundo/cor mantendo a cena
+ das notas coerente.
 - **Texto sempre visível:** contraste garantido sobre qualquer fundo
-  (queda de luz integrada, cor de texto escolhida pelo fundo, sombra
-  suave quando precisar), teste de legibilidade no QC antes de
-  entregar — ler cada slide em tamanho de celular; texto ilegível ou
-  sobre área ocupada do frasco/rosto reprova a peça, corrige-se o
-  fundo/posição, nunca se entrega assim.
+ (queda de luz integrada, cor de texto escolhida pelo fundo, sombra
+ suave quando precisar), teste de legibilidade no QC antes de
+ entregar — ler cada slide em tamanho de celular; texto ilegível ou
+ sobre área ocupada do frasco/rosto reprova a peça, corrige-se o
+ fundo/posição, nunca se entrega assim.
 - **Exemplo aprovado do padrão:** pack Sapatinho Good Girl Glitter
-  bc-124 em `~/workspace/qc/gerados/pack-carrosseis-teste-24-12/sapatinho-good-girl-glitter/`
-  (5 carrosséis, 28 slides, folha de contato e bible na pasta) —
-  referência de qualidade aprovada pelo dono em 24/12/2026, ao lado
-  das peças J'adore e Chants Tenderina.
+ bc-124 em `~/workspace/qc/gerados/pack-carrosseis-teste-24-12/sapatinho-good-girl-glitter/`
+ (5 carrosséis, 28 slides, folha de contato e bible na pasta) —
+ referência de qualidade aprovada pelo dono em 24/12/2026, ao lado
+ das peças J'adore e Chants Tenderina.
 
 - **Postagem e exclusão (24/12/2026):** peça aprovada no chat posta sem
-  card por item; sequência de stories de uma única vez, CTA no último
-  story, registro em POSTADOS — detalhe em `master-instagram` § Padrão
-  de postagem aprovado. Gerado reprovado no QC dele é excluído por
-  ordem dele; foto dele, peça postada e peça da grade nunca.
+ card por item; sequência de stories de uma única vez, CTA no último
+ story, registro em POSTADOS — detalhe em `master-instagram` § Padrão
+ de postagem aprovado. Gerado reprovado no QC dele é excluído por
+ ordem dele; foto dele, peça postada e peça da grade nunca.
 
 - **Estilo de vídeo Khamrah v3 aprovado (o dono, 25/12/2026 13:15):**
-  referência de qualidade de reel de produto no padrão J'adore, com
-  cortes rápidos dinâmicos casados com a narrativa e sons de transição
-  próprios aprovados. Registro dono em `edicao-video`
-  (§ Estilo Khamrah v3), faceta de movimento em `motion-design`, sons
-  em `~/workspace/qc/sons-mimi/README.md`. Como o J'adore: padrão de
-  qualidade, não template — visual, gancho, cores e CTA variam por
-  peça (anti-repetição); aprovação de estilo não posta peça nenhuma.
+ referência de qualidade de reel de produto no padrão J'adore, com
+ cortes rápidos dinâmicos casados com a narrativa e sons de transição
+ próprios aprovados. Registro dono em `edicao-video`
+ (§ Estilo Khamrah v3), faceta de movimento em `motion-design`, sons
+ em `~/workspace/qc/sons-mimi/README.md`. Como o J'adore: padrão de
+ qualidade, não template — visual, gancho, cores e CTA variam por
+ peça (anti-repetição); aprovação de estilo não posta peça nenhuma.
 - **Velocidade padrão 0,85 (o dono, 25/12/2026 16:19):** vídeos do
-  estilo de cortes com transições, narração e sons todos juntos a
-  **0,85x**. Registro dono em `edicao-video` (§ Estilo Khamrah v3);
-  aplica nas próximas peças e variações ao postar, sem repostar peça
-  já no ar.
+ estilo de cortes com transições, narração e sons todos juntos a
+ **0,85x**. Registro dono em `edicao-video` (§ Estilo Khamrah v3);
+ aplica nas próximas peças e variações ao postar, sem repostar peça
+ já no ar.
 
 - **Pacote completo por produto — novo padrão Fabiana mesclado J'adore
-  (Fabiana, 26/12/2026):** "Sempre criar o pacote completo, reels
-  stories, carrossel e postagem normal"; "esse é o novo padrão"; "Sem
-  descartar o padrão jadore. Pode mesclar e misturar os dois padrões".
-  Cada produto nasce com **reel com a Fabi + capa**, **story**,
-  **carrossel** e **post normal quadrado + retrato**. Mescla: qualidade
-  J'adore (frasco real integrado/apoiado na cena, nunca colado; cena com
-  elementos das notas; respiro; texto serifado legível) + pacote
-  completo Fabiana. **Texto só em cima, com contraste medido, nunca
-  sobre frasco/rosto; sem aviso interno em tela** ("reconferir antes de
-  postar" e equivalentes nunca vão ao ar — peça limpa ou não agenda).
-  Não entregar formato solto como pacote fechado: faltante declarado.
-  Valem todas as regras acima em cada peça (foto real integrada, padrão
-  J'adore sem repetir visual, anti-repetição, metadados MiMi, texto
-  legível nunca sobre frasco/rosto, sem marca designer, sem "comenta X");
-  preço/estoque só do catálogo reconferido — fora do catálogo ou sem
-  estoque, pacote em oficina sem preço até reconferir, e aprovação
-  (o dono ou Fabiana) antes de agendar/postar, com reconferência no slot.
+ (Fabiana, 26/12/2026):** "Sempre criar o pacote completo, reels
+ stories, carrossel e postagem normal"; "esse é o novo padrão"; "Sem
+ descartar o padrão jadore. Pode mesclar e misturar os dois padrões".
+ Cada produto nasce com **reel com a Fabi + capa**, **story**,
+ **carrossel** e **post normal quadrado + retrato**. Mescla: qualidade
+ J'adore (frasco real integrado/apoiado na cena, nunca colado; cena com
+ elementos das notas; respiro; texto serifado legível) + pacote
+ completo Fabiana. **Texto só em cima, com contraste medido, nunca
+ sobre frasco/rosto; sem aviso interno em tela** ("reconferir antes de
+ postar" e equivalentes nunca vão ao ar — peça limpa ou não agenda).
+ Não entregar formato solto como pacote fechado: faltante declarado.
+ Valem todas as regras acima em cada peça (foto real integrada, padrão
+ J'adore sem repetir visual, anti-repetição, metadados MiMi, texto
+ legível nunca sobre frasco/rosto, sem marca designer, sem "comenta X");
+ preço/estoque só do catálogo reconferido — fora do catálogo ou sem
+ estoque, pacote em oficina sem preço até reconferir, e aprovação
+ (o dono ou Fabiana) antes de agendar/postar, com reconferência no slot.
 
 - **QC MiMi único (26/12/2026):** denominador comum fechado entre a
-  Muse do dono e a Muse da Fabiana — texto canônico dos 9 itens na
-  skill `qc` (§ QC MiMi único), sem duplicar aqui. Toda peça/pacote
-  passa por ele antes de agendar/postar.
+ Muse do dono e a Muse da Fabiana — texto canônico dos 9 itens na
+ skill `qc` (§ QC MiMi único), sem duplicar aqui. Toda peça/pacote
+ passa por ele antes de agendar/postar.
 - **Matriz 13 tipos v2 (26/12/2026):** modelo mesclado vencedor MiMi
-  por tipo de mídia (reel Fabi, cortes 0,85x, story produto, story
-  tweet card, carrossel tweet, v5, conselhos/caderno, quadrado,
-  retrato, bom dia, boa noite, Passos tipo 47, capa) — checklist
-  canônico na skill `qc` (§ Matriz 13 tipos v2), sem duplicar aqui.
+ por tipo de mídia (reel Fabi, cortes 0,85x, story produto, story
+ tweet card, carrossel tweet, v5, conselhos/caderno, quadrado,
+ retrato, bom dia, boa noite, Passos tipo 47, capa) — checklist
+ canônico na skill `qc` (§ Matriz 13 tipos v2), sem duplicar aqui.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

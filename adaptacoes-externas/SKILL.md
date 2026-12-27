@@ -170,3 +170,6 @@ Nenhuma rota MegaGen é citada nesta skill como rota de geração funcionando. S
 **Erros registrados a evitar:** instagrapi/via não oficial (banimento); DM automática em massa; campanha/pagamento a criador sem aprovação; tratar status antigo de rota como atual (Z.ai sem saldo, Horde distorcendo rótulo — Invictus reprovado 3x).
 
 **Aceite/QC:** adaptação registrada com fonte/licença/status datado, regras MiMi intactas, nenhum passo ao vivo sem ordem nomeada do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

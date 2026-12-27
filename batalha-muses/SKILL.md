@@ -25,8 +25,8 @@ Referências (não duplicar conteúdo): QC canônico em `qc/SKILL.md`, pacote co
 
 1. **Proposta em duas versões** — cada lado cria a sua versão da mesma peça (mesmo perfume, mesmo slot, mesmo formato; pacote completo quando aplicável: reel com capa, story, carrossel, post quadrado + retrato, legenda em 2 versões com/sem preço; parte faltante declarada). **Comparar sempre as duas versões lado a lado para ficar com a melhor imagem** — nunca aprovar uma versão sozinha sem a outra na mesa.
 2. **Envio para a outra Muse** — arquivos leves primeiro (folha de contato, QC, legenda), depois as peças; lote leve para não travar o envio.
-3. **QC zoom 100% do outro lado** — bolinha/rosto/produto/texto em zoom, nunca só folha de contato. Crítica sempre com regra + motivo + correção pedida, nunca gosto solto.
-4. **Ajuste** — quem criou corrige só o defeito apontado; o que já está certo não se refaz.
+3. **Comparação + QC zoom 100%** — as duas versões lado a lado (folha de contato comparativa), bolinha/rosto/produto/texto em zoom nas duas, nunca só folha de contato. Veredito por item: qual versão ganha em frasco/apresentação, riqueza visual, texto, cena e fidelidade ao catálogo. Crítica sempre com regra + motivo + correção pedida, nunca gosto solto.
+4. **Mescla/ajuste** — a melhor imagem pode ser uma das duas ou a mescla do que cada uma tem de melhor (ex.: cena de uma + tipografia da outra). Quem criou corrige só o defeito apontado; o que já está certo não se refaz. A versão perdedora fica registrada como `_antes-batalha`, nunca posta.
 5. **Re-QC zoom** — confere a correção e se nada regrediu.
 6. **Fecha** — só com "aprovado sem ressalva" dos dois lados. Se travar: registra o impasse com os dois argumentos, segue para o próximo item e volta depois; nunca fecha "mais ou menos".
 7. **Agendamento/postagem** — deste lado, slot livre sem quebrar a grade, estoque/preço reconferidos no slot, anti-duplicidade (feed + POSTADOS), ao vivo sem publish-at.

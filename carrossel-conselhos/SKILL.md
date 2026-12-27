@@ -31,19 +31,19 @@ Quando o dono envia ensaio-fotos e a lista de conselhos (pergunta + resposta) �
 
 - **Ensaio:** mulher de vestido verde de veludo segurando o Brand Collection No.027 (frasco vermelho). 4 fotos recebidas em `~/workspace/qc/ensaio-fotos/conselhos-toxicos/` — o encaminhamento dizia 5 fotos; **falta 1 foto. Lacuna.**
 - **Carrossel:** prometido 10 slides; **recebidos 4** em `~/workspace/qc/carrossel/conselhos-toxicos/`:
-  - Slide 1 — Capa: foto 1 do ensaio + "Conselhos (nada) TÓXICOS da moça do perfume" (título serifado branco/dourado).
-  - Slide 2 — Conselho 1: "O perfume some antes do almoço?"
-  - Slide 3 — Foto 2 do ensaio (borrifando o No.027).
-  - Slide 4 — Conselho 2: "O creme rouba o cheiro do perfume?"
-  - Slides 5–10: **criados pela Muse em 01/12/2026** (ordem do dono: "Criar as imagens para completar e já posta amanhã"; liberdade dada por ele em 01/12 para criar as partes que faltam): slide 5 Conselho 3 "Esfregar os pulsos apaga o perfume?" (C5.1 VERDADE), slide 6 foto 3 do ensaio, slide 7 Conselho 4 "Passar mais perfume faz durar mais?" (C3.3 MITO), slide 8 Conselho 5 "Guardar o perfume no banheiro estraga?" (C6.2 VERDADE), slide 9 foto 4 do ensaio, slide 10 fechamento "Manda para aquela amiga que precisa ler isso hoje." + WhatsApp. Mesmo sistema visual (verde #195531 / bordô #802222, dourado #CBAD51, serifada creme), metadados da MiMi aplicados, conferidos um a um. Legenda em `legenda-conselhos-toxicos-RASCUNHO.txt` (aguardando aprovação). **Postagem marcada para 02/12 às 12:30** (cron `conselhos-toxicos-02-12`, com trava de aprovação — só posta com o marcador `APROVADO-2026-12-02-1230-conselhos-toxicos.txt`).
+ - Slide 1 — Capa: foto 1 do ensaio + "Conselhos (nada) TÓXICOS da moça do perfume" (título serifado branco/dourado).
+ - Slide 2 — Conselho 1: "O perfume some antes do almoço?"
+ - Slide 3 — Foto 2 do ensaio (borrifando o No.027).
+ - Slide 4 — Conselho 2: "O creme rouba o cheiro do perfume?"
+ - Slides 5–10: **criados pela Muse em 01/12/2026** (ordem do dono: "Criar as imagens para completar e já posta amanhã"; liberdade dada por ele em 01/12 para criar as partes que faltam): slide 5 Conselho 3 "Esfregar os pulsos apaga o perfume?" (C5.1 VERDADE), slide 6 foto 3 do ensaio, slide 7 Conselho 4 "Passar mais perfume faz durar mais?" (C3.3 MITO), slide 8 Conselho 5 "Guardar o perfume no banheiro estraga?" (C6.2 VERDADE), slide 9 foto 4 do ensaio, slide 10 fechamento "Manda para aquela amiga que precisa ler isso hoje." + WhatsApp. Mesmo sistema visual (verde #195531 / bordô #802222, dourado #CBAD51, serifada creme), metadados da MiMi aplicados, conferidos um a um. Legenda em `legenda-conselhos-toxicos-RASCUNHO.txt` (aguardando aprovação). **Postagem marcada para 02/12 às 12:30** (cron `conselhos-toxicos-02-12`, com trava de aprovação — só posta com o marcador `APROVADO-2026-12-02-1230-conselhos-toxicos.txt`).
 - Status encaminhado (não verificado aqui): carrossel, Reel e stories já estavam sendo montados; carrossel aprovado, a partir de 01/12, dia a decidir, com agendamento citado às 12:30 de 01/12. **Atualização 01/12 23:44: o carrossel completo (10 slides) vai ao ar em 02/12 às 12:30, por ordem do dono.**
 
 ### 2. Bruna — Her, 01/12
 
 - **Sequência em stories 720x1280**, `~/workspace/qc/stories/bruna-burberry-her-01-12/` (pasta no disco com nome legado; não usar "Burberry" na copy ou na arte — regra 6) — **partes 1, 2 e 4 recebidas; parte 3 faltando**, sendo refeita (o texto estava encavalado com o rótulo da caixa). Não inventar a parte 3.
-  - Parte 1 — "1 · O PROBLEMA" — "O perfume some antes do almoço?"
-  - Parte 2 — "2 · POR QUE ACONTECE" — "O fresco evapora primeiro. Bergamota e limão abrem o cheiro — e somem rápido. O que fica é a rosa com o âmbar."
-  - Parte 4 — "4 · SUA VEZ" — "Chama no WhatsApp e garante o teu."
+ - Parte 1 — "1 · O PROBLEMA" — "O perfume some antes do almoço?"
+ - Parte 2 — "2 · POR QUE ACONTECE" — "O fresco evapora primeiro. Bergamota e limão abrem o cheiro — e somem rápido. O que fica é a rosa com o âmbar."
+ - Parte 4 — "4 · SUA VEZ" — "Chama no WhatsApp e garante o teu."
 - Sistema visual: topo verde-escuro com o rótulo dourado em caixa-alta ("1 · O PROBLEMA") e numeração "1/4" à direita, faixa dourada fina, corpo bege claro com texto serifado escuro grande, rodapé "MAISON de MiMi".
 
 ### Ensaio-fotos de apoio (mesma pasta-base)
@@ -123,3 +123,6 @@ Conselho ancorado no No.027 Hypnotic Poison Apple (25ml, R$75, em estoque — co
 
 ### Aceite
 Capa + conselhos completos ou lacuna declarada, voz Fabiana, QC/metadados ok, aprovação registrada, POSTADOS atualizado.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

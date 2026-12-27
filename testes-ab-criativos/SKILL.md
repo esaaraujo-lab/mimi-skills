@@ -152,3 +152,6 @@ Aprendizado: [...]
 **Erros registrados a evitar:** testar troca de uma palavra; duas variáveis juntas; parar no primeiro "vencedor" parcial; chamar comparação de teste A/B; variante com preço de esgotado ou CTA "comenta X".
 
 **Aceite/QC:** hipótese/amostra/métrica registradas antes de postar, aprovação do dono nas duas variantes, log completo com decisão — inclusive quando inconclusivo.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

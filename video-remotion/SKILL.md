@@ -19,9 +19,9 @@ Remotion é vídeo escrito em React: a composição é código, o render é MP4.
 
 ## 2. Regras da marca aplicadas ao Remotion (inegociáveis)
 
-- **Regra 0 — foto real como base:** a imagem hero do reel é SEMPRE a foto real do produto anexada. No Remotion ela entra como asset em `public/` e é referenciada com `staticFile()` + `<CanvasImage>`. Nunca gerar frasco por IA, nunca inventar frasco, nunca alterar rótulo/cor/formato. Sem foto modelo, parar e avisar.
+- **Regra 0 — foto real como base:** a imagem hero do reel é SEMPRE a foto real do produto anexada. No Remotion ela entra como asset em `public/` e é referenciada com `staticFile` + `<CanvasImage>`. Nunca gerar frasco por IA, nunca inventar frasco, nunca alterar rótulo/cor/formato. Sem foto modelo, parar e avisar.
 - **Regra 2 — nunca colagem:** a foto NÃO é colada menor sobre um fundo. Ou a foto preenche o quadro em full-bleed 9:16 (crop de cobertura), ou o fundo é estendido a partir da própria foto (mesma técnica do `estender_fundo` do stop motion). Fundo desfocado da própria foto também é colagem e reprova.
-- **Regra 4 — movimento (dinâmico sim, balançando não):** todo movimento é deliberado, contínuo, numa direção só, definido no roteiro. Limites: deriva total ≤ 32 px OU zoom ≤ 5% no filme todo; nunca zoom-out; nunca vai-e-vem lateral; nunca tremor/jitter; nunca pulo de enquadramento no corte; o movimento não reinicia na troca de cena. **Velocidade padrão dos vídeos: 0.75x** (decisão do dono, 03/12/2026) — a velocidade só define quanto tempo cada cena fica na tela. Em Remotion isso significa: `interpolate()` monotônico com `extrapolateLeft/Right: "clamp"`, sem `yoyo`, sem `repeat: -1` em movimento de câmera.
+- **Regra 4 — movimento (dinâmico sim, balançando não):** todo movimento é deliberado, contínuo, numa direção só, definido no roteiro. Limites: deriva total ≤ 32 px OU zoom ≤ 5% no filme todo; nunca zoom-out; nunca vai-e-vem lateral; nunca tremor/jitter; nunca pulo de enquadramento no corte; o movimento não reinicia na troca de cena. **Velocidade padrão dos vídeos: 0.75x** (decisão do dono, 03/12/2026) — a velocidade só define quanto tempo cada cena fica na tela. Em Remotion isso significa: `interpolate` monotônico com `extrapolateLeft/Right: "clamp"`, sem `yoyo`, sem `repeat: -1` em movimento de câmera.
 - **Legendas:** seguir `legendas-instagram` — corpo mínimo 40 px a 720x1280, bold, texto nunca nu sobre a foto (bloco amarelo #FFF3C6, contorno ou faixa), máx. 2 linhas por legenda, zona do meio só do produto. Texto é composto no vídeo (não na imagem gerada).
 - **Dados do perfume:** só do catálogo real — `~/workspace/custom-skills/catalogo-perfumes/CATALOGO.json` (nome, preço, ml, notas, estoque). **Perfume sem estoque vai SEM PREÇO em lugar nenhum** (nem no vídeo, nem na legenda, nem na narração); no lugar do preço, CTA "chama no DM ou no WhatsApp (11) 95854-6078". Nunca inventar preço, ml, notas ou estoque. Nunca nome de marca designer em post de Brand Collection. Nunca "comenta X que eu te mando".
 - **Voz:** a narração/legenda é da Fabiana, a Moça dos Perfumes, em primeira pessoa. Tom: luxuoso e misterioso para árabes noturnos; leve e acessível para diurnos/cremes.
@@ -43,7 +43,7 @@ Remotion é vídeo escrito em React: a composição é código, o render é MP4.
 ## 4. Criar o projeto (uma vez)
 
 ```bash
-npx create-video@latest --yes --blank --no-tailwind mimi-reels
+npx create-video --yes --blank --no-tailwind mimi-reels
 cd mimi-reels
 ```
 
@@ -53,14 +53,14 @@ cd mimi-reels
 
 ## 5. Escrever a composição (regras do markup)
 
-- Animar SÓ com `useCurrentFrame()` + `interpolate()` (+ `Easing.bezier()` / `Easing.spring()`). **CSS `transition`/`animation` e classes de animação do Tailwind NÃO renderizam** — refatorar para `interpolate()`.
-- Manter `useCurrentFrame()` no menor componente que precisa dele; extrair títulos/overlays em componentes próprios.
-- Pegar `fps` de `useVideoConfig()` em todo cálculo segundos→frames (ex.: `trimBefore={4 * fps}`).
-- Manter o `interpolate()` inline na prop `style`; preferir as propriedades `scale`, `translate`, `rotate` a strings de `transform`. Para `scale`, usar `output: 'perceptual-scale'`.
-- Assets em `public/`, referenciados com `staticFile()`. Imagem: `<CanvasImage>`; vídeo/áudio: `<Video>`/`<Audio>` de `@remotion/media`; GIF/APNG/WebP animado: `<AnimatedImage>`.
-- Instalar pacotes com `npx remotion add @remotion/media` (vale para `@remotion/*`, `mediabunny`, `zod`).
+- Animar SÓ com `useCurrentFrame` + `interpolate` (+ `Easing.bezier` / `Easing.spring`). **CSS `transition`/`animation` e classes de animação do Tailwind NÃO renderizam** — refatorar para `interpolate`.
+- Manter `useCurrentFrame` no menor componente que precisa dele; extrair títulos/overlays em componentes próprios.
+- Pegar `fps` de `useVideoConfig` em todo cálculo segundos→frames (ex.: `trimBefore={4 * fps}`).
+- Manter o `interpolate` inline na prop `style`; preferir as propriedades `scale`, `translate`, `rotate` a strings de `transform`. Para `scale`, usar `output: 'perceptual-scale'`.
+- Assets em `public/`, referenciados com `staticFile`. Imagem: `<CanvasImage>`; vídeo/áudio: `<Video>`/`<Audio>` de `/media`; GIF/APNG/WebP animado: `<AnimatedImage>`.
+- Instalar pacotes com `npx remotion add /media` (vale para `/*`, `mediabunny`, `zod`).
 - Multi-cena: cada cena é um `<Sequence>` com seu `from`/`durationInFrames`; a foto base é UMA só e a janela do crop deriva monotonicamente — nunca reiniciar o movimento no corte.
-- Legendas animadas: tipo `Caption` (`{ text, startMs, endMs, timestampMs, confidence }`, de `@remotion/captions`); gerar por transcrição, importar de `.srt` ou escrever o JSON à mão para narração curta.
+- Legendas animadas: tipo `Caption` (`{ text, startMs, endMs, timestampMs, confidence }`, de `/captions`); gerar por transcrição, importar de `.srt` ou escrever o JSON à mão para narração curta.
 - Texto em árabe (perfumes árabes): direção base RTL, animar por palavra, nunca quebrar letras ligadas.
 - Fontes: Google Fonts é o caminho recomendado; fontes locais conforme a doc.
 - Deixar o markup editável no Studio por padrão: usar `Interactive.*` com nome descritivo, estilos inline, texto inline (não em variáveis fora do JSX).
@@ -69,22 +69,22 @@ cd mimi-reels
 import { useCurrentFrame, useVideoConfig, Easing, interpolate, Interactive } from "remotion";
 
 // Deriva lenta e contínua da foto, numa direção só (Regra 4): 0 → 32 px no filme todo
-export const HeroDrift = () => {
-  const frame = useCurrentFrame();
-  const { durationInFrames } = useVideoConfig();
-  return (
-    <Interactive.Div
-      name="Foto hero"
-      style={{
-        translate: interpolate(frame, [0, durationInFrames], ["0px 0px", "0px -32px"], {
-          extrapolateLeft: "clamp", extrapolateRight: "clamp",
-          easing: Easing.bezier(0.16, 1, 0.3, 1),
-        }),
-      }}
-    >
-      {/* <CanvasImage src={staticFile("foto-real.jpg")} ... /> */}
-    </Interactive.Div>
-  );
+export const HeroDrift =  => {
+ const frame = useCurrentFrame;
+ const { durationInFrames } = useVideoConfig;
+ return (
+ <Interactive.Div
+ name="Foto hero"
+ style={{
+ translate: interpolate(frame, [0, durationInFrames], ["0px 0px", "0px -32px"], {
+ extrapolateLeft: "clamp", extrapolateRight: "clamp",
+ easing: Easing.bezier(0.16, 1, 0.3, 1),
+ }),
+ }}
+ >
+ {/* <CanvasImage src={staticFile("foto-real.jpg")} ... /> */}
+ </Interactive.Div>
+ );
 };
 ```
 
@@ -95,13 +95,13 @@ Uma composição, um perfume por render — via props, nunca hardcodando o perfu
 ```tsx
 // RemotionRoot.tsx
 <Composition
-  id="ReelPerfume"
-  component={ReelPerfume}
-  durationInFrames={30 * 24}
-  fps={30}
-  width={720}
-  height={1280}
-  defaultProps={{ nome: "", preco: null, ml: "", notas: [], emEstoque: false }}
+ id="ReelPerfume"
+ component={ReelPerfume}
+ durationInFrames={30 * 24}
+ fps={30}
+ width={720}
+ height={1280}
+ defaultProps={{ nome: "", preco: null, ml: "", notas: [], emEstoque: false }}
 />
 ```
 
@@ -112,9 +112,9 @@ Uma composição, um perfume por render — via props, nunca hardcodando o perfu
 ## 7. Renderizar
 
 ```bash
-npx remotion compositions            # listar IDs
+npx remotion compositions # listar IDs
 npx remotion render ReelPerfume out/reel.mp4 --props=./props.json
-npx remotion still ReelPerfume out/capa.png   # still da capa
+npx remotion still ReelPerfume out/capa.png # still da capa
 ```
 
 - Usar o navegador embutido do Remotion para renderizar; não trocar `--browser-executable` sem pedido expresso.
@@ -142,21 +142,21 @@ npx remotion still ReelPerfume out/capa.png   # still da capa
 
 ## 9.1 Armadilhas encontradas no teste Narciso Pink (09/12/2026)
 
-- **`loadFont()` do `@remotion/fonts` 4.x retorna `Promise<void>`** — não tem
-  `.fontFamily`. O template original fazia `loadFont({...}).fontFamily` e as
-  fontes caíam para fallback sem erro visível. Correto: `await loadFont(...)`
-  no topo do módulo e usar a família como string simples (`"Poppins"`).
-  Conferir no frame renderizado se a fonte é mesmo a esperada — o `tsc`
-  acusa o erro, o render não.
+- **`loadFont` do `/fonts` 4.x retorna `Promise<void>`** — não tem
+ `.fontFamily`. O template original fazia `loadFont({...}).fontFamily` e as
+ fontes caíam para fallback sem erro visível. Correto: `await loadFont(...)`
+ no topo do módulo e usar a família como string simples (`"Poppins"`).
+ Conferir no frame renderizado se a fonte é mesmo a esperada — o `tsc`
+ acusa o erro, o render não.
 - **Cena de notas com layout fixo estoura quando uma nota quebra em 2
-  linhas.** O 2º `Centro` era fixo em `top=930`; com CORAÇÃO em 2 linhas o
-  bloco FUNDO era cortado na borda inferior e invadia o rodapé. Correção
-  (09/12): topo do 2º Centro calculado do conteúdo (base 150 px/bloco de
-  1 linha, +55 px por linha extra, ~28 caracteres/linha, conjunto termina
-  em y ≤ 1195). Medir os blocos amarelos no frame assentado (ex.: frame
-  440) antes de aprovar — o frame do meio da entrada (spring) engana.
+ linhas.** O 2º `Centro` era fixo em `top=930`; com CORAÇÃO em 2 linhas o
+ bloco FUNDO era cortado na borda inferior e invadia o rodapé. Correção
+ (09/12): topo do 2º Centro calculado do conteúdo (base 150 px/bloco de
+ 1 linha, +55 px por linha extra, ~28 caracteres/linha, conjunto termina
+ em y ≤ 1195). Medir os blocos amarelos no frame assentado (ex.: frame
+ 440) antes de aprovar — o frame do meio da entrada (spring) engana.
 - **Extrair quadros de MP4 com ffmpeg:** `-ss` recebe SEGUNDOS, não nº do
-  quadro; e o encoder mjpeg falha com o YUV do Remotion — extrair em PNG.
+ quadro; e o encoder mjpeg falha com o YUV do Remotion — extrair em PNG.
 
 ## 10. O que ficou de fora da fonte (e por quê)
 
@@ -184,11 +184,11 @@ npx remotion still ReelPerfume out/capa.png   # still da capa
 ### Template por perfume sem hardcodar nem furar a Regra 4
 1. Rota certa primeiro: Remotion é template programático repetível; stop motion, transições ffmpeg, narrado e cortes têm donos próprios. Escolher Remotion pelo reuso, não por novidade.
 2. Props geradas do catálogo pelo slug (nome, preço, ml, notas, estoque); sem estoque, `preco: null` e o template omite preço e mostra CTA DM/WhatsApp. Perfume nunca hardcodado na composição.
-3. Movimento só com `useCurrentFrame()` + `interpolate()` monotônico com clamp: deriva ≤32px ou zoom ≤5% no filme todo, sem yoyo/repeat em câmera, sem reiniciar no corte, 0.75x define tempo de cena. CSS transition/animation não renderiza.
+3. Movimento só com `useCurrentFrame` + `interpolate` monotônico com clamp: deriva ≤32px ou zoom ≤5% no filme todo, sem yoyo/repeat em câmera, sem reiniciar no corte, 0.75x define tempo de cena. CSS transition/animation não renderiza.
 4. Preview no Studio antes de render; render só quando o dono pedir. Conferir frame assentado (não o meio do spring), fonte real no frame (fallback silencioso já enganou), blocos de notas sem estourar o rodapé.
 
 ### Exemplo da casa
-Teste Narciso Pink (25ml, R$75, em estoque — conferir catálogo; lavanda/pêra/bergamota, chantilly/pralinê/coco, almíscar) é a referência das armadilhas §9.1: `loadFont()` sem `.fontFamily`, cena de notas com topo calculado pelo conteúdo, extração de quadros em PNG com `-ss` em segundos.
+Teste Narciso Pink (25ml, R$75, em estoque — conferir catálogo; lavanda/pêra/bergamota, chantilly/pralinê/coco, almíscar) é a referência das armadilhas §9.1: `loadFont` sem `.fontFamily`, cena de notas com topo calculado pelo conteúdo, extração de quadros em PNG com `-ss` em segundos.
 
 ### Erros a evitar
 - Foto colada menor sobre fundo ou fundo desfocado (colagem), frasco gerado por IA, texto nu sobre a foto.
@@ -202,3 +202,6 @@ Props do catálogo, movimento dentro dos limites medido no frame, legenda legív
 - Antes de entregar render: contact-sheet de frames + probe do MP4 (duração/resolução/fps/LUFS) + seek-shot nos frames críticos. Método shell/ffmpeg simples, sem instalar o studio/MCP pago da fonte.
 - Gráfico de apoio cronometrado palavra a palavra sobre a Fabiana falando, longe do rosto e fora da foto do perfume (Regra 0), movimento dentro da Regra 4.
 - Direção/easing: ver `motion-design` (seção 09/10/11/14) — não duplicar aqui.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

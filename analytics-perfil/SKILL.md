@@ -15,7 +15,7 @@ description: Analytics do @maison.demimi — transformar métricas coladas em de
 
 ## 1. O que mudou na adaptação (o que NÃO veio do original)
 
-- **WoopSocial não existe na MiMi.** Onde o original lia "WoopSocial post analytics", a MiMi lê o **Instagram Insights nativo** (no app ou pelo conector Instagram) e os números **colados pelo dono**. Prints valem — transcrever para tabela antes de analisar.
+- **WoopSocial não existe na MiMi.** Onde o original lia "WoopSocial post", a MiMi lê o **Instagram Insights nativo** (no app ou pelo conector Instagram) e os números **colados pelo dono**. Prints valem — transcrever para tabela antes de analisar.
 - **Nada é inventado, estimado-como-fato, inflado ou escolhido a dedo.** Número que falta é **lacuna sinalizada**, não zero. Citar a fonte nativa de cada número.
 - **A auditoria de perfil (`ig-audit`) já vive em `instagram-claude/perfil`.** Esta skill é a leitura de **métricas de posts** (METER + outlier + retenção); quando o diagnóstico apontar perfil, encaminhar para `instagram-claude/perfil` — não duplicar.
 - **O `growth-audit` do Fliqr (conector ao vivo) já foi adaptado em `crescimento-instagram` §7** (versão offline). Esta skill é a camada de medição que alimenta aquela auditoria.
@@ -69,19 +69,19 @@ Views brutas são o número menos útil da página — são função de quantos 
 ### Formato do relatório
 
 ```
-RELATÓRIO  ·  @maison.demimi  ·  últimos 30 dias vs 30 anteriores  ·  fonte: Insights nativo
+RELATÓRIO · @maison.demimi · últimos 30 dias vs 30 anteriores · fonte: Insights nativo
 
-PULSO      alcance X (+/-%)  ·  seguidores +N  ·  visitas ao perfil X  ·  cliques no link X
-TOP 5      por múltiplo de outlier (mediana de views X)
-  11,2x  "{gancho}"   reel 24 s  retenção@3s 71%  58% não-seguidores  envios 2,1%/alcance
-PIOR 5     0,3x  {tema}  retenção@3s 34% (3 dos 5 piores)
+PULSO alcance X (+/-%) · seguidores +N · visitas ao perfil X · cliques no link X
+TOP 5 por múltiplo de outlier (mediana de views X)
+ 11,2x "{gancho}" reel 24 s retenção 71% 58% não-seguidores envios 2,1%/alcance
+PIOR 5 0,3x {tema} retenção 34% (3 dos 5 piores)
 O QUE OS DADOS DIZEM
-  1. {achado com evidência e amostra}
-  2. {achado com evidência e amostra}
-  3. {achado — ex.: dia da semana não mostra nada; as médias estão dentro do ruído}
-FAZER MAIS / PARAR / TESTAR  (exatamente 3 recomendações, cada uma com evidência)
-CONFIANÇA  {n} posts: {sinal inicial / padrão / pouco para concluir}
-LACUNAS    {métricas que faltam e de onde viriam}
+ 1. {achado com evidência e amostra}
+ 2. {achado com evidência e amostra}
+ 3. {achado — ex.: dia da semana não mostra nada; as médias estão dentro do ruído}
+FAZER MAIS / PARAR / TESTAR (exatamente 3 recomendações, cada uma com evidência)
+CONFIANÇA {n} posts: {sinal inicial / padrão / pouco para concluir}
+LACUNAS {métricas que faltam e de onde viriam}
 ```
 
 ## 6. MCPs de analytics — só documentação (nada instalado)
@@ -92,7 +92,7 @@ Leitura ao vivo de Insights por MCP é uma **opção documentada**, não instala
 |---|---|---|---|
 | **nelsonrogers/instagram-mcp** | Servidor MCP local, **somente leitura**, via API oficial do Instagram (app Meta próprio + token). 15 ferramentas: resumo de performance, tendências, audiência, posts, Reels, stories e comentários. | **A recomendação se um dia ligar algo:** só lê, não publica, não manda DM, não comenta — o risco é mínimo. | Projeto novo (nov/2026, poucos usuários); cada resultado informa o período exato e o fuso; o que o Instagram não fornece é reportado como lacuna, não inventado. |
 | **jlbadano/ig-mcp** | Servidor MCP Python, MIT, via API oficial (conta Business/Creator). Perfil, posts e Insights, publicação e DMs. | Cobre leitura + publicação num só lugar. | **Publica e manda DM** — DMs exigem Advanced Access do Meta. Mais poder = mais risco; não é o primeiro passo. |
-| **mcpware/instagram-mcp** | Reescrita em TypeScript do jlbadano (MIT, `npx @mcpware/instagram-mcp`). Conta Business/Creator ligada a uma Página do Facebook; pessoal não suportado. Perfil, Insights, publicação (imagem, vídeo, carrossel, Reel), comentários, DMs, busca de hashtag. | Alternativa mantida ao jlbadano, com pacote npm. | Também publica e manda DM (Advanced Access para DMs); tokens de longa duração expiram em 60 dias. |
+| **mcpware/instagram-mcp** | Reescrita em TypeScript do jlbadano (MIT, `npx /instagram-mcp`). Conta Business/Creator ligada a uma Página do Facebook; pessoal não suportado. Perfil, Insights, publicação (imagem, vídeo, carrossel, Reel), comentários, DMs, busca de hashtag. | Alternativa mantida ao jlbadano, com pacote npm. | Também publica e manda DM (Advanced Access para DMs); tokens de longa duração expiram em 60 dias. |
 
 Regra de ouro se um dia ligar: **começar pelo somente-leitura** (nelsonrogers). Publicação e DM continuam pela API oficial que a MiMi já usa (`instagram-cli`) e pela resposta manual — um MCP com escrita só entra com ordem expressa do dono e com o escopo mínimo.
 
@@ -131,7 +131,7 @@ Regra de ouro se um dia ligar: **começar pelo somente-leitura** (nelsonrogers).
 
 ## 9. Auditoria completa do perfil em 4 passos (17/12/2026)
 
-Método reescrito de carrossel público de designer (@eriky.designer, 16/12/2026) que usou 4 pedidos ao Muse no próprio Instagram; sem copiar prompts nem o funil "comenta X" dele (proibido aqui). Equivalente da casa já existia em pedaços (comandos 06/07, §5, `instagram-claude/perfil`); o ganho é a rotina nomeada, mensal ou após pausa longa:
+Método reescrito de carrossel público de designer (, 16/12/2026) que usou 4 pedidos ao Muse no próprio Instagram; sem copiar prompts nem o funil "comenta X" dele (proibido aqui). Equivalente da casa já existia em pedaços (comandos 06/07, §5, `instagram-claude/perfil`); o ganho é a rotina nomeada, mensal ou após pausa longa:
 
 1. **Lacunas do perfil:** ler posts/Insights da conta e apontar buracos com número (dias sem postar, formato ausente, slot que some em silêncio), nunca impressão solta.
 2. **Radar do nicho:** pesquisar perfis de perfumaria comparáveis, registrar posicionamento e o que adaptar sem copiar (comando 07); comentário em perfil alheio continua manual, pela lista pronta.
@@ -139,3 +139,6 @@ Método reescrito de carrossel público de designer (@eriky.designer, 16/12/2026
 4. **Bio e vitrine:** revisar bio, destaques e link contra a promessa da loja (4 links, WhatsApp, Bônus Social); mudança de bio só com aprovação do dono.
 
 Aceite: relatório com lacunas numeradas, 3 recomendações (§5) e nenhuma métrica inventada; sem chave, custo ou ferramenta nova — roda com o conector Instagram já ligado.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

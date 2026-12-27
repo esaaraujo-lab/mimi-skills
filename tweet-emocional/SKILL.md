@@ -1,6 +1,6 @@
 ---
 name: tweet-emocional
-description: Posts tweet emocionais da MAISON de MiMi — carrossel 1080x1350, fundo forte em rotação (branco, preto, azul-marinho, vermelho-sangue), uma frase por slide, série de 01 a 07/12.
+description: Posts tweet emocionais da MAISON de MiMi — carrossel, fundo forte em rotação (branco, preto, azul-marinho, vermelho-sangue), uma frase por slide, série de 01 a 07/12.
 ---
 
 # Tweet Emocional — MAISON de MiMi
@@ -28,3 +28,6 @@ Ver skill `tweet`, §5 (o que reprova no QC para o Tweet). Nunca escrever as fra
 ## Relacionadas
 
 `tweet` (Tipo 2, dono do conteúdo) · `tweet-fundo-fixo` (rotação de fundos) · `qc`
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

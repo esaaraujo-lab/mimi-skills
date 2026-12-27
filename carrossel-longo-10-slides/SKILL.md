@@ -27,9 +27,9 @@ Carrossel 1080x1350, 10 slides, que alterna foto do produto e card de texto numa
 
 ## Exemplos no perfil (não inventar outros)
 
-- L'Eau d'Issey (bc-176), 30/11/2026: "5 FASES DE UMA SEGUNDA", 25ml R$75, última unidade — https://www.instagram.com/p/DgYOo1dDNIP/
-- Burberry Her (bc-246), 30/11/2026: "Fresco de dia ou quente de noite?", 25ml R$75, última unidade — https://www.instagram.com/p/DgWLqYSjlIR/
-- Royal Blend Nero, 03/12/2026: lançamento, R$380 · 100ml Extrait, fixação até 12h — https://www.instagram.com/p/DgfBWOUjCZf/
+- L'Eau d'Issey (bc-176), 30/11/2026: "5 FASES DE UMA SEGUNDA", 25ml R$75, última unidade
+- Burberry Her (bc-246), 30/11/2026: "Fresco de dia ou quente de noite?", 25ml R$75, última unidade
+- Royal Blend Nero, 03/12/2026: lançamento, R$380 · 100ml Extrait, fixação até 12h
 
 ## Quando usar
 
@@ -65,3 +65,6 @@ Lattafa Khamrah Dukhan (100ml, R$375, em estoque — conferir catálogo) em pir�
 
 ### Aceite
 10 slides com arco fechado, slide 8 conferido no dia, legenda gancho+narrativa+4 links, QC 0 falhas, aprovação do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

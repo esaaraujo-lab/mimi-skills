@@ -60,7 +60,7 @@ Achados confirmados, com fonte. Adaptados às regras da MiMi (Regras 0–4; nunc
 - **Luxo acessível (designer por menos de US$20–50) e desafios com presente-surpresa.** Fonte: Virlo. Como aplicar: o gancho "luxo acessível" cabe como desejo/espera ("vale a espera") — mas **sem preço em lugar nenhum** no tipo sem estoque, e só com produtos e preços reais do catálogo fabiana.eu.org nos demais. Não importar valores em dólar nem produtos fora do catálogo.
 - **Formato viral "barato que imita luxo" (tryvolume, 30/11/2026, até 32x as views): mostrar o frasco barato com preço + o luxo que ele lembra com preço.** Como aplicar: **só com preços reais do catálogo, em reais**, e só comparando com o que o produto realmente lembra — nunca inventar o "luxo" nem o preço dele. **NÃO se aplica ao tipo sem estoque** (ele depende de mostrar preço) nem ao GTA (a noite é luxo, não comparação de preço).
 - **Descoberta árabe.** Fonte: Virlo. Como aplicar: nos conselhos, destacar perfumes árabes do catálogo quando o conselho for sobre eles (ex.: fixação, ocasião noturna), sempre com dados verificados.
-- **Formato que funciona esta semana: listicle árabe de 13 slides (23/11, @thaisgiraldelli) — frasco sobre pedestal de pedra, fundo bege (bege só no padrão J'adore).** Valida o padrão J'adore e o ensaio com pedestal. Como aplicar: a estrutura do v5 já é essa; não mudar o padrão visual por causa da tendência.
+- **Formato que funciona esta semana: listicle árabe de 13 slides (23/11, ) — frasco sobre pedestal de pedra, fundo bege (bege só no padrão J'adore).** Valida o padrão J'adore e o ensaio com pedestal. Como aplicar: a estrutura do v5 já é essa; não mudar o padrão visual por causa da tendência.
 - **Formato "wear these perfumes if you wanna smell like >" (29/11, 20 slides: Smells like / Vibe / When to wear).** Como aplicar: adaptar a estrutura (cheiro / vibe / quando usar) usando só perfumes do catálogo MiMi com notas verificadas — um slide por perfume, no padrão J'adore.
 - **Formatos de Reel que viralizaram em 2026 (Aubrium, 3/11/2026, 700+ reels):** Best perfume picks (140+ criadores, 10x seguidores), Collection tours (100+, 15x — o que mais viajou), Affordable perfumes and dupes (96, 13x), Luxury perfumes (85, 11x), How to apply perfume (68, 14x), Men's cologne picks, Fragrance layering, Fragrance notes explained (37, 12x), Perfume ratings and rankings (26, 13x), Unboxings (22, 14x). Como aplicar: os que mais cabem na MiMi são Collection tour (mostrar a coleção da loja, com os perfumes reais), How to apply (como aplicar para durar mais — sem prometer duração absoluta), Fragrance notes explained (explicar as notas de um perfume do catálogo — cada mito/verdade pode virar a explicação de uma nota), Unboxing (pedido sendo aberto/embalado) e Best picks (uma seleção curta, só com produtos do catálogo e preços reais). O filme GTA já é, na prática, um "collection tour" cinematográfico.
 - **Perfume Flame Transition — viral em 30/11/2026: spray + isqueiro com flash → terno preto, 10s, 9:16.** Fonte: yetechnical, 30/11/2026. **NÃO replicar com fogo/isqueiro de verdade.** Adaptação registrada: só a transição com efeito de flash (corte + clarão no editor), sem chama, sem isqueiro, por segurança. No GTA, a virada de cena pode ser um flash para o terno preto / a cena seguinte. Se o dono não aprovar nem o efeito, não usar.
@@ -84,7 +84,7 @@ O CTA "comenta PERFUME" é o que viraliza no formato "wear these perfumes if you
 | T1 | Stories Tweet Tipo 1 | 720x1280, bolinha com a foto real do perfume, borda dourada #CBAD51, frase serifada azul-marinho #102030, notas + preço |
 | T2 | Tweet Tipo 2 (emocional) | Carrossel 1080x1350, bolinha com a foto da Fabiana + @maison.demimi, frase à esquerda, 1 frase por slide |
 | RN | Reels narrados | Vídeo 9:16, 15–30 s, narração da Fabiana em beats |
-| MV | Mitos e verdades | Mentiras: carrossel 1080x1350; Verdades: stories 1080x1920; sistema azul forte escuro #1A2E5A/dourado/bege-secundária (60-30-10), alternando |
+| MV | Mitos e verdades | Mentiras: carrossel; Verdades: stories 1080x1920; sistema azul forte escuro #1A2E5A/dourado/bege-secundária (60-30-10), alternando |
 | CM | Conselhos da Moça dos Perfumes | Carrossel 1080x1350, foto da Fabiana, voz dela em 1ª pessoa |
 
 ---
@@ -99,7 +99,7 @@ Pesquisa feita em 01/12/2026. Números são os das fontes na data indicada; cont
 |---|---|---|---|---|
 | 1 | CatchySmells / itmaaz — "Golden guy gifted me gold" (desafio na loja, Índia) | Vídeo único (alegado, 1 fonte — confiança média) | **554M views** ("Challenge Accepted": 321M) | Virlo, https://virlo.ai/agents/parfime-english-a746e6 |
 | 2 | Sol de Janeiro Cheirosa 62 — "qual número é você?" | Soma de hashtag/campanha até 2023 | **850M views** (1B na #soldejaneiro) | Wikipedia / FastCompany 2024, https://en.wikipedia.org/wiki/Sol_de_Janeiro |
-| 3 | Baccarat Rouge 540 — "the perfume that makes you smell rich" | Soma de hashtag em 2023 | **~600M views** | @scentatlasapp / perfumelead.com |
+| 3 | Baccarat Rouge 540 — "the perfume that makes you smell rich" | Soma de hashtag em 2023 | **~600M views** | / perfumelead.com |
 | 4 | Phlur Missing Person — "cheira a alguém que você ama e sente falta" (Rachel Rigler → Mikayla Nogueira, 14,3M seguidores) | Vídeo único | **8,6M views** — esgotou em 5h, lista de espera de 200 mil | Syncly citando Dazed 2022, https://syncly.app/blog/audio-vs-visual-social-listening |
 | 5 | Perfume flame transition — spray + isqueiro + troca de look (nov/2026) | Reel único | **4,9M curtidas em 10 dias** (#firetransition: 18M views) | MakeViral, https://www.makeviral.ai/templates/perfume-transition-ai-trend |
 | 6 | Al Rehab Choco Musk — "o perfume de chocolate do TikTok" | Vendas + conversa | **500 mil+ vendas/mês**; conversa 6→148 pessoas em 30 dias (+142, maior alta de qualquer perfume) | Accio nov/2026; Scendira 17/11/2026, https://www.scendira.com/blogs/news/perfumes-people-are-talking-about-november-2026 |
@@ -107,7 +107,7 @@ Pesquisa feita em 01/12/2026. Números são os das fontes na data indicada; cont
 | 8 | Jeremy Fragrance — "Top 10 Long Lasting Perfumes for Women" (09/12/2018) | Vídeo longo YouTube | **7,3M views** (11x a média do canal; 2,54M inscritos, 489,6M views totais) | TubeAI / vidIQ nov/2026, https://tubeai.app/youtube/channels/jeremyfragrance |
 | 9 | Collection tour — "i like my money liquid" | Formato (mediana) | **15x os seguidores**; caso extremo: 793,6 mil views com 3.936 seguidores (202x) | Aubrium 03/11/2026, 700+ reels, https://aubrium.com/blog/fragrance-reel-ideas |
 | 10 | Layering — "crie seu cheiro assinatura" | Momento (EUA, 21/10–09/11/2026) | **737,4 mil views, +632%**; maior post: 5,5M views, 209 mil likes | Convosight, https://www.convosight.com/tools/moments/us/2026-10-30/fragrance-layering-tips |
-| 11 | "Wear these perfumes if you wanna smell like >" — @hustlerani, 20 slides (29/11/2026) | Carrossel Instagram | **6,4 mil curtidas, 360 comentários** (400 mil seguidores) | https://www.instagram.com/p/DgVGqADjF7i/ |
+| 11 | "Wear these perfumes if you wanna smell like >" — , 20 slides (29/11/2026) | Carrossel Instagram | **6,4 mil curtidas, 360 comentários** (400 mil seguidores) | |
 | 12 | Momento "Arabian Perfume" no Brasil (16–30/11/2026) | Momento (Brasil, Chile, México) | **3,8M views, 157 criadores, +801%**; mercado de perfume árabe no Brasil cresceu 380% em 2024 | Convosight 25/11/2026, https://develop.convosight.com/tools/moments/latam/2026-11-25/arabian-perfume-2026 |
 
 ### A2. Os maiores virais de QUALQUER NICHO
@@ -121,14 +121,14 @@ Pesquisa feita em 01/12/2026. Números são os das fontes na data indicada; cont
 | 5 | MrBeast — "$456,000 Squid Game In Real Life!" (24/11/2021) | Vídeo longo YouTube | **969M views** (100M em ~3 dias) | YTGrowAI out/2026, https://www.ytgrowai.com/youtube-channel-stats/mrbeast |
 | 6 | Ashton Hall — morning routine (3:50 às 9:30, fev-mar/2025) | Vídeo único | **98,4M views no TikTok, 674,5M no X, 1,26B impressões**; buscas por Saratoga Water +1.379% | FastCompany 24/03/2025, https://www.fastcompany.com/91304584/saratoga-spring-water-caught-up-in-viral-tiktok-morning-routine-ashton-hall |
 | 7 | Messi levantando a Copa (18/12/2022) | Carrossel Instagram (10 fotos) | **75,47M curtidas** (Guinness 24/03/2023) — post mais curtido da história; 10M curtidas em 39 min, 50M em 24h | Guinness, https://www.guinnessworldrecords.com/world-records |
-| 8 | @world_record_egg — foto de um ovo (04/01/2019) | Foto Instagram | **55,7M curtidas** — bateu Kylie Jenner em 10 dias com um pedido explícito | Guinness / myviralstudio.com |
+| 8 | — foto de um ovo (04/01/2019) | Foto Instagram | **55,7M curtidas** — bateu Kylie Jenner em 10 dias com um pedido explícito | Guinness / myviralstudio.com |
 | 9 | GRWM / morning routine (formato, não um vídeo) | Soma de hashtags | **#grwm 83,5B views; #morningroutine 27,6B; #getreadywithme 26,4B** | TikTok UK abr/2023; nssmag 2026 |
 | 10 | Baby Shark Dance — Pinkfong (17/06/2016) | Vídeo único YouTube | **16,6B views** (Guinness 04/02/2026) — vídeo mais visto do YouTube | Guinness, https://www.guinnessworldrecords.com/world-records/95003-most-viewed-video-online |
-| 11 | Antes/depois — @florinda6118 (23/10/2026) | Vídeo único TikTok | **46M views, 6,6M curtidas, 264 mil compartilhamentos** (123x a média da conta); hooks de antes/depois: mediana 11x | Virlo / Volume, https://virlo.ai/tiktok-ideas/beauty/before-and-after |
-| 12 | Storytime com cliffhanger — @justkhandee (out/2026) | Vídeo único TikTok | **16,5M views, 17,1% de engajamento, com só 61,6 mil seguidores (268x)**; abertura em cliffhanger: 33,5% de chance de viralizar | FYPNow, https://fypnow.com/blog/storytelling-tiktok-trends |
-| 13 | "Tudo em 1 minuto" — @devin.the.one, "3 years of Therapy in 1 minute" | Reel Instagram | **31,9M views**; tutoriais têm a maior taxa de salvamento entre os formatos | https://www.instagram.com/reel/DRy0S7jiNwk/ |
+| 11 | Antes/depois — (23/10/2026) | Vídeo único TikTok | **46M views, 6,6M curtidas, 264 mil compartilhamentos** (123x a média da conta); hooks de antes/depois: mediana 11x | Virlo / Volume, https://virlo.ai/tiktok-ideas/beauty/before-and-after |
+| 12 | Storytime com cliffhanger — (out/2026) | Vídeo único TikTok | **16,5M views, 17,1% de engajamento, com só 61,6 mil seguidores (268x)**; abertura em cliffhanger: 33,5% de chance de viralizar | FYPNow, https://fypnow.com/blog/storytelling-tiktok-trends |
+| 13 | "Tudo em 1 minuto" — , "3 years of Therapy in 1 minute" | Reel Instagram | **31,9M views**; tutoriais têm a maior taxa de salvamento entre os formatos | |
 | 14 | "What's in my bag" (Reels, nov/2026) | Formato (mediana) | **1,2M views com uma conta de só 3 mil seguidores** (mediana 15x os seguidores) | Aubrium, https://aubrium.com/blog/bags-and-accessories-reel-ideas |
-| 15 | Expectativa vs realidade — @Cofoundrclub (nov/2026) | Vídeo único | **24,7M views**; formato em maior ascensão na comédia relacionável | Virlo, https://virlo.ai/agents/relatable-comedy-5esvw5 |
+| 15 | Expectativa vs realidade — (nov/2026) | Vídeo único | **24,7M views**; formato em maior ascensão na comédia relacionável | Virlo, https://virlo.ai/agents/relatable-comedy-5esvw5 |
 | 16 | Unboxing ASMR — skincare (Blossom, nov/2026) | Vídeo único | **11,5M views (~70x a média da conta)**; unboxing com ASMR rende ~4x mais que sem som | Blossom, https://www.blossai.com/blog/unboxing-video-format |
 | 17 | POV — top da semana (30/11–06/12/2026) | Vídeo único TikTok | **53,3M views**; hooks POV: mediana 11x as views usuais | Postdom, https://postdom.com/blog/tiktok-trends |
 | 18 | Trey Bryant — "How To Make Your Cologne Last Longer" | Vídeo longo YouTube | **4,2M views** (maior do tema "long lasting cologne") | TrendReport 26/11/2026, https://trendreport.com/topic/long-lasting-cologne/ |
@@ -206,7 +206,7 @@ Cada regra tem: **o mecanismo** (o que fez viralizar), **por que funciona** e **
 ### REGRA 5 — Transição impossível no 1º segundo (origem: Zach King, 2,2B views + perfume flame transition, 4,9M curtidas em 10 dias)
 
 **Mecanismo:** o impossível no 1º segundo + a revelação no fim — o cérebro não aceita o que vê e fica até entender ("como ele fez isso?"). No perfume: o spray esconde o corte e a pessoa reaparece de look novo. **Por que funciona:** loop perfeito, re-assistir para entender o truque, compartilhar com "viu isso?".
-**⚠️ SEGURANÇA — NUNCA copiar o fogo real:** perfume é álcool; borrifar perto de chama queima. A adaptação MiMi usa SÓ o flash de luz / a névoa do spray escondendo o corte, ou a versão em IA (template do @ramod1n.g / Google Flow). Sem isqueiro, sem chama, sem risco. (Já registrado na skill `mimi-criativos` e no PLANO-POSTAGEM.)
+**⚠️ SEGURANÇA — NUNCA copiar o fogo real:** perfume é álcool; borrifar perto de chama queima. A adaptação MiMi usa SÓ o flash de luz / a névoa do spray escondendo o corte, ou a versão em IA (template do / Google Flow). Sem isqueiro, sem chama, sem risco. (Já registrado na skill `mimi-criativos` e no PLANO-POSTAGEM.)
 **Adaptação MiMi:** "borrifa → névoa → look novo" — a Fabiana borrifa o perfume na lente, a névoa cobre a tela, e ela reaparece arrumada para a noite (ou o frasco "troca" de lugar/cor num corte).
 
 | Formato | Como fica na MiMi | Perfume do catálogo | O que muda / precisa de novo |
@@ -264,7 +264,7 @@ Cada regra tem: **o mecanismo** (o que fez viralizar), **por que funciona** e **
 | MV | Verdade: "No calor, a regra é perfume leve e menos borrifadas" (verdade candidata C8.2) — rotina de verão | J'adore (bc-007, R$70, em estoque) | Stories 1080x1920 |
 | CM | "Conselho da Moça dos Perfumes: minha rotina tem 4 passos. O último é o perfume — porque o dia só começa depois do primeiro spray." | Royal Blend Nero (R$380, 100ml, em estoque) | 1080x1350, foto da Fabiana |
 
-### REGRA 9 — Lista com superlativo na capa (origem: Jeremy Fragrance "Top 10", 7,3M views; "mais elogiado"; @hustlerani 20 slides, 6,4 mil curtidas)
+### REGRA 9 — Lista com superlativo na capa (origem: Jeremy Fragrance "Top 10", 7,3M views; "mais elogiado"; 20 slides, 6,4 mil curtidas)
 
 **Mecanismo:** capa com superlativo + 1 perfume por slide + nota/ocasião + CTA. **Por que funciona:** é lista salvável (a pessoa guarda para comprar depois); cada slide é uma mini-decisão; o superlativo cria curiosidade ("será que o meu está aí?"); e o ranqueamento gera comentário por discordância ("como você colocou X abaixo de Y?"). É o formato nº 1 em carrossel, YouTube longo e Pinterest — e o que mais gera **save**, o sinal mais forte para o algoritmo.
 **Adaptação MiMi:** "OS 5 PERFUMES QUE MAIS..." — com superlativos verdadeiros do catálogo (fixação em horas, ocasião, família). Nunca inventar o superlativo: "mais elogiado" só se houver prova (comentários/elogios reais); "mais duradouro" só com a fixação do catálogo.
@@ -446,3 +446,6 @@ Estes mecanismos também viralizaram (números na Parte A) e viram posts com 1 a
 **Erros registrados a evitar:** postar produto do breakout que não está no catálogo (Choco Musk/Bianco Latte/Bois Imperial da nota da semana); importar preço em dólar; copiar vídeo/frasco alheio; número viral sem fonte/data/confiança (Parte F).
 
 **Aceite/QC:** checklist da Parte F inteiro, mecanismo nomeado, dado de catálogo conferido no dia, aprovação do dono antes de produzir/postar.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

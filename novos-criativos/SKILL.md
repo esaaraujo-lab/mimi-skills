@@ -43,7 +43,7 @@ Carrossel 1080x1350, 4 slides. Capa: "Você passa perfume errado". Slide 2: pont
 Reel 9:16, 720x1280, até 30s, ou story em 3 quadros. Abrir a caixa do lote, mostrar os frascos chegando, contar quantas unidades, Fabiana em 1ª pessoa ("chegou reposição do..."). Sem tremor/balanço (Regra nº 4). Só lotes reais, com foto/vídeo real da chegada.
 
 ## Formato 7 — Perfume da cliente (depoimento)
-Story 720x1280 ou carrossel 1080x1350, 3 slides. Slide 1: print da conversa da cliente (com autorização, sem expor número/nome completo). Slide 2: o perfume que ela levou + 1 frase do porquê funcionou. Slide 3: Fabiana em 1ª pessoa agradecendo + CTA WhatsApp. Prova social real — nunca inventar depoimento.
+Story 720x1280 ou carrossel, 3 slides. Slide 1: print da conversa da cliente (com autorização, sem expor número/nome completo). Slide 2: o perfume que ela levou + 1 frase do porquê funcionou. Slide 3: Fabiana em 1ª pessoa agradecendo + CTA WhatsApp. Prova social real — nunca inventar depoimento.
 
 ## Formato 8 — Enquete do dia: você escolhe o próximo
 Story 720x1280 com enquete nativa. Dois perfumes, a audiência vota; o vencedor vira o post do dia seguinte (carrossel v5 ou story). Registra o resultado no POSTADOS para não repetir o perdedor na mesma semana. Não usa API (enquete só no app) — montar o card e o dono posta pelo celular, ou vai pelo navegador.
@@ -99,3 +99,6 @@ Transformar a fonte em 5 conceitos derivados distintos — não resumo nem reesc
 **Erros a evitar:** resumir a fonte chamando de remix; história pessoal inventada; CTA "comenta X" herdado da fonte; contrarianismo inflamatório ou falso só pelo clique.
 
 **Aceite:** 5 lentes distintas (ou pulo justificado), cada uma publicável sem sobrepor a outra, dados conferidos, fontes declaradas.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

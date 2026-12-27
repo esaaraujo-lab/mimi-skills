@@ -23,7 +23,7 @@ Geração de imagens com Python (Pillow + ffmpeg) **a partir da foto real do pro
 
 1. **Foto-modelo:** a foto real do produto, enviada pelo dono e aprovada no QC. Sem foto-modelo, parar e avisar — nunca gerar sem ela (Regra nº 0).
 2. **Consultar:** `catalogo-perfumes` (dados reais — notas, preço, ml, estoque) + `postados` (não repetir) + `sistema-cores-60-30-10` (paleta da peça).
-3. **Montar com Pillow:** abrir a foto, compor (fundo estendido, quadro, faixa, bloco de texto), desenhar o texto com as fontes certas (Serifada Bold corpo, Poppins Bold gancho/preço/CTA), exportar no formato do tipo (carrossel 1080x1350, story 720x1280 ou 1080x1920, tweet 1080x1350).
+3. **Montar com Pillow:** abrir a foto, compor (fundo estendido, quadro, faixa, bloco de texto), desenhar o texto com as fontes certas (Serifada Bold corpo, Poppins Bold gancho/preço/CTA), exportar no formato do tipo (carrossel, story 720x1280 ou 1080x1920, tweet 1080x1350).
 4. **QC:** rodar `qc_check.py` até 0 falhas (com `--fix` só para metadados). **O olho do dono é o QC final** — verificação por quadro nunca prova sucesso sozinha.
 5. **Registrar** em `POSTADOS.json` + `.md` depois de postar/agendar.
 
@@ -71,3 +71,6 @@ Bom dia J'adore (`qc/gerados/bom-dia-01-12-jadore/`): capa foto real + "Bom dia!
 
 ### Aceite
 Script reproduz a peça do zero, QC 0 falhas, texto legível no celular, metadados MiMi, registro no POSTADOS após postar. IA só quando Python não basta e o dono pede (`imagem-ia`).
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

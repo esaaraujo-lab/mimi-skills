@@ -77,3 +77,6 @@ Base: `blender-3d` §7 (luz de produto 3-point) + `blender-workflow-recipes` §8
 **Erros registrados a evitar:** mockup apresentado como foto do produto; bege do J'adore virando base de toda peça (fora dele, azul 60-30-10); texto no render; proporção do frasco de estudo errada ensinando luz errada; turntable com vai-e-vem/balanço; preço de esgotado ou grife designer na peça composta.
 
 **Critério de aceite/QC:** cena coerente em luz/sombra, foto real integrada sem colagem, dados do catálogo, metadados MiMi e `qc_check.py` 0 falhas. Mockup bonito sem foto real é estudo interno, não post.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

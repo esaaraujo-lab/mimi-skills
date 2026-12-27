@@ -42,9 +42,9 @@
 ### 2 — Tipos de postagem (o roll; 1–47)
 
 **Carrossel por perfume**
-- **1 · carrossel-perfume-v5** — `custom-skills/carrossel-perfume-v5/SKILL.md` — carrossel 1080x1350, 4 slides (capa/notas/detalhe/causa), padrão J'adore, da foto real. Usar: carrossel de feed de um perfume.
+- **1 · carrossel-perfume-v5** — `custom-skills/carrossel-perfume-v5/SKILL.md` — carrossel, 4 slides (capa/notas/detalhe/causa), padrão J'adore, da foto real. Usar: carrossel de feed de um perfume.
 - **8 · carrossel-sem-estoque** — `custom-skills/carrossel-sem-estoque/SKILL.md` — carrossel de perfume sem estoque, sem preço em lugar nenhum, CTA de aviso no WhatsApp. Usar: perfume sem estoque, objetivo aviso de volta.
-- **39 · carrossel-longo-10-slides** — `custom-skills/carrossel-longo-10-slides/SKILL.md` — carrossel narrativo 10 slides (foto ↔ texto, fases ou pirâmide). Usar: lançamento, perfume com história ou ticket alto.
+- **39 · carrossel-longo-10-slides** — `custom-skills/carrossel-longo-10-slides/SKILL.md` — carrossel 10 slides (foto ↔ texto, fases ou pirâmide). Usar: lançamento, perfume com história ou ticket alto.
 - **19 · carrossel-5-formatos** — `custom-skills/carrossel-5-formatos/SKILL.md` — 5 formatos de retenção de deslize, um por carrossel. Usar: carrossel novo que precisa segurar o deslize até o fim.
 - **15 · carrossel-edits-tecnicas** — `custom-skills/carrossel-edits-tecnicas/SKILL.md` — 4 técnicas do tutorial Edits de Olga Lehner (Poppins, bloco amarelo #FFF3C6, estrelas). Usar: quando um v5 precisa dessas técnicas.
 - **14 · carrossel-fura-bolha** — `custom-skills/carrossel-fura-bolha/SKILL.md` — 7 passos para furar a bolha (gancho, recaptura, CTA). Usar: revisar capa, slide 2 e fechamento antes de aprovar.
@@ -54,8 +54,8 @@
 **Séries da Moça dos Perfumes — VERDADES, MITOS e MENTIRAS são três séries distintas (o dono, 05/12/2026)**
 - **2 · mitos-verdades — VERDADES** — `custom-skills/mitos-verdades/SKILL.md` — série "5 verdades" (stories 1080x1920 + carrossel/tweet), reescrita 05/12, slot 06/12 13:20. Usar: série educativa de verdades.
 - **2 · mitos-verdades — MITOS** — `custom-skills/mitos-verdades/SKILL.md` — série própria de mitos, A CRIAR (candidatos: layering C5.6, validade C6.6 — aguardam aprovação do dono; sem material ainda, nada inventado). Usar: quando o dono aprovar os mitos.
-- **2 · mitos-verdades — MENTIRAS** — `custom-skills/mitos-verdades/SKILL.md` — série "5 mentiras" (carrossel 1080x1350, versões `-novo` validadas 05/12, estilo claro/escuro alternado), slot 08/12 15:20. Usar: série educativa de mentiras.
-- **42 · carrossel verdade+mentira quinzenal** — `custom-skills/carrossel-verdade-mentira/SKILL.md` (tipo 42) — semana sim, semana não, UM só carrossel mesclando 3 verdades + 3 mentiras, banco dos 10 ganchos mais viralizados, sem repetir o já feito (o dono, 05/12/2026 21:54). Usar: a cada 2 semanas, ao lado das séries separadas (não no lugar delas). 1ª edição proposta, aguardando aprovação.
+- **2 · mitos-verdades — MENTIRAS** — `custom-skills/mitos-verdades/SKILL.md` — série "5 mentiras" (carrossel, versões `-novo` validadas 05/12, estilo claro/escuro alternado), slot 08/12 15:20. Usar: série educativa de mentiras.
+- **42 · carrossel verdade+mentira quinzenal** — `custom-skills/carrossel-verdade-mentira/SKILL.md` (tipo 42) — semana sim, semana não, UM só carrossel 3 verdades + 3 mentiras, banco dos 10 ganchos mais viralizados, sem repetir o já feito (o dono, 05/12/2026 21:54). Usar: a cada 2 semanas, ao lado das séries separadas (não no lugar delas). 1ª edição proposta, aguardando aprovação.
 - **3 · carrossel-conselhos** — `custom-skills/carrossel-conselhos/SKILL.md` — Conselhos (nada) Tóxicos (carrossel 4:5), a partir de ensaio-fotos. Usar: quando o dono envia ensaio-fotos + lista de conselhos. Série nova bloqueada: faltam 2 fotos da Fabiana (slides 6 e 9).
 - **10 · curiosidades-perfumes** — `custom-skills/curiosidades-perfumes/SKILL.md` — banco de 48 afirmações com fonte (C1.1–C8.5), 8 temas, 3 versões cada. Usar: conteúdo educativo; fonte dos C-codes das séries.
 
@@ -65,7 +65,7 @@
 - **38 · series-tematicas — Série de um perfume só** — `custom-skills/series-tematicas/SKILL.md` — Gossip Man No. 321: pergunta-gancho + fotos + "o que ele causa" + notas. Usar: série de um perfume só. Atenção: Gossip Man ESGOTADO — card de preço não vai ao ar.
 
 **Tweet e stories**
-- **9 · tweet** — `custom-skills/tweet/SKILL.md` — skill unificada: Tipo 1 stories 720x1280 (vende) + Tipo 2 carrossel 1080x1350 (acolhe). Usar: qualquer post tweet.
+- **9 · tweet** — `custom-skills/tweet/SKILL.md` — skill unificada: Tipo 1 stories 720x1280 (vende) + Tipo 2 carrossel (acolhe). Usar: qualquer post tweet.
 - **9 · tweet-fundo-fixo** — `custom-skills/tweet-fundo-fixo/SKILL.md` — casa única do layout Tweet (fundo fixo, bolinha 165 px, rotação de fundos fortes). Usar: montar qualquer card Tweet (não é tipo separado — é o layout do tipo 9).
 - **4 · tweet-emocional** — `custom-skills/tweet-emocional/SKILL.md` — ponteiro para `tweet` Tipo 2. Usar: redireciona.
 - **5 · stories-tweet** — `custom-skills/stories-tweet/SKILL.md` — ponteiro para `tweet` Tipo 1. Usar: redireciona.
@@ -174,7 +174,7 @@ Vista física por projeto em `~/workspace/skills-por-projeto/{mimi,reborn,transv
 
 ## Prioridade de uso validada por audiência (24/12/2026)
 
-Ordem de escolha de formato pelo desempenho real do @maison.demimi (detalhe, amostra e limites em `INDICE-SISTEMA.md` §Prioridade validada): 1 Passos/reel educativo Fabiana, validado forte; 2 reel de produto com história/humor/noite, validado; 3 conselhos/curiosidades carrossel, validado; 4 boa noite POV, validado; 5 carrossel de produto padrão QC v5/bom dia, validado moderado; 6 Tweet Tipo 2, validado base; 7 Verdade + Mentira, validado inicial; 8 stories, retenção da base; 9 não testados em fila de teste declarada. Nada apagado, grade e crons intactos.
+Ordem de escolha de formato pelo desempenho real do @maison.demimi (detalhe, amostra e limites em `INDICE-SISTEMA.md` §Prioridade validada): 1 Passos/reel Fabiana, validado forte; 2 reel de produto com história/humor/noite, validado; 3 conselhos/curiosidades carrossel, validado; 4 boa noite POV, validado; 5 carrossel de produto padrão QC v5/bom dia, validado moderado; 6 Tweet Tipo 2, validado base; 7 Verdade + Mentira, validado inicial; 8 stories, retenção da base; 9 não testados em fila de teste declarada. Nada apagado, grade e crons intactos.
 
 ## Proporção 70-20-10 da grade (27/12/2026)
 
@@ -196,7 +196,7 @@ Não confundir com o 60-30-10 de cores.
 - Teste 100 personas metade/atual/dobro: `ofertas-promocoes`.
 - Bloodshot: `bloodshot-mimi` (foto real integrada, nunca frasco 3D).
 - Melhor imagem do produto (internet × catálogo, fonte/licença, QC das
-  duas): `melhor-imagem-produto`.
+ duas): `melhor-imagem-produto`.
 
 ---
 Ramo assinatura: `assinatura-mimi` governa copyright/metadados @maison.demimi.

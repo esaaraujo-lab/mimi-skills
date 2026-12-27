@@ -103,3 +103,6 @@ Coco Mademoiselle (25ml, esgotado — conferir catálogo; topo laranja/mandarina
 
 ### Aceite
 Esgotado reconfirmado, varredura de preço zerada, CTA de aviso único, QC/metadados ok, aprovação com data.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

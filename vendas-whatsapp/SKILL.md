@@ -174,48 +174,51 @@ Manter 1 resposta curta por pergunta (1–3 frases) + versão curta para o chat.
 
 **Aceite/QC:** toda afirmação de preço/estoque/fixação rastreável ao catálogo do dia; mensagem 1–3 linhas na voz da Fabiana; nenhum "comenta X"; reclamação/reembolso/fora-do-FAQ → humano.
 
-## Follow-up da pele (método @alicercedosnegocios, adaptado 25/12/2026)
+## Follow-up da pele
 
-Referência: reel DhTVC25hu61, parte 1 da série de abrir uma
+Referência: reel, parte 1 da série de abrir uma
 perfumaria. O que entra adaptado, sem copiar texto:
 
 - Perfume não se decide na hora do teste: o cheiro de verdade
-  aparece na pele horas depois. Quem testou e não levou é
-  conversa aberta, não conversa perdida.
+ aparece na pele horas depois. Quem testou e não levou é
+ conversa aberta, não conversa perdida.
 - Ficha mínima da cliente no ato: nome, perfume testado,
-  gosto declarado e dia do teste. Sem ficha não há follow-up
-  nomeado, só chute.
+ gosto declarado e dia do teste. Sem ficha não há follow-up
+ nomeado, só chute.
 - Retomada nomeada 2–3 dias depois, na voz da Fabiana,
-  perguntando como o perfume ficou na pele no fim do dia e
-  oferecendo separar um se ela gostou, com preço/estoque
-  conferidos no catálogo no dia da mensagem. Uma retomada,
-  sem insistir após o segundo "não" (regras acima).
+ perguntando como o perfume ficou na pele no fim do dia e
+ oferecendo separar um se ela gostou, com preço/estoque
+ conferidos no catálogo no dia da mensagem. Uma retomada,
+ sem insistir após o segundo "não" (regras acima).
 - Memória fora da cabeça da cliente: nome do perfume, preço
-  e WhatsApp sempre escritos junto da peça/conversa, nunca
-  depender de ela lembrar.
+ e WhatsApp sempre escritos junto da peça/conversa, nunca
+ depender de ela lembrar.
 - Amostra de 2ml da fonte NÃO entra como operação: a MiMi
-  não vende decant e amostra grátis é decisão do dono,
-  registrada aqui como proposta pendente, nunca prometida à
-  cliente sem a palavra dele.
+ não vende decant e amostra grátis é decisão do dono,
+ registrada aqui como proposta pendente, nunca prometida à
+ cliente sem a palavra dele.
 
-## Trocas de frase no pós-venda (método @leticiadasvendas, adaptado 25/12/2026)
+## Trocas de frase no pós-venda
 
-Referência: carrossel DhQrt3sCVLh, 8 slides caderno manuscrito
+Referência: carrossel, 8 slides caderno manuscrito
 "não fale / fale". Método adaptado à MiMi, sem copiar texto:
 
 - Pergunta de uso, não de problema: em vez de conferir se
-  "deu certo", perguntar se já usou e como ficou na pele —
-  abre conversa e alimenta o follow-up da pele acima.
+ "deu certo", perguntar se já usou e como ficou na pele —
+ abre conversa e alimenta o follow-up da pele acima.
 - Reativação nomeada e afetuosa, nunca cobrança de sumiço:
-  nome da cliente + saudade da conversa, sem culpa.
+ nome da cliente + saudade da conversa, sem culpa.
 - Indicação guiada: em vez de pedir "alguém", perguntar quem
-  mais gostaria daquele cheiro — conecta com o Bônus Social
-  real da loja, sem inventar condição especial.
+ mais gostaria daquele cheiro — conecta com o Bônus Social
+ real da loja, sem inventar condição especial.
 - Próximo contato com data combinada, nunca "depois eu chamo":
-  dia certo registrado na ficha da cliente.
+ dia certo registrado na ficha da cliente.
 - Suporte pelo uso, não pelo defeito: dúvida de aplicação,
-  fixação ou ocasião chama aqui; problema/reclamação vai
-  para humano pelas regras acima.
+ fixação ou ocasião chama aqui; problema/reclamação vai
+ para humano pelas regras acima.
 - Cliente que volta é reconhecida pelo nome e pelo gosto
-  registrado, não por desconto inventado: preço e estoque
-  sempre do catálogo do dia.
+ registrado, não por desconto inventado: preço e estoque
+ sempre do catálogo do dia.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

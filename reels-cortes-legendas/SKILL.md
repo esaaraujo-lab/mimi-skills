@@ -134,7 +134,10 @@ Fonte 06 da imagem: `AgriciDaniel/claude-shorts` (MIT) — mesma fonte já adapt
 - Legenda palavra-a-palavra: estilos Bold/Clean aproveitáveis; **Bounce descartado (viola Regra 4)**.
 - Da fonte 03 (`kajisho5/ffmpeg-skill`, MIT): legenda depois do crop, safe zone da UI do Reels (base/direita), verificar saída com números + folha de contato antes de entregar. Detalhe em `edicao-video`.
 
-## Pastas e plano antes do corte (reel @descomplicandosites, 14/12/2026)
+## Pastas e plano antes do corte
 Projeto nasce com `bruto/ audio/ imagens-broll/ projeto/ final/`;
 transcrição completa antes de qualquer corte e plano de edição em
 texto aprovado antes de renderizar. Detalhe em `edicao-video`.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -154,3 +154,6 @@ Blender 5.2 LTS ou mais novo (verificado em 5.3). Duas formas:
 **Erros registrados a evitar:** frasco 3D apresentado como produto (Regra nº 0); foto colada sobre render sem sombra/reflexo (Regra nº 2); script baixado de fora do repo auditado; tutoriais antigos de API 4.x quebrando na 5.x; MP4 direto perdendo tudo num crash; QA do Blender tratado como se fosse o QC da marca.
 
 **Critério de aceite/QC:** arquivos existem e têm tamanho > 0, QA geométrico limpo, render olhado em contact sheet e peça final aprovada no QC com metadados MiMi. Sem foto real integrada, não há peça — há estudo.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

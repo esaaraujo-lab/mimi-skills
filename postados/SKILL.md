@@ -55,3 +55,6 @@ Regras nº 0–4 (imagem modelo, padrão J'adore, nunca colagem, metadados da Mi
 **Erros registrados a evitar:** criar sem consultar; registrar "depois" e esquecer (banco desatualizado = repetição garantida, como o log de fundos que ficou para trás); agendar slot E deixar marcador de aprovação — o cron posta duplicado (Narciso Pink, 12/12); tratar grade/plano como se já fosse postado, ou postado como se fosse só plano.
 
 **Critério de aceite/QC:** peça nova só avança com a consulta feita e sem colisão (ou com exceção aprovada e anotada); post só está "fechado" com o registro no banco no dia. Sem registro, a próxima peça nasce cega.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

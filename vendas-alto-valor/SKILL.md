@@ -33,7 +33,6 @@ Esta skill junta 4 posts que o dono mandou + a ciência por trás deles, adaptad
 
 ### 3.1 Fonte 1 — A mensagem atrai o público (Maria Clara Pelagio)
 
-**Post:** carrossel de 10 slides, @mariaclarapelagio, 30/11/2026 — https://www.instagram.com/p/DgYiNpyDyae/
 **Ideia central (paráfrase):** o tipo de gente que aparece nas notificações é resposta direta ao que você mostra. Cada mensagem atrai um público diferente.
 
 O mapa dela, em resumo:
@@ -119,7 +118,6 @@ ATRAIR (mensagem certa) → AQUECER (30 min antes) → INVESTIGAR (SPIN no DM)
 - Formatos: carrossel v5 (capa/notas/detalhe/causa), stories Tweet, reels narrado pela Fabiana.
 
 #### 3.3.2 Aquecer — Fonte 2: os 30 minutos antes de postar (Aline Venditti)
-**Post:** @alinevenditti, 30/11/2026 — https://www.instagram.com/p/DgXglpXkTfm/ — "O que fazer nos 30 minutos antes de postar?"
 **Ideia (paráfrase):** postar não é só clicar em publicar; os 30 minutos antes mudam o resultado.
 **O que a ciência diz:** não há dado público do algoritmo que prove cada passo. É conselho de practitioner, coerente com o básico do Instagram: interação prévia aumenta a chance de o post ser mostrado a quem já interage com você. Use como checklist, não como garantia.
 
@@ -130,7 +128,7 @@ ATRAIR (mensagem certa) → AQUECER (30 min antes) → INVESTIGAR (SPIN no DM)
 - **Min 21–25 — Horário:** confira os insights — horários de pico da @maison.demimi. Grade da MiMi (PLANO-POSTAGEM): carrossel 12h–15h e 18h–20h; reels 18h–21h; stories em 3 janelas.
 - **Min 26–30 — Revisão final:** o gancho faz parar? A legenda tem palavra que as pessoas pesquisam (ex.: perfume árabe, fixação, presente)? CTA claro? Reels: capa, área segura, legenda. Localização, texto alternativo, colaboração.
 - **Prompt de revisão por IA (adaptado da autora, com as regras da MiMi):**
-  > "Você é meu editor de Instagram da MAISON de MiMi. Faça uma revisão final do meu post antes de publicar. Legenda: [cole aqui]. Texto do carrossel ou roteiro: [cole aqui]. Formato: [reels / carrossel / post]. Objetivo: [alcance / conexão / vendas]. Regras: nunca inventar nota, família, ml, preço ou estoque — conferir no catálogo; perfume sem estoque vai sem preço; nunca usar nome de marca designer; nunca pedir 'comenta X que eu te mando o link'; a voz é da Moça dos Perfumes (Fabiana), em primeira pessoa. 1. Dê uma nota para o gancho e me dê 3 versões melhores. 2. Veja se a primeira linha da legenda faz clicar em 'mais'. 3. Sugira 3 a 5 palavras-chave. 4. Me dê um CTA claro. 5. Se for reels, confira capa, texto e legenda. 6. Me entregue a legenda final pronta para copiar."
+ > "Você é meu editor de Instagram da MAISON de MiMi. Faça uma revisão final do meu post antes de publicar. Legenda: [cole aqui]. Texto do carrossel ou roteiro: [cole aqui]. Formato: [reels / carrossel / post]. Objetivo: [alcance / conexão / vendas]. Regras: nunca inventar nota, família, ml, preço ou estoque — conferir no catálogo; perfume sem estoque vai sem preço; nunca usar nome de marca designer; nunca pedir 'comenta X que eu te mando o link'; a voz é da Moça dos Perfumes (Fabiana), em primeira pessoa. 1. Dê uma nota para o gancho e me dê 3 versões melhores. 2. Veja se a primeira linha da legenda faz clicar em 'mais'. 3. Sugira 3 a 5 palavras-chave. 4. Me dê um CTA claro. 5. Se for reels, confira capa, texto e legenda. 6. Me entregue a legenda final pronta para copiar."
 
 #### 3.3.3 Investigar — SPIN no DM / WhatsApp
 Não vender no primeiro "oi". Roteiro de DM (copiar e adaptar):
@@ -169,7 +167,6 @@ Não vender no primeiro "oi". Roteiro de DM (copiar e adaptar):
 **Regra de objeção:** a objeção é informação, não ataque. Responder com pergunta, nunca com argumento em cima de argumento. Se a cliente disser "não" duas vezes, **parar** — deixar a porta aberta ("fica aqui, qualquer coisa chama") e registrar no POSTADOS/CRM o motivo, para não repetir a abordagem.
 
 ### 3.4 Indicar — Fonte 3: o cartão "Indique e ganhe" (Michele)
-**Post:** @curso.plasticadospes_pes, 01/12/2026 — https://www.instagram.com/p/DgaD-UPESJq/
 **Ideia (paráfrase):** um cartão simples de indicação, entregue depois do atendimento: a cliente indica uma amiga, a amiga apresenta o cartão, quem indicou ganha um benefício no próximo atendimento. A mensagem pronta acompanha o cartão.
 
 **Na MiMi, isso JÁ EXISTE — é o Bónus Social.** Não criar um programa novo por cima dele. Adaptar o cartão às regras reais da loja:
@@ -183,7 +180,7 @@ Não vender no primeiro "oi". Roteiro de DM (copiar e adaptar):
 ### Cartão "Indique e ganhe" — MiMi (texto pronto)
 > **INDIQUE e ganhe!**
 > Sua indicação é muito importante para mim e para o meu trabalho!
-> Indique para suas amigas, familiares e conhecidas e ganhe R$1 por amiga — seu cupom é o seu @.
+> Indique para suas amigas, familiares e conhecidas e ganhe R$1 por amiga — seu cupom é o seu 
 > Elas ganham um atendimento incrível! E você ganha um mimo especial!
 > Juntas, somos ainda mais lindas!
 > INDIQUE E FAÇA PARTE DESSA REDE DE BELEZA!
@@ -214,7 +211,6 @@ Capa: causa (não preço). Notas: do catálogo. Detalhe: foto real. Causa: o que
 
 ### 3.7 Fonte 4 — Posicionamento por identidade (perfumes árabes) — Mohamed Gorayeb
 
-**Post:** carrossel de 8 slides, @comovenderperfumes (Mohamed Gorayeb), 20/11/2026 — https://www.instagram.com/p/Df-QB-Uo7TD/ — 192 curtidas, 20 comentários. Arquivos brutos: `~/workspace/ig-post-Df-QB-Uo7TD.json` e `~/workspace/ig-post-Df-QB-Uo7TD-understanding.json`.
 **Ideia central (paráfrase):** o cliente não compra fragrância — compra identidade, pertencimento, um jeito de se expressar. Quem vende perfume árabe competindo por preço entra numa guerra que nunca ganha; quem vende posicionamento (experiência e significado em vez de ml e concentração) cobra mais, fideliza e deixa de ser comparado com concorrente.
 
 #### 3.7.1 O post, slide a slide (transcrição)
@@ -229,14 +225,14 @@ Capa: causa (não preço). Notas: do catálogo. Detalhe: foto real. Causa: o que
 
 **Legenda do autor (paráfrase):** "Enquanto a maioria dos vendedores desce preço, o mercado de perfumes árabes cresce. Quem muda de jogo sobe margem." + "Manda esse post para um vendedor de perfume que precisa ouvir isso." Hashtags: #PerfumeÁrabe #VendasConsultivas #MercadoDePerfumes #TicketMédio #EspecialistaVsVendedor.
 
-#### 3.7.2 O que a MiMi já fazia — e o que este post acrescenta
-A tese não é nova na MiMi: a regra 2 do BRAND-CONTEXT ("venda o que o perfume CAUSA, não o frasco") e o mapa da seção 1 já dizem para vender causa, legado e visão — nunca "barato". O que o post acrescenta, e vale guardar como regra:
+#### 3.7.2 O que a MiMi já fazia — e o que este post
+A tese não é nova na MiMi: a regra 2 do BRAND-CONTEXT ("venda o que o perfume CAUSA, não o frasco") e o mapa da seção 1 já dizem para vender causa, legado e visão — nunca "barato". O que o post, e vale guardar como regra:
 - **O perfume árabe como símbolo:** para os árabes da loja, o argumento de venda é identidade — "o cheiro que diz quem você é", "o seu de assinatura", "pertencer". É o posicionamento que justifica o ticket de R$250–R$380 sem precisar justificar o preço.
 - **A guerra de preço, por extenso:** desconto não é estratégia, é armadilha. Na MiMi, o único desconto que existe é o Bónus Social (R$1 por amiga, máx. R$10 por compra, com derretimento) — nunca desconto avulso para fechar venda, nunca "promoção" para competir por preço. Responder objeção de preço voltando ao valor (seção 3.6), nunca baixando o preço.
 - **Escassez com significado, não com medo:** o gatilho do post é diferenciação + escassez real. Na MiMi, escassez só com estoque real do catálogo (ex.: Nero, última unidade; qty 1). Nunca inventar escassez.
 
 #### 3.7.3 Adaptação para a MiMi — carrossel de posicionamento (novo ângulo)
-O post é B2B (para vendedores). A adaptação é B2C, na voz da Fabiana, em primeira pessoa, como carrossel institucional da loja — **não é um carrossel v5 de produto** (não vende um perfume específico; vende o porquê da MiMi). Estrutura de 8 slides, seguindo a do autor:
+O post é B2B (para vendedores). A adaptação é B2C, na voz da Fabiana, em primeira pessoa, como carrossel da loja — **não é um carrossel v5 de produto** (não vende um perfume específico; vende o porquê da MiMi). Estrutura de 8 slides, seguindo a do autor:
 1. Capa — a tese: "Você não compra um perfume. Você compra o cheiro que diz quem você é."
 2. A armadilha — "Perfume barato demais some junto com o preço: quem compra por preço, troca por preço."
 3. A reviravolta — "O que você leva não é um frasco. É presença, é assinatura, é pertencimento."
@@ -295,10 +291,10 @@ O post é B2B (para vendedores). A adaptação é B2C, na voz da Fabiana, em pri
 - Criar um programa de indicação novo por cima do Bónus Social — o Bónus Social **já existe** (§3.4).
 
 ## 6. Fontes
-- Maria Clara Pelagio, carrossel "Se você mostra…" — https://www.instagram.com/p/DgYiNpyDyae/ (30/11/2026). Modelo de posicionamento; sem dados citados no post.
-- Aline Venditti, carrossel "O que fazer nos 30 minutos antes de postar?" — https://www.instagram.com/p/DgXglpXkTfm/ (30/11/2026). Checklist de practitioner; sem dados de algoritmo citados.
-- Michele / Curso Plástica dos Pés, carrossel "Indique e ganhe" — https://www.instagram.com/p/DgaD-UPESJq/ (01/12/2026). Tática de indicação; sem dados citados.
-- Mohamed Gorayeb / Como Vender Perfumes, carrossel "O perfume árabe é um símbolo, não um produto" — https://www.instagram.com/p/Df-QB-Uo7TD/ (20/11/2026). Posicionamento por identidade; números do post (25% ao ano, 90% dos vendedores) sem fonte citada — **nunca citar como fato**. Ver seção 9.
+- Maria Clara Pelagio, carrossel "Se você mostra…" — (30/11/2026). Modelo de posicionamento; sem dados citados no post.
+- Aline Venditti, carrossel "O que fazer nos 30 minutos antes de postar?" — (30/11/2026). Checklist de practitioner; sem dados de algoritmo citados.
+- Michele / Curso Plástica dos Pés, carrossel "Indique e ganhe" — (01/12/2026). Tática de indicação; sem dados citados.
+- Mohamed Gorayeb / Como Vender Perfumes, carrossel "O perfume árabe é um símbolo, não um produto" — (20/11/2026). Posicionamento por identidade; números do post (25% ao ano, 90% dos vendedores) sem fonte citada — **nunca citar como fato**. Ver seção 9.
 - Cialdini, R. B. *Influence: The Psychology of Persuasion* (1984; rev. 2006); *Pre-Suasion* (2016). 7 princípios.
 - Kahneman, D. & Tversky, A. (1979). "Prospect Theory". *Econometrica*; Tversky & Kahneman (1974) sobre ancoragem.
 - Rackham, N. *SPIN Selling* (1988). Pesquisa Huthwaite: 35 mil ligações, 27 países, 12 anos.
@@ -320,3 +316,6 @@ O post é B2B (para vendedores). A adaptação é B2C, na voz da Fabiana, em pri
 **Erros registrados a evitar:** citar número sem fonte como fato (25%/90% do post-fonte, §3.7.4); CTA "comenta BLACK/PERFUME" copiado da fonte; apresentar marca fora do catálogo como produto da loja; fórmula de gancho repetida "o cheiro X que abraça e fica" em 5 perfumes (diagnóstico 101: 4 abaixo da média; o fora do molde, 9PM, foi o nº 1).
 
 **Aceite/QC:** checklist §4.1 inteiro + preço/ml/estoque conferidos no dia, escassez = qtd real, nenhum depoimento sem origem, aprovação do dono antes de publicar/fechar.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

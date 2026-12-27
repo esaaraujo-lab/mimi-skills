@@ -98,3 +98,6 @@ Formato/frase/foto inéditos na sequência, QC 0 falhas, aprovação registrada,
 
 ### Storymodel — inventário (busca 13/12/2026)
 A prancha original do storymodel (lote La Nuit 30/11) nunca chegou ao workspace nem ao Drive; o modelo vive nos slides de `qc/carrossel/la-nuit-tresor-boa-noite/` e na peça recriada `qc/gerados/boa-noite-la-nuit/boa-noite-hoje-30-11-storymodel.jpg` (Formato A). Não existe storymodel do dono. Em 13/12/2026 o dono enviou duas pranchas da Fabiana, catalogadas em `qc/storymodel/` como referência aprovada (nunca apagar): ensaio vestido dourado/jardim com Tharwah Gold (painéis 1–7, 12–20; faltam 8–11; perfume fora do catálogo — referência visual, não peça de venda) e storyboard "Model Study" 20 cenas de vestido verde-azulado com rosa. Inventário completo: `qc/storymodel/INVENTARIO.md`.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

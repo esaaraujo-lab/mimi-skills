@@ -74,7 +74,7 @@ Quanto menos ciente, mais longa a copy.
 
 ```
 [Gancho — primeiros 125 caracteres. Loop aberto ou quebra de padrão]
-                                               ← quebra do "Ver mais"
+ ← quebra do "Ver mais"
 [Expandir: agitar o problema, insinuar o mecanismo, prova]
 [CTA: dizer o que fazer]
 ```
@@ -231,3 +231,6 @@ Qaed Al Fursan (R$260, 90ml — conferir catálogo): gancho de resultado/prova p
 
 ### Aceite
 Variações entregues com ângulo nomeado, compliance rodado com nota, destino e preço conferidos no catálogo. Comando 88 gera as 3 variações; esta skill é o critério.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -26,7 +26,7 @@ Carrossel 1080x1350, 7 slides, que guia um ritual noturno com horários — o pe
 
 ## Exemplo no perfil (não inventar outro)
 
-- Boa noite ritual, 29/11/2026, 7 slides — https://www.instagram.com/p/DgWTOaYDl36/
+- Boa noite ritual, 29/11/2026, 7 slides
 
 ## Quando usar
 
@@ -61,3 +61,6 @@ Ritual ancorado em Angel Estrela (25ml, R$75, em estoque — conferir catálogo;
 
 ### Aceite
 7 slides no slot certo, notas conferidas, QC/metadados ok, aprovação/marcador único registrado.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

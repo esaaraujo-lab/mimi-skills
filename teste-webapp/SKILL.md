@@ -31,16 +31,16 @@ Exemplos em `examples/`: `element_discovery.py` (descobrir botões/links/inputs)
 
 ```
 Tarefa → É HTML estático?
-  ├─ Sim → Ler o HTML direto p/ achar os seletores
-  │         ├─ Achou → Escrever script Playwright com os seletores
-  │         └─ Não achou / incompleto → Tratar como dinâmico
-  └─ Não (app dinâmico) → O servidor já está rodando?
-        ├─ Não → python scripts/with_server.py --help, depois usar o helper
-        └─ Sim → Reconhecimento-depois-ação:
-            1. Navegar e esperar networkidle
-            2. Screenshot ou inspecionar o DOM
-            3. Identificar seletores do estado renderizado
-            4. Executar as ações com os seletores descobertos
+ ├─ Sim → Ler o HTML direto p/ achar os seletores
+ │ ├─ Achou → Escrever script Playwright com os seletores
+ │ └─ Não achou / incompleto → Tratar como dinâmico
+ └─ Não (app dinâmico) → O servidor já está rodando?
+ ├─ Não → python scripts/with_server.py --help, depois usar o helper
+ └─ Sim → Reconhecimento-depois-ação:
+ 1. Navegar e esperar networkidle
+ 2. Screenshot ou inspecionar o DOM
+ 3. Identificar seletores do estado renderizado
+ 4. Executar as ações com os seletores descobertos
 ```
 
 ## Padrão de script
@@ -48,13 +48,13 @@ Tarefa → É HTML estático?
 ```python
 from playwright.sync_api import sync_playwright
 
-with sync_playwright() as p:
-    browser = p.chromium.launch(headless=True)  # sempre headless
-    page = browser.new_page()
-    page.goto('http://localhost:5173')  # servidor já rodando e pronto
-    page.wait_for_load_state('networkidle')  # CRÍTICO: esperar o JS executar
-    # ... lógica de automação
-    browser.close()
+with sync_playwright as p:
+ browser = p.chromium.launch(headless=True) # sempre headless
+ page = browser.new_page
+ page.goto('http://localhost:5173') # servidor já rodando e pronto
+ page.wait_for_load_state('networkidle') # CRÍTICO: esperar o JS executar
+ # ... lógica de automação
+ browser.close
 ```
 
 Com servidor gerenciado pelo helper:
@@ -76,7 +76,7 @@ python scripts/with_server.py --server "npm run dev" --port 5173 -- python seu_t
 
 ## Boas práticas
 
-- `sync_playwright()` p/ scripts síncronos; sempre fechar o navegador no fim.
+- `sync_playwright` p/ scripts síncronos; sempre fechar o navegador no fim.
 - Seletores descritivos: `text=`, `role=`, CSS ou IDs. Esperar o elemento (`wait_for_selector`) em vez de `sleep` fixo.
 - **Nunca inspecionar o DOM antes de `networkidle`** em app dinâmico — é o erro mais comum.
 - Tirar screenshot de cada falha (`page.screenshot(path=...)`) e guardar em `~/workspace/` p/ o dono ver.
@@ -123,3 +123,6 @@ Se algo quebrar, não corrigir o site por conta própria — reportar ao dono co
 **Erros registrados a evitar:** inspecionar DOM antes do `networkidle`; finalizar compra/enviar formulário real sem ordem expressa; declarar passou com uma rodada só; screenshot sem passo de reprodução; tratar teste de navegador como prova de backend/estoque real (a verdade é catálogo/admin).
 
 **Critério de aceite/QC:** cada item com PASS/FAIL e evidência, falhas reproduzíveis, fora-de-escopo nomeado. Sem evidência, o resultado é opinião — e opinião não fecha teste.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

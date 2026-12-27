@@ -34,3 +34,6 @@ Reestilizar a foto de uma pessoa como animação 3D CG infantil estilizada, pres
 ## Relacionadas
 
 `imagem-ia` (geração a partir de foto) · `qc` (Regra nº 0 — nunca em foto de produto) · `master-criacao-imagem` (ramo imagem)
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

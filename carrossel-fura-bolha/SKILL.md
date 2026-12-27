@@ -10,7 +10,6 @@ cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-Adaptação do carrossel de Filipe Viana (@filipe.viana, 01/12/2026, "É assim que se faz carrossel que fura a bolha" — "7 passos pra seu carrossel chegar em quem não te segue", https://www.instagram.com/p/DgazV0XGbQ5/) para os carrosséis da MiMi. Objetivo dele: fazer o carrossel chegar em quem NÃO segue o perfil. Objetivo aqui: o mesmo, sem quebrar nenhuma regra da MiMi.
 
 ## 1. O que é
 
@@ -36,11 +35,11 @@ A capa decide tudo: quem não te segue só vê ela. Regras dele, adaptadas:
 - **Um gancho só, em frase curta.** Nada de explicar o post na capa.
 - **Design limpo:** frasco + frase. Sem poluição, sem 3 fontes, sem selo em cima de selo.
 - **Categorias de gancho dele, com exemplos da MiMi** (todos com perfume real do catálogo; nunca inventar efeito):
-  - **Dica:** "O truque para o perfume durar o dia todo" (Moça dos Perfumes, primeira pessoa).
-  - **Opinião:** "Perfume doce não é perfume de inverno. É perfume de quem gosta."
-  - **Quebra de mito:** "Perfume árabe não é só para homem" (base: mentira 4, C1.7 — MITO confirmado).
-  - **Lição pessoal:** "O que eu aprendi vendendo perfume por 1 ano" (Fabiana, primeira pessoa).
-  - **Bastidores:** "Assim que a gente escolhe o perfume da semana" (loja, ensaio, bastidor real).
+ - **Dica:** "O truque para o perfume durar o dia todo" (Moça dos Perfumes, primeira pessoa).
+ - **Opinião:** "Perfume doce não é perfume de inverno. É perfume de quem gosta."
+ - **Quebra de mito:** "Perfume árabe não é só para homem" (base: mentira 4, C1.7 — MITO confirmado).
+ - **Lição pessoal:** "O que eu aprendi vendendo perfume por 1 ano" (Fabiana, primeira pessoa).
+ - **Bastidores:** "Assim que a gente escolhe o perfume da semana" (loja, ensaio, bastidor real).
 - A capa do v5 já segue isso (frase de causa). Revisar a frase da capa de todo carrossel novo por esta lista antes de aprovar.
 
 ### Passo 3 — Slide 2: a segunda chance
@@ -114,7 +113,7 @@ Outras regras que este método toca: nunca nome de grife designer (só o nome do
 ## Fonte
 
 
-- Filipe Viana (@filipe.viana), "É assim que se faz carrossel que fura a bolha", carrossel "7 passos pra seu carrossel chegar em quem não te segue", 01/12/2026, https://www.instagram.com/p/DgazV0XGbQ5/ — lido via instagram-cli (legenda + entendimento semântico dos 11 slides) em 01/12/2026.
+- Filipe Viana , "É assim que se faz carrossel que fura a bolha", carrossel "7 passos pra seu carrossel chegar em quem não te segue", 01/12/2026, — lido via instagram-cli (legenda + entendimento semântico dos 11 slides) em 01/12/2026.
 - Adaptação aprovada pelo dono em 01/12/2026 ("Adapta agora").
 
 ## Relacionadas
@@ -139,3 +138,6 @@ Yara Rosa (25ml, R$85, em estoque — conferir catálogo; frutas tropicais, orqu
 
 ### Aceite
 Capa/slide 2/fechamento revisados e registrados com o sinal buscado, formato dono intacto, QC ok, aprovação do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

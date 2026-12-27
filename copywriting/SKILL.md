@@ -177,3 +177,6 @@ Quanto menos ciente, mais longa a copy.
 
 ### Aceite
 Entrega declara perfume/slug, preço e estoque conferidos, `[FALTA: ...]` nomeado quando falta prova, 2–3 alternativas de headline/CTA com motivo.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

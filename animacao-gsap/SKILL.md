@@ -28,10 +28,10 @@ GSAP anima DOM/SVG no site da loja: entradas de seção, vitrine de perfumes, ba
 ## 3. Core — tweens
 
 ```javascript
-gsap.to(".produto", { x: 100, duration: 1 });                 // do estado atual até vars
-gsap.from(".card", { y: 40, autoAlpha: 0, duration: 0.6 });   // entrada (de vars até o atual)
+gsap.to(".produto", { x: 100, duration: 1 }); // do estado atual até vars
+gsap.from(".card", { y: 40, autoAlpha: 0, duration: 0.6 }); // entrada (de vars até o atual)
 gsap.fromTo(".selo", { scale: 0.8 }, { scale: 1, duration: 0.5 });
-gsap.set(".badge", { autoAlpha: 0 });                        // aplica na hora
+gsap.set(".badge", { autoAlpha: 0 }); // aplica na hora
 ```
 
 - Propriedades em camelCase (`backgroundColor`, `rotationX`). Preferir os aliases de transform (`x`, `y`, `scale`, `rotation`, `xPercent`, `yPercent`) à string `transform` — ordem consistente e mais performático.
@@ -39,20 +39,20 @@ gsap.set(".badge", { autoAlpha: 0 });                        // aplica na hora
 - Eases embutidos: `"power1.out"` (padrão), `"power3.inOut"`, `"back.out(1.7)"`, `"elastic.out(1, 0.3)"`, `"none"` (linear — só para spinners/progresso, nunca para movimento espacial).
 - `stagger: 0.1` ou `{ amount: 0.3, from: "center" }` para listas (ex.: grade de perfumes entrando em cascata).
 - Valores relativos: `x: "+=20"`, `rotation: "-=30"`. Valores por função: `(i, target) => i * 50`.
-- Guardar o retorno para controlar: `tween.pause() / .play() / .reverse() / .kill() / .progress(0.5)`.
+- Guardar o retorno para controlar: `tween.pause / .play / .reverse / .kill / .progress(0.5)`.
 - Padrões do projeto: `gsap.defaults({ duration: 0.6, ease: "power2.out" })`.
 
-**Não fazer:** animar `width`, `height`, `top`, `left` quando `x`/`y`/`scale` resolvem; misturar `svgOrigin` e `transformOrigin` no mesmo SVG; empilhar vários `from()`/`fromTo()` no mesmo alvo sem `immediateRender: false` nos posteriores.
+**Não fazer:** animar `width`, `height`, `top`, `left` quando `x`/`y`/`scale` resolvem; misturar `svgOrigin` e `transformOrigin` no mesmo SVG; empilhar vários `from`/`fromTo` no mesmo alvo sem `immediateRender: false` nos posteriores.
 
 ## 4. Timelines — sequenciar
 
 ```javascript
 const tl = gsap.timeline({ defaults: { duration: 0.5, ease: "power2.out" } });
 tl.to(".hero-foto", { autoAlpha: 1, y: 0 })
-  .to(".hero-titulo", { autoAlpha: 1 }, "<0.2")   // 0,2 s após o início da anterior
-  .to(".hero-cta", { autoAlpha: 1 }, "+=0.3");    // 0,3 s após o fim da anterior
+ .to(".hero-titulo", { autoAlpha: 1 }, "<0.2") // 0,2 s após o início da anterior
+ .to(".hero-cta", { autoAlpha: 1 }, "+=0.3"); // 0,3 s após o fim da anterior
 tl.addLabel("intro", 0);
-tl.play("intro");              // tocar a partir do label
+tl.play("intro"); // tocar a partir do label
 ```
 
 - Parâmetro de posição: absoluto (`1`), relativo (`"+=0.5"`, `"-=0.2"`), label (`"intro"`, `"intro+=0.3"`), `"<"` (junto com a anterior), `">"` (após a anterior, padrão).
@@ -64,8 +64,8 @@ tl.play("intro");              // tocar a partir do label
 ```javascript
 gsap.registerPlugin(ScrollTrigger);
 gsap.to(".vitrine", {
-  y: 0, autoAlpha: 1,
-  scrollTrigger: { trigger: ".vitrine", start: "top 80%", end: "bottom 60%", scrub: 1 }
+ y: 0, autoAlpha: 1,
+ scrollTrigger: { trigger: ".vitrine", start: "top 80%", end: "bottom 60%", scrub: 1 }
 });
 ```
 
@@ -73,7 +73,7 @@ gsap.to(".vitrine", {
 - `pin: true` fixa a seção enquanto a animação rola (ex.: história do perfume). `markers: true` só em desenvolvimento.
 - `ScrollTrigger.batch(".card", { onEnter: b => gsap.to(b, { autoAlpha: 1, stagger: 0.1 }) })` para grades.
 - `containerAnimation` para rolagem horizontal.
-- Sempre `ScrollTrigger.refresh()` após imagens carregarem/mudarem o layout; limpar com `ScrollTrigger.getAll().forEach(t => t.kill())` ao desmontar.
+- Sempre `ScrollTrigger.refresh` após imagens carregarem/mudarem o layout; limpar com `ScrollTrigger.getAll.forEach(t => t.kill)` ao desmontar.
 
 ## 6. Plugins (registrar antes de usar)
 
@@ -97,27 +97,27 @@ Plugins Club (ScrollSmoother, SplitText, DrawSVG etc.) exigem licença GSAP — 
 
 ## 7. Frameworks e responsivo
 
-- **React/Next.js:** usar o hook `useGSAP()` (de `@gsap/react`) com `scope` e cleanup automático; ou `gsap.context()` dentro de `useEffect`. Nunca criar tween no render.
+- **React/Next.js:** usar o hook `useGSAP` (de `/react`) com `scope` e cleanup automático; ou `gsap.context` dentro de `useEffect`. Nunca criar tween no render.
 - **Vue/Nuxt:** criar em `onMounted`, limpar em `onUnmounted`; **Svelte:** `onMount`/`onDestroy`. Escopar seletores ao componente.
-- **Responsivo + acessibilidade — `gsap.matchMedia()`:**
+- **Responsivo + acessibilidade — `gsap.matchMedia`:**
 
 ```javascript
-const mm = gsap.matchMedia();
+const mm = gsap.matchMedia;
 mm.add({
-  isDesktop: "(min-width: 800px)",
-  reduceMotion: "(prefers-reduced-motion: reduce)"
+ isDesktop: "(min-width: 800px)",
+ reduceMotion: "(prefers-reduced-motion: reduce)"
 }, (ctx) => {
-  const { isDesktop, reduceMotion } = ctx.conditions;
-  gsap.to(".hero", { y: reduceMotion ? 0 : 40, duration: reduceMotion ? 0 : 1 });
-  return () => {}; // cleanup ao trocar de condição
+ const { isDesktop, reduceMotion } = ctx.conditions;
+ gsap.to(".hero", { y: reduceMotion ? 0 : 40, duration: reduceMotion ? 0 : 1 });
+ return  => {}; // cleanup ao trocar de condição
 });
 ```
 
-Quando `reduceMotion` for verdadeiro: duração 0 ou pular a animação. `mm.revert()` no desmonte. Não aninhar `gsap.context()` dentro de `matchMedia`.
+Quando `reduceMotion` for verdadeiro: duração 0 ou pular a animação. `mm.revert` no desmonte. Não aninhar `gsap.context` dentro de `matchMedia`.
 
 ## 8. Utils e performance
 
-- `gsap.utils`: `clamp()`, `mapRange()`, `interpolate()`, `random()`, `snap()`, `toArray()`, `wrap()`, `pipe()` — ex.: `gsap.utils.toArray(".card")` para animar listas.
+- `gsap.utils`: `clamp`, `mapRange`, `interpolate`, `random`, `snap`, `toArray`, `wrap`, `pipe` — ex.: `gsap.utils.toArray(".card")` para animar listas.
 - Performance: animar SÓ `transform` e `opacity` (nunca layout); `will-change` só no elemento animado e só durante a animação; agrupar leituras/escritas; stagger em vez de dezenas de tweens simultâneos; reduzir trabalho simultâneo em mobile.
 - Regra de ouro: se a animação trava no celular do dono, reduzir duração/quantidade antes de trocar de técnica.
 
@@ -126,7 +126,7 @@ Quando `reduceMotion` for verdadeiro: duração 0 ou pular a animação. `mm.rev
 1. Animação testada no celular (a loja vende pelo celular) e com `prefers-reduced-motion` ligado.
 2. Conteúdo conferido no catálogo; sem preço de produto sem estoque; sem marca designer.
 3. Personalidade Premium consistente (mesma curva, mesmas 3 durações).
-4. ScrollTrigger com `refresh()` após o carregamento; sem animação presa fora da tela.
+4. ScrollTrigger com `refresh` após o carregamento; sem animação presa fora da tela.
 5. Cleanup (kill/revert) ao desmontar — sem tween órfão.
 
 ## 10. O que ficou de fora da fonte (e por quê)
@@ -146,12 +146,15 @@ Quando `reduceMotion` for verdadeiro: duração 0 ou pular a animação. `mm.rev
 **Procedimento (animação de site, não de post):**
 1. Confirmar que é página da loja; vídeo de Instagram é de outra skill (`video-remotion`/`stop-motion`/`reels-transicoes`) e foto de produto não se deforma.
 2. Um momento orquestrado por página/seção, personalidade Premium: 350–600ms, curva assinatura, overshoot 0% — movimento que responde a ação ou revela o herói, não enfeite em tudo.
-3. Timeline em vez de delays encadeados; ScrollTrigger só no nível superior, com `refresh()` após imagens/layout e cleanup ao desmontar.
+3. Timeline em vez de delays encadeados; ScrollTrigger só no nível superior, com `refresh` após imagens/layout e cleanup ao desmontar.
 4. Animar só transform/opacity (`x`, `y`, `scale`, `autoAlpha`); grade de produtos com stagger/`batch`, sem dezenas de tweens simultâneos no celular.
 5. Testar no celular e com `prefers-reduced-motion` ligado; conteúdo conferido no catálogo (esgotado sem preço) e 4 links presentes.
 
 **Exemplo da casa:** vitrine da loja entrando em cascata ao rolar (`ScrollTrigger.batch` nos cards, stagger curto) e herói da landing revelando foto real → título → CTA numa timeline só. Se travar no celular, reduz duração/quantidade antes de trocar de técnica.
 
-**Erros registrados a evitar:** animar `width`/`height`/`top`/`left`; `from()` empilhado sem `immediateRender: false`; ScrollTrigger dentro de timeline; plugin Club sem conferir licença; markers de depuração em produção; tween órfão sem kill/revert; bounce/elastic quebrando o Premium.
+**Erros registrados a evitar:** animar `width`/`height`/`top`/`left`; `from` empilhado sem `immediateRender: false`; ScrollTrigger dentro de timeline; plugin Club sem conferir licença; markers de depuração em produção; tween órfão sem kill/revert; bounce/elastic quebrando o Premium.
 
 **Critério de aceite/QC:** fluida no celular, parada e legível com movimento reduzido, sem animação presa fora da tela, cleanup feito e dados da página batendo com o catálogo. Animação que atrapalha comprar reprova.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

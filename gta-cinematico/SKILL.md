@@ -64,10 +64,10 @@ Prometidos 8 clipes (C01 cidade, C02 protagonista, C03 experiência, C04 Hypnoti
 ### Filme — 17 clipes, ordem das 10 batidas (720x1280)
 
 - Batidas 1 e 2 — `~/workspace/qc/videos/gta-filme-batidas-1-2/` (4 vídeos):
-  - 01·C01 A cidade (0:00, 7,93s), 02·W01 A chegada (0:00, 7,93s), 03·C02 A protagonista (0:06, 10,03s), 04·W02 O olhar (0:06, 17,86s).
+ - 01·C01 A cidade (0:00, 7,93s), 02·W01 A chegada (0:00, 7,93s), 03·C02 A protagonista (0:06, 10,03s), 04·W02 O olhar (0:06, 17,86s).
 - Batidas 3 e 4 — `~/workspace/qc/videos/gta-filme-batidas-3-4/` (4 vídeos):
-  - 05·W03 Entrando (0:12, 7,93s), 06·W04 Prateleiras (0:12, 17,86s), 07·C04 027 Hypnotic Poison (0:18, 7,93s), 08·W05 Com o 027 (0:18, 7,93s).
-  - Nota do encaminhamento: "O W03 é a versão atual; a regeneração dele sem tatuagem depende do código do Google." — registrar como está; não regenerar sem pedir ao dono.
+ - 05·W03 Entrando (0:12, 7,93s), 06·W04 Prateleiras (0:12, 17,86s), 07·C04 027 Hypnotic Poison (0:18, 7,93s), 08·W05 Com o 027 (0:18, 7,93s).
+ - Nota do encaminhamento: "O W03 é a versão atual; a regeneração dele sem tatuagem depende do código do Google." — registrar como está; não regenerar sem pedir ao dono.
 - **Batidas 5–17 (clipes 09–17): não chegaram. Lacuna.** O filme está incompleto no QC.
 
 ### Feed GTA inicial — `~/workspace/qc/feed/` (3 imagens, 1080x1440)
@@ -109,7 +109,7 @@ Ver a nota única datada em `~/workspace/custom-skills/viral-mundial/SKILL.md` �
 ### Continuar o universo sem completar lacuna por invenção
 1. Inventário antes de prometer: carrossel 4/7, storyboard 4/10, clipes 4/8 sem identificação de cena, filme batidas 1–4 de 10. O que falta é lacuna declarada ou produção nova aprovada — nunca "já existe".
 2. Storyboard cena a cena antes de gerar: 1 perfume por cena, foto real dele como modelo, bloco fixo + negativo de `prompts-mimi`, 3 beats por clipe e keyframes N+1 em vídeo longo; texto composto fora da geração.
-3. Formato por peça sem converter por conta própria: clipe 16:9 não vira 9:16 sem aprovação; filme é 720x1280; carrossel 1080x1350.
+3. Formato por peça sem converter por conta própria: clipe 16:9 não vira 9:16 sem aprovação; filme é 720x1280; carrossel.
 4. Metadados MiMi substituindo "encoder: Google" antes de republicar; movimento de câmera um só, lento e contínuo por clipe (Regra nº 4), sem pan lateral/vai-e-vem/tremor.
 
 ### Exemplo da casa
@@ -121,3 +121,6 @@ Os 5 da noite reconferidos pelo slug antes de qualquer lista nova: Hypnotic Pois
 
 ### Aceite
 Peça identificada por cena/batida, lacunas declaradas, dados conferidos, QC/metadados ok, aprovação do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -85,7 +85,7 @@ Distância escala a duração: 100 px = base; 200 px = 1,3x; 400 px = 1,6x. **En
 
 **Material do que se move** (o frasco é vidro/rígido): rígido (metal, pedra) 1,2x de duração, 0% overshoot; fluido 1,5x, 5%; papel 1,0x, 3–5%; gás (fumaça, névoa) 2,0x, 0%.
 
-### Preset de entrada nomeado + motion blur seletivo (reel DhQ-qocAktS, 23/12/2026, ordem do dono)
+### Preset de entrada nomeado + motion blur seletivo (reel, 23/12/2026, ordem do dono)
 
 Método do Gabriel Beraldo (diretor criativo): o vídeo dele foi animado
 pelo Claude seguindo regras salvas como estilo permanente — o mesmo
@@ -119,7 +119,7 @@ como preset nomeado, sem substituir a curva assinatura:
  referência; a MiMi usa as fontes da marca, sem trocar por reel.
 
 ### Regra de ouro
-**Nunca linear para movimento espacial** — sempre curva de easing nomeada pela intenção (frear ao pousar = ease-out; sair ganhando velocidade = ease-in; quicar/overshoot = só micro-feedback de UI da loja, **nunca** em vídeo, frasco ou peça Premium — reel Dg8dUYwPPe9, 15/12/2026: o "quica" das skills oficiais do GSAP, MIT, fica no site via `animacao-gsap`; em reel manda a Regra nº 4, overshoot 0%). **Nunca só opacidade** numa mudança importante — combinar com posição ou escala. Teste anti-robô antes de entregar: se o elemento começa e para na mesma velocidade, ou pousa sem desacelerar, o easing está errado — corrigir a curva, não a duração.
+**Nunca linear para movimento espacial** — sempre curva de easing nomeada pela intenção (frear ao pousar = ease-out; sair ganhando velocidade = ease-in; quicar/overshoot = só micro-feedback de UI da loja, **nunca** em vídeo, frasco ou peça Premium — reel, 15/12/2026: o "quica" das skills oficiais do GSAP, MIT, fica no site via `animacao-gsap`; em reel manda a Regra nº 4, overshoot 0%). **Nunca só opacidade** numa mudança importante — combinar com posição ou escala. Teste anti-robô antes de entregar: se o elemento começa e para na mesma velocidade, ou pousa sem desacelerar, o easing está errado — corrigir a curva, não a duração.
 
 ## 5. Escolha de propriedade
 
@@ -206,11 +206,11 @@ Os princípios acima valem para **UI/web**. Em **vídeo** (reel, story, stop mot
 - **Framer Motion / Lottie / Spring como sistemas:** a skill é agnóstica — os princípios valem para qualquer sistema; a execução MiMi é GSAP (web) ou Remotion/stop-motion (vídeo).
 - **Padrões de loading/erro de app genérico:** só entram na loja quando houver tela real que precise; o shake de erro não é padrão de peça MiMi.
 - **12 princípios Disney completos:** aplicados por referência (antecipação, follow-through, staging, arco) — o detalhamento teórico ficou fora; o que vale são as receitas dos §8–§9 e as tabelas.
-- **Listas de repos de motion de post:** não instalar por lista. O que a lista tinha de útil já é rota da casa por função — ffmpeg (entrega), Whisper com timestamp por palavra (legenda/sincronia, `reels-cortes-legendas`), Remotion/HyperFrames (execução), Openverse (áudio/imagem CC com licença conferida item a item, `busca-imagens-banco`), Blender (`blender-3d`). Repo obscuro sem licença clara ou sem código lido (comentários do próprio post alertaram prompt escondido/desvio de dado) só entra pela auditoria de `ferramentas-ia`; "copiar animação quadro a quadro" de terceiro é referência de estudo, nunca peça da MiMi nem atalho sobre foto de perfume.
+- **Listas de repos de motion de post:** não instalar por lista. O que a lista tinha de útil já é rota da casa por função — ffmpeg (entrega), Whisper com timestamp por palavra (legenda/sincronia, `reels-cortes-legendas`), Remotion/HyperFrames (execução), Openverse (áudio/imagem CC com licença conferida item a item, `busca-imagens-banco`), Blender (`blender-3d`). Repo obscuro sem licença clara ou sem código lido (comentários do próprio post prompt escondido/desvio de dado) só entra pela auditoria de `ferramentas-ia`; "copiar animação quadro a quadro" de terceiro é referência de estudo, nunca peça da MiMi nem atalho sobre foto de perfume.
 
 ## Ver também / Combina com
 
-- [video-remotion](../video-remotion/SKILL.md) — rota de execução em vídeo: os princípios (curva assinatura, Regra 4, deriva ≤ 32 px) viram `interpolate()` na composição Remotion.
+- [video-remotion](../video-remotion/SKILL.md) — rota de execução em vídeo: os princípios (curva assinatura, Regra 4, deriva ≤ 32 px) viram `interpolate` na composição Remotion.
 - [animacao-gsap](../animacao-gsap/SKILL.md) — rota de execução na web: a personalidade Premium vira tweens e ScrollTrigger na landing e nas páginas da loja.
 - [stop-motion](../stop-motion/SKILL.md) — rota de execução em filme: a Regra 4 (dinâmico sim, balançando não) e a animação de elementos com o quadro parado seguem estes princípios.
 - [blender-3d](../blender-3d/SKILL.md) — rota de execução em 3D: câmera e turntable em movimento contínuo, numa direção só, dentro da Regra 4.

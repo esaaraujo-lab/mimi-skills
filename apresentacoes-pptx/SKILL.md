@@ -43,27 +43,27 @@ Os scripts da skill original ficam em `~/workspace/pacote-skills-mimi/externas/2
 - `pptxgenjs` muta os objetos de opções — nunca reutilizar o mesmo objeto `shadow`/opções em dois `add*`; criar um novo a cada vez.
 - `letterSpacing` é ignorado — o correto é `charSpacing`. Sombra com `offset` negativo corrompe — usar `angle: 270` com offset positivo.
 - Listas: `bullet: true` em cada item, nunca `•` literal; `breakLine: true` em todos menos o último; espaçar com `paraSpaceAfter`.
-- Um `new pptxgen()` por arquivo. `rectRadius` só funciona em `ROUNDED_RECTANGLE`.
+- Um `new pptxgen` por arquivo. `rectRadius` só funciona em `ROUNDED_RECTANGLE`.
 - Todo `addText` sem `placeholder` precisa de `isTextBox: true`. Caixas de texto têm padding interno — `margin: 0` quando o texto precisa alinhar com forma/linha.
 - Notas do apresentador: `slide.addNotes("...")`, nunca em caixa de texto.
-- Gráficos sempre nativos (`addChart()`), com título, rótulos de valor e cores da paleta MiMi. Em barra/coluna empilhada, `dataLabelPosition` só `ctr`, `inEnd` ou `inBase` (`outEnd` corrompe). Combo com eixo secundário precisa de `valAxes` **e** `catAxes` com 2 entradas cada.
-- Depois de `writeFile()`, rodar `validate.py` e corrigir no gerador, não no XML empacotado.
-- `pres.company` e o `title` de `defineSlideMaster()` vão sem escape p/ o XML — escrever `&amp;` no lugar de `&` ("MAISON de MiMi" não tem `&`, mas qualquer nome com `&` precisa).
+- Gráficos sempre nativos (`addChart`), com título, rótulos de valor e cores da paleta MiMi. Em barra/coluna empilhada, `dataLabelPosition` só `ctr`, `inEnd` ou `inBase` (`outEnd` corrompe). Combo com eixo secundário precisa de `valAxes` **e** `catAxes` com 2 entradas cada.
+- Depois de `writeFile`, rodar `validate.py` e corrigir no gerador, não no XML empacotado.
+- `pres.company` e o `title` de `defineSlideMaster` vão sem escape p/ o XML — escrever `&amp;` no lugar de `&` ("MAISON de MiMi" não tem `&`, mas qualquer nome com `&` precisa).
 - Ícones: renderizar `react-icons` p/ SVG, rasterizar com `sharp` (≥256px), inserir como `image/png;base64,`.
 
 ## Deck estruturado (padrão)
 
-1. **Tema primeiro:** `THEME = { name, headFontFace, bodyFontFace, colors: { dk1, lt1, dk2, lt2, accent1…accent6, hlink, folHlink } }` com as cores MiMi. Depois de `writeFile()`, aplicar com `applyTheme("deck.pptx", THEME)` (script `scripts/apply_theme.js`).
+1. **Tema primeiro:** `THEME = { name, headFontFace, bodyFontFace, colors: { dk1, lt1, dk2, lt2, accent1…accent6, hlink, folHlink } }` com as cores MiMi. Depois de `writeFile`, aplicar com `applyTheme("deck.pptx", THEME)` (script `scripts/apply_theme.js`).
 2. **Seções:** `pres.addSection({ title })` antes do primeiro slide da seção; `sectionTitle` em todo `addSlide`.
-3. **Um layout por tipo de slide** (`defineSlideMaster()`): capa, divisor de seção, só título, gráfico + comentário, tabela; variantes clara/escura. Rodapé, logo e número do slide vão no layout, nunca no slide.
+3. **Um layout por tipo de slide** (`defineSlideMaster`): capa, divisor de seção, só título, gráfico + comentário, tabela; variantes clara/escura. Rodapé, logo e número do slide vão no layout, nunca no slide.
 4. **Preencher por nome:** `addSlide({ masterName, sectionTitle })` + `addText("…", { placeholder: "title" })`. Nome de placeholder errado falha em silêncio (caixa solta em 0,0).
 
 ## Editar deck existente
 
 ```bash
 python3 -c "import sys,zipfile; zipfile.ZipFile(sys.argv[1]).extractall('unpacked')" deck.pptx
-python scripts/add_slide.py unpacked/ slide2.xml --after slide2.xml   # duplicar slide
-python scripts/clean.py unpacked/                                     # após exclusões
+python scripts/add_slide.py unpacked/ slide2.xml --after slide2.xml # duplicar slide
+python scripts/clean.py unpacked/ # após exclusões
 (cd unpacked && rm -f ../out.pptx && zip -XrDy ../out.pptx .)
 python scripts/office/validate.py out.pptx --original deck.pptx
 ```
@@ -128,3 +128,6 @@ python scripts/office/validate.py out.pptx --original deck.pptx
 **Erros registrados a evitar:** hex com `#`/alfa corrompendo o arquivo; placeholder com nome errado falhando em silêncio; texto estourando caixa resolvido encolhendo fonte abaixo do mínimo; linha de acento decorativa sob título (marca de slide de IA); depoimento/promessa inventados; deck enviado a lojista sem aprovação do dono.
 
 **Critério de aceite/QC:** validate limpo, todos os slides inspecionados visualmente, dados batendo com o catálogo e folga de ~10% para substituição de fonte. O teste final continua sendo abrir no PowerPoint real — declarar isso na entrega.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

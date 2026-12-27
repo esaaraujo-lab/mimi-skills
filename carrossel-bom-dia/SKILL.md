@@ -85,3 +85,6 @@ Ver também: `tweet` (story de bom dia 07:20, Tipo 1), `carrossel-perfume-v5` (e
 
 ### Aceite
 3 slides completos, dados do catálogo, frase inédita registrada, QC 0 falhas.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

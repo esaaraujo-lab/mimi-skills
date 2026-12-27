@@ -38,3 +38,6 @@ O conteúdo desta skill vive em `~/workspace/custom-skills/prompts-mimi/ANALISE-
 ## Relacionadas
 
 `prompts-mimi` (análise canônica) · `reels-narrados` · `gta-cinematico` · `edicao-video`
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

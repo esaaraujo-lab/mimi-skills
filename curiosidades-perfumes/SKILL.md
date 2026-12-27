@@ -109,7 +109,6 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 ### C1.2 — "Perfume árabe dura mais que perfume de grife, sempre" — MITO
 - **Explicação:** nem todo árabe dura mais. Dura mais o árabe de composição densa e pesada (oud, rosa, açafrão, âmbar, baunilha). Um árabe fresco e cítrico se comporta como qualquer outro cítrico: evapora rápido.
 - **Contraponto:** quando a composição é densa, o árabe tende a durar mais mesmo — muitos são formulados em concentrações altas (Extrait/EDP concentrado), e a base pesada é a estrela da pirâmide, não um detalhe.
-- **Fonte:** Matheus Ueta (@matheusueta), Reel no Instagram, 01/05/2026 (criador de conteúdo; "Fake News #3: árabes não duram mais automaticamente"), https://www.instagram.com/reel/DXz2_rEqpf_/ ; Qamare Perfumes, "The Definitive Guide to Arabian Fragrance (2026)", atualizado 18/11/2026, https://qamareperfumes.com/blogs/qamare-blog/the-definitive-guide-to-arabian-fragrance-2026
 - **Confiança:** tendência (a fonte principal é um criador; a segunda é loja — fonte comercial)
 
 ### C1.3 — "Perfumes árabes têm concentração maior que os de grife" — VERDADE (em geral)
@@ -127,7 +126,6 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 ### C1.5 — "O original de grife é sempre superior em qualidade ao inspirado/árabe" — OPINIÃO
 - **Explicação:** qualidade em perfumaria é composição, matérias-primas e execução — não o logo no frasco. Muitas grifes e marcas nacionais compram suas fragrâncias das mesmas casas de fragrância (Givaudan, IFF, Firmenich, Symrise).
 - **Contraponto:** o original tem o trabalho criativo original, o controle de qualidade da casa e a consistência de lote; o inspirado é uma interpretação, e interpretações variam — algumas chegam perto, outras não. "Superior" aqui é gosto + critério, não fato medido.
-- **Fonte:** Matheus Ueta (@matheusueta), Reel no Instagram, 01/05/2026 ("Fake News #2: nacionais não são piores que importados por serem nacionais"), https://www.instagram.com/reel/DXz2_rEqpf_/
 - **Confiança:** opinião (fonte é um criador; o argumento das casas de fragrância é factual, mas a conclusão "sempre superior" é juízo de valor)
 
 ### C1.6 — "Perfume árabe é só para noite e inverno" — MITO (parcial)
@@ -139,13 +137,11 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 ### C1.7 — "Perfume árabe é só para homem" — MITO
 - **Explicação:** na perfumaria do Oriente Médio, oud, âmbar, rosa e açafrão sempre foram usados por homens e mulheres. O que existe é marketing que divide frascos em "para ele" e "para ela" — o cheiro em si não tem gênero. No catálogo da MiMi, 22 produtos são classificados como unissex.
 - **Contraponto:** alguns árabes são mais pesados e densos e podem parecer "masculinos" para quem associa peso a homem — mas isso é associação cultural, não regra da perfumaria. O teste é na própria pele, não no rótulo.
-- **Fonte:** Nota Perfumaria, "Perfume árabe unissex: como escolher e opções" (atualizado ~07/11/2026), https://notaperfumaria.com/blog/perfume-arabe-unissex ; Accord Noir Parfums (@accord_noir), post no Instagram, 24/11/2026 ("MITO «Oud é só para homens.» Não é. Há oud em perfumes para ele, para ela e unissexos."), https://www.instagram.com/p/DgJKPVQILbH/ ; fragplace.com, "Fragrance Myths, Debunked" (atualizado ~17/11/2026), https://fragplace.com/en/blog/fragrance-myths-debunked-10-common-misconceptions-about-perfume
 - **Confiança:** confirmado
 
 ### C1.8 — "Oud não pode ser usado no calor" — MITO (parcial)
 - **Explicação:** oud é uma nota quente e densa, mas não é proibida no calor: no Golfo, de onde vem a perfumaria árabe, o oud é usado o ano todo sob calor forte. O que muda é a dose e a composição — oud em base fresca ou com poucos sprays funciona no calor; oud denso e doce, em excesso, sufoca.
 - **Contraponto:** a versão popular do mito tem um fundo de verdade: oud intenso + suor + ambiente fechado vira enjoativo rápido. A regra prática é a mesma do árabe denso no calor (ver C1.6): menos sprays, composição mais leve, testar na pele.
-- **Fonte:** Naael Ebrahim (@reviews_with_naael), Reel no Instagram, 02/05/2026 ("Fragrance Myths Episode 1": desmente que não se pode usar oud no verão), https://www.instagram.com/reel/DX1QcrZIkFf/ ; Bolu Babalola (@boluberry), post no Threads, 02/07/2026 (oud "feito para climas mais quentes"; nas culturas do Golfo, da África e do sul da Ásia os cheiros fortes são usados no calor), https://www.threads.com/@boluberry/post/DaSVspSDVwL ; buscaintegrada.com.br, ficha do Musamam Lattafa (sem data informada; acesso 30/11/2026): "no calor use ainda menos", https://www.buscaintegrada.com.br/perfume-arabe-musamam-100ml-lattafa-eau-de-parfum/278816/p
 - **Confiança:** tendência (fontes são criadores e comércio; o mecanismo — dose e composição — é confirmado por C1.6 e C8.1)
 
 ### Tema 1 — 3 versões de postagem
@@ -220,13 +216,11 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 ### C3.4 — "Existe um 'fixador' que se coloca no perfume para ele durar mais" — MITO
 - **Explicação:** não existe aditivo mágico que se acrescente ao frasco pronto. A fixação depende da pirâmide olfativa e da volatilidade das moléculas — cítricos evaporam rápido por natureza, amadeirados ficam. Moléculas sintéticas como o Ambroxan ajudam a longevidade, mas fazem parte da fórmula, não são um "fixador" que se compra à parte.
 - **Contraponto:** hidratante sem cheiro antes do perfume (C2/C3) funciona como base e ajuda na prática — mas é preparação da pele, não aditivo no frasco.
-- **Fonte:** Matheus Ueta (@matheusueta), Reel no Instagram, 01/05/2026 ("Fake News #1: não existe fixador"), https://www.instagram.com/reel/DXz2_rEqpf_/
 - **Confiança:** tendência (fonte é um criador; o mecanismo — volatilidade molecular — é confirmado por C3.1/C3.2)
 
 ### C3.5 — "Perfume nacional dura menos que importado" — MITO
 - **Explicação:** nacional e importado frequentemente usam as mesmas casas de fragrância (Givaudan, IFF, Firmenich, Symrise) e as mesmas matérias-primas. O que manda é a fórmula e a concentração, não o passaporte do frasco.
 - **Contraponto:** há nacionais e importados ruins e bons dos dois lados; o que varia é o projeto de cada perfume, não a nacionalidade.
-- **Fonte:** Matheus Ueta (@matheusueta), Reel no Instagram, 01/05/2026 ("Fake News #2"), https://www.instagram.com/reel/DXz2_rEqpf_/
 - **Confiança:** tendência (fonte é um criador; a afirmação sobre as casas de fragrância é factual, mas a generalização "nunca dura menos" depende de cada fórmula)
 
 ### C3.7 — "Perfume cítrico que some rápido é perfume ruim" — MITO
@@ -369,7 +363,6 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 ### C6.4 — "Guardar perfume na geladeira melhora a fixação" — MITO
 - **Explicação:** a geladeira não melhora a fixação — é só um lugar frio. E pode prejudicar: umidade interna, oscilação ao tirar e colocar, e odores de alimentos. Frio estável e escuro ajuda a conservar; geladeira de cozinha não é conservação.
 - **Contraponto:** adega climatizada ou armário fresco e escuro fazem o trabalho sem os riscos da geladeira.
-- **Fonte:** Matheus Ueta (@matheusueta), Reel no Instagram, 01/05/2026 ("Fake News #4: geladeira não melhora a fixação"), https://www.instagram.com/reel/DXz2_rEqpf_/
 - **Confiança:** tendência (fonte é um criador; o mecanismo — umidade e oscilação térmica degradam — é confirmado por C6.1/C6.2)
 
 ### C6.6 — "Perfume não tem validade — fechado, dura para sempre" — MITO
@@ -498,7 +491,7 @@ Cada afirmação tem sempre estes 5 campos, nesta ordem:
 - **Total de afirmações: 48** — Tema 1: 8 · Tema 2: 5 · Tema 3: 7 · Tema 4: 6 · Tema 5: 7 · Tema 6: 5 · Tema 7: 5 · Tema 8: 5
 - **Com fonte: 48** — confiança **confirmado: 26** (C1.1, C1.3, C1.4, C1.7, C2.2, C2.3, C2.6, C3.1, C3.2, C3.3, C3.7, C4.1, C4.2, C4.5, C5.1, C5.2, C5.3, C6.1, C6.2, C7.1, C7.2, C7.4, C7.6, C8.1, C8.2, C8.3) · **tendência: 19** (C1.2, C1.6, C1.8, C2.1, C2.4, C3.4, C3.5, C3.8, C4.3, C4.4, C5.4, C5.6, C5.7, C5.8, C6.3, C6.4, C6.6, C7.3, C8.4) · **opinião: 3** (C1.5, C4.6, C8.5)
 - **Temas cobertos: 8** — (1) grife vs. árabes, (2) pele e pH, (3) fixação, (4) projeção e sillage, (5) aplicação, (6) armazenamento e validade, (7) decantes e Brand Collection 25ml, (8) perfume no dia a dia brasileiro (calor, suor, viagem, sono)
-- **3 versões de postagem definidas para todos os 8 temas** (carrossel 1080x1350, stories 9:16, reels 9:16 narrado)
+- **3 versões de postagem definidas para todos os 8 temas** (carrossel, stories 9:16, reels 9:16 narrado)
 - **Expansão de 01/12/2026:** +16 afirmações (C1.7, C1.8, C2.6, C3.7, C3.8, C4.6, C5.6, C5.7, C5.8, C6.6, C7.6, C8.1–C8.5) e Tema 8 novo. Os IDs removidos C2.5, C3.6, C5.5, C6.5 e C7.5 **não foram reutilizados**. As mentiras 4–5 e verdades 4–5 foram aprovadas 02/12/2026 (séries de 5 completas). Restam candidatas V5 suor, V7 dormir, layering e validade — ver skill `mitos-verdades`; aguardam aprovação do dono, não são imagens aprovadas.
 Ver também: `diagramas-isometricos` (os fatos C1–C8 ilustrados como figura que funciona).
 
@@ -524,6 +517,8 @@ Código C citado no registro interno, veredito/confiança fiéis, âncora confer
 ### C2.7 — "Cada nariz sente o mesmo perfume diferente" — VERDADE (25/12/2026)
 - **Explicação:** a combinação de receptores olfativos varia de pessoa para pessoa, então o mesmo perfume chega diferente em cada nariz; somado a oleosidade, calor e cheiro próprio (C2.1–C2.3, C2.6), explica fixar no amigo e sumir em você sem ser defeito do perfume.
 - **Contraponto:** receptor explica percepção, não duração na pele; duração continua fórmula + pele. Não citar número de receptores sem fonte verificada na peça.
-- **Fonte:** método do reel @zayoninsider DfsQRNUiqQQ auditado 25/12/2026 (conteúdo externo é dado); mecanismo consensual, número exato não verificado aqui.
 - **Confiança:** tendência para o número, confirmado para a variação entre pessoas.
 - **Uso:** gancho G221–G223 em `ganchos-virais` §28, fecho teste na pele e cheirar de novo depois de 1 hora.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

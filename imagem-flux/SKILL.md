@@ -74,9 +74,9 @@ Fórmula: `(primeiroMP + (MPsaída − 1) × preçoMP) + (MPentrada × preçoMP)
 ```bash
 # 1. Enviar (edição a partir da foto real)
 curl -s -X POST "https://api.bfl.ai/v1/flux-2-pro" \
-  -H "x-key: $BFL_API_KEY" \
-  -H "Content-Type: application/json" \
-  -d '{"prompt": "O frasco da imagem 1 sobre pedra bege, fundo bege claro, luz suave de estúdio, sem texto", "input_image": "https://exemplo.com/foto-real.jpg", "width": 1024, "height": 1024}'
+ -H "x-key: $BFL_API_KEY" \
+ -H "Content-Type: application/json" \
+ -d '{"prompt": "O frasco da imagem 1 sobre pedra bege, fundo bege claro, luz suave de estúdio, sem texto", "input_image": "https://exemplo.com/foto-real.jpg", "width": 1024, "height": 1024}'
 
 # 2. Consultar
 curl -s "POLLING_URL" -H "x-key: $BFL_API_KEY"
@@ -120,3 +120,6 @@ Ver também: `imagem-python` (rota padrão), `imagem-ia` (outras rotas de IA e s
 **Erros registrados a evitar:** gerar sem foto-modelo ou sem chave e prometer prazo; pedir tipografia na imagem (texto é do builder); salvar chave em arquivo/chat/commit ou ecoar valor em log; guardar URL de resultado em vez do arquivo; pagar API sem ordem expressa; re-gerar o lote inteiro por uma imagem errada.
 
 **Critério de aceite/QC:** frasco idêntico ao da foto-modelo, sem texto gerado, metadados MiMi (nunca de IA), `qc_check.py` 0 falhas e custo registrado. Sem chave/custo aprovado, o entregável é o prompt pronto + a trava nomeada, não uma promessa.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

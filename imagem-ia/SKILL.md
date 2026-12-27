@@ -52,84 +52,84 @@ Ver também: `imagem-python` (rota padrão), `prompts-mimi`, `ferramentas-ia` (m
 Testado com chamada real em 13/12/2026:
 
 - **Imagem ✅ sem chave:** Pollinations legado (`image.pollinations.ai`, sana)
-  funcionou repetido anônimo (~2s). Teste: `tools/gerador-gratis/testes/teste-imagem.jpg`.
+ funcionou repetido anônimo (~2s). Teste: `tools/gerador-gratis/testes/teste-imagem.jpg`.
 - **Pollinations novo** (`gen.pollinations.ai`): modelos free (z-image-turbo,
-  kontext p/ edição com foto), mas anônimo tem cota mínima (1 imagem + 1 vídeo
-  4s 720p gerados, depois 401). **Chave gratuita** em
-  enter.pollinations.ai/keys destrava edição e vídeo (créditos pollen).
+ kontext p/ edição com foto), mas anônimo tem cota mínima (1 imagem + 1 vídeo
+ 4s 720p gerados, depois 401). **Chave gratuita** em
+ enter.pollinations.ai/keys destrava edição e vídeo (créditos pollen).
 - **Horde anônimo:** fila impraticável (pos. 868→374 em 11 min); só com chave
-  grátis. img2img com foto local; distorce rótulo.
+ grátis. img2img com foto local; distorce rótulo.
 - **Vídeo HF Spaces** (SANA-Video 2.0, LTX distilled): anônimo estourou cota
-  ZeroGPU do IP / Space saturado; **token HF gratuito** dá cota própria.
+ ZeroGPU do IP / Space saturado; **token HF gratuito** dá cota própria.
 - **Arena.ai via cloudscraper (continuação 13/12):** `cloudscraper` 1.2.71
-  no venv do gerador; `arena.ai/image` abre **200** (Cloudflare ok), mas
-  geração/upload sem sessão = **401** `User not found` (testado:
-  `POST /nextjs-api/stream/create-evaluation`, `POST /api/storage/generate-upload-url`).
-  Rota `--rota arena` implementada (payload do JS público, upload foto via
-  URL assinada) aceitando `ARENA_SESSION_COOKIE` por ambiente/cofre — nunca
-  hardcoded/chat; sem cookie falha com mensagem clara, no `auto` só entra
-  com cookie. **Não testada com sessão real**; reCAPTCHA v3 pode barrar —
-  não contornar. o dono logado no navegador (Google, 13/12): Arena pelo
-  navegador segue a rota garantida (batalha cega, 2 vídeos/dia).
+ no venv do gerador; `arena.ai/image` abre **200** (Cloudflare ok), mas
+ geração/upload sem sessão = **401** `User not found` (testado:
+ `POST /nextjs-api/stream/create-evaluation`, `POST /api/storage/generate-upload-url`).
+ Rota `--rota arena` implementada (payload do JS público, upload foto via
+ URL assinada) aceitando `ARENA_SESSION_COOKIE` por ambiente/cofre — nunca
+ hardcoded/chat; sem cookie falha com mensagem clara, no `auto` só entra
+ com cookie. **Não testada com sessão real**; reCAPTCHA v3 pode barrar —
+ não contornar. o dono logado no navegador (Google, 13/12): Arena pelo
+ navegador segue a rota garantida (batalha cega, 2 vídeos/dia).
 - **DuckDuckGo/duck.ai anônimo forçado (13/12):** sessão nova sem cookies/
-  login no script (`--rota duckduckgo`, subcomando `texto`). `capabilities`
-  200 público, mas `status` não entrega mais token `x-vqd-4` — devolve
-  desafio JS anti-bot (`x-vqd-hash-1`); chat sem token = timeout. Imagem
-  existe no produto (`image_generation`, gpt-5-mini-imagegen) atrás do
-  mesmo token. Não executar desafio anti-bot; duck.ai só pelo navegador.
-  **Reteste 14/12 pelo Chrome Headless Shell da VM:** página carrega
-  completa sem captcha e aceita a pergunta, mas o servidor responde
-  "temporarily unavailable" (código 84f2) 2x com perfis limpos — mesma
-  rejeição anti-bot, sem bypass. Não vira rota do gerador; evidência em
-  `tools/gerador-gratis/testes/duck-chrome/`.
+ login no script (`--rota duckduckgo`, subcomando `texto`). `capabilities`
+ 200 público, mas `status` não entrega mais token `x-vqd-4` — devolve
+ desafio JS anti-bot (`x-vqd-hash-1`); chat sem token = timeout. Imagem
+ existe no produto (`image_generation`, gpt-5-mini-imagegen) atrás do
+ mesmo token. Não executar desafio anti-bot; duck.ai só pelo navegador.
+ **Reteste 14/12 pelo Chrome Headless Shell da VM:** página carrega
+ completa sem captcha e aceita a pergunta, mas o servidor responde
+ "temporarily unavailable" (código 84f2) 2x com perfis limpos — mesma
+ rejeição anti-bot, sem bypass. Não vira rota do gerador; evidência em
+ `tools/gerador-gratis/testes/duck-chrome/`.
 - Script salva imagem sem EXIF de IA; metadados MiMi via `qc_check.py --fix`.
-  Regra nº 0 continua: produto só a partir da foto real (`--foto`).
+ Regra nº 0 continua: produto só a partir da foto real (`--foto`).
 - **Inventário sem login testado via código (13/12 tarde):** só o **sana
-  legado** gera sem login (1 img/45s/IP, 402 `FREE_LIMIT`; flux/turbo caem
-  p/ sana). Pollinations gen (130 img/14 free, 334 texto/172 free, 37 vídeo/
-  0 free) = 401 anônimo já na 1ª — `paid_only=false` ≠ anônimo, exige chave
-  grátis; `wan-2.2-fast` saiu do catálogo, script usa `ltx-2.5-fast`. Texto
-  legado `openai-fast` 402 (100/dia/IP esgotado). Horde anônimo aceito mas
-  ETA ~28 min (167 modelos img). HF Spaces anônimos (SANA/LTX/FLUX schnell)
-  erro ~3s, cota ZeroGPU do IP. duck.ai: capabilities 200 sem modelos;
-  chat 418 `ERR_CHALLENGE` (desafio JS, não executar). Arena 401 sem login.
-  DeepAI/Replicate 401 exigem chave. Tabela completa no README do
-  gerador-gratis; relatórios em `tools/gerador-gratis/testes/inventario/`.
-- **Auditoria @startwithankitt (13/12 noite):** 8 ferramentas de vídeo
-  "grátis" (Pavo, Vheer, TAAFT, Digen, Vidu, Google Flow, Dola, Google
-  Vids) testadas — **nenhuma tem rota grátis via código**; paywall/login/
-  watermark/termos anti-comercial. Nenhuma rota nova no gerar.py; tabela e
-  evidência no README do gerador e na skill `ferramentas-ia`.
+ legado** gera sem login (1 img/45s/IP, 402 `FREE_LIMIT`; flux/turbo caem
+ p/ sana). Pollinations gen (130 img/14 free, 334 texto/172 free, 37 vídeo/
+ 0 free) = 401 anônimo já na 1ª — `paid_only=false` ≠ anônimo, exige chave
+ grátis; `wan-2.2-fast` saiu do catálogo, script usa `ltx-2.5-fast`. Texto
+ legado `openai-fast` 402 (100/dia/IP esgotado). Horde anônimo aceito mas
+ ETA ~28 min (167 modelos img). HF Spaces anônimos (SANA/LTX/FLUX schnell)
+ erro ~3s, cota ZeroGPU do IP. duck.ai: capabilities 200 sem modelos;
+ chat 418 `ERR_CHALLENGE` (desafio JS, não executar). Arena 401 sem login.
+ DeepAI/Replicate 401 exigem chave. Tabela completa no README do
+ gerador-gratis; relatórios em `tools/gerador-gratis/testes/inventario/`.
+- **Auditoria (13/12 noite):** 8 ferramentas de vídeo
+ "grátis" (Pavo, Vheer, TAAFT, Digen, Vidu, Google Flow, Dola, Google
+ Vids) testadas — **nenhuma tem rota grátis via código**; paywall/login/
+ watermark/termos anti-comercial. Nenhuma rota nova no gerar.py; tabela e
+ evidência no README do gerador e na skill `ferramentas-ia`.
 - **Wan adicionado (13/12 noite, ordem do dono):** `--rota wan` no
-  gerar.py via Pollinations — catálogo tem `alibaba/wan-2.2-fast`
-  (0,01 pollen/s, padrão), wan-2.6/2.7/3.0 e happywan, todos
-  `paid_only`; anônimo testado **401**, exige chave grátis
-  `POLLINATIONS_API_KEY` (enter.pollinations.ai/keys) + pollen da conta;
-  com chave entra no `auto`, `--foto` = image-to-video. HF Space oficial
-  Wan-AI/Wan2.1 em erro 503, Wan2.2-S2V é speech-to-video, local inviável
-  sem GPU (RAM livre ~1,2GB). Dialeto de prompt Wan: prompts-mimi §3.10.
+ gerar.py via Pollinations — catálogo tem `alibaba/wan-2.2-fast`
+ (0,01 pollen/s, padrão), wan-2.6/2.7/3.0 e happywan, todos
+ `paid_only`; anônimo testado **401**, exige chave grátis
+ `POLLINATIONS_API_KEY` (enter.pollinations.ai/keys) + pollen da conta;
+ com chave entra no `auto`, `--foto` = image-to-video. HF Space oficial
+ Wan-AI/Wan2.1 em erro 503, Wan2.2-S2V é speech-to-video, local inviável
+ sem GPU (RAM livre ~1,2GB). Dialeto de prompt Wan: prompts-mimi §3.10.
 - **LongCat-Video adicionado (13/12 noite, ordem do dono):** Meituan,
-  13.6B, pesos MIT — texto/foto→vídeo 720p, continuação e Avatar
-  áudio→personagem. Sem rota grátis via código: local pede ~83GB de
-  pesos + GPU 12–16GB (ComfyUI fp8) a 80GB (oficial), VM sem GPU;
-  Pollinations não tem LongCat (533 modelos conferidos 13/12); HF Space
-  oficial só Avatar 1.5 (foto+áudio, cota ZeroGPU). Rota no gerar.py:
-  `--rota longcat` via fal.ai **pago** (`FAL_KEY` do cofre; distilled
-  480p US$0,005/s padrão, 720p US$0,04/s; `--foto` = image-to-video),
-  endpoint documentado e **não testado ao vivo**; no `auto` só com chave,
-  depois das rotas grátis. LongCat-Flash é texto: API longcat.chat com
-  500 mil tokens/dia grátis por conta, chave própria.
+ 13.6B, pesos MIT — texto/foto→vídeo 720p, continuação e Avatar
+ áudio→personagem. Sem rota grátis via código: local pede ~83GB de
+ pesos + GPU 12–16GB (ComfyUI fp8) a 80GB (oficial), VM sem GPU;
+ Pollinations não tem LongCat (533 modelos conferidos 13/12); HF Space
+ oficial só Avatar 1.5 (foto+áudio, cota ZeroGPU). Rota no gerar.py:
+ `--rota longcat` via fal.ai **pago** (`FAL_KEY` do cofre; distilled
+ 480p US$0,005/s padrão, 720p US$0,04/s; `--foto` = image-to-video),
+ endpoint documentado e **não testado ao vivo**; no `auto` só com chave,
+ depois das rotas grátis. LongCat-Flash é texto: API longcat.chat com
+ 500 mil tokens/dia grátis por conta, chave própria.
 - **Open Generative AI + FreeVideo auditados (13/12 noite, reels
-  @carlosgpt_/@ohenriquedaia):** nenhum vira rota. Open Generative AI
-  (`Anil-matcha/Open-Generative-AI`, MIT) é interface grátis com geração
-  **paga** via Muapi (Wan 2.2 US$0,30/geração; sem chave 403 testado);
-  local só imagem sd.cpp (Z-Image pede 16 GB RAM) ou vídeo Wan2GP com GPU
-  CUDA/ROCm. FreeVideo (`FlashML-org/FreeVideo`, MiniMax H3 local) exige
-  RTX 30+ 8 GB VRAM + 16 GB RAM (transformer 22,9 GB em disco; clipe 10 s
-  ≈10 min numa 4060 Ti 8 GB) — VM sem GPU e com 7,8 GiB RAM não roda, nem
-  tentar. Código dos dois limpo na auditoria; pesos H3 com licença
-  restritiva. Relatório: `tools/gerador-gratis/testes/inventario/
-  open-generative-ai-freevideo.md`; tabela na skill `ferramentas-ia`.
+ /):** nenhum vira rota. Open Generative AI
+ (`Anil-matcha/Open-Generative-AI`, MIT) é interface grátis com geração
+ **paga** via Muapi (Wan 2.2 US$0,30/geração; sem chave 403 testado);
+ local só imagem sd.cpp (Z-Image pede 16 GB RAM) ou vídeo Wan2GP com GPU
+ CUDA/ROCm. FreeVideo (`FlashML-org/FreeVideo`, MiniMax H3 local) exige
+ RTX 30+ 8 GB VRAM + 16 GB RAM (transformer 22,9 GB em disco; clipe 10 s
+ ≈10 min numa 4060 Ti 8 GB) — VM sem GPU e com 7,8 GiB RAM não roda, nem
+ tentar. Código dos dois limpo na auditoria; pesos H3 com licença
+ restritiva. Relatório: `tools/gerador-gratis/testes/inventario/
+ open-generative-ai-freevideo.md`; tabela na skill `ferramentas-ia`.
 
 ## Beleza recuperada de novembro/2026 (o dono, 13/12)
 
@@ -155,3 +155,6 @@ Prompt de geração parte da sensação que o perfume causa (frasco = prova, nã
 
 ### Aceite
 Hero aprovada a olho + QC 0 falhas + rota/custo declarados antes. Sem rota viva, entregar a versão Python e dizer a trava nomeada (qual chave/saldo falta) em vez de prometer.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

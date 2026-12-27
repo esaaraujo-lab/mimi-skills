@@ -10,7 +10,6 @@ cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-Fonte: tutorial de @olga_lehnerg, 19/11/2026, https://www.instagram.com/p/Df7hdeNkZdd/
 ("ESSE CARROSSEL ESTÁ VIRALIZANDO!" — como fazer carrossel viral no app Edits).
 Aprovado pelo dono em 02/12/2026 ("Aprovo a técnica") — vira REGRA para os
 carrosséis da MiMi, adaptada abaixo. Teste de referência (J'adore, 4 slides,
@@ -42,10 +41,10 @@ Na MiMi:
 - **Poppins Bold** nos ganchos, no preço e no CTA.
 - **Poppins Regular** nos detalhes (notas, ml, fixação).
 - **Serif** (DejaVu Serif itálico) na frase de marca — ex.: "O cheiro suave
-  que abraça e fica" (padrão J'adore, Regra nº 1).
+ que abraça e fica" (padrão J'adore, Regra nº 1).
 - Altura de linha 1,35×.
 - Fontes Poppins salvas em `~/workspace/qc/gerados/edits-tecnicas-jadore/fonts/`
-  (Poppins-Bold.ttf, Poppins-Regular.ttf, baixadas do Google Fonts).
+ (Poppins-Bold.ttf, Poppins-Regular.ttf, baixadas do Google Fonts).
 
 ### 3. Amarelo #FFF3C6 como destaque
 No tutorial: digitar o hex #FFF3C6 no seletor de cor e aplicar ao texto.
@@ -67,14 +66,14 @@ mesmos glifos do emojidb.org, sem precisar do site.
 - QC Regra nº 3: metadados da MiMi em todos os slides (ver `mimi-criativos/BRAND-CONTEXT.md`, §7/§10, e a skill `qc`).
 - Sem nome de grife designer (só o nome do perfume; marcas árabes liberadas).
 - Sem CTA "comenta X que eu te mando" (regra 6). CTA final: WhatsApp
-  (11) 95854-6078 ou "Chama no DM".
+ (11) 95854-6078 ou "Chama no DM".
 - Sem preço em perfume sem estoque (CTA "te aviso quando voltar").
-- Formato: carrossel 1080x1350, 4 slides (capa / notas / detalhe / causa).
+- Formato: carrossel, 4 slides (capa / notas / detalhe / causa).
 
 ## 5. O que NÃO fazer
 
 - O app Edits em si: é aplicativo de celular, não instala no sandbox — as
-  técnicas são reproduzidas em Python/Pillow sobre as fotos reais.
+ técnicas são reproduzidas em Python/Pillow sobre as fotos reais.
 - O CTA final do tutorial ("salva e segue"): na MiMi vira WhatsApp/DM.
 - A cor amarela como cor de texto (ilegível sobre o azul forte escuro #1A2E5A; revalidar o bloco #FFF3C6 sobre o azul).
 
@@ -100,3 +99,6 @@ Chants Tenderina (100ml, R$250, em estoque — conferir catálogo; topo bergamot
 
 ### Aceite
 4 slides legíveis no celular, contraste do bloco provado, frasco intacto, dados do catálogo, QC 0 falhas.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

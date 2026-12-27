@@ -248,3 +248,6 @@ real, tipografia cinética curta), narração lenta/normal/rápida.
 Rotação controlada: paleta, estilo, técnica de abertura e ritmo
 nunca repetem duas edições seguidas; registrar estilo/paleta/ritmo/
 tema/perfume/hook no POSTADOS.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

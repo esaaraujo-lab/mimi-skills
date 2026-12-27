@@ -107,3 +107,6 @@ Sempre que o usuário não informar outros dados de marca, aplique automaticamen
 **Erros registrados a evitar:** legenda genérica de "equipe de marketing" sem dado do catálogo; prompt de IA inventando frasco/texto na imagem (Regras 0–4); repetir o mesmo texto de Tweet (saturação medida no 101); hashtag/pilar como substituto de gancho.
 
 **Aceite/QC:** papel e skill dona nomeados na entrega, dados conferidos, CTA permitido, 4 links na legenda, aprovação do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

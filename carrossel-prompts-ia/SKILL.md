@@ -5,7 +5,7 @@ description: Carrossel de prompts prontos da MAISON de MiMi — 7 slides com 5 p
 
 # Carrossel de Prompts Prontos — 5 prompts para colar na IA — MAISON de MiMi
 
-Carrossel 1080x1350, 7 slides: 1 capa com promessa + 5 prompts prontos para copiar e colar na IA + 1 fechamento. Extraído do post @maestroprompts (Manoel Junior | IA para Negócios), https://www.instagram.com/p/DgkeEvAkw95/ — 05/12/2026, 556 curtidas, 480 comentários. Segue as Regras 0–4 do QC (ver `qc/SKILL.md` e `mimi-criativos/BRAND-CONTEXT.md` — não repetidas aqui), dados (preço, ml, notas, estoque) SEMPRE do `catalogo-perfumes/CATALOGO.json`, checar `POSTADOS.md` antes de criar. Sem nome de marca designer (só o nome do perfume), sem preço em perfume sem estoque, CTA "comenta X" PROIBIDO (usar salvar / marcar uma amiga / WhatsApp (11) 95854-6078). Regra anti-repetição (o dono, 05/12/2026): cada edição traz prompts, ganchos e CTAs novos — nada do que já foi postado volta; são 105 perfumes, nada se repete.
+Carrossel 1080x1350, 7 slides: 1 capa com promessa + 5 prompts prontos para copiar e colar na IA + 1 fechamento. Extraído do post (Manoel Junior | IA para Negócios), — 05/12/2026, 556 curtidas, 480 comentários. Segue as Regras 0–4 do QC (ver `qc/SKILL.md` e `mimi-criativos/BRAND-CONTEXT.md` — não repetidas aqui), dados (preço, ml, notas, estoque) SEMPRE do `catalogo-perfumes/CATALOGO.json`, checar `POSTADOS.md` antes de criar. Sem nome de marca designer (só o nome do perfume), sem preço em perfume sem estoque, CTA "comenta X" PROIBIDO (usar salvar / marcar uma amiga / WhatsApp (11) 95854-6078). Regra anti-repetição (o dono, 05/12/2026): cada edição traz prompts, ganchos e CTAs novos — nada do que já foi postado volta; são 105 perfumes, nada se repete.
 
 ## O post original (o que é, por que funciona)
 
@@ -50,3 +50,6 @@ Conteúdo de utilidade, no máximo 1x por semana, rodando com os outros tipos �
 ## Relacionadas
 
 `comandos-muse-mimi` (comandos/prompt para a seguidora) · `ferramentas-ia` · `sistema-cores-60-30-10` · `legendas-instagram`
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

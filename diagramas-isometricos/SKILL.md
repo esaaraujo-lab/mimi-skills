@@ -71,10 +71,10 @@ Dois jeitos de falhar, já vistos na prática (fonte): **abstrato demais** (plac
 Trabalhar nesta ordem. Escrever o conceito e a lista de peças antes de qualquer geometria — a maior parte da qualidade é decidida aí.
 
 1. **Dimensionar antes de começar.** Nomear o tamanho antes de qualquer outro trabalho.
-   - **Figure:** um mecanismo, 40–80 peças, SVG com no máximo uma camada WebGL. Nomear o tamanho e construir sem perguntar. Não citar tempo ao dono — uma Figure costuma terminar em bem menos de uma hora.
-   - **Hero:** um objeto denso, várias camadas WebGL ou um sujeito 3D, 80–150 peças. Cerca de 2–4 horas. Dizer o prazo, depois construir, salvo se ele pediu algo rápido.
-   - **Epic:** um veículo, prédio ou planta inteira, com muitos sistemas em movimento, ou o modo 3D em mais de um sujeito. 6 horas ou mais. **Não começar.** Dar a estimativa, propor uma versão Hero que mantém o núcleo da ideia e listar o que a versão completa acrescentaria. Construir o Epic só quando o dono escolher.
-   - Qualquer que seja o tamanho, ter uma página que abre no navegador dentro da primeira hora e aprofundar a partir daí.
+ - **Figure:** um mecanismo, 40–80 peças, SVG com no máximo uma camada WebGL. Nomear o tamanho e construir sem perguntar. Não citar tempo ao dono — uma Figure costuma terminar em bem menos de uma hora.
+ - **Hero:** um objeto denso, várias camadas WebGL ou um sujeito 3D, 80–150 peças. Cerca de 2–4 horas. Dizer o prazo, depois construir, salvo se ele pediu algo rápido.
+ - **Epic:** um veículo, prédio ou planta inteira, com muitos sistemas em movimento, ou o modo 3D em mais de um sujeito. 6 horas ou mais. **Não começar.** Dar a estimativa, propor uma versão Hero que mantém o núcleo da ideia e listar o que a versão completa acrescentaria. Construir o Epic só quando o dono escolher.
+ - Qualquer que seja o tamanho, ter uma página que abre no navegador dentro da primeira hora e aprofundar a partir daí.
 2. **Verdade primeiro.** Levantar os números e o comportamento reais do que está sendo explicado: tamanhos, contagens, limiares, curvas. O readout, o movimento e a legenda têm que ser verdadeiros. Quando der, escrever o modelo como um pequeno módulo puro (como o `rig.ts` do test-rig) e comandar tudo a partir dele. **Fonte dos números de perfume: `CATALOGO.json`. Fonte dos fatos: `curiosidades-perfumes` (código C + confiança). Sem fonte confiável, marcar "não verificado — confirmar com o dono" e não publicar.**
 3. **Inventar o objeto.** Escolher uma máquina, ferramenta, instrumento ou móvel cujo mecanismo mapeie um-para-um o conceito. Dizer numa frase o que se move e o que esse movimento significa. Nunca copiar uma imagem de referência: pegar o acabamento dela, não o objeto.
 4. **Lista de peças.** Escrever no mínimo 40 peças (40–80 numa Figure, 80–150 numa Hero), agrupadas: base (placa, pés, ranhura, parafusos de canto, placa de rótulo, régua), estrutura (postes, trilhos, barras, batentes), mecanismo (carro, buchas, molas, êmbolo, agulha), controles (botão serrilhado, parafuso de polegar, coroa) e o sujeito em si — a única peça iluminada. Cada peça assenta sobre outra peça. `references/craft.md` da fonte tem o vocabulário de peças com receitas.
@@ -115,7 +115,7 @@ O kit está na fonte, em `~/workspace/pacote-skills-mimi/externas/2026-12-09/ana
 | `kit/gl.mjs` | Camada WebGL para shaders dentro do desenho |
 | `scripts/capture.mjs`, `scripts/drive.mjs`, `scripts/lines.mjs` | Capturas, sequências e checagem de linhas em Chrome headless |
 | `scripts/print.mjs`, `scripts/print-sheet.mjs` | Folhas A4/Letter imprimíveis (pôster, desenho, detalhada) — opcional, ver seção 8 |
-| `scripts/inline-kit.mjs` | `kitScript()`, `glScript()`, `turnScript()` para embutir o kit numa página standalone |
+| `scripts/inline-kit.mjs` | `kitScript`, `glScript`, `turnScript` para embutir o kit numa página standalone |
 
 **Requisitos:** Node.js 20.10+ e Chrome ou Chromium para as verificações (capturas e auditoria geométrica). Sem eles, não há como verificar — e figura sem verificação não vai ao ar.
 
@@ -136,7 +136,7 @@ O kit está na fonte, em `~/workspace/pacote-skills-mimi/externas/2026-12-09/ana
 Usar shader só para o que linhas não desenham: fogo e exaustão, água e cáusticas, luz de lâmpada real, brilho, vapor. As peças continuam SVG. Regras nucleares (fonte, `references/webgl.md` — ler antes de escrever qualquer shader):
 
 - **Três camadas:** SVG traseiro (o que o efeito cobre), canvas com o efeito (`pointer-events: none`), SVG dianteiro (o que cobre o efeito).
-- **Espaço do mundo, mesma câmera.** Todo ponto do shader nasce de `onFloor`, `onWallX`, `onWallY` ou do raio `rayOf(vb) + t·towardViewer()`.
+- **Espaço do mundo, mesma câmera.** Todo ponto do shader nasce de `onFloor`, `onWallX`, `onWallY` ou do raio `rayOf(vb) + t·towardViewer`.
 - **Nada estoura (pop).** Cada uniforme segue um envelope com ataque e decaimento (`burst` para eventos, `settle` para níveis). Mudança de fase é crossfade guiado pela grandeza física.
 - **Sem cortes duros.** Cada termo chega a zero antes de qualquer `if`, limite ou borda do canvas.
 - **Tema claro é desenhado para papel:** alfa pré-multiplicado normal, nunca screen; escrever a cor que o papel deve mostrar. Um brilho é um corpo saturado com núcleo pálido, borda colorida e piso de alfa.
@@ -200,3 +200,6 @@ Usar shader só para o que linhas não desenham: fogo e exaustão, água e cáus
 **Erros registrados a evitar:** caixas/setas/rótulos abstratos ou laje plana sem peças; frasco realista gerado (Regra nº 0); readout com número que o modelo não produz; publicar na galeria da comunidade sem ordem expressa; movimento com balanço/tremor (Regra nº 4); figura sem verificação por falta de Node/Chrome indo ao ar mesmo assim.
 
 **Critério de aceite/QC:** auditoria e linhas a zero, legível a 390px, dados conferidos, paleta registrada e legenda na voz da Fabiana com os 4 links. Sem verificação, não é entregável — é rascunho interno.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

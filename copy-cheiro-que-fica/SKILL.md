@@ -52,3 +52,6 @@ Fórmula de legenda de produto validada pelo dono (3 textos enviados por ele em 
 **Erros registrados a evitar:** copiar o texto de um perfume para outro trocando só o nome; preço/ml de txt antigo com estoque já mudado; família citada diferente da do catálogo; pergunta final repetida em toda legenda; legenda de produto colada dentro do carrossel v5, que tem estrutura própria.
 
 **Critério de aceite/QC:** cada afirmação rastreável ao catálogo, abertura/fecho não repetidos, CTA coerente com o estoque do dia e voz da casa. Se a fórmula não couber sem inventar nota, ela não se aplica àquele perfume.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

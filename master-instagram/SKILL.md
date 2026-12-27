@@ -109,20 +109,23 @@ postagem aprovado por ele em 24/12, vale para sequência de stories e
 peças aprovadas no chat:
 
 - **Sequência de stories postada de uma única vez:** a sequência
-  inteira vai ao ar numa tacada só, na ordem, sem fatiar em postagens
-  separadas ao longo do dia.
+ inteira vai ao ar numa tacada só, na ordem, sem fatiar em postagens
+ separadas ao longo do dia.
 - **Sem card de aprovação por story** quando ele já aprovou a peça no
-  chat — a aprovação no chat é a trava cumprida; não gerar card por
-  item. Se a ferramenta exigir aprovação, **atividades agrupadas num
-  lote/card único** (regra 23/12: todas as atividades de uma só vez em
-  um só card), nunca um card por story/arquivo.
+ chat — a aprovação no chat é a trava cumprida; não gerar card por
+ item. Se a ferramenta exigir aprovação, **atividades agrupadas num
+ lote/card único** (regra 23/12: todas as atividades de uma só vez em
+ um só card), nunca um card por story/arquivo.
 - **Capas adaptadas para story** sem distorcer proporção nem cortar
-  texto/frasco: adaptar com respiro/fundo da cena, conferir legível
-  em 720x1280 antes de postar.
+ texto/frasco: adaptar com respiro/fundo da cena, conferir legível
+ em 720x1280 antes de postar.
 - **CTA no último story** da sequência (DM/WhatsApp), não repetido em
-  cada story.
+ cada story.
 - **Registro em POSTADOS** ao final da sequência (peça, horário,
-  fundo/cor usados na rotação), conferindo anti-duplicidade antes.
+ fundo/cor usados na rotação), conferindo anti-duplicidade antes.
 - **Exclusão:** gerados reprovados no QC dele são excluídos por ordem
-  dele; fotos dele, peças já postadas e peças da grade aprovada nunca
-  são excluídas.
+ dele; fotos dele, peças já postadas e peças da grade aprovada nunca
+ são excluídas.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

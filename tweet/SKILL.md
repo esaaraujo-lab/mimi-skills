@@ -1,6 +1,6 @@
 ---
 name: tweet
-description: Tweet da MAISON de MiMi — skill unificada dos dois tipos estilo Tweet: Tipo 1 "Stories Tweet com bolinha" (stories 720x1280, foto do perfume na bolinha dourada, frase + notas + preço) e Tipo 2 "Tweet simples / emocional" (carrossel 1080x1350, uma frase por slide). Fundos fortes em rotação (branco, preto, azul-marinho, vermelho-sangue) desde 08/12/2026.
+description: Tweet da MAISON de MiMi — skill unificada dos dois tipos estilo Tweet: Tipo 1 "Stories Tweet com bolinha" (stories 720x1280, foto do perfume na bolinha dourada, frase + notas + preço) e Tipo 2 "Tweet simples / emocional" (carrossel, uma frase por slide). Fundos fortes em rotação (branco, preto, azul-marinho, vermelho-sangue) desde 08/12/2026.
 ---
 
 # Tweet — MAISON de MiMi
@@ -115,7 +115,7 @@ A rotação de fundos (branco → preto → azul-marinho → vermelho-sangue), o
 - **Nero: só 1 story-tweet chegou no disco** (`story-tweet-ce7a8e27.jpg`). O encaminhamento do Royal Blend Nero falava em 5 stories modelo tweet (nero-story-01 a 05) — as stories 2–5 **não estão no disco**. Não afirmar que existem.
 - Olympéa 29/11 20:00 não chegou (ver tabela acima).
 - Nomes na coluna "Perfume" são os nomes de catálogo (identificação do produto); na arte e na copy não usar nome de grife designer (regra 6).
-- Não confundir com os tweets emocionais (Tipo 2): aqueles são carrossel 1080x1350, fundo branco, sem foto de produto e sem preço. O story tweet VENDE: tem perfume, frase, notas e preço.
+- Não confundir com os tweets emocionais (Tipo 2): aqueles são carrossel, fundo branco, sem foto de produto e sem preço. O story tweet VENDE: tem perfume, frase, notas e preço.
 
 ### TIPO 2 — Tweet simples / emocional (carrossel)
 
@@ -139,55 +139,55 @@ A rotação de fundos (branco → preto → azul-marinho → vermelho-sangue), o
 Referências: `~/workspace/qc/carrossel/tweet-emocional-01-12/` a `.../tweet-emocional-07-12/`.
 
 - **01/12** (4 slides; em espera — o encaminhamento diz que o Conselhos Tóxicos já estava agendado para 01/12 às 12:30 e este só iria ao ar se o slot fosse trocado):
-  1. "Você já sobreviveu a todos os seus dias difíceis."
-  2. "Todos. Sem exceção. Você está aqui."
-  3. "O dia que parecia o fim virou só uma história que você conta."
-  4. "Você é mais forte do que o dia em que duvidou disso."
+ 1. "Você já sobreviveu a todos os seus dias difíceis."
+ 2. "Todos. Sem exceção. Você está aqui."
+ 3. "O dia que parecia o fim virou só uma história que você conta."
+ 4. "Você é mais forte do que o dia em que duvidou disso."
 - **02/12** (4 slides; agendado 02/12 12:30, segundo o encaminhamento):
-  1. "Você não precisa dar conta de tudo hoje."
-  2. "A lista pode esperar. Você não pode."
-  3. "Fazer o que dá, hoje, já é o suficiente."
-  4. "O mundo não desaba porque você respirou."
+ 1. "Você não precisa dar conta de tudo hoje."
+ 2. "A lista pode esperar. Você não pode."
+ 3. "Fazer o que dá, hoje, já é o suficiente."
+ 4. "O mundo não desaba porque você respirou."
 - **03/12** (4 slides; agendado 03/12 12:30, segundo o encaminhamento):
-  1. "Descansar também é produzir."
-  2. "O corpo não é máquina. E você não é a sua produtividade."
-  3. "Quem descansa bem, volta melhor."
-  4. "A pausa não é o prêmio do cansaço. É o começo do fôlego."
+ 1. "Descansar também é produzir."
+ 2. "O corpo não é máquina. E você não é a sua produtividade."
+ 3. "Quem descansa bem, volta melhor."
+ 4. "A pausa não é o prêmio do cansaço. É o começo do fôlego."
 - **04/12** (4 slides; agendado 04/12 12:30, segundo o encaminhamento):
-  1. "A mulher que você admira também já se sentiu pequena."
-  2. "Ela só não contou. Ninguém conta."
-  3. "A confiança que você vê nela foi construída no mesmo medo que você sente."
-  4. "O primeiro passo dela também tremeu."
+ 1. "A mulher que você admira também já se sentiu pequena."
+ 2. "Ela só não contou. Ninguém conta."
+ 3. "A confiança que você vê nela foi construída no mesmo medo que você sente."
+ 4. "O primeiro passo dela também tremeu."
 - **05/12** (4 slides; agendado 05/12 12:30, segundo o encaminhamento):
-  1. "Não é egoísmo se escolher."
-  2. "Você não precisa se esgotar para provar que ama."
-  3. "Quem te ama de verdade não quer você vazia."
-  4. "Se escolher é o que sobra quando você se dá demais."
+ 1. "Não é egoísmo se escolher."
+ 2. "Você não precisa se esgotar para provar que ama."
+ 3. "Quem te ama de verdade não quer você vazia."
+ 4. "Se escolher é o que sobra quando você se dá demais."
 - **06/12** (4 slides; agendado 06/12 12:30, segundo o encaminhamento):
-  1. "A sua história não cabe na régua dos outros."
-  2. "Comparar o seu capítulo 3 com o capítulo 20 de alguém é injusto com você."
-  3. "O tempo dela não é o seu. E o seu não está errado."
-  4. "Você está exatamente onde a sua história precisa estar."
+ 1. "A sua história não cabe na régua dos outros."
+ 2. "Comparar o seu capítulo 3 com o capítulo 20 de alguém é injusto com você."
+ 3. "O tempo dela não é o seu. E o seu não está errado."
+ 4. "Você está exatamente onde a sua história precisa estar."
 - **07/12** (5 slides — completo; o slide 5 chegou numa mensagem de correção, arquivo `slide-05-correcao-ffdb6851.jpg`):
-  1. "Tem dias que o abraço que a gente precisa é o nosso mesmo."
-  2. "Se acolher não é fraqueza. É o começo de tudo."
-  3. "Você merece o mesmo carinho que dá a todo mundo."
-  4. "Hoje, seja gentil com você."
-  5. "Manda para aquela amiga que precisa ler isso hoje."
-  - Legenda: "Para quem precisava ler isso hoje. Manda para aquela amiga. 🤍 #carinho #seutempo #acolhimento"
-  - **O encaminhamento diz que está agendado para 07/12 às 12:30 — registre isso como afirmação do encaminhamento, não como ação verificada aqui.** O mesmo vale para os horários de 02–06/12 acima: são afirmações dos encaminhamentos, não agendamentos verificados neste workspace.
+ 1. "Tem dias que o abraço que a gente precisa é o nosso mesmo."
+ 2. "Se acolher não é fraqueza. É o começo de tudo."
+ 3. "Você merece o mesmo carinho que dá a todo mundo."
+ 4. "Hoje, seja gentil com você."
+ 5. "Manda para aquela amiga que precisa ler isso hoje."
+ - Legenda: "Para quem precisava ler isso hoje. Manda para aquela amiga. 🤍 #carinho #seutempo #acolhimento"
+ - **O encaminhamento diz que está agendado para 07/12 às 12:30 — registre isso como afirmação do encaminhamento, não como ação verificada aqui.** O mesmo vale para os horários de 02–06/12 acima: são afirmações dos encaminhamentos, não agendamentos verificados neste workspace.
 
 **Lacuna:** o slide 5 (fechamento "Manda para aquela amiga...") não chegou para os posts de 01 a 06/12 — só o 07/12 o tem. Não copiar o slide do 07/12 para os outros sem confirmar com o dono: cada post tem seu próprio slide 5.
 
 ### Padrão de copy/legenda/CTA — Tipo 2
 
 - Legenda padrão: "Para quem precisava ler isso hoje. Manda para aquela amiga. 🤍" + hashtags por tema:
-  - 02/12: #leveza #seutempo #respira
-  - 03/12: #descanso #seutempo #pausa
-  - 04/12: #confiança #seutempo #coragem
-  - 06/12: #seutempo #suaHistoria #semcomparacao
-  - 07/12: #carinho #seutempo #acolhimento
-  - 01/12 e 05/12: hashtags não informadas nos encaminhamentos — **lacuna, perguntar ao dono**.
+ - 02/12: #leveza #seutempo #respira
+ - 03/12: #descanso #seutempo #pausa
+ - 04/12: #confiança #seutempo #coragem
+ - 06/12: #seutempo #suaHistoria #semcomparacao
+ - 07/12: #carinho #seutempo #acolhimento
+ - 01/12 e 05/12: hashtags não informadas nos encaminhamentos — **lacuna, perguntar ao dono**.
 - Observação: a descrição de metadados de um dos arquivos contém o superlativo "a maior referência em perfumes árabes e importados" — é metadado, não texto visível no post. Não transformar metadado em frase do post.
 
 ### Padrão de copy/legenda/CTA — Tipo 1
@@ -279,3 +279,6 @@ Tipo 1 com Flower (25ml, R$75, em estoque — conferir catálogo; rosa bulgária
 
 ### Aceite
 Tipo certo, frase inédita, fundo registrado no dono + POSTADOS, QC/metadados ok, aprovação do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

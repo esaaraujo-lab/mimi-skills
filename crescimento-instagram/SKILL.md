@@ -15,7 +15,7 @@ description: Crescimento do @maison.demimi — diagnosticar onde o crescimento t
 
 ## 1. O que mudou na adaptação (o que NÃO veio do original)
 
-- **WoopSocial não existe na MiMi.** Onde o original lia "WoopSocial post analytics", a MiMi lê o **Instagram Insights nativo** (no app ou pelo conector Instagram) e os números colados pelo dono. **Nunca inventar métrica.**
+- **WoopSocial não existe na MiMi.** Onde o original lia "WoopSocial post", a MiMi lê o **Instagram Insights nativo** (no app ou pelo conector Instagram) e os números colados pelo dono. **Nunca inventar métrica.**
 - **Nada publica sozinho.** Toda peça espera a aprovação do dono antes de ir ao ar; nada aqui agenda ou publica.
 - **CTA "comenta X que eu te mando" PROIBIDO pela regra 6, sem exceção** — o crescimento da MiMi não usa isca de comentário. O que cresce é envio (DM share), save e retenção.
 - **Regra anti-repetição (o dono, 05/12/2026):** gancho, texto, cor e CTA usados não voltam — conferir `postados` (`POSTADOS.json`) antes de recomendar qualquer formato/tema.

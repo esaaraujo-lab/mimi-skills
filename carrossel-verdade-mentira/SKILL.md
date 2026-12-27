@@ -33,7 +33,7 @@ Frase principal máx. 8 palavras; 1 ideia por slide; preço só no slide do perf
 
 | # | Gancho (título do slide) | Entra como | Por que viralizou (prova) | Tópico que introduz (fonte) |
 |---|---|---|---|---|
-| G1 | "Vou te contar um segredo" | CAPA | **Semente do dono.** Áudio-meme "vou te contar um segredo": 10K curtidas / 260 comentários, @soeletronicaboa (350K seguidores); vídeo da Karla Karolla: 6,7K curtidas / 1,6K comentários (8,1M seguidores); @fernabuco "vou te contar um segredinho": 25,6K curtidas / 1,1K comentários (647,8K seguidores) | Capa da edição |
+| G1 | "Vou te contar um segredo" | CAPA | **Semente do dono.** Áudio-meme "vou te contar um segredo": 10K curtidas / 260 comentários, (350K seguidores); vídeo da Karla Karolla: 6,7K curtidas / 1,6K comentários (8,1M seguidores); "vou te contar um segredinho": 25,6K curtidas / 1,1K comentários (647,8K seguidores) | Capa da edição |
 | G2 | "Coisas que ninguém te conta" | CAPA | **Semente do dono.** Gancho #16 da lista Pollo.ai: Short com esse padrão passou de **2,5 milhões de visualizações**; listado em taggbox (100+ ganchos para viralizar em 2026) | Capa da edição |
 | G3 | "Vou trazer um babado" | CAPA | **Semente do dono.** Família segredo/revelação/fofoca = lacuna de curiosidade — o tipo mais comum em reels virais de perfume, **21% dos 600+ reels virais** (Aubrium, out/2026); "babado" é a palavra-gatilho de fofoca no Brasil | Capa da edição |
 | G4 | "O segredo que ninguém comenta" | VERDADE | "O segredo que ninguém comenta…" — lista taggbox 2026; "Vou te contar um segredo sobre…" — lista de ideias para perfil de beleza (destravaideias.com.br) | V — C3.2: notas de fundo pesadas duram mais que as cítricas. Explicação: "O fundo é o que segura o cheiro — o cítrico some em 15 a 30 minutos." |
@@ -61,7 +61,7 @@ Para as próximas edições (não entram no banco principal até o dono aprovar 
 - "Algo inacreditável aconteceu e eu preciso te contar…" (cincocantos.com)
 - "5 coisas que ninguém te conta sobre…" (cincocantos.com)
 - "Coisas que você não sabe porque não te contam" (curadoria de ganchos — revelação de bastidores)
-- "Coisas secretas que… você não sabe porque não te contam" (@amandadinizmkt)
+- "Coisas secretas que… você não sabe porque não te contam" 
 - "E se eu te dissesse…" (taggbox, 2026)
 - "Este é o primeiro passo para… que ninguém te conta…" (cincocantos.com)
 
@@ -123,3 +123,6 @@ Mentira C1.6 ("árabe só para noite/inverno") ancorada em conversa, não em pre
 
 ### Aceite
 8 slides na ordem e nas cores certas, 7 ganchos inéditos registrados, fontes conferidas, aprovação do dono.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

@@ -28,3 +28,6 @@ Ver skill `tweet`, §5 (o que reprova no QC para o Tweet). Nunca inventar card, 
 ## Relacionadas
 
 `tweet` (Tipo 1, dono do conteúdo) · `tweet-fundo-fixo` (medidas/fundo) · `qc`
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

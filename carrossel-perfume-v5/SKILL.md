@@ -126,3 +126,6 @@ Bareeq tem 3 slides no QC (falta causa): entregar 3 sinalizando ou produzir a ca
 
 ### Padrão visual adotado (24/12/2026)
 Slides seguem o padrão oficial em `mimi-criativos` § Padrão ADOTADO: elementos das notas em cena, fundido ao ambiente, fundo/cor alternando a cada slide (nunca repetir consecutivo, registrar no POSTADOS), texto sempre visível. Exemplo aprovado: pack Sapatinho bc-124, carrossel 01-v5.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

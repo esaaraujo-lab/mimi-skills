@@ -54,55 +54,55 @@ briefing fixar uma direção, ela vence — inclusive se for um desses looks.
 ## Princípios (adaptados da fonte)
 
 - **O herói primeiro:** abrir com a coisa mais característica do assunto — a
-  foto real do perfume, o frasco em destaque, a sensação que ele causa. Nunca
-  o tratamento padrão "número grande + selo + gradiente" sem motivo.
+ foto real do perfume, o frasco em destaque, a sensação que ele causa. Nunca
+ o tratamento padrão "número grande + selo + gradiente" sem motivo.
 - **A tipografia carrega a personalidade:** o tratamento do tipo é parte ativa
-  do design, não veículo neutro.
+ do design, não veículo neutro.
 - **Estrutura é informação:** bordas, divisórias, numeração e rótulos codificam
-  informação útil — não decoram.
+ informação útil — não decoram.
 - **Movimento com parcimônia:** um momento orquestrado (ex.: revelação do
-  herói no carregamento), nunca fade-and-slide-up em cada seção nem hover em
-  cada card. Movimento que responde a uma ação (abrir, expandir, confirmar) é
-  bem-vindo. Respeitar `prefers-reduced-motion`.
+ herói no carregamento), nunca fade-and-slide-up em cada seção nem hover em
+ cada card. Movimento que responde a uma ação (abrir, expandir, confirmar) é
+ bem-vindo. Respeitar `prefers-reduced-motion`.
 - **Qualidade mínima sem anúncio:** responsivo até o celular, foco de teclado
-  visível, contraste acessível (4.5:1 texto normal, 3:1 texto grande),
-  paleta harmoniosa.
+ visível, contraste acessível (4.5:1 texto normal, 3:1 texto grande),
+ paleta harmoniosa.
 
 ## Processo: planejar, revisar, construir, criticar (da fonte)
 
 1. **Plano curto:** tokens (4–6 hex nomeados — os da tabela acima), tipos e
-   papéis, conceito de layout (prosa de uma frase + wireframe ASCII; alinhamento
-   definido), princípios do que torna a página única.
+ papéis, conceito de layout (prosa de uma frase + wireframe ASCII; alinhamento
+ definido), princípios do que torna a página única.
 2. **Revisar o plano contra o briefing:** se alguma parte soa como o padrão
-   genérico que sairia para qualquer loja parecida, revisar e dizer o que mudou
-   e por quê — antes de escrever código.
+ genérico que sairia para qualquer loja parecida, revisar e dizer o que mudou
+ e por quê — antes de escrever código.
 3. **Construir** seguindo o plano revisado; cuidar da especificidade dos
-   seletores CSS (evitar classes que se anulam, ex.: `.section` vs `.cta`).
+ seletores CSS (evitar classes que se anulam, ex.: `.section` vs `.cta`).
 4. **Criticar o próprio trabalho** (screenshot quando possível): gastar a
-   ousadia num só lugar memorável; o resto, quieto e disciplinado; cortar
-   qualquer decoração que não sirva ao briefing. Regra da Chanel: antes de
-   sair, tirar um acessório.
+ ousadia num só lugar memorável; o resto, quieto e disciplinado; cortar
+ qualquer decoração que não sirva ao briefing. Regra da Chanel: antes de
+ sair, tirar um acessório.
 
 ## Escrita na interface (da fonte, com regras MiMi)
 
 - Palavras existem para facilitar o uso, não para decorar. Escrever do ponto
-  de vista de quem compra, em linguagem simples, voz ativa, tom conversacional,
-  sem filler. Cada elemento faz exatamente um trabalho.
+ de vista de quem compra, em linguagem simples, voz ativa, tom conversacional,
+ sem filler. Cada elemento faz exatamente um trabalho.
 - **Regras MiMi que valem por cima:** nunca nome de marca designer em post/página
-  de Brand Collection; nunca "comenta X que eu te mando"; **preço só quando em
-  estoque** — sem estoque, sem preço em lugar nenhum, CTA "chama no DM ou no
-  WhatsApp (11) 95854-6078"; notas, ml e preço só do catálogo verificado
-  (`catalogo-perfumes`) — ausente = "não informado"; nunca prometer fixação
-  absoluta ("dura 48h garantido") — falar da experiência sensorial e da família
-  olfativa; vender o que o perfume CAUSA, não o frasco.
+ de Brand Collection; nunca "comenta X que eu te mando"; **preço só quando em
+ estoque** — sem estoque, sem preço em lugar nenhum, CTA "chama no DM ou no
+ WhatsApp (11) 95854-6078"; notas, ml e preço só do catálogo verificado
+ (`catalogo-perfumes`) — ausente = "não informado"; nunca prometer fixação
+ absoluta ("dura 48h garantido") — falar da experiência sensorial e da família
+ olfativa; vender o que o perfume CAUSA, não o frasco.
 - CTA diz exatamente o que acontece: "Chamar no WhatsApp", não "Enviar". O
-  mesmo nome de ação no fluxo inteiro (o botão "Comprar" gera "Comprado", não
-  outra palavra). Erro explica o que houve e como resolver, sem pedir desculpa
-  e sem ser vago. Tela vazia é convite para agir.
+ mesmo nome de ação no fluxo inteiro (o botão "Comprar" gera "Comprado", não
+ outra palavra). Erro explica o que houve e como resolver, sem pedir desculpa
+ e sem ser vago. Tela vazia é convite para agir.
 - **4 links em toda página/postagem:** Instagram https://www.instagram.com/maison.demimi,
-  loja https://fabiana.eu.org, Marketplace https://www.facebook.com/marketplace/profile/100008582951979/,
-  Facebook https://www.facebook.com/mimi.mimostore — nesta ordem, sem trocar,
-  encurtar ou omitir.
+ loja https://fabiana.eu.org, Marketplace https://www.facebook.com/marketplace/profile/100008582951979/,
+ Facebook https://www.facebook.com/mimi.mimostore — nesta ordem, sem trocar,
+ encurtar ou omitir.
 
 ## Páginas da loja — mapa
 
@@ -117,23 +117,23 @@ briefing fixar uma direção, ela vence — inclusive se for um desses looks.
 ## Limitações
 
 - Só direção de arte e front-end da loja. Não cobre Instagram (ver
-  `design-canvas`, `mimi-criativos`), nem foto de produto (`foto-produto`),
-  nem geração de imagem (`imagem-python`, `imagem-ia`).
+ `design-canvas`, `mimi-criativos`), nem foto de produto (`foto-produto`),
+ nem geração de imagem (`imagem-python`, `imagem-ia`).
 - Não publica nada sozinho: todo rascunho espera aprovação do dono.
 - Não inventa copy de produto: notas, ml, preço e estoque vêm do catálogo.
 - A fonte original é agnóstica de stack; a loja usa o que já existe em
-  fabiana.eu.org — não trocar stack por causa desta skill.
+ fabiana.eu.org — não trocar stack por causa desta skill.
 
 ## O que ficou de fora da fonte original e por quê
 
 - **Exemplos de "defaults de IA" com hex genéricos** (creme #F4F1EA, terracota
-  #D97757, quase-preto #0B0B0B): mantidos só como anti-exemplos — os tokens
-  MiMi os substituem.
+ #D97757, quase-preto #0B0B0B): mantidos só como anti-exemplos — os tokens
+ MiMi os substituem.
 - **"Confirmar o assunto com o cliente" como pergunta aberta:** na MiMi o
-  assunto é sempre um perfume do catálogo ou a loja — a confirmação é qual
-  perfume/página, não qual negócio.
+ assunto é sempre um perfume do catálogo ou a loja — a confirmação é qual
+ perfume/página, não qual negócio.
 - **Ênfase em "cliente pagando por ponto de vista distinto":** cortada — o
-  critério aqui é o olho do dono + QC, não retórica de estúdio.
+ critério aqui é o olho do dono + QC, não retórica de estúdio.
 
 ## Skills relacionadas
 
@@ -168,3 +168,6 @@ briefing fixar uma direção, ela vence — inclusive se for um desses looks.
 **Erros registrados a evitar:** template genérico creme+serifada+terracota ou kit SaaS de cards idênticos; eyebrow em caixa alta em todo título; fade-and-slide em cada seção; hex cru fora dos tokens; promessa de fixação absoluta; trocar a stack da loja por causa de skill externa.
 
 **Critério de aceite/QC:** herói é a foto real e a sensação, tokens/tipografia da marca, responsivo até o celular, contraste acessível, dados batendo com o catálogo e teste registrado. Bonito no desktop e quebrado no celular = reprovado.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
