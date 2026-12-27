@@ -169,9 +169,9 @@
 
 
 
-## Prioridade de uso validada por audiência (24/12/2026)
+## Prioridade de uso validada por audiência (releitura 27/12/2026)
 
-Ordem de escolha de formato pelo desempenho real do @maison.demimi (detalhe, amostra e limites em `INDICE-SISTEMA.md` §Prioridade validada): 1 Passos/reel Fabiana, validado forte; 2 reel de produto com história/humor/noite, validado; 3 conselhos/curiosidades carrossel, validado; 4 boa noite POV, validado; 5 carrossel de produto padrão QC v5/bom dia, validado moderado; 6 Tweet Tipo 2, validado base; 7 Verdade + Mentira, validado inicial; 8 stories, retenção da base; 9 não testados em fila de teste declarada. Nada apagado, grade e crons intactos.
+Ordem de escolha de formato pelo desempenho real do @maison.demimi (detalhe, amostra e limites em `INDICE-SISTEMA.md` §Prioridade validada): 1 Passos/reel Fabiana, validado forte; 2 reel de produto com história/humor/noite, validado; 3 conselhos/curiosidades carrossel, validado; 4 boa noite POV, validado; 5 carrossel de produto padrão QC v5/bom dia, validado moderado; 6 Tweet Tipo 2, validado base; 7 Verdade + Mentira, validado inicial; 8 stories, retenção da base; 9 não testados em fila de teste declarada. Releitura 27/12 confirmou a ordem: Passos 118 Views (3,2× o 2º reel), reels 48,3% não-seguidores (descoberta), stories retenção da base, Saves 0. Nada apagado, grade e crons intactos.
 
 ## Proporção 70-20-10 da grade (27/12/2026)
 
