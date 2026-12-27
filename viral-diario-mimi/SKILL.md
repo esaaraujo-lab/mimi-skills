@@ -99,6 +99,34 @@ dado fora do catálogo; sem dado na ficha, dizer "não informado".
 Preço nunca em tela/fala; legenda em 2 versões. Métrica: DM
 qualificado + salvamento.
 
+### 24. Resposta da ficha — carrossel/reel anti-"não sei"
+Abre na frustração de perguntar e ouvir "não sei" ao escolher perfume;
+alívio imediato: aqui a resposta vem da ficha do catálogo (notas,
+ocasião, ml, fixação, estoque conferido), nunca de chute. Um frasco
+real prova a resposta; fecha com DM/WhatsApp para a dúvida da pessoa.
+Nunca prometer responder o que é proibido, burlar regra ou inventar
+dado fora do catálogo; sem dado na ficha, dizer "não informado".
+Preço nunca em tela/fala; legenda em 2 versões. Métrica: DM
+qualificado + salvamento.
+
+### 25. Virada tardia com prova-marca — reel/carrossel
+Cinco peças, nesta ordem: (1) capa reconhecível em 1s — frasco real
+ou rosto da Fabiana, nunca imagem genérica; (2) âncora do dia —
+data, clima ou ocasião verdadeira que a pessoa já está vivendo,
+sem sensacionalismo nem notícia inventada; (3) virada tardia —
+história/contexto ocupa a primeira parte e o perfume só entra
+perto de 2/3 da peça (reel 30–45s: entrada ~20–30s; carrossel:
+slide 3), sempre entregando o que a capa prometeu, nunca isca;
+(4) um pedido só no fim — salvar OU chamar no DM/WhatsApp, nunca
+dois CTAs competindo e nunca "comenta X que eu te mando";
+(5) prova repetida até virar marca — o mesmo selo visual/sonoro
+em toda peça do tipo (ficha do catálogo em cena, frase-assinatura
+da casa, som de transição da casa), para a prova ser reconhecida
+antes do nome ser lido. Notas/ml/fixação só do catálogo, preço
+nunca em tela/fala. Métrica: retenção até a virada + conclusão +
+DM qualificado; se a retenção cair antes da virada, encurtar a
+âncora, nunca antecipar o perfume sem registrar o teste.
+
 ## Fila de teste
 
 **16 → 14 → 18 → 21 → 23 → 22**, um de cada vez, medido; depois

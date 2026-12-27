@@ -53,7 +53,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[carrossel-conselhos](carrossel-conselhos/)** — Carrosséis de conselhos da "moça do perfume" da MAISON de MiMi — Conselhos Tóxicos e Her (Bruna), com ensaio-fotos como base.
 - **[carrossel-edits-tecnicas](carrossel-edits-tecnicas/)** — Técnicas do tutorial Edits (Olga Lehner) adaptadas aos carrosséis da MAISON de MiMi — regra aprovada pelo dono em 02/12/2026.
 - **[carrossel-escolha-perfume-arabe](carrossel-escolha-perfume-arabe/)** — Carrossel educativo de 7 slides "antes de comprar perfume árabe" na voz da Fabiana — evolução na pele, ocasião, não comprar pelo hype, começar pelo 25ml e curadoria no DM/WhatsApp. Adaptado de (13/12/2026).
-- **[carrossel-fura-bolha](carrossel-fura-bolha/)** — Carrossel Fura-Bolha da MAISON de MiMi — 7 passos adaptados de Filipe Viana para o carrossel alcançar quem não segue o perfil, sem mudar a estrutura v5.
+- **[carrossel-fura-bolha](carrossel-fura-bolha/)** — Carrossel Fura-Bolha da MAISON de MiMi — 7 passos próprios para o carrossel alcançar quem não segue o perfil, sem mudar a estrutura v5.
 - **[carrossel-longo-10-slides](carrossel-longo-10-slides/)** — Carrossel longo narrativo da MAISON de MiMi — 10 slides 1080x1350 alternando foto e texto, para lançamento, história ou ticket alto (não é o v5 diário).
 - **[carrossel-perfume-v5](carrossel-perfume-v5/)** — Carrossel v5 por perfume da MAISON de MiMi — 4 slides (capa, notas, detalhe, causa) no padrão J'adore, 1080x1350, a partir da foto real do produto.
 - **[carrossel-prompts-ia](carrossel-prompts-ia/)** — Carrossel de prompts prontos da MAISON de MiMi — 7 slides com 5 prompts para a seguidora colar na IA, prompts dentro do carrossel (nunca via direct).

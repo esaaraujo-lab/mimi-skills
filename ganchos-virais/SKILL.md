@@ -1002,3 +1002,31 @@ Método em `viral-diario-mimi` tipo 24.
 
 Uso: 1 G por vez, registrar POSTADOS. G266–G268 NÃO TESTADOS
 (teste resposta da ficha 27/12, não postado).
+
+## 42. Resposta da ficha — G266–G268
+
+Método em `viral-diario-mimi` tipo 24.
+
+- **G266** Cansada do "não sei": "Cansada de ouvir 'não sei' quando
+  pergunta qual perfume escolher?" + resposta da ficha.
+- **G267** Sem chute: notas/ocasião/fixação do catálogo em cena,
+  frasco real prova.
+- **G268** Pergunta respondida: fechar convidando a dúvida no DM,
+  resposta só com dado do catálogo ou "não informado".
+
+Uso: 1 G por vez, registrar POSTADOS. G266–G268 NÃO TESTADOS
+(teste resposta da ficha 27/12, não postado).
+
+## 43. Virada tardia com prova-marca — G269–G271
+
+Método em `viral-diario-mimi` tipo 25.
+
+- **G269** Âncora do dia: abrir na ocasião de hoje ("domingo de
+  calor pede cheiro leve") e só revelar o frasco perto do fim.
+- **G270** Virada tardia: história primeiro, perfume entra em 2/3
+  como resposta — promessa da capa sempre entregue.
+- **G271** Prova-marca: fechar com a ficha do catálogo em cena e
+  um pedido só (salvar ou DM/WhatsApp), selo da casa repetido.
+
+Uso: 1 G por vez, registrar POSTADOS. G269–G271 NÃO TESTADOS
+(teste virada tardia 27/12, não postado).

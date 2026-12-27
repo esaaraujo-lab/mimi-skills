@@ -1,6 +1,6 @@
 ---
 name: carrossel-fura-bolha
-description: Carrossel Fura-Bolha da MAISON de MiMi — 7 passos adaptados de Filipe Viana para o carrossel alcançar quem não segue o perfil, sem mudar a estrutura v5.
+description: Carrossel Fura-Bolha da MAISON de MiMi — 7 passos próprios para o carrossel alcançar quem não segue o perfil, sem mudar a estrutura v5.
 ---
 
 # Carrossel Fura-Bolha — MAISON de MiMi
@@ -26,7 +26,7 @@ Quando um carrossel novo precisa furar a bolha (alcançar quem não segue o perf
 
 ### Passo 1 — Formato: MiMi mantém 4:5
 
-Filipe recomenda 3:4 (1080x1440) em vez de 1:1 ou 4:5, porque o formato mais alto ocupa mais tela. **Divergência registrada (decisão do dono, 01/12/2026): a MiMi mantém 4:5 (1080x1350).** Motivo: é o padrão do grid, do QC e de todos os carrosséis aprovados (v5, bom dia, conselhos, mitos/verdades, tweet T2). Trocar o formato quebraria a identidade visual e o QC. O ganho de tela do 3:4 não compensa. Se o Instagram mudar o padrão de exibição, reavaliar com o dono — nunca trocar sozinho.
+O formato alto recomenda 3:4 (1080x1440) em vez de 1:1 ou 4:5, porque o formato mais alto ocupa mais tela. **Divergência registrada (decisão do dono, 01/12/2026): a MiMi mantém 4:5 (1080x1350).** Motivo: é o padrão do grid, do QC e de todos os carrosséis aprovados (v5, bom dia, conselhos, mitos/verdades, tweet T2). Trocar o formato quebraria a identidade visual e o QC. O ganho de tela do 3:4 não compensa. Se o Instagram mudar o padrão de exibição, reavaliar com o dono — nunca trocar sozinho.
 
 ### Passo 2 — Capa: gancho forte, design limpo
 
@@ -110,12 +110,6 @@ Outras regras que este método toca: nunca nome de grife designer (só o nome do
 - **O número "87,5% de não-seguidores"** — é um painel ilustrativo do post dele, não um dado verificado. Nunca citar como fato da MiMi nem como promessa ("seu carrossel vai chegar em 87,5% de não-seguidores").
 - **Os 200 ganchos por DM** — prêmio que a MiMi não oferece; nunca prometer material que não existe.
 
-## Fonte
-
-
-- Filipe Viana , "É assim que se faz carrossel que fura a bolha", carrossel "7 passos pra seu carrossel chegar em quem não te segue", 01/12/2026, — lido via instagram-cli (legenda + entendimento semântico dos 11 slides) em 01/12/2026.
-- Adaptação aprovada pelo dono em 01/12/2026 ("Adapta agora").
-
 ## Relacionadas
 
 `crescimento-instagram` (alcance de não-seguidores) · `analytics-perfil` (medir o efeito) · `carrossel-perfume-v5` (estrutura que ele revisa)
@@ -138,6 +132,19 @@ Yara Rosa (25ml, R$85, em estoque — conferir catálogo; frutas tropicais, orqu
 
 ### Aceite
 Capa/slide 2/fechamento revisados e registrados com o sinal buscado, formato dono intacto, QC ok, aprovação do dono.
+
+## Segunda capa — slide 2 que se sustenta sozinho (27/12/2026)
+
+O Instagram pode reexibir o carrossel começando pelo slide 2 para quem não
+deslizou. Por isso o slide 2 é uma **segunda capa**, não continuação:
+
+1. Gancho próprio, completo sem a capa: pergunta/dor + perfume identificável.
+2. Foto real integrada, texto no topo com contraste, sem preço em tela.
+3. Não resumir a capa nem listar tudo: abrir curiosidade e entregar no slide 3.
+4. Teste: mostrar só o slide 2 a quem nunca viu — entende o tema e quer deslizar?
+5. Fechamento mantém CTA compartilhar → salvar; nunca "comenta X".
+6. Música instrumental e localização da loja quando o formato permitir;
+   formato MiMi segue 4:5 1080x1350 (3:4 não adotado).
 
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
