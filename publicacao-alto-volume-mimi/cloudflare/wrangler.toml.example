@@ -1,0 +1,22 @@
+name = "mimi-publicador-fila"
+main = "worker.js"
+compatibility_date = "2026-12-27"
+
+[vars]
+IG_USER_ID = "IG_USER_ID"
+DRY_RUN = "1"
+ALLOW_PUBLISH = "0"
+# Cota auditada da casa (conector ~15/24h): 12. Só subir com app Graph próprio
+# e quota_usage conferido ao vivo; teto do código: 48.
+DAILY_BUDGET = "12"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mimi-fila"
+database_id = "DATABASE_ID"
+
+[triggers]
+# 1 item por disparo, a cada 30 min = cadência espaçada (nunca rajada).
+crons = ["*/30 * * * *"]
+
+# Token NUNCA aqui nem no chat:  wrangler secret put IG_ACCESS_TOKEN

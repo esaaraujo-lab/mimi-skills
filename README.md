@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (101 skills)
+## Índice por ramo (102 skills)
 
 ### Regras e fundação
 
@@ -135,6 +135,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 - **[melhor-imagem-produto](melhor-imagem-produto/)** — Melhor imagem de cada produto — MAISON de MiMi. Busca a melhor imagem do produto na internet e compara lado a lado com a imagem do catálogo MiMi, com fonte/licença registradas, identidade fiel conferida e QC zoom 100% das duas Muses antes de qualquer uso. Use ao montar peça de um perfume, quando a foto do catálogo está fraca/divergente, ou para auditar a foto de um produto.
 - **[mirror_sanitization_check](mirror_sanitization_check/)**
 - **[preserve_known_good_before_sweep](preserve_known_good_before_sweep/)**
+- **[publicacao-alto-volume-mimi](publicacao-alto-volume-mimi/)** — Fila espaçada e controle de cota para publicar muito no @maison.demimi sem estourar limite — diagnóstico de travamento, orçamento 24h móvel, polling de contêiner, rotas API/mobile/Business Suite e plano seguro até 30 peças/dia. Use ao planejar rajada, inundar reels ou automatizar publicação.
 - **[radar-clientes-mimi](radar-clientes-mimi/)** — Achar possíveis clientes da MAISON de MiMi por sinais públicos no Brasil (reclamação de fixação, troca de loja, pedido de recomendação), pontuar 0-100 com link verificado e rascunhar abordagem. Nunca contatar, comentar, seguir ou enviar nada.
 - **[viral-diario-mimi](viral-diario-mimi/)** — Pesquisa viral diária fora do Brasil e tipos de mídia 14–23 da MAISON de MiMi, aprovados sem ressalva pelos dois lados em 27/12/2026, com fila de teste e travas de QC, estoque e slot.
 
