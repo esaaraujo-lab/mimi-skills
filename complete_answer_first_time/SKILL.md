@@ -59,3 +59,6 @@
 ## Relacionadas
 
 - Open `~/workspace/custom-skills/proof_before_ready/SKILL.md` with `muse.read` before claiming a delivered file or build is ready, so the explanation rests on routes proven in real use.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

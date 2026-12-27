@@ -51,3 +51,6 @@
 ## Relacionadas
 
 - Open `~/workspace/custom-skills/proof_before_ready/SKILL.md` with `muse.read` for the route matrix and real use proof that a scheduled or batched item also needs before it is called ready.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.

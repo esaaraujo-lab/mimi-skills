@@ -28,3 +28,6 @@ Junta-se ao modelo caderno já registrado em `ganchos-virais` §29
 Pós-venda e cliente que volta, escolha de perfume, fixação na pele,
 presente sem errar, perfume árabe sem preconceito. Cada edição troca
 frases, perfume e cor de destaque, nunca repete a anterior.
+
+---
+© Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
