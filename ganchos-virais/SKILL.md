@@ -894,3 +894,16 @@ referência alto engajamento nicho, analisar formato sem copiar.
 
 Uso: 1 G por vez, registrar POSTADOS. G242–G244 NÃO TESTADOS
 (teste criado 27/12, não postado).
+
+## 36. Teste 100 personas — G245–G247 (método @luiz.cobello, adaptado 27/12/2026)
+
+Método em `ofertas-promocoes` § Teste 100 personas.
+
+- **G245** Objeção primeiro: abrir pela maior dor das personas
+  ("oud de noite pesa? dose certa"), prova do catálogo.
+- **G246** Kit presente soma transparente: 2 frascos reais em
+  estoque, preço = soma, sem desconto inventado.
+- **G247** Sem baixar preço: valor por ocasião/fixação real em
+  vez de corte.
+
+Uso: 1 G por vez, registrar POSTADOS. G245–G247 NÃO TESTADOS.

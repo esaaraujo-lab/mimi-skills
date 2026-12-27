@@ -152,3 +152,18 @@ Perfume é **hedônico** (comprado por prazer, experiência, cheiro) — e produ
 **Erros registrados a evitar:** preço riscado que nunca foi cobrado; contador/escassez falsa; desconto >40% sem liquidação declarada; prometer saldo de Bónus não conferido; CTA "comenta X" na peça da oferta.
 
 **Aceite/QC:** preço cheio = catálogo do dia, prazo com data/hora/motivo ou "sem prazo", condição antes da recompensa, aprovação do dono antes de anunciar.
+
+## Teste 100 personas — metade/atual/dobro (método @luiz.cobello, adaptado 27/12/2026)
+
+Antes de baixar preço: criar 100 personas por segmento, cada uma
+com motivo pra dizer não, e mostrar a oferta de 3 jeitos — metade,
+atual, dobro mudando a oferta só com coisa entregável (2º frasco em
+estoque, escolha guiada DM/WhatsApp, Bônus Social). Personas
+inventadas: serve para achar objeção e melhorar a oferta, nunca
+prever venda; gente real liga mais para preço. Dobro só com soma
+real dos componentes ≈ preço; sem amostra/decant prometido se não
+for entregável. Preço real não muda por simulação.
+Teste Badee 27/12: metade 55 compradores/R$7.425, atual
+41/R$11.070, dobro-kit casal 12/R$6.480 — desconto trouxe gente e
+tirou receita; objeção nº 1 projeção no trabalho, responde com
+ocasião/dose. Relatório em your_files/teste-100-personas-oferta-mimi-27-12.md.
