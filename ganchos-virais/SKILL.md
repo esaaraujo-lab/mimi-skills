@@ -956,3 +956,17 @@ Método em `sistema-cores-60-30-10` § Terceira cor é a memória.
 
 Uso: 1 G por vez, registrar POSTADOS. G257–G259 NÃO TESTADOS
 (teste paleta 27/12, não postado).
+
+## 40. Nome dinâmico no anúncio — G260–G262
+
+Método em `copy-anuncios` § Nome dinâmico.
+
+- **G260** Nome no gancho: "{primeiro_nome}, um cheiro suave que
+  abraça e fica" — variável da plataforma, nunca nome digitado.
+- **G261** Nome + dor: "{primeiro_nome}, perfume some na sua pele?"
+  — dor real, sem atributo pessoal proibido.
+- **G262** Controle sem nome: mesma peça sem variável, para medir
+  se o nome muda o clique.
+
+Uso: 1 G por vez, registrar POSTADOS. G260–G262 NÃO TESTADOS
+(teste anúncio 27/12, não veiculado).

@@ -232,5 +232,34 @@ Qaed Al Fursan (R$260, 90ml — conferir catálogo): gancho de resultado/prova p
 ### Aceite
 Variações entregues com ângulo nomeado, compliance rodado com nota, destino e preço conferidos no catálogo. Comando 88 gera as 3 variações; esta skill é o critério.
 
+## Nome dinâmico no anúncio (27/12/2026)
+
+A plataforma de anúncios permite inserir variável de nome na copy
+(primeiro nome, sobrenome ou nome completo de quem vê), pelo botão
+de inserir na caixa de texto. Cada pessoa vê o próprio nome no
+anúncio — efeito "estão falando comigo", que soma à conexão da
+dor/contexto já trabalhada na peça.
+
+Regras MiMi:
+1. Variável, nunca nome digitado: escrever `{primeiro_nome}` no
+   rascunho e inserir a variável da plataforma ao montar. Primeiro
+   nome é o padrão; nome completo só em retargeting quente.
+2. Nome entra no gancho (primeiros 125 caracteres), uma vez só.
+   Repetir o nome vira bajulação e reprova no QC de copy.
+3. Sempre rodar controle sem nome, mesma peça: nome é hipótese de
+   clique, mede-se contra o controle, não se assume ganho.
+4. Compliance continua valendo: nome não autoriza atributo pessoal
+   ("{primeiro_nome}, você sofre com..."), urgência falsa nem
+   promessa. Dor genérica da ocasião, sim; diagnóstico da pessoa, não.
+5. Fallback legível: se a variável não preencher, a frase precisa
+   continuar fazendo sentido sem o nome.
+6. Veicular só com aprovação do dono, estoque reconferido e
+   destino consistente anúncio→página.
+
+Teste da casa 27/12: 3 variações I Love J'adore 25ml foto real —
+controle sem nome, nome+benefício, nome+dor — em
+`qc/gerados/anuncio-nome-dinamico-27-12/`, QC aprovado, não
+veiculado. Hooks G260–G262 em `ganchos-virais`, NÃO TESTADOS.
+
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
