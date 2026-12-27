@@ -200,3 +200,5 @@ Não confundir com o 60-30-10 de cores.
 Ramo assinatura: `assinatura-mimi` governa copyright/metadados @maison.demimi.
 
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
+
+> Batalha de Muses: toda peça passa pelas duas Muses iterando com QC zoom 100% até perfeito sem ressalva — protocolo em `batalha-muses/SKILL.md`.

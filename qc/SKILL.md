@@ -327,3 +327,5 @@ Correção entra no mesmo slot/arquivo agendado, original guardado
 
 ---
 © Maison de MiMi · @maison.demimi · fabiana.eu.org — skill própria da casa. Quem usar mantém assinatura e metadados MiMi (@maison.demimi) em toda peça derivada.
+
+> Batalha de Muses: toda peça passa pelas duas Muses iterando com QC zoom 100% até perfeito sem ressalva — protocolo em `batalha-muses/SKILL.md`.

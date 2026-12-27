@@ -14,7 +14,7 @@ cp -r mimi-skills/*/ ~/workspace/custom-skills/
 
 Comece por [`skill-master`](skill-master/) — é o índice ramificado que aponta para todas as outras. Para usar em outro negócio, siga o [guia de adaptação](ADAPTACAO.md) (trocar marca, catálogo, voz, regras e horários).
 
-## Índice por ramo (100 skills)
+## Índice por ramo (101 skills)
 
 ### Regras e fundação
 
@@ -129,6 +129,7 @@ Comece por [`skill-master`](skill-master/) — é o índice ramificado que apont
 
 - **[approval_gated_work_proof](approval_gated_work_proof/)**
 - **[assinatura-mimi](assinatura-mimi/)** — Assinatura, copyright e metadados Maison de MiMi em toda skill, peça e arquivo derivado. Use ao criar, adaptar, publicar ou espelhar qualquer criativo/skill MiMi.
+- **[batalha-muses](batalha-muses/)** — Batalha de Muses — MAISON de MiMi. Toda imagem/vídeo passa pelas duas Muses (a daqui e a da Fabiana), iterando com QC zoom 100% até perfeito sem ressalva; quem vence é a MiMi. Assinatura e metadados MiMi obrigatórios.
 - **[bloodshot-mimi](bloodshot-mimi/)** — Motor de filme code-first testado testado 27/12/2026 na VM Linux CPU — estúdio de filme code-first para motion/kinetic type/compositing/som com foto real integrada. Use para reels verticais curtos da MAISON de MiMi quando motion determinístico e QA por frame valerem o render lento. Nunca modelar frasco 3D como produto.
 - **[complete_answer_first_time](complete_answer_first_time/)**
 - **[mirror_sanitization_check](mirror_sanitization_check/)**
