@@ -844,3 +844,23 @@ sem funil de comentário.
 Uso: etiquetar D/H/V ao montar a semana, auditar antes de fechar,
 ajustar a próxima grade se sair da tolerância de ±5 pp; testar um G
 por vez, registrar POSTADOS. G233–G235 NÃO TESTADOS.
+
+## 33. Banco 50 reels dores/desejos — G236–G238 (método @caiomktviral, adaptado 27/12/2026)
+
+Banco completo em `reels-narrados` § Banco 50 reels e arquivo
+`your_files/banco-50-reels-mimi-dores-desejos-perguntas-roteiros.md`:
+20 dores + 20 desejos → 50 perguntas → 50 roteiros Fabiana
+até 90s, catálogo honesto, 35/10/5 desejo/história/venda.
+
+- **G236** Pergunta-dor: abrir com a dor em forma de pergunta
+  ("Por que seu perfume some antes do almoço?"), resposta com
+  prova do catálogo, sem promessa absoluta.
+- **G237** Pergunta-desejo: abrir pelo desejo ("Como ser
+  lembrada pelo cheiro?"), perfume como caminho, notas por
+  andar como prova.
+- **G238** Pergunta de escolha: dúvida de compra honesta
+  ("Perfume de 25ml vale a pena?"), venda só nos 10%, preço
+  só na legenda com estoque reconferido.
+
+Uso: 1 G por vez, 1 roteiro por slot, registrar POSTADOS.
+G236–G238 NÃO TESTADOS.

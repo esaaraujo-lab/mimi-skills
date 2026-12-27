@@ -32,7 +32,7 @@ designer.
 5. **Checagem lógica:** continuidade de luz, figurino, posição do
    frasco e direção do olhar entre planos vizinhos; salto sem
    motivo volta para o roteiro.
-6. **Portão still-first:** prancha aprovada pelo Elton antes de
+6. **Portão still-first:** prancha aprovada pelo dono antes de
    gerar/renderizar vídeo. Plano reprovado refaz só ele.
 7. **Geração:** prompt de vídeo por plano descrevendo só o que
    muda; identidade travada pela folha de personagem/produto

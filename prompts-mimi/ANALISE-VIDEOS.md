@@ -17,7 +17,7 @@ Usar para: reutilizar o padrão de um vídeo aprovado (moldes 1–4); conferir n
 
 Para criar um vídeo novo: partir de um molde abaixo, trocando só produto, notas, preço e ocasião, sempre com a foto real como base, Veo Fast por padrão e storyboard em 5 beats antes de gerar. Para o registro completo de um vídeo (frames, narração com tempos, prompt reconstruído), abrir o arquivo de detalhe correspondente em "Detail Files".
 
-Não fazer: reutilizar o card final do Morning Routine J'adore com "R$75" sem confirmar com o Elton (catálogo e Regra nº 1 dizem R$70 — Divergência 1); completar por invenção as cenas/batidas que não chegaram (C05–C08, batidas 5–17); usar como narração confirmada os 2 segmentos com ressalva (Bareeq "E o dia todo seu." e Coco "Qual é o seu toque final?") sem rever o trecho do vídeo.
+Não fazer: reutilizar o card final do Morning Routine J'adore com "R$75" sem confirmar com o dono (catálogo e Regra nº 1 dizem R$70 — Divergência 1); completar por invenção as cenas/batidas que não chegaram (C05–C08, batidas 5–17); usar como narração confirmada os 2 segmentos com ressalva (Bareeq "E o dia todo seu." e Coco "Qual é o seu toque final?") sem rever o trecho do vídeo.
 
 ## Método e resultado em números
 
@@ -64,13 +64,13 @@ Não fazer: reutilizar o card final do Morning Routine J'adore com "R$75" sem co
 - **Formato B — "Morning Routine / beats" (R5–R8):** 5–7 cenas/cards em sequência (capa → notas → detalhe → causa → pergunta → fechamento com preço), com progressão em % nos Morning Routines; 24,3–30,9 s.
 - **Formato C — "Corredor" (R9):** cena única cinematográfica sem narração — é o mesmo material do clipe W04/F6 do filme GTA (Divergência 2).
 - **GTA clipes (G1–G4, 16:9):** cenas C01 cidade, C02 protagonista, C03 experiência/interior, C04 Hypnotic Poison 027, nesta ordem por conteúdo; C05–C08 não chegaram.
-- **GTA filme (F1–F8, 9:16):** batidas 1–4 (C01→W01→C02→W02→W03→W04→C04→W05); batidas 5–17 não chegaram. Sem narração nem legenda, só trilha. Tatuagem no antebraço esquerdo da protagonista visível em W03 (F5) e W05 (F8); não há versão sem tatuagem no disco, não regenerar sem pedir ao Elton.
+- **GTA filme (F1–F8, 9:16):** batidas 1–4 (C01→W01→C02→W02→W03→W04→C04→W05); batidas 5–17 não chegaram. Sem narração nem legenda, só trilha. Tatuagem no antebraço esquerdo da protagonista visível em W03 (F5) e W05 (F8); não há versão sem tatuagem no disco, não regenerar sem pedir ao dono.
 
 ---
 
 # Divergências encontradas (vídeos × skills reels-narrados / gta-cinematico)
 
-## 1. Preço do J'adore no vídeo ≠ catálogo — CONFIRMAR COM O ELTON
+## 1. Preço do J'adore no vídeo ≠ catálogo — CONFIRMAR com o dono
 O card final do Morning Routine J'adore (R7) diz **"J'adore · R$75 · 25ml"**. O catálogo (`catalogo-perfumes/CATALOGO.md`, #007 I Love J'adore) e a Regra nº 1 do QC dizem **R$70**. A skill `reels-narrados` também registra o padrão J'adore como "R$70". Os demais preços conferem: Qaed R$260/90 ml (R8) ✓; 212 VIP Rosé R$75 e Good Girl Stiletto R$85 na lista "OS 5 DA NOITE" do GTA ✓ (catálogo #034 R$75 e #126 R$85); Hypnotic Poison 027 R$75 ✓ (catálogo #027). **Não reutilizar o card de R$75 do J'adore sem confirmar.**
 
 ## 2. O vídeo do corredor (R9) é o mesmo clipe do W04 (F6) — não são dois vídeos
@@ -80,7 +80,7 @@ Mesma sequência de planos, mesma ordem, durações 17,83 s (R9) vs 17,86 s (F6)
 Os nomes dos arquivos (`clipe-01` a `clipe-04`) não identificam a cena, como a skill já alertava. Conferido o conteúdo: **01 = C01 A cidade, 02 = C02 A protagonista, 03 = C03 A experiência, 04 = C04 Hypnotic Poison 027 — nesta ordem**. A atribuição pode ser reutilizada. Cenas C05–C08 continuam sem chegar (lacuna mantida).
 
 ## 4. Tatuagem da protagonista continua visível em W03 e W05
-A skill `gta-cinematico` registra: "O W03 é a versão atual; a regeneração dele sem tatuagem depende do código do Google." No W03 recebido (F5), a tatuagem no antebraço esquerdo aparece nos frames finais; no W05 (F8), também aparece nos frames finais. Não há versão sem tatuagem no disco. Não regenerar sem pedir ao Elton.
+A skill `gta-cinematico` registra: "O W03 é a versão atual; a regeneração dele sem tatuagem depende do código do Google." No W03 recebido (F5), a tatuagem no antebraço esquerdo aparece nos frames finais; no W05 (F8), também aparece nos frames finais. Não há versão sem tatuagem no disco. Não regenerar sem pedir ao dono.
 
 ## 5. Metadados dos vídeos GTA — Regra nº 3 não atendida
 Nenhum dos 12 vídeos GTA traz metadados da MiMi. 9 trazem `encoder=Google` (G1–G4, F1, F2, F5, F7, F8) e 3 não trazem tag alguma (F3, F4, F6). A skill já alertava para o `encoder: Google` em "um dos clipes" — na medição, são **9 de 12**. Antes de qualquer republicação, substituir pelos metadados da MiMi (título/artista/copyright "Maison de MiMi"). O vídeo do corredor (R9) também não tem tags. Os 8 reels com narração/legenda já trazem os metadados da MiMi.
@@ -120,7 +120,7 @@ Estes são os moldes que se repetem nos 21 vídeos. Cada novo vídeo deve partir
 2. **Vídeo:** clipes de 7,93 s (cenas) ou 10,03–17,86 s (caminhadas); um único movimento de câmera por clipe — nos clipes recebidos: pan, push-in, travelling por trás ou dolly (ver detalhe GTA); para clipes novos, usar só push-in lento, travelling ou dolly — sem pan lateral, sem vai-e-vem, sem tremor; sem cortes internos; **sem narração, só trilha musical**.
 3. **Estrutura do filme:** batidas alternadas C (cena) e W (caminhada): C01 cidade → W01 chegada → C02 protagonista → W02 o olhar → W03 entrando → W04 prateleiras → C04 perfume → W05 com o perfume → (batidas 5–17 não recebidas).
 4. **Texto:** nunca na imagem gerada; o texto da cena ("HYPNOTIC POISON — O VENENO QUE VICIA.") é composto depois, no builder.
-5. **Formatos:** clipes de cena 16:9 horizontal (1280x720); filme 9:16 vertical (720x1280). Não cortar um para o outro sem aprovação do Elton.
+5. **Formatos:** clipes de cena 16:9 horizontal (1280x720); filme 9:16 vertical (720x1280). Não cortar um para o outro sem aprovação do dono.
 
 ## Molde 4 — Corredor da loja (R9/F6; 17,8 s; 9:16)
 1. **Vídeo:** travelling acompanhando a protagonista pelo corredor da loja entre prateleiras iluminadas; ela se afasta e volta em direção à câmera; sem narração, só trilha; sem texto na imagem.

@@ -5,12 +5,12 @@ description: Séries temáticas da MAISON de MiMi — carrosséis em série vali
 
 # Séries Temáticas — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
 
-Carrosséis em série validados pelo Elton em 05/12/2026 (20 imagens, 1080x1350),
+Carrosséis em série validados pelo dono em 05/12/2026 (20 imagens, 1080x1350),
 extraídos das peças que ele mandou. Três formatos novos + o fechamento da série
 "5 Mentiras" (que já tinha skill própria, `mitos-verdades`).
 
@@ -29,7 +29,7 @@ palavras, preço só no slide do perfume, CTA só no último slide.
 
 ## REGRAS DE OURO do padrão (o que nunca muda)
 
-Extraídas das 20 imagens validadas. Padrão AUTORIZADO pelo Elton em 05/12/2026.
+Extraídas das 20 imagens validadas. Padrão AUTORIZADO pelo dono em 05/12/2026.
 
 1. **Formato:** carrossel 1080x1350 (4:5), vertical. Foto real do frasco como
    base (Regra nº 0) — o díptico de notas é gerado A PARTIR da foto real.

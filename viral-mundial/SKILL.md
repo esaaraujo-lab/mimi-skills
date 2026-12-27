@@ -5,7 +5,7 @@ description: Os maiores virais do mundo (perfume e qualquer nicho) transformados
 
 # Viral Mundial — MAISON de MiMi
 
-**REGRA ANTI-REPETIÇÃO (Elton, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
+**REGRA ANTI-REPETIÇÃO (o dono, 05/12/2026):** formato já postado não é novo — reutilizar exige textos, ganchos, cores e CTAs novos;
 cada post tem gancho próprio; são 105 perfumes e nada se repete;
 conferir POSTADOS.json antes de criar.
 
@@ -33,18 +33,18 @@ Pesquisa + análise + roteiros: os maiores virais do mundo (de perfume e de qual
 
 - **`~/workspace/custom-skills/mimi-criativos/BRAND-CONTEXT.md`** — vale por cima de tudo. Regras nº 0–3 do QC: nº 0 Imagem Modelo (toda imagem deriva da foto real do produto; sem foto modelo, parar e avisar); nº 1 padrão J'adore; nº 2 nunca colagem; nº 3 metadados da MiMi, nunca metadados de IA. Ver também `~/workspace/qc/REGRAS.md` (Regra nº 4: em vídeo a imagem não se movimenta — nada de pan lateral, vai-e-vem, tremor, passo marcado ou slide-in; exceção: o Ken Burns com easing aprovado no reel v2).
 - **`~/workspace/custom-skills/catalogo-perfumes/SKILL.md` + `CATALOGO.json`** — **só perfumes reais do catálogo** (105 produtos, coleta de 08/12/2026 10:13 UTC). Nenhuma copy afirma nota, família, preço, ml ou estoque fora do catálogo; ausente = "não informado".
-- **Regra 11 (decisão do Elton, 01/12/2026):** usar TODOS os 105 produtos, inclusive os sem estoque. **Perfume sem estoque vai SEM PREÇO** — em nenhum slide, card, legenda ou narração. **No lugar do preço, o CTA é "chama no DM ou no WhatsApp (11) 95854-6078".** Perfume em estoque mostra o preço normal do catálogo.
+- **Regra 11 (decisão do dono, 01/12/2026):** usar TODOS os 105 produtos, inclusive os sem estoque. **Perfume sem estoque vai SEM PREÇO** — em nenhum slide, card, legenda ou narração. **No lugar do preço, o CTA é "chama no DM ou no WhatsApp (11) 95854-6078".** Perfume em estoque mostra o preço normal do catálogo.
 - **Sem nome de grife designer em nenhum post** — só o nome do perfume; nome de marca, só as árabes por enquanto (Lattafa, Al Wataniah, Afnan, Maison Alhambra, Asdaaf).
 - **Fabiana é a Moça dos Perfumes:** dicas, verdades, mentiras e conselhos são ditos por ela, em primeira pessoa; quando a MiMi fala/ensina, de vez em quando tem que ser ela (foto e voz).
 - **Consultar `POSTADOS.json` (autoritativo, 217 itens) antes de criar** qualquer post, para não repetir perfume nem tema; registrar cada post novo nele.
 - **Regra 12:** toda postagem termina com os 4 links (Instagram, loja, Marketplace, Facebook), nesta ordem.
-- **Nada aqui foi postado nem gerado.** Esta skill é pesquisa + análise + roteiros. Todo rascunho espera a aprovação do Elton antes de postar.
+- **Nada aqui foi postado nem gerado.** Esta skill é pesquisa + análise + roteiros. Todo rascunho espera a aprovação do dono antes de postar.
 
 ## 5. O que NÃO fazer
 
 Ver Parte E — "O que NÃO copiar" (fogo/isqueiro de verdade, nome de grife designer, CTA "comenta PERFUME", preço de perfume sem estoque, promessas falsas de fixação, o vídeo dos outros, prêmio que não pode cumprir, "cheiro igual a X" sem prova, texto dentro da imagem gerada, colagem, metadados de IA, números sem fonte). Em resumo:
 
-- **RESOLVIDO: PROIBIDO (regra 6, sem exceção, Elton 03/12/2026):** o CTA "comenta PERFUME que eu te mando o link" aparece em quase todos os virais de carrossel, mas a regra 6 da MiMi proíbe pedir "comenta X que eu te mando o link". Adaptação usada nesta skill: **salvar o post, marcar uma amiga, chamar no DM ou no WhatsApp (11) 95854-6078**.
+- **RESOLVIDO: PROIBIDO (regra 6, sem exceção, o dono 03/12/2026):** o CTA "comenta PERFUME que eu te mando o link" aparece em quase todos os virais de carrossel, mas a regra 6 da MiMi proíbe pedir "comenta X que eu te mando o link". Adaptação usada nesta skill: **salvar o post, marcar uma amiga, chamar no DM ou no WhatsApp (11) 95854-6078**.
 
 ## Nota — O que viralizou esta semana (24–30/11/2026) (fonte única)
 
@@ -52,9 +52,9 @@ Ver Parte E — "O que NÃO copiar" (fogo/isqueiro de verdade, nome de grife des
 
 Achados confirmados, com fonte. Adaptados às regras da MiMi (Regras 0–4; nunca inventar frasco, notas, preço ou frase).
 
-- **Breakout da semana — Al Rehab Choco Musk: de 6 para 148 pessoas falando dele em 30 dias (+142, maior alta); Rasasi Hawas for Him 62→118; Lattafa em alta como porta de entrada barata para estilo nicho.** Fonte: Scendira, 17/11/2026 (janela 9/10–7/11). Como aplicar: só como sinal de tendência — o público está buscando árabe acessível e gourmand (chocolate/musk). **Nenhum desses três é produto confirmado no catálogo MiMi: não criar post deles.** Se o Elton confirmar que vende algum, aí sim criar com preço real.
+- **Breakout da semana — Al Rehab Choco Musk: de 6 para 148 pessoas falando dele em 30 dias (+142, maior alta); Rasasi Hawas for Him 62→118; Lattafa em alta como porta de entrada barata para estilo nicho.** Fonte: Scendira, 17/11/2026 (janela 9/10–7/11). Como aplicar: só como sinal de tendência — o público está buscando árabe acessível e gourmand (chocolate/musk). **Nenhum desses três é produto confirmado no catálogo MiMi: não criar post deles.** Se o dono confirmar que vende algum, aí sim criar com preço real.
 - **Gourmand 2.0 — baunilha segue a nota nº 1, mas o gosto migra do açucarado para gourmand mais rico, alcoólico e de nozes; pistache, caramelo e mel em alta.** Fonte: scentbydaniel, nov/2026. Como aplicar: nos posts de perfumes gourmand do catálogo, destacar as nuances de pistache/caramelo/mel quando elas existirem de verdade no produto — nunca inventar nota. O exemplo viral citado (Giardini di Toscana Bianco Latte, "o perfume mais doce da Terra") **não é produto MiMi — não criar post dele**.
-- **Buscas em alta — Delina 110 mil buscas/mês (+22%), Bois Imperial +371% ano a ano.** Fonte: Rising Trends, nov/2026. Como aplicar: a Delina já está no QC (`carrossel/delina/`) — usá-la como ponte para a tendência, com preço real conferido (e sem preço se ficar sem estoque). Bois Imperial não está no QC: não criar post dele sem o Elton confirmar que está no catálogo.
+- **Buscas em alta — Delina 110 mil buscas/mês (+22%), Bois Imperial +371% ano a ano.** Fonte: Rising Trends, nov/2026. Como aplicar: a Delina já está no QC (`carrossel/delina/`) — usá-la como ponte para a tendência, com preço real conferido (e sem preço se ficar sem estoque). Bois Imperial não está no QC: não criar post dele sem o dono confirmar que está no catálogo.
 - **Próximas tendências (13/11/2026): mais pêra, Skin Scent PLUS+ (musk limpo), Tonka como "a próxima baunilha".** Como aplicar: pêra é nota do J'adore — bom gancho para republicar o carrossel J'adore com a capa destacando a pêra. Tonka e musk limpo só entram se o perfume tiver essas notas de verdade; uma verdade sobre Tonka só como tendência citada, com fonte.
 - **Storytelling emocional de coleção — perfume como memória/tempo.** Fonte: Virlo. Como aplicar: é o coração do Tweet Tipo 2 — a série 01–07/12 já é storytelling emocional. Um novo post pode ligar uma frase a uma memória ("o cheiro que ficou daquele dia"), sem inventar perfume ou preço. A emoção fica no texto; a venda fica na legenda/CTA, nunca na arte. Nos conselhos, cada conselho pode virar uma pequena história, mantendo pergunta + resposta curta.
 - **Luxo acessível (designer por menos de US$20–50) e desafios com presente-surpresa.** Fonte: Virlo. Como aplicar: o gancho "luxo acessível" cabe como desejo/espera ("vale a espera") — mas **sem preço em lugar nenhum** no tipo sem estoque, e só com produtos e preços reais do catálogo fabiana.eu.org nos demais. Não importar valores em dólar nem produtos fora do catálogo.
@@ -63,15 +63,15 @@ Achados confirmados, com fonte. Adaptados às regras da MiMi (Regras 0–4; nunc
 - **Formato que funciona esta semana: listicle árabe de 13 slides (23/11, @thaisgiraldelli) — frasco sobre pedestal de pedra, fundo bege (bege só no padrão J'adore).** Valida o padrão J'adore e o ensaio com pedestal. Como aplicar: a estrutura do v5 já é essa; não mudar o padrão visual por causa da tendência.
 - **Formato "wear these perfumes if you wanna smell like >" (29/11, 20 slides: Smells like / Vibe / When to wear).** Como aplicar: adaptar a estrutura (cheiro / vibe / quando usar) usando só perfumes do catálogo MiMi com notas verificadas — um slide por perfume, no padrão J'adore.
 - **Formatos de Reel que viralizaram em 2026 (Aubrium, 3/11/2026, 700+ reels):** Best perfume picks (140+ criadores, 10x seguidores), Collection tours (100+, 15x — o que mais viajou), Affordable perfumes and dupes (96, 13x), Luxury perfumes (85, 11x), How to apply perfume (68, 14x), Men's cologne picks, Fragrance layering, Fragrance notes explained (37, 12x), Perfume ratings and rankings (26, 13x), Unboxings (22, 14x). Como aplicar: os que mais cabem na MiMi são Collection tour (mostrar a coleção da loja, com os perfumes reais), How to apply (como aplicar para durar mais — sem prometer duração absoluta), Fragrance notes explained (explicar as notas de um perfume do catálogo — cada mito/verdade pode virar a explicação de uma nota), Unboxing (pedido sendo aberto/embalado) e Best picks (uma seleção curta, só com produtos do catálogo e preços reais). O filme GTA já é, na prática, um "collection tour" cinematográfico.
-- **Perfume Flame Transition — viral em 30/11/2026: spray + isqueiro com flash → terno preto, 10s, 9:16.** Fonte: yetechnical, 30/11/2026. **NÃO replicar com fogo/isqueiro de verdade.** Adaptação registrada: só a transição com efeito de flash (corte + clarão no editor), sem chama, sem isqueiro, por segurança. No GTA, a virada de cena pode ser um flash para o terno preto / a cena seguinte. Se o Elton não aprovar nem o efeito, não usar.
+- **Perfume Flame Transition — viral em 30/11/2026: spray + isqueiro com flash → terno preto, 10s, 9:16.** Fonte: yetechnical, 30/11/2026. **NÃO replicar com fogo/isqueiro de verdade.** Adaptação registrada: só a transição com efeito de flash (corte + clarão no editor), sem chama, sem isqueiro, por segurança. No GTA, a virada de cena pode ser um flash para o terno preto / a cena seguinte. Se o dono não aprovar nem o efeito, não usar.
 - **"Fragrance notes explained" — 37 criadores, 12x seguidores.** Fonte: Aubrium, 3/11/2026 (700+ reels analisados). Como aplicar: é o formato que mais casa com mitos/verdades — cada mito/verdade pode virar a explicação de uma nota (ex.: por que o fresco evapora primeiro, por que o perfume muda na pele). Usar só afirmações verificadas; cada explicação precisa estar certa, não só viral.
 - **O que NÃO copiar:** os produtos do breakout como se fossem da MiMi, preços inventados, frases inventadas, promessas de fixação, produto ou preço dentro da arte do Tipo 2, fogo/isqueiro de verdade, valores em dólar, "dupes" sem dado verificado, ranking inventado, mitos/verdades inventados para completar a série, afirmações falsas sobre fixação ou notas, produtos fora do catálogo, preço em qualquer lugar no tipo sem estoque, e o CTA "comenta PERFUME para DM" — ver o conflito abaixo.
 
-### RESOLVIDO — "comenta PERFUME" × regra 6: PROIBIDO (regra 6, sem exceção, Elton 03/12/2026)
+### RESOLVIDO — "comenta PERFUME" × regra 6: PROIBIDO (regra 6, sem exceção, o dono 03/12/2026)
 
 O CTA "comenta PERFUME" é o que viraliza no formato "wear these perfumes if you wanna smell like >" (29/11, 20 slides, CTA "comment PERFUME for DM"), mas **a regra 6 da MiMi proíbe pedir "comenta X que eu te mando o link"**. Adaptação registrada: **salvar o post / marcar uma amiga / chamar no WhatsApp (11) 95854-6078 / ver no site fabiana.eu.org**. No tipo sem estoque, o CTA aprovado é o aviso no WhatsApp ("chama no WhatsApp (11) 95854-6078 e te aviso quando voltar").
 
-**Decisão do Elton (03/12/2026): PROIBIDO, sem exceção.** Não usar "comenta PERFUME para DM".
+**Decisão do dono (03/12/2026): PROIBIDO, sem exceção.** Não usar "comenta PERFUME para DM".
 
 **Divergência registrada (reels) — corrigida na skill, pendente no arquivo:** a legenda criada para o vídeo do corredor trazia "Comenta PERFUME que eu te mando o link por DM" — a cópia na skill `reels-narrados` foi corrigida (frase removida, 4 links acrescentados), mas o arquivo original `legenda.txt` no QC ainda contém a frase e precisa da mesma correção.
 
@@ -430,7 +430,7 @@ Estes mecanismos também viralizaram (números na Parte A) e viram posts com 1 a
 6. [ ] Voz da Fabiana em 1ª pessoa quando for dica/verdade/mentira/conselho.
 7. [ ] Consultei o POSTADOS.json (autoritativo, 217 itens) (não repetir perfume/tema).
 8. [ ] Nada de fogo real, nada de prêmio que não posso cumprir, nada de promessa falsa.
-9. [ ] Rascunho pronto — **esperar a aprovação do Elton** antes de postar.
+9. [ ] Rascunho pronto — **esperar a aprovação do dono** antes de postar.
 
 ## Enriquecimento operacional (13/12/2026)
 
@@ -445,4 +445,4 @@ Estes mecanismos também viralizaram (números na Parte A) e viram posts com 1 a
 
 **Erros registrados a evitar:** postar produto do breakout que não está no catálogo (Choco Musk/Bianco Latte/Bois Imperial da nota da semana); importar preço em dólar; copiar vídeo/frasco alheio; número viral sem fonte/data/confiança (Parte F).
 
-**Aceite/QC:** checklist da Parte F inteiro, mecanismo nomeado, dado de catálogo conferido no dia, aprovação do Elton antes de produzir/postar.
+**Aceite/QC:** checklist da Parte F inteiro, mecanismo nomeado, dado de catálogo conferido no dia, aprovação do dono antes de produzir/postar.

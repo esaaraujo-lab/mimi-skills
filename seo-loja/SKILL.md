@@ -1,7 +1,7 @@
 ---
 name: seo-loja
 display_name: SEO Loja MiMi
-description: Auditar e melhorar o SEO da loja fabiana.eu.org — rastreabilidade, indexação, títulos, velocidade, mobile e conteúdo — para a loja aparecer no Google quando alguém busca perfume árabe ou importado. Use quando o Elton disser que o SEO está ruim, o tráfego caiu ou uma página não aparece no Google.
+description: Auditar e melhorar o SEO da loja fabiana.eu.org — rastreabilidade, indexação, títulos, velocidade, mobile e conteúdo — para a loja aparecer no Google quando alguém busca perfume árabe ou importado. Use quando o dono disser que o SEO está ruim, o tráfego caiu ou uma página não aparece no Google.
 ---
 
 # SEO da Loja — MAISON de MiMi
@@ -153,10 +153,10 @@ Plano de ação priorizado:
 
 ## Limitações
 
-- Auditoria aponta problemas e correções — não executa mudanças no site. Alteração no site é outra tarefa, com aprovação do Elton.
+- Auditoria aponta problemas e correções — não executa mudanças no site. Alteração no site é outra tarefa, com aprovação do dono.
 - Sem acesso ao Search Console/Analytics, a auditoria é parcial (só o que é visível de fora) — dizer isso no relatório.
 - SEO é lento: resultado leva semanas a meses. Não prometer posição nem prazo de ranking.
-- Não cobre SEO p/ busca por IA (AI Overviews etc.) em profundidade — p/ isso, ver a skill original `ai-seo` na fonte, se o Elton pedir.
+- Não cobre SEO p/ busca por IA (AI Overviews etc.) em profundidade — p/ isso, ver a skill original `ai-seo` na fonte, se o dono pedir.
 
 ## Ver também / Combina com
 
@@ -171,7 +171,7 @@ Plano de ação priorizado:
 2. Rastreabilidade/indexação: robots.txt, sitemap só com canônicas indexáveis, `site:fabiana.eu.org` × esperado (105 produtos no catálogo — conferir catálogo), noindex/canonical/redirect quebrados.
 3. Amostra on-page por slug do `CATALOGO.json`: title único no padrão MiMi, meta 150–160, H1 único, descrição/notas só do catálogo, alt text, links internos categoria→produto→relacionados da mesma família/ocasião.
 4. Schema Product validado no Rich Results Test (renderiza JS — curl não prova ausência): disponibilidade correta e preço só em estoque; esgotado mantém página no ar, sem preço, CTA WhatsApp — nunca 404 nem preço antigo.
-5. Relatório no formato da skill (problema/impacto/evidência/correção/prioridade), quick wins primeiro nas páginas em posição 8–20; mudança no site é outra tarefa, com aprovação do Elton.
+5. Relatório no formato da skill (problema/impacto/evidência/correção/prioridade), quick wins primeiro nas páginas em posição 8–20; mudança no site é outra tarefa, com aprovação do dono.
 
 **Exemplo da casa:** página do Qaed Al Fursan (slug `arabe-260-lattafa-qaed-al-fursan`): title "Qaed Al Fursan — árabe marcante de noite | MAISON de MiMi" (sem preço no título), meta com açafrão/abacaxi/oud e CTA WhatsApp, schema com preço R$260 só enquanto em estoque (conferir catálogo). Código compartilhado (ex.: 375 em 3 produtos) = usar slug como chave, nunca o código, em mapa de URLs/canonical.
 
