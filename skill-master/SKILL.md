@@ -194,6 +194,19 @@ Não confundir com o 60-30-10 de cores.
 - Bloodshot: `bloodshot-mimi` (foto real integrada, nunca frasco 3D).
 - Melhor imagem do produto (internet × catálogo, fonte/licença, QC das
  duas): `melhor-imagem-produto`.
+- Viral diário, tipos 14–23 e fila 16→14→18→21→23→22:
+ `viral-diario-mimi`.
+- Batalha/iteração das duas Muses, comparar sempre as duas e QC das
+ duas até perfeito sem ressalva: `batalha-muses`; tampa deformada ou
+ parcialmente transparente reprova (`qc` item 10).
+- Terceira cor é a memória + portfólio de cores P01–P24:
+ `sistema-cores-60-30-10`; hooks G257–G259.
+- Carrossel anti-erro, dupla capa e resumo salvável:
+ `carrossel-5-formatos`; hooks G254–G256.
+- Documentário em estilos (argila, papel rasgado, mapa/mural, ficha
+ viva), frasco sempre foto real: `motion-design`; hooks G248–G250.
+- Conselho de marketing da casa: `conselho-marketing-mimi`;
+ hooks G251–G253.
 
 ---
 Ramo assinatura: `assinatura-mimi` governa copyright/metadados @maison.demimi.
