@@ -9,6 +9,8 @@ ALLOW_PUBLISH = "0"
 # Cota auditada da casa (conector ~15/24h): 12. Só subir com app Graph próprio
 # e quota_usage conferido ao vivo; teto do código: 48.
 DAILY_BUDGET = "12"
+STORY_DAILY_BUDGET = "12"  # stories: orçamento separado do feed
+QUOTA_RESERVE = "2"        # folga sob quota_total oficial
 
 [[d1_databases]]
 binding = "DB"
@@ -16,7 +18,8 @@ database_name = "mimi-fila"
 database_id = "DATABASE_ID"
 
 [triggers]
-# 1 item por disparo, a cada 30 min = cadência espaçada (nunca rajada).
-crons = ["*/30 * * * *"]
+# Cron frequente só acorda; o gate de espaçamento (35 min) e orçamento
+# dentro do Worker decide. 1 item por disparo, nunca rajada.
+crons = ["*/5 * * * *"]
 
 # Token NUNCA aqui nem no chat:  wrangler secret put IG_ACCESS_TOKEN

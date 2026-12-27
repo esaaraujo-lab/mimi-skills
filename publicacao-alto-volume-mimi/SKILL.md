@@ -31,14 +31,17 @@ Nesta ordem, sem retry cego:
 - **Medir antes de concluir**: `scripts/quota_check.py` (somente leitura) consulta `content_publishing_limit` com token do ambiente/cofre; sem variáveis, só imprime o modelo com placeholders `{IG_USER_ID}`/`{IG_ACCESS_TOKEN}` e não chama a rede. Token nunca em chat, argumento de comando salvo, código ou backup.
 - **Rate limit ≠ cota de publicação**: erro de rajada (limite de chamadas em janela curta) pede espaçar e esperar; cota de publicação estourada pede esperar a janela móvel ou trocar de rota. Registrar código/subcódigo/id de rastreio de cada erro para distinguir — não tratar todo 429 igual.
 - **Contêiner fantasma (hipótese, não fato)**: contêiner criado e não publicado pode ou não pesar em algum contador interno — não afirmar sem prova. Teste da casa: medir `quota_usage` antes de criar, depois de criar e depois de publicar 1 item controlado; só o delta medido vira regra. Enquanto não medido: não criar contêiner especulativo, não deixar filho de carrossel órfão sem registrar, e item abortado fica marcado para não recriar em rajada.
-- **Polling espaçado**: consultar status com espera crescente (~5s, dobrando até ~30s, máx. 15 tentativas), nunca em loop apertado — polling agressivo também consome limite de chamadas. Pronto publica; erro/expirado aborta o item; timeout marca incerto e confere antes de recriar.
+- **Polling espaçado (implementado)**: espera inicial **10s imagem / 20s vídeo-reel** antes da 1ª consulta, depois backoff 5s dobrando até 30s, máx. 15 consultas — nunca loop apertado. Pronto publica; erro/expirado aborta o item; timeout mantém o `creation_id` salvo e o retry só consulta de novo.
 - **Stories em orçamento separado**: story não disputa a cota do feed na nossa operação — rota Business Suite/mobile e contagem própria no plano do dia. Se um dia story entrar por app Graph próprio, medir se consome do mesmo `quota_usage` antes de somar no orçamento; até lá, tratar como separado e não gastar cota de feed com story.
 
 ## Arquitetura da fila (regras)
 
 - **Orçamento 24h móvel**: rota atual máx. **12 publicações API** (margem sob o teto ~15); grade tem prioridade, extra só com folga. App próprio verificado: teto de código 48, subindo por rampa medida, nunca de uma vez.
-- **Cadência humana**: 1 publicação a cada 30–45 min na janela ativa; nunca lote no mesmo minuto. Fila ordenada por slot, 1 item por disparo.
-- **Polling obrigatório**: criar contêiner → consultar status a cada ~5s (máx. 15 tentativas) → só publicar quando pronto. Carrossel: cada filho espera ficar pronto, depois o pai, depois publica.
+- **Cadência humana**: 1 publicação a cada **35 min** na janela ativa (~07:00–23:30 comporta ~29 disparos); nunca lote no mesmo minuto. Fila ordenada por slot, 1 item por disparo; loop dorme o espaçamento entre publicações e para em cota/rate limit.
+- **Polling obrigatório**: criar contêiner → espera inicial 10s/20s → status com backoff até pronto → só então publica. Carrossel: cada filho espera ficar pronto, depois o pai, depois publica.
+- **`creation_id` persistido**: salvo no ledger/D1 **antes** do polling (filhos do carrossel idem); falha definida de publish faz retry com o **mesmo** contêiner, nunca recria — é o que evita contêiner fantasma queimando cota. Publish incerto (rede caiu/sem media id) bloqueia o item até conferir feed/POSTADOS.
+- **Quota antes de criar**: `content_publishing_limit` consultado antes de qualquer contêiner; teto efetivo = min(orçamento da casa, `quota_total` − reserva 2). `quota_usage` 12 com `quota_total` 50 = folga real, gargalo é orçamento/rota, não a conta.
+- **Rate limit ≠ cota**: HTTP 429/code 4/32 para a fila sem retry no slot (fallback mobile/Business Suite), registrando code/subcódigo/`fbtrace_id`.
 - **Anti-duplicidade**: cada item tem id único (data-slot-peça) e registro permanente do que já publicou; item publicado nunca reentra. Reserva atômica antes de publicar em fila compartilhada.
 - **Rotas por custo**: API reservada ao feed (reel/carrossel = descoberta); stories e volume extra pelo Business Suite/mobile. Story multi-clipe vira 1 vídeo único ou sequência fora da API — nunca N chamadas de story.
 - **Teste/correção fora da API**: mobile direto; QC antes para não gastar 2 cotas numa peça.
@@ -60,8 +63,8 @@ Composição do teto (exemplo, sem repetir perfume/tema no dia): 8 da grade + 10
 
 ## Código da casa
 
-- `scripts/publisher.py` — Python sem dependências: fila JSON, ledger SQLite anti-duplicidade/espaçamento/orçamento, polling, carrossel filho→pai, dry-run padrão. Fila modelo em `scripts/queue.example.json`; testes em `tests/test_publisher.py`.
-- `cloudflare/worker.js` + `cloudflare/schema.sql` + `cloudflare/wrangler.toml.example` — Worker com Cron a cada 30 min (1 item/disparo), D1 como fila/registro, mídia em storage público HTTPS, token como secret. Proteger ou retirar o endpoint HTTP em produção; o Cron é a rota normal.
+- `scripts/publisher.py` — Python sem dependências: fila JSON, ledger SQLite anti-duplicidade/espaçamento 35 min/orçamentos feed×story/`creation_id` persistido, quota antes de criar, polling 10s/20s+backoff, rate-limit sem retry, publish incerto bloqueado, `MIMI_MEASURE_QUOTA=1` mede delta antes/depois (teste do fantasma), dry-run padrão. Fila modelo em `scripts/queue.example.json`; testes em `tests/test_publisher.py` (11).
+- `cloudflare/worker.js` + `cloudflare/schema.sql` + `cloudflare/wrangler.toml.example` — Worker com Cron de despertar a cada 5 min e gate interno de 35 min/orçamento/quota (1 item/disparo), D1 como fila/registro com `creation_id`/`children_json`/`attempts`, mídia em storage público HTTPS, token como secret. Proteger ou retirar o endpoint HTTP em produção; o Cron é a rota normal.
 - Placeholders claros (`IG_USER_ID`, storage público, `DATABASE_ID`); nenhum token em arquivo. Ativar publicação real é decisão do dono, com app/permissões conferidos e grade aprovada.
 
 ---
