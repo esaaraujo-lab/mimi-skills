@@ -89,6 +89,16 @@ Janela de data no título ("Janeiro: 3 trocas de cheiro para o calor"),
 CTA. Estoque de cada item reconferido; sem preço em tela.
 Métrica: salvamento + retorno no mês seguinte.
 
+### 24. Resposta da ficha — carrossel/reel anti-"não sei"
+Abre na frustração de perguntar e ouvir "não sei" ao escolher perfume;
+alívio imediato: aqui a resposta vem da ficha do catálogo (notas,
+ocasião, ml, fixação, estoque conferido), nunca de chute. Um frasco
+real prova a resposta; fecha com DM/WhatsApp para a dúvida da pessoa.
+Nunca prometer responder o que é proibido, burlar regra ou inventar
+dado fora do catálogo; sem dado na ficha, dizer "não informado".
+Preço nunca em tela/fala; legenda em 2 versões. Métrica: DM
+qualificado + salvamento.
+
 ## Fila de teste
 
 **16 → 14 → 18 → 21 → 23 → 22**, um de cada vez, medido; depois

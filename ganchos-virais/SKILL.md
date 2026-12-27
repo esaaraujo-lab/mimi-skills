@@ -988,3 +988,17 @@ Provocação sem entrega = proibida; promessa sempre cumprida.
 
 Uso: 1 G por vez, registrar POSTADOS. G263–G265 NÃO TESTADOS
 (teste provocação 27/12, não postado).
+
+## 42. Resposta da ficha — G266–G268
+
+Método em `viral-diario-mimi` tipo 24.
+
+- **G266** Cansada do "não sei": "Cansada de ouvir 'não sei' quando
+  pergunta qual perfume escolher?" + resposta da ficha.
+- **G267** Sem chute: notas/ocasião/fixação do catálogo em cena,
+  frasco real prova.
+- **G268** Pergunta respondida: fechar convidando a dúvida no DM,
+  resposta só com dado do catálogo ou "não informado".
+
+Uso: 1 G por vez, registrar POSTADOS. G266–G268 NÃO TESTADOS
+(teste resposta da ficha 27/12, não postado).
