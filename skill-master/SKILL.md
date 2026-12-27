@@ -175,3 +175,11 @@ Vista física por projeto em `~/workspace/skills-por-projeto/{mimi,reborn,transv
 ## Prioridade de uso validada por audiência (24/12/2026)
 
 Ordem de escolha de formato pelo desempenho real do @maison.demimi (detalhe, amostra e limites em `INDICE-SISTEMA.md` §Prioridade validada): 1 Passos/reel educativo Fabiana, validado forte; 2 reel de produto com história/humor/noite, validado; 3 conselhos/curiosidades carrossel, validado; 4 boa noite POV, validado; 5 carrossel de produto padrão QC v5/bom dia, validado moderado; 6 Tweet Tipo 2, validado base; 7 Verdade + Mentira, validado inicial; 8 stories, retenção da base; 9 não testados em fila de teste declarada. Nada apagado, grade e crons intactos.
+
+## Proporção 70-20-10 da grade (27/12/2026)
+
+70% desejo · 20% história · 10% venda por intenção primária do slot
+(extras entram na conta, tolerância ±5 pp, ajuste na próxima grade).
+Dono: `crescimento-instagram` §10 (com a auditoria 21–27/12 e dos
+extras 28/12–03/01); hooks G233–G235 em `ganchos-virais` §32.
+Não confundir com o 60-30-10 de cores.

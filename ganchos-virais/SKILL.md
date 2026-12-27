@@ -824,3 +824,23 @@ drible A→B → novo gancho. Método completo em `reels-narrados`
 Uso: reel narrado Fabiana 0,85x, foto real integrada, sem
 preço em tela/fala; testar um G por vez, registrar POSTADOS.
 G230–G232 NÃO TESTADOS (exemplo Badee em `reels-narrados`).
+
+## 32. Proporção 70-20-10 — G233–G235 (método @ritikperwani, adaptado 27/12/2026)
+
+Regra de grade em `crescimento-instagram` §10: 70% desejo ·
+20% história · 10% venda, etiqueta por intenção primária do slot,
+sem funil de comentário.
+
+- **G233** Desejo sem preço: abrir pela ocasião/cena ("cheiro de
+  quem chegou"), notas do catálogo como prova, CTA DM/WhatsApp —
+  preço só na legenda com estoque reconferido.
+- **G234** História da Moça: conselho/curiosidade/bastidor em
+  primeira pessoa da Fabiana, perfume entra como exemplo, não como
+  oferta; fecho de salvar/enviar.
+- **G235** Venda honesta dos 10%: apresentação direta com
+  preço/ml/estoque reconferidos na legenda e CTA de compra, sem
+  escassez inventada e sem preço em tela/fala no padrão novo.
+
+Uso: etiquetar D/H/V ao montar a semana, auditar antes de fechar,
+ajustar a próxima grade se sair da tolerância de ±5 pp; testar um G
+por vez, registrar POSTADOS. G233–G235 NÃO TESTADOS.

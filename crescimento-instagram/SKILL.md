@@ -123,3 +123,39 @@ Envios e tempo assistido mandam; curtida é vaidade. Palavra-chave na 1ª frase 
 
 ### Aceite
 Diagnóstico com estágio nomeado, 3 ações com evidência, teste registrado no log. Comandos 51–75 (alcance), 101–107 (recomendação), 108–114 (atalhos).
+
+## 10. Proporção 70-20-10 da grade (método @ritikperwani, adaptado 27/12/2026)
+
+Mecanismo adaptado, sem copiar texto/arte e sem funil de comentário:
+a semana se planeja por **intenção primária do slot**, não por formato.
+
+- **70% DESEJO** — descoberta e aspiração: perfume em cena/ocasião,
+  notas do catálogo, bom dia/boa noite, reel/story de produto, série
+  Ano Novo. Preço só na legenda (estoque reconferido) não converte a
+  peça em venda; sem preço em tela/fala no padrão novo.
+- **20% HISTÓRIA** — Fabiana/Moça em primeira pessoa, conselhos,
+  curiosidades, verdade+mentira, tweet emocional, bastidores, Passos.
+  É o que cria vínculo e envio; não é enchimento entre produtos.
+- **10% VENDA** — oferta como função principal: apresentação com
+  preço/estoque reconferidos e CTA de compra DM/WhatsApp, carrossel
+  v5 de veredito. Sem estoque nunca é venda (sem preço em lugar
+  nenhum; vira desejo ou história com CTA de aviso).
+
+**Como auditar (toda semana, antes de fechar a grade):** etiquetar
+cada slot D/H/V pela intenção primária (uma etiqueta por slot; extras
+entram na conta), contar e comparar com 70/20/10, tolerância ±5 pp.
+Fora da tolerância, ajustar a **próxima** grade — nunca desmontar
+slot aprovado/agendado para bater número. Extras já aprovados entram
+como dado: a grade diária compensa o desvio deles.
+
+**Auditoria 27/12/2026:** semana 21–27/12, 64 slots da grade =
+39 desejo (61%) · 14 história (22%) · 11 venda (17%) — história no
+alvo, venda 7 pp acima, desejo 9 pp abaixo. Extras aprovados
+28/12–03/01, 29 slots = 15 desejo (52%) · 11 história (38%) ·
+3 venda (10%) — venda no alvo, história pesada pelos tweets/
+conselhos. Para a semana 28/12–03/01 fechar perto de 70/20/10
+(~93 slots com a grade diária), a grade diária a preparar deve
+nascer desejo-pesada (~50 desejo · 8 história · 6 venda), sem
+remexer nos extras aprovados. Hooks: `ganchos-virais` §32
+(G233–G235, NÃO TESTADOS). Não confundir com o 60-30-10 de cores
+(`sistema-cores-60-30-10`).
