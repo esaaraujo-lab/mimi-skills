@@ -970,3 +970,21 @@ Método em `copy-anuncios` § Nome dinâmico.
 
 Uso: 1 G por vez, registrar POSTADOS. G260–G262 NÃO TESTADOS
 (teste anúncio 27/12, não veiculado).
+
+## 41. Provocação ética — G263–G265
+
+Método da casa: abrir com provocação direta em 2ª pessoa sobre um
+erro comum de uso, nunca humilhar a pessoa; alívio imediato
+("calma, quase todo mundo"), verdade do catálogo em seguida,
+Fabiana 1ª pessoa, debate nos comentários sem isca falsa.
+Provocação sem entrega = proibida; promessa sempre cumprida.
+
+- **G263** Erro de uso: "Você usa perfume do jeito errado?" +
+  alívio + ajuste em 1 ideia por slide.
+- **G264** Culpa trocada: "O erro não é o perfume" — causa real
+  (onde borrifa, ocasião, pele) com prova do catálogo.
+- **G265** Debate honesto: fechar pedindo o erro que a pessoa
+  já cometeu, responder um a um no DM/comentário.
+
+Uso: 1 G por vez, registrar POSTADOS. G263–G265 NÃO TESTADOS
+(teste provocação 27/12, não postado).
